@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { ArrowLeft } from "lucide-react";
 import { toast } from "react-hot-toast";
@@ -24,9 +24,17 @@ const Auth = () => {
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
 
+  useEffect(() => {
+    const err = new URLSearchParams(window.location.search).get("error");
+    if (err) {
+      toast.error(`Google sign-in failed (${err.replace(/_/g, " ")}).`);
+      window.history.replaceState(null, "", window.location.pathname);
+    }
+  }, []);
+
   const handleGoogleAuth = () => {
     // Redirect to your backend's Google OAuth endpoint
-    window.location.href = `${import.meta.env.VITE_API_BASE_URL}/auth/google`;
+    window.location.href = `${import.meta.env.VITE_API_BASE_URL || "/api"}/auth/google`;
   };
 
   const validatePasswordRules = (pwd: string): boolean => {

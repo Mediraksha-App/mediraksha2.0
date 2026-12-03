@@ -12,6 +12,7 @@ import Splash from './components/Splash'
 
 import Auth from "./pages/Auth"
 import DoctorAuth from "./pages/DoctorAuth"
+import GoogleSuccess from "./pages/GoogleSuccess"
 
 import UserPage from "./user/UserPage"
 import Upload from "./service/Upload"
@@ -51,6 +52,7 @@ function App() {
           {/* Auth Routes */}
           <Route path="/auth" element={<Auth />} />
           <Route path="/doctor-auth" element={<DoctorAuth />} />
+          <Route path="/auth/google/success" element={<GoogleSuccess />} />
 
           {/* User Routes */}
           <Route path="/" element={<UserPage />} />
