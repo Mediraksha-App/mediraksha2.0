@@ -54,3 +54,5 @@ export const requireRole = (...allowedRoles) => (req, res, next) => {
 
   next();
 };
+
+export { resolveRole, ROLE_RANK };

@@ -13,9 +13,73 @@
 /api/hospital/all    GET    body attribute not required            response: all hospital like [{a1, a2}, {a3, a4}]
 /api/hospital/:id    GET    body attribute not required            response: search by id hospital like [{a1, a2}]
 
-# Diseases            
-/api/disease/all     GET    body attribute not required            response: all diseases detail like [{a1, a2}, {a3, a4}]
-/api/disease/:id     GET    body attribute not required            response: search by id diseases like [{a1, a2}]
+# HealthHub (replaces the legacy Disease endpoints; base path /api/healthhub)
+Public (published content only)
+/categories, /categories/:slug, /letters, /search/suggest?q=, /conditions?category=&letter=&q=&sort=&page=&limit=
+/conditions/featured, /conditions/popular, /conditions/:slug, /conditions/:slug/related           GET
+Signed-in patient (doctor tokens rejected)
+/bookmarks (GET, POST {condition_id}), /bookmarks/ids, /bookmarks/:conditionId/status, /bookmarks/:conditionId (DELETE)
+/recently-viewed (GET, POST {slug}, DELETE all), /recently-viewed/:conditionId (DELETE)
+Editorial admin (OPERATIONS_TEAM to edit; SUPER_ADMIN to approve/publish and change source licensing)
+/admin/me                                  GET   {role, can_edit, can_approve}
+/admin/review-queue                        GET   work to act on, derived from real statuses and review dates
+/admin/conditions (GET list ?status&q&ids, POST create), /admin/conditions/:id (GET, PUT)
+  PUT on a LIVE article never changes the live text: it saves a pending revision (/admin/conditions/:id/revision DELETE discards it).
+/admin/conditions/:id/submit-review | approve* | publish* | reject (note required) | return-to-draft | needs-update | archive   POST
+  (* SUPER_ADMIN). For live articles these act on the pending revision; publish applies it after the licensing/review gate.
+/admin/conditions/:id/versions, /versions/:versionId   GET   article history (every save and status change)
+/admin/categories (POST), /admin/categories/:id (PUT)
+/admin/sources (GET; POST and PUT need SUPER_ADMIN)   source registry and licensing review records
+Admin sign-off as the review
+  Approving an article or revision (SUPER_ADMIN) records the approving admin as reviewer, today's date and review level
+  "editorial_reviewed"; no separate clinician fields are needed to publish. A review already recorded as medically_reviewed by a
+  named person is kept. /admin/conditions/:id/accept-review (POST) and /admin/accept-reviews (POST, all) let an admin record the same
+  editorial review for live articles that were published unreviewed.
+Continuous updates (Phase 3)
+/admin/tasks (GET ?status=open|done|dismissed&condition_id, POST {condition_id, reason})   review tasks (source changed, review due, manual)
+/admin/tasks/:id/done | dismiss   POST {note}   close a task; a note is required and is written to the article audit log
+/admin/monitor                             GET   latest result per cited page, per-source totals, scheduler state
+/admin/monitor/run                         POST  (SUPER_ADMIN, 6/hour) check every cited page of live articles now
+/admin/conditions/:id/versions/:versionId/rollback   POST {note} (SUPER_ADMIN)
+  Restores an earlier full version as a NEW change. On a live article it becomes a pending revision (public text unchanged)
+  with review fields cleared, so it must be re-reviewed, approved and published. History is never deleted; slug is kept.
+  Monitoring keeps only a page fingerprint (never page text), skips inactive/denied sources, refuses private addresses,
+  and a detected change only opens a task. It never edits or unpublishes an article.
+  Scheduling: set HEALTHHUB_MONITOR=on (optional HEALTHHUB_MONITOR_INTERVAL_HOURS, default 24; HEALTHHUB_MONITOR_MAX_URLS, default 100),
+  or run `npm run healthhub:monitor` from cron.
+Advanced discovery (Phase 4)
+/conditions?q=&reviewed=true&body_system=   typo-tolerant, synonym-aware, ranked search; response adds meta {also_searched, did_you_mean, fuzzy}
+/search/suggest?q=                          GET   suggestions also tolerate typos
+/conditions/:slug?lang=hi                   GET   reviewed translation when one exists and matches the current English version, else English
+                                                  (response: language, available_languages, translation_unavailable)
+/admin/conditions/:id/translations (GET), /translations/:lang (GET, PUT draft)   editors
+/admin/conditions/:id/translations/:lang/publish (SUPER_ADMIN, needs reviewed_by) | /unpublish
+  A translation is public only while published, reviewed by a named person, and based on the current English version.
+  Editing the English article hides translations until they are updated and re-reviewed. The database must be UTF-8.
+Discovery and automatic drafting (Phase 5)  - extends the Phase 3 monitor; one scheduled job does everything
+Job: healthhubAutomation.runAutomation = monitor (Phase 3) -> discovery -> drafting. Stages fail independently.
+Discovery (healthhubCatalogService): reads the WHO fact-sheet index, the NHS conditions A-Z and the MedlinePlus health-topics XML, keeps condition topics only,
+  stores title + link only in health_source_catalog (never page text). Links topics to existing articles (by cited URL, name, slug, alias).
+  New topic = status new. A source that fails or returns under 20 topics is left untouched. Topics that disappear become removed.
+Drafting (healthhubDraftService, needs GEMINI_API_KEY (free, Google AI Studio) or ANTHROPIC_API_KEY): reads the source page, asks the model for original-wording JSON, then checks it:
+  no doses, no hotline numbers, no links/HTML, allowed category, overview + 3 sections, no 8-word run copied from the source.
+  Non-conditions are marked ignored; duplicates are linked to the existing article. Result is a DRAFT in the review queue
+  (live only if HEALTHHUB_AUTO_PUBLISH=on, and then still marked unreviewed). Max 3 attempts per topic.
+Updates: when the monitor opens a source_changed task for a live article, a re-draft is saved as a PENDING REVISION (never live until approved).
+Env: HEALTHHUB_MONITOR (schedule), HEALTHHUB_DISCOVERY, HEALTHHUB_DRAFT, GEMINI_API_KEY, ANTHROPIC_API_KEY, HEALTHHUB_DRAFT_PROVIDER, HEALTHHUB_DRAFT_MODEL, HEALTHHUB_DRAFT_PER_RUN, HEALTHHUB_AUTO_PUBLISH
+CLI: npm run healthhub:discover | healthhub:draft [n] | healthhub:automate
+/admin/automation GET, /admin/catalog GET (status, source, q, page)                    editors
+/admin/automation/run POST, /admin/catalog/sync POST, /admin/catalog/:id/draft POST    SUPER_ADMIN (rate limited)
+/admin/catalog/:id/ignore POST {reason}, /restore POST                                 editors
+UI: /healthhub/admin/discovery
+Source order: WHO fact sheets first (they cover the diseases that matter in India), then NHS, then MedlinePlus. Indian government pages (NCVBDC, NCDC, Central TB Division)
+  are mostly scanned booklets or short stubs with no usable text, so they are linked as further reading on matching articles (seedIndiaReferences, healthhubSetup.js) and watched by the monitor, not used as drafting text.
+HEALTHHUB_AUTO_PUBLISH=on makes new drafts live as published/unreviewed. submitDraft(id, draft, sourceText) saves a hand-written draft through the same safety checks.
+Optional assistant (off unless HEALTHHUB_AI=on and ANTHROPIC_API_KEY is set)
+/ask/status GET {enabled}      /ask POST {question, slug?} (signed-in patients, 15 per 15 min)
+  Answers only from published AND reviewed articles, cites them with their references, refuses to diagnose, prescribe or dose,
+  returns fixed emergency guidance without calling the model, says when information is insufficient, never sends user identity,
+  and does not store or log questions. Env: HEALTHHUB_AI_MODEL (default claude-haiku-5-5), HEALTHHUB_AI_URL (approved gateway).
 
 
 ================== User side =================
@@ -72,3 +136,9 @@
 /api/doctor/user/:id              GET       patient(user) detail
 /api/doctor/user/:id              DELETE    remove as patient
 /api/doctor/user/my               GET       get all patient
+
+Content portability
+  Published articles are mirrored in backend/src/db/healthhub-content.json (sections, aliases, reference links).
+  `npm run healthhub:export` rewrites that file from the database. On server start (and `npm run healthhub:setup`),
+  importContent() in healthhubContentSync.js adds any article whose slug is missing; it never overwrites existing ones.
+  Workflow: write or auto-draft articles locally -> run healthhub:export -> commit the JSON -> a fresh database gets them.

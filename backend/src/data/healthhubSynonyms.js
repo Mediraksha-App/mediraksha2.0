@@ -1,0 +1,37 @@
+// Everyday, regional and clinical alternative names used to widen a search.
+// Each key is a whole search phrase (lower case); the values are extra terms to search for.
+// This only helps people FIND an article. It never says that a symptom means a disease.
+// Article-specific aliases live in the database (health_condition_aliases) and are edited by editors.
+export const SYNONYMS = Object.freeze({
+  'heart attack': ['coronary artery disease'],
+  'angina': ['coronary artery disease'],
+  'sugar problem': ['diabetes'],
+  'sugar disease': ['diabetes'],
+  'diabetes type 2': ['type 2 diabetes'],
+  'type ii diabetes': ['type 2 diabetes'],
+  'niddm': ['type 2 diabetes'],
+  'htn': ['hypertension'],
+  'blood pressure': ['hypertension'],
+  'bp problem': ['hypertension'],
+  'koch': ['tuberculosis'],
+  'consumption': ['tuberculosis'],
+  'break bone fever': ['dengue'],
+  'enteric': ['typhoid fever'],
+  'jaundice fever': ['typhoid fever'],
+  'chills and fever': ['malaria'],
+  'sick headache': ['migraine'],
+  'fits': ['epilepsy'],
+  'falling sickness': ['epilepsy'],
+  'low iron': ['anaemia'],
+  'weak blood': ['anaemia'],
+  'kidney problem': ['chronic kidney disease'],
+  'joint problem': ['osteoarthritis'],
+  'sadness': ['depression'],
+  'goitre': ['hypothyroidism'],
+  'acid': ['gerd'],
+  'stomach acid': ['gerd'],
+  'eye pressure': ['glaucoma'],
+  'cloudy vision': ['cataract'],
+  'pcod': ['polycystic ovary syndrome'],
+  'flu': ['common cold'],
+});

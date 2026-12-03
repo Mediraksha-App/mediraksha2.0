@@ -15,10 +15,13 @@ import authRoutes from './routes/authRoutes.js';
 import userRoutes from './routes/userRoutes.js';
 import doctorRoutes from './routes/doctorRoutes.js';
 import hospitalRoutes from './routes/hospitalRoutes.js';
-import diseaseRoutes from './routes/diseaseRoutes.js';
+import healthhubRoutes from './routes/healthhubRoutes.js';
 import hospitalIntelligenceRoutes from './routes/hospitalIntelligenceRoutes.js';
 import reviewRoutes from './routes/reviewRoutes.js';
 import authVerify, { doctorVerify, userVerify } from './middlewares/authVerify.js';
+import { initHealthHub } from './services/healthhub/healthhubSetup.js';
+import { startMonitorScheduler } from './services/healthhub/healthhubMonitorService.js';
+import { runAutomation } from './services/healthhub/healthhubAutomation.js';
 
 dotenv.config();
 
@@ -128,7 +131,7 @@ app.use('/api/auth', authLimiter, authRoutes);
 app.use('/api/user', apiLimiter, authVerify, userVerify, userRoutes);
 app.use('/api/doctor', apiLimiter, authVerify, doctorVerify, doctorRoutes);
 app.use('/api/hospital', apiLimiter, hospitalRoutes);
-app.use('/api/disease', apiLimiter, diseaseRoutes);
+app.use('/api/healthhub', apiLimiter, healthhubRoutes);
 app.use('/api/hospitals', apiLimiter, hospitalIntelligenceRoutes);
 app.use('/api/reviews', apiLimiter, reviewRoutes);
 
@@ -145,7 +148,7 @@ if (fs.existsSync(resolvedDistPath)) {
 
 // Single Page Application (SPA) fallback
 app.get('*', (req, res, next) => {
-  if (req.originalUrl.startsWith('/api') || req.originalUrl.startsWith('/health')) {
+  if (req.originalUrl.startsWith('/api') || req.path === '/health') {
     return res.status(404).json({ success: false, message: 'Resource not found' });
   }
 
@@ -173,7 +176,12 @@ app.use((err, _req, res, _next) => {
 
 // Start server after connecting to database
 connectDB()
-  .then(() => {
+  .then(async () => {
+    // Idempotent: creates HealthHub tables if missing and seeds an empty library.
+    if (process.env.DB_URL) {
+      await initHealthHub();
+      startMonitorScheduler(runAutomation); // only when HEALTHHUB_MONITOR=on; also runs discovery/drafting if enabled
+    }
     const PORT = process.env.PORT || 8000;
     app.listen(PORT, () => {
       console.log(`Server is running on http://localhost:${PORT}`);
