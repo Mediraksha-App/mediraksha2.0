@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "ECG described as 'the usual first test'; notes only say it is the most common test for finding an arrhythmia.",
+   "fix": "Say 'the most common test for rhythm problems'."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "'The sources do not suggest that every case can be prevented' refers to sources in reader-facing text.",
+   "fix": "Reword to 'Not every case can be prevented' or 'Prevention is not guaranteed'."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "Exercise target converted to 'two and a half hours' while notes state 150 minutes (equivalent, but not the stated figure).",
+   "fix": "Use the wording matching the notes or keep as an approximate guide."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "Blood tests are linked to checking thyroid disease; notes say providers look for other conditions such as thyroid disease without naming the test.",
+   "fix": "Phrase generally: doctors may also look for other conditions such as thyroid disease."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article matches the notes, states the age-threshold conflict and gaps honestly, has clear emergency signs and no doses or cure claims; only minor wording issues.",
+ "reviewed_at": "2026-12-09T16:49:58.547Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

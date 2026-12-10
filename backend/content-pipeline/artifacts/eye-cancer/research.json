@@ -1,0 +1,818 @@
+{
+ "slug": "eye-cancer",
+ "name": "Eye cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-10T07:03:00.936Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Eye Cancer",
+   "url": "https://medlineplus.gov/eyecancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2025-11-24T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 6067,
+   "content_hash": "83b447dd2e521420",
+   "published": "2025-11-25",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Eye cancer",
+   "url": "https://www.nhs.uk/conditions/eye-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2022-10-05T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 6581,
+   "content_hash": "a8acf1f3585cb080",
+   "published": "2022-10-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Intraocular (Uveal) Melanoma Treatment (PDQ)",
+   "url": "https://www.cancer.gov/types/eye/patient/intraocular-melanoma-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 30000,
+   "content_hash": "779a4482808185e7",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Eye cancer in children, see Retinoblastoma",
+   "url": "https://www.nhs.uk/conditions/retinoblastoma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 11272,
+   "content_hash": "5256b0f326a5c027",
+   "published": "2026-09-16",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Eye cancer is rare.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Several kinds of cancer can affect the eye, including melanoma, lymphoma and retinoblastoma.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer can also spread to the eye from other parts of the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer that starts inside the eyeball is called intraocular cancer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Melanoma is the most common cancer inside the eye in adults.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma is an eye cancer that affects children.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eye cancer can also affect outer parts of the eye such as the eyelid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer can sometimes develop in the tissues around the eyeball.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Eye melanoma develops from cells that make pigment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye melanoma happens when pigment cells in the eye multiply too fast and form a lump called a tumour.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In retinoblastoma a gene change lets cells in the retina grow out of control.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cancer can spread by growing into nearby tissue or by travelling through the lymph system or blood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When eye melanoma spreads to the optic nerve or the eye socket it is called extraocular extension.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye melanoma that spreads to the liver is still eye melanoma, not liver cancer.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Eye melanoma most often affects the eyeball and may be called uveal or choroidal melanoma.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma affects the retina at the back of the eye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Squamous cell carcinoma is another type of eye cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eye melanoma can also affect the conjunctiva, the thin layer over the front of the eye.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Melanoma inside the eye forms in the uvea, the middle layer of the eye wall made up of the iris, ciliary body and choroid.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most melanomas inside the eye begin in the choroid.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Iris melanoma is usually small, grows slowly and rarely spreads.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ciliary body and choroid melanomas are often larger and more likely to spread than iris melanoma.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma can affect one or both eyes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It is not clear exactly why eye melanoma develops.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma is often linked to a change in a gene that controls eye growth.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The gene change in retinoblastoma may be passed on by a parent or may happen as the child grows.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Light-coloured eyes such as blue, grey or green raise the risk of eye melanoma.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fair or pale skin raises the risk of eye melanoma.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye melanoma mostly affects white people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The risk of eye melanoma rises with age.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most eye melanoma is diagnosed in people in their fifties.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having irregularly shaped or unusually coloured moles raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ultraviolet light from sunbeds may raise the risk of eye melanoma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Too much sun exposure may be a risk factor for eye melanoma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not everyone with risk factors gets eye melanoma, and some people without them do.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma can run in families.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma mostly affects very young children.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Eye cancer may cause no obvious early symptoms and may only be found at a routine eye exam.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blurred vision can be a symptom.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flashes of light, shadows or floaters in your vision can be symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A dark spot in the eye, including on the iris, can be a symptom.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bulging eye or a change in the position of the eyeball can be a symptom.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of vision or other vision problems can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eye pain can occur, although in eye melanoma it is rare.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These symptoms can also be caused by less serious eye problems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A growing lump on the eyelid or in the eye, or eye irritation that does not go away, can be symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A change in the size or shape of the pupil can be a symptom.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The main sign of retinoblastoma is a white glow in the pupil, sometimes seen in dim light or in flash photos.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma can also cause a squint, a change in iris colour, swelling around the eye or uncontrolled eye movements.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child with retinoblastoma may otherwise seem well.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A white glow in a child's pupil needs an urgent check by a doctor or eye specialist.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child with a swollen or painful eye, vision problems or uncontrolled eye movements needs an urgent appointment.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A detailed eye examination is used to look for abnormal areas.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan of the eye shows the inside of the eye and the tumour.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fluorescein angiogram uses dye injected into the blood and special photographs to show the tumour.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy, where a sample of tumour cells is taken with a thin needle, is rarely needed.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetic tests on tumour cells can show the chance of the cancer spreading or coming back.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with a suspected eye cancer are referred to a specialist eye doctor.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The doctor asks about personal and family health history and does a physical exam.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye drops are used to widen the pupil so the doctor can see inside the eye.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other imaging such as optical coherence tomography and indocyanine green angiography may be used.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Photos taken over time can track changes in tumour size.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy can cause the retina to detach, which can be repaired with surgery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests, liver tests, chest X-ray and scans such as CT, MRI or PET may check whether the cancer has spread.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye melanoma is described as small, medium or large, and melanoma of the ciliary body and choroid is given a stage.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no staging system for iris melanoma.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests for retinoblastoma may include a red reflex test, a vision test, an MRI scan and a blood test for the gene change.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very young children may need sedation or a general anaesthetic for some eye tests.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of cancer, its size and location and how far it has spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is a treatment for eye cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Radiation therapy is used to kill cancer cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Small radioactive plates or pieces placed on or near the eye can deliver radiation to the tumour.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A machine can aim beams of radiation, including proton beams, at the tumour.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laser treatment can be used to destroy cancer cells.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Freezing treatment, called cryotherapy, can kill cancer cells.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heat treatment, called thermotherapy, can destroy cancer cells and shrink the tumour.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If the eye has to be removed, it is replaced with an artificial eye that matches the other eye.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment aims to save the affected eye whenever possible.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The care team explains each treatment, including its benefits and side effects.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Removing the eye may be needed if the tumour is large, vision is lost or other treatments have not worked.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Immunotherapy may be used for a certain type of eye melanoma or if it has spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy is rarely used for eye melanoma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For retinoblastoma, chemotherapy may shrink the tumour first or treat cancer in both eyes or that has spread.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Watchful waiting, with close checks but no treatment, may be used when a tumour causes no symptoms and is not growing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exenteration removes the eye, eyelid and tissues of the eye socket.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Photocoagulation uses laser light to destroy the blood vessels feeding a small tumour.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gamma knife therapy focuses radiation on the tumour and is not an operation.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "No effective treatment has yet been found for eye melanoma that has spread or come back, so a clinical trial may be an option.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma is often treated with a combination of treatments.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Retinoblastoma cannot be prevented, but screening can find it early.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Treatment for eye cancer may cause side effects.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child treated for retinoblastoma has a high chance of losing some or all vision in the affected eye.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eye melanoma can come back in the eye or elsewhere in the body after treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye melanoma can spread to the liver, lungs, bone, brain or tissue under the skin.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The outlook depends on many factors, such as tumour size and location and whether it has spread.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Follow-up tests and check-ups are needed during and after treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma can usually be treated successfully if it is found early.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child with retinoblastoma may need several rounds of treatment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A specialist team supports the child and family through diagnosis and treatment.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get eye symptoms that do not go away checked by a doctor as soon as possible.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Talk with your doctor if you think you may be at risk of eye melanoma.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If a child has a close relative who has had retinoblastoma, ask a doctor about screening, which can start from birth.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the most common eye cancer?",
+   "claim": "Melanoma is the most common in adults and retinoblastoma in children.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does eye cancer always cause symptoms?",
+   "claim": "No; it may cause no obvious symptoms and be found at a routine eye exam.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will I lose my eye?",
+   "claim": "Treatment aims to save the eye where possible, but removal may be needed for large tumours.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is a warning sign of retinoblastoma?",
+   "claim": "A white glow in the pupil, sometimes seen in flash photos.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page mentions India or South Asia.",
+  "Most detail covers eye melanoma (S2, S3) and retinoblastoma (S4); lymphoma, squamous cell carcinoma and eyelid cancers are only named.",
+  "No page gives risk factors for eye lymphoma or other eye cancers.",
+  "Prevention of eye melanoma is not covered; only S2 suggests sun and sunbed exposure may raise risk.",
+  "S2's review date has passed, so its details may be out of date.",
+  "Urgent signs are given only for retinoblastoma in children."
+ ],
+ "aliases": [
+  "ocular cancer",
+  "intraocular melanoma",
+  "uveal melanoma"
+ ],
+ "stats": {
+  "claims": 102,
+  "multi_source": 44
+ }
+}

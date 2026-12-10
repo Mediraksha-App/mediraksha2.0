@@ -1,0 +1,60 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"Not every case can be prevented, since some risk factors, such as age and family history, cannot be changed.\" The notes do not state this directly; it is an inference.",
+   "fix": "Reword to stay with the notes, e.g. that most cardiovascular disease can be prevented by tackling behavioural and environmental risk factors, without claiming which cases cannot be prevented."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"Having risk factors does not mean a person will definitely develop the disease.\" General reassurance not stated in the notes.",
+   "fix": "Remove or soften to a statement that a doctor can discuss personal risk."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"Brisk, heart-pumping activities like walking, swimming or dancing\": the notes say aerobic activities make the heart work harder; \"brisk\" is not in the notes.",
+   "fix": "Say aerobic activities such as walking, swimming and dancing make the heart work harder and help keep it healthy."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"Many people go on to live full lives after a heart attack, angioplasty or heart surgery\" slightly strengthens the notes, which say it is possible to lead a full life.",
+   "fix": "Use \"It is possible to lead a full life\"."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"Smoking raises the risk substantially\" - the notes call smoking a major risk factor but give no magnitude.",
+   "fix": "Say smoking is a major risk factor."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"These complications matter because several can be life-threatening, which is why treatment aims to lower their chance\" links treatment aims to complications beyond the notes' wording.",
+   "fix": "Tie it to the notes: treatment lowers the chance of problems such as heart attack."
+  }
+ ],
+ "unsupported_claims": [
+  "Not every case can be prevented because age and family history cannot be changed (inference, not in notes)",
+  "Having risk factors does not mean a person will definitely develop the disease",
+  "\"Brisk\" activity wording"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Sources are dated 2024 to 2026; none appears outdated, but India-specific figures and guidance are absent from the notes and the article says so only for survival figures."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Not every case can be prevented because age and family history cannot be changed (inference, not in notes)",
+  "Remove or soften (not in the notes): Having risk factors does not mean a person will definitely develop the disease",
+  "Remove or soften (not in the notes): \"Brisk\" activity wording"
+ ],
+ "summary": "The article is faithful to the notes, has clear emergency signs, no doses and no medicine instructions, and states the timing conflict honestly, with only minor wording and inference issues.",
+ "reviewed_at": "2026-12-06T05:01:44.397Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

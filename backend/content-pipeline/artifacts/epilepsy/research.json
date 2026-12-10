@@ -1,0 +1,871 @@
+{
+ "slug": "epilepsy",
+ "name": "Epilepsy",
+ "category": "neurological",
+ "researched_at": "2026-12-06T05:01:45.002Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Epilepsy - NHS",
+   "url": "https://www.nhs.uk/conditions/epilepsy/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 11486,
+   "content_hash": "8a19d32bb0cc0ad2",
+   "published": "2025-03-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Epilepsy - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 15953,
+   "content_hash": "20503d2d85f92f0a",
+   "published": "2024-02-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Epilepsy - MedlinePlus",
+   "url": "https://medlineplus.gov/epilepsy.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 8845,
+   "content_hash": "cf1e041b8032571d",
+   "published": "2026-01-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Seizures",
+   "url": "https://medlineplus.gov/seizures.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 7455,
+   "content_hash": "9daa2bbd06b74bae",
+   "published": "2026-09-26",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Epilepsy is a condition affecting the brain that causes seizures, sometimes called fits.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a chronic noncommunicable brain disease that affects people of all ages.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Around 50 million people worldwide have epilepsy, making it one of the most common neurological diseases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It cannot currently be cured, but treatment can often help manage it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Epilepsy is not contagious.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Epilepsy is defined as having two or more unprovoked seizures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "One seizure does not mean epilepsy; up to 10% of people worldwide have one seizure in their lifetime.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who have recurring seizures due to a brain disorder have epilepsy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Epilepsy is one of the oldest recognised conditions, with written records going back to 4000 BCE.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Epilepsy accounts for more than 0.5% of the global burden of disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Epilepsy happens when the normal electrical activity in the brain changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seizures result from excessive electrical discharges in a group of brain cells.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seizures happen when clusters of nerve cells in the brain send out wrong signals.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures come from sudden abnormal electrical activity in the brain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Different parts of the brain can be the site of discharges.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seizure features depend on where in the brain the disturbance starts and how far it spreads.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Tonic clonic seizures involve loss of consciousness, stiff muscles, and jerking and shaking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tonic seizures cause sudden muscle stiffness with possible fall and quick recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Atonic seizures cause muscles to go suddenly floppy with possible fall and quick recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Absence seizures are brief losses of awareness of the surroundings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Focal seizures bring unusual feelings, sensations or movements.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Myoclonic seizures are brief muscle jerks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person may have only one type of seizure or more than one.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seizures fall into two main groups, focal (partial) in one part of the brain and generalized on both sides.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Epileptic seizures are different from febrile seizures, which can happen in children with a high temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Specific epilepsy syndromes such as Dravet syndrome and Lennox-Gastaut syndrome exist.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Epilepsy is often related to inherited genes or to changes in genes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Brain damage from a head injury, stroke or infection can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "For many people the cause is not clear; about 50% of cases worldwide have unknown cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Causes are grouped as structural, genetic, infectious, metabolic, immune and unknown.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Birth-related brain injury such as loss of oxygen, trauma or low birth weight can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital abnormalities or genetic conditions with brain malformations can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Brain infections such as meningitis, encephalitis or neurocysticercosis can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A brain tumour can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Abnormal brain development and illness are possible causes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures in general can arise from medicines, high fevers, head injuries and certain diseases.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Symptoms often start in young children and people over 50, but it can start at any age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Endemic conditions such as malaria or neurocysticercosis, road traffic injuries and birth injuries add to risk in low- and middle-income countries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A documented cause of the seizure and an abnormal EEG pattern are the most consistent predictors of seizure recurrence.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tiredness, stress, periods, flashing lights, food or drink may trigger seizures in some people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol can raise seizure risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Usually the only symptom of epilepsy is having seizures.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A seizure can make the body stiff or floppy or cause sudden falls.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Jerking or twitching movements can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unintentional passing of urine can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person may lose awareness, stare into space and not respond normally.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unusual sensations can occur, such as strange smells, numbness, tingling, vision changes or sudden fear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unusual behaviour such as fidgeting or walking around unaware can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A seizure usually lasts seconds or minutes and stops by itself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most seizures last from 30 seconds to 2 minutes and cause no lasting harm.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may or may not remember a seizure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seizures range from the briefest lapses of attention or muscle jerks to prolonged convulsions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seizures can vary from less than one a year to several a day.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not all seizures cause convulsions, and some have mild symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seizures can disturb mood, sensation including vision, hearing and taste, or thinking.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Call emergency services (112 in India) if it is someone's first seizure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A seizure lasting longer than usual for the person, or longer than 5 minutes if unknown, is an emergency.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not recovering as usual afterwards, or another seizure without recovery between, is an emergency.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Three or more seizures in 24 hours is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Status epilepticus, a very long seizure or several without recovery, needs urgent treatment to prevent brain damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with epilepsy do not always need hospital after a seizure; a care plan says what to do.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "After a seizure, a specialist doctor checks the cause and whether it is epilepsy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They ask what happened before, during and after, and a witness can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests can include EEG, ECG, MRI or CT scans, blood tests and genetic testing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors use brain scans and other tests to diagnose it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Epilepsy is usually diagnosed after more than one seizure, or if tests show risk of more.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having a seizure does not always mean epilepsy, as seizures have other causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people can be diagnosed and treated at primary health-care level without sophisticated equipment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatment is anti-seizure medicine to prevent seizures.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can control seizures for most people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Up to 70% of people could become seizure-free with appropriate treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Emergency medicine may be given for a long seizure by a family member or carer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The choice of medicine depends on seizure type, age, sex and other conditions, and several may be tried.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After 2 years without seizures, stopping treatment may be considered by the specialist.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not change or stop medicine without talking to the specialist, and do not miss doses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may help people who respond poorly to medicines.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vagus nerve stimulation, a small device under the skin of the chest, may help reduce seizures.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A ketogenic diet can reduce seizures and may help some children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some epilepsy medicines can harm a baby if taken in pregnancy, so treatment should be reviewed with a specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is important to start treatment right away.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "An estimated 25% of epilepsy cases are potentially preventable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Preventing head injury through fewer falls, traffic accidents and sports injuries is the best way to prevent post-traumatic epilepsy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adequate perinatal care can reduce epilepsy from birth injury.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lowering body temperature in a feverish child can reduce febrile seizure chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Preventing stroke-related epilepsy involves controlling high blood pressure, diabetes and obesity and avoiding tobacco and excess alcohol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eliminating parasites and teaching infection avoidance reduces epilepsy from neurocysticercosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Seizures are not usually harmful but can cause accidents or injuries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with epilepsy have more fractures and bruises from seizure injuries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "They also have higher rates of anxiety and depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Risk of premature death is up to three times higher than the general population.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many epilepsy-related deaths are potentially preventable, such as falls, drowning, burns and prolonged seizures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is a small risk of sudden unexpected death in epilepsy (SUDEP), which treatment can reduce.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is a chance of more seizures in pregnancy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Epilepsy affects everyone differently and may be life-long or may get better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For most people medicine works well and daily life impact is small.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have seizures that are harder to control and need more support.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Specialist check-ups happen at least once a year, with a care plan telling family what to do in a seizure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell family and friends what to do in a seizure and carry medical ID.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep a diary to spot triggers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Make the home safer, consider a seizure alarm, and shower instead of bathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Take care with cooking, tools or machinery, swimming and sports.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone who has had a seizure should follow local driving rules.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A healthy pregnancy is possible with epilepsy, with extra appointments and tests and possible medicine changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stigma and discrimination are often harder to overcome than seizures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Myths that epilepsy is incurable, contagious or due to bad behaviour keep people isolated and discourage treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with epilepsy can face limits in education, driving, occupations and insurance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support groups and charities can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek urgent medical advice if you or your child may have had a first seizure and did not go to hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice for a seizure after a long time with none.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a specialist after any seizure to check the cause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "An economic study from India estimated that public financing of first- and second-line therapy and other medical costs eases the financial burden of epilepsy and is cost-effective.",
+    "src": [
+     "S2"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What is epilepsy?",
+   "claim": "A brain condition causing recurrent seizures from abnormal electrical activity.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is epilepsy contagious?",
+   "claim": "No.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can epilepsy be cured?",
+   "claim": "There is no cure, but medicines control seizures for most people.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes epilepsy?",
+   "claim": "Genes, brain injury, stroke, infection and other causes; often the cause is unknown.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When is a seizure an emergency?",
+   "claim": "When it is a first seizure, lasts over 5 minutes, or the person does not recover.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How many people have epilepsy?",
+   "claim": "About 50 million worldwide.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can people with epilepsy stop medicine?",
+   "claim": "Possibly after 2 years without seizures, only under specialist advice.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I have a healthy pregnancy with epilepsy?",
+   "claim": "Yes, but with extra care and medicine review.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Does one seizure mean epilepsy?",
+   "claim": "No; epilepsy means two or more unprovoked seizures.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Typical seizure length",
+   "detail": "One page says a seizure usually lasts a few seconds or minutes, another says most last 30 seconds to 2 minutes; both agree over 5 minutes is an emergency.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific prevalence figures",
+  "No page explains first aid steps in detail",
+  "No page gives long-term outlook by seizure type",
+  "No page covers alternatives for medicine-resistant epilepsy beyond surgery, vagus nerve stimulation and diet"
+ ],
+ "aliases": [
+  "seizure disorder",
+  "fits"
+ ],
+ "stats": {
+  "claims": 111,
+  "multi_source": 13
+ }
+}

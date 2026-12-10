@@ -1,0 +1,581 @@
+{
+ "slug": "amyloidosis",
+ "name": "Amyloidosis",
+ "category": "endocrine",
+ "researched_at": "2026-12-05T09:00:20.094Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Amyloidosis",
+   "url": "https://medlineplus.gov/amyloidosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 5094,
+   "content_hash": "48f9d28cfba007bc",
+   "published": "2026-07-05",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Amyloidosis",
+   "url": "https://www.nhs.uk/conditions/amyloidosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 4762,
+   "content_hash": "044bc6e95522e6da",
+   "published": "2023-08-23",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Amyloidosis occurs when abnormal proteins called amyloids build up and form deposits in the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a group of rare conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can affect organs such as the heart, kidneys, liver, nerves and digestive system.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It cannot be cured, but treatments may help with symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms and treatment depend on which organs are affected and which type is present.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "For some people it eventually leads to organs such as the heart or kidneys no longer working properly.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Deposits of amyloid collect in organs such as the kidney and heart.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The deposits can make organs stiff and unable to work properly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Amyloid builds up in different tissues, which is why symptoms differ between people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "One page describes three main types: primary, secondary and familial.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Primary amyloidosis has no known cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Secondary amyloidosis is caused by another disease, including some cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Familial amyloidosis is passed down through genes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The other page names AL, AA, hereditary ATTR, wild-type ATTR and beta-2 microglobulin amyloidosis as main types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hereditary cerebral amyloid angiopathy, lattice corneal dystrophy type II, primary localized cutaneous amyloidosis and transthyretin amyloidosis are listed as genetic forms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cardiac amyloidosis is a form that involves the heart.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "AL amyloidosis comes from a problem with the bone marrow.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "AL amyloidosis is sometimes linked with multiple myeloma, a bone marrow cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "AA amyloidosis comes from long-term inflammatory conditions such as rheumatoid arthritis, Crohn's disease or ulcerative colitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "AA amyloidosis can also come from infectious diseases such as tuberculosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hereditary ATTR amyloidosis is an inherited genetic condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wild-type ATTR amyloidosis develops with age, usually affecting men over 75.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Beta-2 microglobulin amyloidosis comes from long-term dialysis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some cases have no known cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Another disease, including some cancers, can cause secondary amyloidosis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Long-term inflammatory conditions raise the chance of AA amyloidosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term dialysis raises the chance of beta-2 microglobulin amyloidosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Older men, especially over 75, are usually affected by wild-type ATTR amyloidosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history raises the chance of hereditary forms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Multiple myeloma or other bone marrow problems are linked with AL amyloidosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms can vary depending on which organs are affected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very tired or weak is common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unintentional weight loss is common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shortness of breath is common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swollen feet or legs are common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bruising around the eyes is common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fast or slow heartbeat or chest pain can occur if the heart is affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of appetite, nausea, diarrhoea or constipation can occur if the digestive system is affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Frothy urine can occur if the kidneys are affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain, numbness or tingling in the hands and feet can occur if nerves are affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People may not have all the symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These symptoms have many causes, so having them does not definitely mean amyloidosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Amyloidosis can present as peripheral neuropathy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Amyloidosis is often hard to diagnose because symptoms vary and resemble other conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor who suspects it refers the person to a specialist, possibly at a specialist amyloidosis centre.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood and urine tests are usually done.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart tests such as an ECG, echocardiogram or MRI check the heart and other organs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy removes a small sample of cells to check for amyloid.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A SAP scan shows where amyloid has built up in the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic testing identifies hereditary types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests show which type is present and how it is affecting the person.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bone marrow tests and free light chain tests are listed as diagnostic resources.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of amyloidosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The goal is to help with symptoms and limit the production of amyloid proteins.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If another disease is the cause, that disease needs to be treated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines for symptoms include painkillers, anti-sickness medicines and diuretics for swelling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can reduce the amount of amyloid the body produces.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Kidney dialysis may be needed if the kidneys are not working properly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A kidney or liver transplant may be needed if these organs are damaged.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "AL amyloidosis may be treated with chemotherapy to destroy the bone marrow cells that cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "AL amyloidosis may also be treated with a stem cell or bone marrow transplant.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some types can be managed well with treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Organs such as the kidney and heart can become stiff and fail to work properly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart or kidney failure can eventually occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dialysis, or kidney or liver transplants, may be needed if organs are damaged.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Treatment may control symptoms but does not cure the condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor explains treatment options and what to expect.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Information about people with amyloidosis is passed to a rare disease register, which helps research, and people can opt out at any time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patient organisations offer support.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "A person with symptoms of amyloidosis should see a doctor to get them checked.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is amyloidosis?",
+   "claim": "A group of rare conditions in which abnormal amyloid proteins build up in organs.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can amyloidosis be cured?",
+   "claim": "No, but treatments can help with symptoms and some types are managed well.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the types of amyloidosis?",
+   "claim": "One page lists primary, secondary and familial; the other lists AL, AA, hereditary ATTR, wild-type ATTR and beta-2 microglobulin types.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which organs does amyloidosis affect?",
+   "claim": "The heart, kidneys, liver, nerves and digestive system.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the symptoms?",
+   "claim": "Tiredness, weight loss, breathlessness, swollen legs and organ-specific problems.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is amyloidosis diagnosed?",
+   "claim": "By blood and urine tests, heart tests, biopsy, SAP scan and genetic testing.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is AL amyloidosis treated?",
+   "claim": "With chemotherapy and sometimes a stem cell or bone marrow transplant.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes AA amyloidosis?",
+   "claim": "Long-term inflammatory conditions or infectious diseases such as tuberculosis.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Classification of amyloidosis types",
+   "detail": "One page groups types as primary, secondary and familial, while the other groups them by protein as AL, AA, hereditary ATTR, wild-type ATTR and beta-2 microglobulin types.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Urgent warning signs are not described.",
+  "Prevention is not covered.",
+  "Outlook and survival are not given.",
+  "India-specific information is not given."
+ ],
+ "aliases": [
+  "amyloid deposits",
+  "AL amyloidosis",
+  "ATTR amyloidosis",
+  "cardiac amyloidosis"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 10
+ }
+}

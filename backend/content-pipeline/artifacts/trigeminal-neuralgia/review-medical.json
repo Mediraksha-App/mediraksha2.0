@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"loneliness from pulling away from others\" adds a cause; the notes say only that living with the condition can lead to social isolation.",
+   "fix": "Say \"social isolation\" without the added explanation."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"All surgery for this condition carries risks, such as hearing loss and, rarely, stroke\" is firmer than the notes, which say surgery carries risks such as hearing loss and rarely stroke.",
+   "fix": "Drop \"All\": \"Surgery for this condition carries risks, such as...\"."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Pain relief from these often lasts only a few years\" groups radiation with the nerve-damaging procedures without noting that groupings of radiosurgery differ.",
+   "fix": "Optional: keep as is or note briefly that radiation treatment is sometimes grouped separately."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes. The emergency list holds only the two carbamazepine reaction signs, and the gradual dose-change line is framed as under a doctor's care with no self-medication instruction. Only minor wording points remain.",
+ "reviewed_at": "2026-12-10T07:36:18.299Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

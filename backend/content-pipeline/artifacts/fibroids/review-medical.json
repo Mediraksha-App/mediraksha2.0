@@ -1,0 +1,30 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "surgery",
+   "problem": "\"huge\" fibroids is looser than the notes' \"very large\".",
+   "fix": "Use \"very large\"."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The breadth of \"medicines that slow or stop fibroid growth\" is stated without detail, as in the notes.",
+   "fix": "No change needed."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The notes list no emergency signs; the article says so honestly."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The notes list no emergency signs; the article says so honestly."
+ ],
+ "summary": "Article follows the notes closely, avoids invented emergency signs and states gaps; only minor wording points.",
+ "reviewed_at": "2026-12-09T18:05:46.069Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

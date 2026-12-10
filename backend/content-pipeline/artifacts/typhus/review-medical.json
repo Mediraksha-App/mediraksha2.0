@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "'There are three recognised forms of typhus' and FAQ 'The recognised forms are...' present the list as complete; the notes say recognised forms 'include' these three.",
+   "fix": "Write 'Recognised forms of typhus include:' and in the FAQ 'Recognised forms include flea-borne, epidemic and scrub typhus.'"
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'It is reported mostly from regions of Asia, Africa and South America' adds a reporting angle; the notes say typhus is mainly found in parts of these regions.",
+   "fix": "Write 'It is mainly found in parts of Africa, South America and Asia.'"
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Finishing the full course of antibiotics is an important part of getting better' slightly extends the note, which only says the full course should be finished even if the person feels better.",
+   "fix": "Write 'Finish the full course of antibiotics, even if you feel better.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "S1 (NHS) is dated 2023; treatment and prevention advice rests on this single page."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Earlier major issues are fixed (no invented carrier mechanism; gaps are framed as questions for a doctor, not scientific uncertainty), claims match the notes, no emergency signs are invented, and only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T06:16:51.722Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

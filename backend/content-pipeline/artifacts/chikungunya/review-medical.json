@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"The two pages differ, so the exact time is uncertain.\" uses meta wording about pages.",
+   "fix": "Say plainly that estimates of the time to symptoms vary, from about three to eight days, with a wider range of two to twelve."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"This is one reason testing early matters.\" slightly extends the notes.",
+   "fix": "Tie it only to the note that early testing matters because dengue can look similar."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Ask your doctor which medicine is safe for you before taking any.\" is not in the notes.",
+   "fix": "Acceptable as house safety wording; keep it general."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"Most people feel better within about a week\" sits beside joint pain lasting weeks or years without reconciling them.",
+   "fix": "Clarify that the general illness often eases within a week while joint pain can last longer."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Content is well supported and gaps are handled honestly; only minor wording issues.",
+ "reviewed_at": "2026-12-09T17:03:58.887Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"an antibody named IgA collects in small blood vessels\" adds 'small'; the notes say only blood vessels of the skin, joints, gut and kidneys.",
+   "fix": "Drop 'small'."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"people whose families come from Greece, Turkey...\" reframes the note, which says people from those places.",
+   "fix": "Say 'people from Greece, Turkey, the Middle East, China or Japan'."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Many people have some of these\" and \"depend a great deal\" add slight emphasis; the notes call fever common and swelling usual, without saying how many people get each symptom.",
+   "fix": "Use 'Common symptoms can include' and 'depend on'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Every clinical claim matches the notes; the when-to-seek-care advice is limited to suspected temporal arteritis as the notes are, the aneurysm, untreated-GPA and Kawasaki aspirin warnings are all kept, and no emergency signs are invented, so only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T07:15:45.601Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

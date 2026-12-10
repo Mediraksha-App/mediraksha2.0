@@ -1,0 +1,747 @@
+{
+ "slug": "polio",
+ "name": "Polio",
+ "category": "neurological",
+ "researched_at": "2026-12-10T05:52:53.427Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Poliomyelitis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 11597,
+   "content_hash": "7305d6e23ad7e627",
+   "published": "2 April 2025",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Polio",
+   "url": "https://www.nhs.uk/conditions/polio/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 6497,
+   "content_hash": "691a59d9841c16dc",
+   "published": "22 January 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Polio and Post-Polio Syndrome",
+   "url": "https://medlineplus.gov/polioandpostpoliosyndrome.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 9699,
+   "content_hash": "df5cdbc5a8b7c5e6",
+   "published": "December 27, 2023",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Polio is a serious infection caused by a virus called poliovirus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polio spreads easily from one person to another.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polio mostly affects children younger than five years old.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone of any age who has not been vaccinated can catch polio.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polio has become rare in many countries because of vaccination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polio is still found in a small number of countries, and travellers can carry the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wild poliovirus still spreads in parts of Afghanistan and Pakistan.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cases of wild polio have fallen enormously since a global eradication effort began in 1988.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "While any child anywhere remains infected, children in every country remain at risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Failing to stop polio in its last strongholds could lead to the disease returning worldwide.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The poliovirus attacks the nervous system.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus multiplies inside the intestine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paralysis can develop quickly, over hours or days.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Polio can affect the brain and nerves and cause muscle weakness or paralysis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Post-polio syndrome is a later condition in which polio survivors develop new or worsening symptoms many years after the first illness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polio can sometimes lead to meningitis, an infection of the covering of the brain or spinal cord.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Polio mainly spreads through contact with the stool of an infected person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contaminated food or water can spread polio.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Polio can also spread through droplets from coughs or sneezes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Touching the mouth with unwashed or contaminated hands can pass on the virus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children can catch polio by putting contaminated toys or objects in their mouths, or by sharing food or utensils.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People can spread the virus shortly before symptoms start and for several weeks afterwards.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People without symptoms can still pass the virus to others.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Not being fully vaccinated raises the chance of getting ill from polio.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Living in or travelling to places where polio is still found raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young children are the group most affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laboratory and healthcare workers who may handle poliovirus samples or patients with polio are at higher risk of contact.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people infected with poliovirus have no symptoms at all.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people get mild flu-like symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever is a common early symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness or fatigue is a common early symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headache is a common early symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vomiting or nausea can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stiff neck can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain in the muscles or limbs can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sore throat and stomach pain are also listed as possible symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In a small number of infections polio causes paralysis, most often in the legs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Paralysis caused by polio can be permanent.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Being unable to move part or all of the body, which may feel stiff, floppy or numb, needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing or breathlessness needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Paralysis of the breathing muscles can be life-threatening.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people whose breathing muscles become paralysed die.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor will do a physical examination and ask about the medical history.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor will ask about vaccination history and any recent travel.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Samples such as stool, saliva, blood, urine or spinal fluid may be tested.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poliovirus is most likely to be found in stool samples.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An MRI scan of the spinal cord may be done.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure for polio.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Supportive care can help reduce the risk of long-term problems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care may include hospital treatment, fluids and pain relief.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing support, such as a ventilator, may be needed if breathing muscles are weak.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Physiotherapy, occupational therapy, stretches and exercises can help weak muscles and joints.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Therapy for weakness works better when it starts early.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rest and plenty of fluids may ease a mild illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children should not be given aspirin unless their doctor advises it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with long-term problems may need surgery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent polio.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polio vaccine given in several doses can protect a child for life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are two types of polio vaccine: an oral vaccine given as drops and an inactivated vaccine given as an injection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Both oral and inactivated vaccines are effective and safe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Polio vaccine is part of routine childhood vaccination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults who have never been vaccinated can still get the polio vaccine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who have had polio before should still be vaccinated because the vaccine covers different types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some travellers or people at higher risk may need a booster dose.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands often with soap and water helps prevent spread.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some countries require proof of polio vaccination to enter or leave.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Polio can leave lifelong weakness or paralysis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term problems can include fatigue, muscle weakness and joint problems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swallowing difficulties can be a long-term problem.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Post-polio syndrome can appear decades after the original infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Post-polio syndrome causes new weakness in muscles that polio affected before.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Post-polio syndrome can cause muscle wasting, joint pain, mental and physical fatigue and curving of the spine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Post-polio syndrome is not contagious and is rarely life-threatening.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover, with movement slowly returning over the following weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people are left with permanent disability and need long-term support.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure for post-polio syndrome, but treatment can help manage symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gentle exercises that do not cause lasting pain or tiredness may help muscle strength in post-polio syndrome.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mobility aids and breathing equipment can help people with post-polio syndrome.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Healthy eating, enough sleep and not smoking are suggested for people with post-polio syndrome.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "If you think you or a family member has polio symptoms, contact a doctor straight away or go to an emergency department.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell the health worker if you have recently travelled to an area with polio or been close to someone who has.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get medical advice for flu-like symptoms after travel to an area with polio, even if vaccinated.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check with a doctor whether you and your child are up to date with polio vaccination.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get travel health advice before visiting a country where polio is still found.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "The WHO South-East Asia Region, which includes India, was certified free of wild polio in 2014.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Is there a cure for polio?",
+   "claim": "There is no cure for polio; it can only be prevented, mainly through vaccination.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How does polio spread?",
+   "claim": "Polio mainly spreads through contact with the stool of an infected person, and less often through contaminated food, water or cough droplets.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does everyone with polio get paralysed?",
+   "claim": "No. Most infected people have no symptoms, and paralysis happens only in a small number.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can adults get polio?",
+   "claim": "Yes. Anyone who is not vaccinated can catch polio, although young children are most affected.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is post-polio syndrome?",
+   "claim": "It is new muscle weakness and tiredness that can appear many years after recovering from polio.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I get vaccinated if I already had polio?",
+   "claim": "Yes, because the vaccine protects against different types of polio.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Hand sanitiser",
+   "detail": "S2 says using hand sanitiser when you cannot wash your hands helps avoid catching and spreading viruses, while S3 says alcohol-based hand sanitisers do not kill poliovirus.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Length of mild symptoms",
+   "detail": "S2 says the flu-like symptoms usually last up to about ten days, while S3 says they usually last two to five days.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Role of cough and sneeze droplets",
+   "detail": "S2 describes spread through coughs or sneezes as less common, S1 names the faecal-oral route as the main route, while S3 lists droplets alongside stool without saying which is more common.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives detailed causes of post-polio syndrome.",
+  "No page describes how post-polio syndrome is diagnosed.",
+  "India-specific vaccination programme details are not covered by any page.",
+  "No page explains outcomes for people who need long-term breathing support.",
+  "No page describes recognised clinical types of polio beyond mentioning meningitis, paralysis and post-polio syndrome."
+ ],
+ "aliases": [
+  "poliomyelitis",
+  "infantile paralysis",
+  "post-polio syndrome (PPS)"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 46
+ }
+}

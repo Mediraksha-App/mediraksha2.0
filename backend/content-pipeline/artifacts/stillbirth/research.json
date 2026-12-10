@@ -1,0 +1,753 @@
+{
+ "slug": "stillbirth",
+ "name": "Stillbirth",
+ "category": "reproductive",
+ "researched_at": "2026-12-05T14:43:20.165Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Stillbirth",
+   "url": "https://medlineplus.gov/stillbirth.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 6561,
+   "content_hash": "9e2888adea2ca2e8",
+   "published": "2025-07-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Stillbirth",
+   "url": "https://www.nhs.uk/conditions/stillbirth/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 20811,
+   "content_hash": "e1bb876ea36f8027",
+   "published": "2024-04-24",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Stillbirth is the loss of a baby before birth, late in pregnancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "One page counts a loss at or after the 20th week of pregnancy as stillbirth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The other page counts a baby born dead after 24 completed weeks as stillbirth, and calls an earlier loss a miscarriage or late foetal loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A stillbirth can occur before or during delivery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stillbirth can happen in any pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A large share of stillbirths happen in otherwise healthy babies and often cannot be explained.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "One page gives the frequency as around 1 in every 250 births in England.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many women who have a stillbirth go on to have healthy babies.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The placenta carries oxygen and nutrients to the baby, and placenta problems are a major link to stillbirth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If a baby is smaller than expected or growth tails off, the placenta may not be working properly, which raises stillbirth risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Waiting for natural labour after a baby has died raises the chance of the baby deteriorating in the womb.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sleeping on the back late in pregnancy may affect blood and oxygen flow to the baby.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Early stillbirth is loss between 20 and 27 weeks of pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Late stillbirth is loss between 28 and 36 weeks of pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Term stillbirth is loss at 37 or more weeks of pregnancy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "In many cases the cause remains unknown.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some causes may be preventable, but most are not.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Placenta problems are a cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic problems or other physical problems in the baby can cause stillbirth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infections of the baby or mother can cause stillbirth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems with the umbilical cord during labour and delivery can cause stillbirth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cord problems include the cord slipping down before birth or becoming wrapped and knotted around the baby.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding before or during labour can be linked to stillbirth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Placental abruption, where the placenta separates from the womb before birth, can be linked to stillbirth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pre-eclampsia, a condition causing high blood pressure in the mother, can be linked to stillbirth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Intrahepatic cholestasis of pregnancy, a liver disorder with severe itching, can be linked to stillbirth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pre-existing diabetes can be linked to stillbirth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacterial infections travelling from the vagina into the womb, including group B streptococcus, E. coli, klebsiella and enterococcus, can cause stillbirth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other infections linked to stillbirth include rubella, parvovirus B19, coxsackie virus B, cytomegalovirus and herpes simplex.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Listeriosis, leptospirosis, Lyme disease, Q fever, toxoplasmosis and malaria are also linked to stillbirth.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Age 35 or older increases the chance of stillbirth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being under 20 may increase the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low socioeconomic status is listed as a risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking during pregnancy increases risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking alcohol or misusing drugs during pregnancy increases risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medical conditions such as diabetes or high blood pressure raise risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being a non-Hispanic Black woman is listed as a risk factor in the US page.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A previous stillbirth raises risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Carrying twins, triplets or a multiple pregnancy raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A baby who does not grow as expected in the womb raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Obesity, a body mass index of 30 or above, raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Going to sleep on the back after 28 weeks of pregnancy may increase risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A baby moving less than usual, or a change in the pattern of movement, may be the first sign the baby is unwell.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no specific number of movements that counts as normal; what matters is noticing a change from the baby's usual pattern.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies' movements are usually first felt between weeks 16 and 20 and may feel like a kick, flutter, swish or roll.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not noticing movement does not always mean a stillbirth has occurred, especially in a first pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A mother may still feel movement after the baby's death is confirmed, for instance when she changes position.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Noticing the baby moving less than usual, or movements slowing down or stopping, needs immediate attention rather than waiting until the next day.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tummy pain or vaginal bleeding should be reported the same day.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Itching during pregnancy should be reported.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Before delivery, the only way to diagnose stillbirth is to check whether the baby's heart is beating.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An ultrasound is used to look for the fetal heartbeat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A handheld doppler device may be used first to listen for the heartbeat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If movement is felt after death is confirmed, another ultrasound may be offered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After delivery, the baby is checked for signs of life such as breathing, heartbeat, voluntary movements and cord pulsations.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If signs of life are absent, life-saving measures are tried, and a stillbirth may be diagnosed if they fail.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests to find the cause are offered but optional, and results may help in future pregnancies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cause-finding tests can include blood tests, examination of the cord, membranes and placenta, infection tests, a thyroid function test and genetic tests.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A post-mortem examination of the baby can give more information about why the baby died and needs written consent.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A karyotype genetic test is listed among diagnosis resources.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Care after stillbirth depends on when it occurs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If the baby dies before delivery, labour may be induced or the baby delivered by caesarean.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Induction by medicine is usually offered and is described as safer for the mother than caesarean; caesarean is rare for a stillborn baby.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If there is no medical reason to deliver straight away, it may be possible to wait for labour to start naturally, and to go home for a day or two first.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Labour is nearly always induced if the mother's health is at risk, for example with severe pre-eclampsia, serious infection or broken waters.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the baby dies during labour and delivery, the placenta still needs to be delivered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After the birth, parents may choose to see and hold the baby, take photographs, collect mementos or name the baby, and none of this is required.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mementos can be stored with hospital records if parents are unsure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The body may produce breast milk after a stillbirth, which can be distressing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can stop milk production but are unsuitable with pre-eclampsia, high blood pressure or postpartum psychosis, and some mothers prefer to let milk dry up naturally.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Counselling may help with grief.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not all stillbirths can be prevented, but some steps may reduce risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not smoking reduces risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding drugs and alcohol in pregnancy reduces risk and protects the baby's development.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Going to sleep on the side rather than the back after 28 weeks is advised, and turning onto the side after waking on the back is enough.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Attending all antenatal appointments lets midwives monitor growth and wellbeing and detect conditions like pre-eclampsia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking folic acid before and up to 12 weeks of pregnancy is advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping vaccinations up to date and limiting caffeine are advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reaching a healthy weight before pregnancy cuts risk of obesity-related problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Protecting against infections and avoiding certain foods, such as some fish and cheese and undercooked meat, is advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being aware of the baby's movements and reporting changes straight away is advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating healthily and activities such as walking and swimming are good in pregnancy.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A stillbirth can be emotionally traumatic for both parents and other family members.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people feel guilt or anxiety after losing a baby.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some parents experience depression or post-traumatic stress disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Losing a pregnancy can be very difficult.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Decisions after stillbirth are very personal and there is no right or wrong way to respond.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A follow-up appointment a few weeks after leaving hospital checks health, reviews test results and discusses future pregnancies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Writing down questions beforehand can help at the follow-up appointment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bereavement support staff can help with paperwork and explain funeral choices.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talking with a doctor, midwife or other bereaved parents may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support groups exist, including some for losses with a specific cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If trying to become pregnant again, work closely with the care provider to understand any risks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stillborn babies have to be formally registered, and the time limit varies by country.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "A pregnant person who is worried about their baby, such as noticing less movement, should contact a midwife or doctor straight away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If something seems unusual or worrying in pregnancy, talk to the provider.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reduced movement should be assessed, as it can be a sign something is wrong.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is a stillbirth?",
+   "claim": "It is the loss of a baby late in pregnancy, before or during birth; the week cut-off differs between pages.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes stillbirth?",
+   "claim": "Often the cause is unknown, but placenta problems, genetic or physical problems in the baby, infections and cord problems are recognised causes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is at higher risk of stillbirth?",
+   "claim": "Risk is higher with older maternal age, smoking, diabetes or high blood pressure, multiple pregnancy, a previous stillbirth and obesity.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What should I do if my baby moves less?",
+   "claim": "Contact a midwife or maternity unit immediately and do not wait until the next day.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is stillbirth diagnosed?",
+   "claim": "By checking for the baby's heartbeat, usually with ultrasound.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can stillbirth be prevented?",
+   "claim": "Not all can be, but not smoking, avoiding alcohol and drugs, side sleeping late in pregnancy and attending antenatal care can lower risk.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I have a healthy pregnancy afterwards?",
+   "claim": "Many women who have a stillbirth go on to have healthy babies.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Why are tests offered after a stillbirth?",
+   "claim": "They may find the cause and help avoid problems in future pregnancies.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Definition of stillbirth by pregnancy week",
+   "detail": "One page defines stillbirth as loss at or after 20 weeks, while the other defines it as a baby born dead after 24 completed weeks.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Age-related risk",
+   "detail": "One page lists age 35 or older only, while the other lists being under 20 or over 35.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives symptoms other than reduced movement.",
+  "India-specific information is not given.",
+  "Long-term outlook for future pregnancies is only briefly covered."
+ ],
+ "aliases": [
+  "fetal death",
+  "stillborn baby",
+  "late foetal loss"
+ ],
+ "stats": {
+  "claims": 97,
+  "multi_source": 11
+ }
+}

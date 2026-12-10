@@ -1,0 +1,40 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"If the pressure rises, surgery is likely to help\" - the notes say rising pressure in a lumbar infusion test suggests surgery will help.",
+   "fix": "Use \"suggests surgery may help\"."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The headings \"Risk factors you cannot change\" and \"Other risk factors\" are not in the notes, and \"The sources do not say which of these can be reduced\" refers to sources the reader cannot see.",
+   "fix": "Use a neutral heading such as \"Factors linked to higher risk\" and drop the \"sources do not say\" sentence or reword it for the reader."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"The sources do not say which medicines are used\" is a meta statement about the sources.",
+   "fix": "Reword as \"Your doctor can explain which medicines, if any, may help\"."
+  },
+  {
+   "severity": "minor",
+   "section": "overview / living_with",
+   "problem": "\"live full everyday lives, with only minor restrictions\" is slightly stronger than the notes' \"normal lives with few limitations\".",
+   "fix": "Use \"normal lives with few limitations\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "One source (NHS) dates from 2023, so surgical details may have been updated since."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Content is well supported by the notes, with emergency signs for blocked shunt and increasing sleepiness plus shunt infection advice; only minor wording points remain.",
+ "reviewed_at": "2026-12-06T05:00:55.974Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

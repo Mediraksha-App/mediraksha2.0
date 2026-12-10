@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"This list comes from a single health service and may not be complete\" is reader-facing source wording.",
+   "fix": "Remove the line."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"These steps help reduce attacks and protect the heart\" slightly overstates the notes.",
+   "fix": "Say the steps are advised and help reduce attacks."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"The muscle complains with discomfort\" is loose wording.",
+   "fix": "Say low blood flow causes the discomfort."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Faithful to the notes with clear emergency advice; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T17:10:57.519Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 3
+}

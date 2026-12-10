@@ -1,0 +1,57 @@
+{
+ "pass": true,
+ "flags": [],
+ "warnings": [
+  "Images: none used in this article, so no image licences are involved.",
+  "Clinical accuracy still requires sign-off by a qualified clinician (this check is not legal or medical certification).",
+  "4 source conflict(s) recorded; a reviewer should confirm how the article words them.",
+  "evidence gaps noted by research: S1 (Indian Ministry of Health vector-borne disease page) returned only a chikungunya navigation page with no dengue content, so no India-specific facts could be extracted.; No page gives India-specific case numbers or guidance.; No page explains what happens in the severe-dengue hospital treatment in detail."
+ ],
+ "similarity": [
+  {
+   "source": "S1",
+   "org": "Ministry of Health and Family Welfare, India (MoHFW)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S2",
+   "org": "World Health Organization (WHO)",
+   "overlap_6gram": 0.006,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 6
+  },
+  {
+   "source": "S3",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S4",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "overlap_6gram": 0.003,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 3
+  }
+ ],
+ "max_overlap": 0.006,
+ "references_checked": 5,
+ "authoritative_references": 5,
+ "sources_cited": [
+  "S2",
+  "S3",
+  "S4"
+ ],
+ "orgs": [
+  "Ministry of Health and Family Welfare, India (MoHFW)",
+  "World Health Organization (WHO)",
+  "NHS (UK National Health Service)",
+  "MedlinePlus (U.S. National Library of Medicine)"
+ ],
+ "images": "none",
+ "disclaimer_note": "Automated similarity and compliance screening only. It is not a legal opinion or certification.",
+ "checked_at": "2026-12-09T16:58:16.879Z"
+}

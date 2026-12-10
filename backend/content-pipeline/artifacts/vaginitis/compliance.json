@@ -1,0 +1,49 @@
+{
+ "pass": true,
+ "flags": [],
+ "warnings": [
+  "Images: none used in this article, so no image licences are involved.",
+  "Clinical accuracy still requires sign-off by a qualified clinician (this check is not legal or medical certification).",
+  "6 source conflict(s) recorded; a reviewer should confirm how the article words them.",
+  "evidence gaps noted by research: No page lists emergency warning signs; S2's advice to seek care for fever, shivering or pelvic pain is non-urgent.; S1 and S3 share near-identical wording in several sections (symptoms, diagnosis, treatment), so their agreement is less independent than agreement with S2.; No page mentions India or South Asia.; S2 recommends UK sexual health clinics; this service detail was left out."
+ ],
+ "similarity": [
+  {
+   "source": "S1",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "overlap_6gram": 0.002,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 1
+  },
+  {
+   "source": "S2",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S3",
+   "org": "National Institutes of Health (NIH)",
+   "overlap_6gram": 0.007,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 7
+  }
+ ],
+ "max_overlap": 0.007,
+ "references_checked": 3,
+ "authoritative_references": 3,
+ "sources_cited": [
+  "S1",
+  "S2",
+  "S3"
+ ],
+ "orgs": [
+  "MedlinePlus (U.S. National Library of Medicine)",
+  "NHS (UK National Health Service)",
+  "National Institutes of Health (NIH)"
+ ],
+ "images": "none",
+ "disclaimer_note": "Automated similarity and compliance screening only. It is not a legal opinion or certification.",
+ "checked_at": "2026-12-10T07:40:28.701Z"
+}

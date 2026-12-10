@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The headings \"Risk factors you can change / cannot change\" are not in the notes, and the notes say obesity and smoking are associated with HS and make symptoms worse, not that changing them removes the risk.",
+   "fix": "Use a neutral heading such as \"Factors linked to HS\" and avoid implying that changing them prevents HS."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"In mild cases they may be applied to the skin, injected or taken by mouth\" attaches the route of delivery to the whole list of medicines, which is how the notes' source phrases it, but it could be read as covering every drug named.",
+   "fix": "Say \"Medicines may be applied to the skin, injected or taken by mouth, depending on severity.\""
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "\"No separate named types of HS are described here\" is a meta statement about the sources rather than patient-facing text.",
+   "fix": "Reword to start from the severity range directly."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NHS page is dated March 2023, so treatment details may have changed."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Content is supported by the notes with no doses, and it states honestly that no specific emergency signs are described; only minor wording points.",
+ "reviewed_at": "2026-12-06T05:00:55.703Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

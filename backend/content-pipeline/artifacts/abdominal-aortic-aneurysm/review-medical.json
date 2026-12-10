@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'The aorta is the largest artery in the body' - the notes say it is the main artery carrying blood away from the heart, not the largest.",
+   "fix": "Say 'the main artery that carries blood away from the heart'."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'Most aortic aneurysms never cause symptoms' is firmer than the notes ('do not cause any symptoms or problems').",
+   "fix": "Use 'do not cause symptoms'."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Sudden, severe pain in the tummy or back is the main sign' - the notes say it 'can be a sign'; 'Small ones are usually watched' adds 'usually', which the notes do not state.",
+   "fix": "Say it 'can be a sign' and drop 'usually'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, the screening conflict and all urgent signs match the notes; only small wording overstatements remain.",
+ "reviewed_at": "2026-12-10T07:11:36.013Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

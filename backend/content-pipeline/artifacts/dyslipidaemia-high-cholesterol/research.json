@@ -1,0 +1,677 @@
+{
+ "slug": "dyslipidaemia-high-cholesterol",
+ "name": "Dyslipidaemia (high cholesterol)",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-10T07:03:00.579Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Dyslipidaemia",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dyslipidaemia",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 14421,
+   "content_hash": "ca3dbc5824e14bc4",
+   "published": "2026-09-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Cholesterol",
+   "url": "https://medlineplus.gov/cholesterol.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 13309,
+   "content_hash": "e720cb6624456a2c",
+   "published": "2025-03-18",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "High cholesterol means having too much cholesterol in the blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dyslipidaemia is an unhealthy balance of blood fats, such as raised LDL or total cholesterol, raised triglycerides or low HDL cholesterol.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dyslipidaemia is one of the main risk factors for heart and blood vessel disease that can be changed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cholesterol is a waxy, fat-like substance found in every cell of the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The body needs some cholesterol to make hormones, vitamin D and substances that help digest food.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The body makes all the cholesterol it needs, and cholesterol is also found in animal foods such as egg yolks, meat and cheese.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Raised cholesterol is common in adults worldwide and affects women and men at similar rates.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Raised cholesterol is most common in wealthy countries of Europe and the Americas but is rising fastest in lower-income countries.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "LDL, often called bad cholesterol, is laid down in artery walls and builds up as plaque.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "HDL, often called good cholesterol, helps clear extra cholesterol from the blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The build-up of fatty plaque in the arteries is known as atherosclerosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "HDL carries cholesterol back to the liver, which removes it from the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lipoproteins are packages of fat and protein that let fats travel through the blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "VLDL mainly carries triglycerides while LDL mainly carries cholesterol, and both add to plaque build-up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low HDL levels are themselves linked to higher heart and blood vessel risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A patch of plaque can break open, letting a blood clot form that may block blood flow in an artery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some high cholesterol is caused by other health conditions or by certain medicines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Familial hypercholesterolaemia is an inherited condition that causes very high cholesterol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most dyslipidaemia is primary, arising from diet, lifestyle and inherited tendency together.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Familial hypercholesterolaemia is present from birth and runs in families.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Once one person has familial hypercholesterolaemia, relatives can often be found through family testing known as cascade testing.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A diet high in saturated fat raises LDL cholesterol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lack of physical activity worsens cholesterol levels.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking lowers protective HDL cholesterol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol can raise blood fat levels.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genes play a part in high cholesterol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Trans fats, refined carbohydrates and too many calories also tend to raise LDL cholesterol and triglycerides.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An unhealthy lifestyle is the most common cause of high cholesterol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Saturated fat is found in red meat, full-fat dairy, chocolate, some baked goods and many fried and processed foods.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking also raises LDL cholesterol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress may raise certain hormones that make the body produce more cholesterol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In familial hypercholesterolaemia a single gene change causes very high cholesterol even in people who live healthily.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The risk of high cholesterol rises with age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cholesterol patterns often change after the menopause, raising risk in women.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese raises cholesterol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes and long-term kidney disease raise the risk of high cholesterol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain medicines can worsen cholesterol levels.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High cholesterol can run in families.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An underactive thyroid and liver disease can also cause raised blood fats.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HIV and lupus can raise the risk of high cholesterol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines that can affect cholesterol include steroids, some cancer medicines, transplant medicines and some heart and acne medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young adult men have a higher risk of high total cholesterol than young adult women.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children and teenagers can also have high cholesterol, though it is less common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People from some ethnic groups may have a higher risk of high cholesterol.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "High cholesterol usually causes no symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Often the first sign of a problem is a routine blood test result or a heart attack or stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very high or long-standing cholesterol can sometimes cause small yellowish fatty lumps around the eyelids, called xanthelasma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fatty deposits can form in tendons, especially at the back of the ankle or over the knuckles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pale ring around the edge of the cornea, called corneal arcus, is a notable sign mainly in younger people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These visible signs are uncommon, so testing is how high cholesterol is found.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "High cholesterol is found with a blood test that measures cholesterol levels.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Family history matters when deciding who to test and when.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A lipid profile measures total cholesterol, LDL, HDL and triglycerides.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Current guidance increasingly allows the lipid test to be done without fasting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Results are judged against a person's overall heart and stroke risk rather than a single cut-off.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very high cholesterol, or a close relative who had a heart attack young, should raise the question of familial hypercholesterolaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "How often a person is tested depends on age, risk factors and family history.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children are tested too, and some are tested earlier if there is a family history of high cholesterol, heart attack or stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Testing in primary care is essential for finding dyslipidaemia early.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Healthy lifestyle change is the foundation of treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A heart-healthy diet is part of treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reaching and keeping a healthy weight helps lower cholesterol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular physical activity helps improve cholesterol levels.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines are added when lifestyle change alone does not lower cholesterol enough.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Statins are a main type of cholesterol-lowering medicine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other types of cholesterol-lowering medicine are also available.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stopping smoking and limiting alcohol are part of treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eating less saturated and trans fat and more fruit, vegetables, whole grains and fibre is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Statins are the first-line medicine in almost all guidelines and reduce heart attack, stroke and death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines may also be started when a person's overall heart and stroke risk is high.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treating an underlying cause such as diabetes or thyroid disease often improves blood fats too.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with familial hypercholesterolaemia often need earlier and stronger treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people with familial hypercholesterolaemia have lipoprotein apheresis, where a machine filters LDL out of the blood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A healthy diet, regular exercise, avoiding tobacco and moderating alcohol help prevent dyslipidaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cutting industrial trans fat and saturated fat in the food supply, clearer food labels and affordable healthy food help lower cholesterol across a population.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Plaque from high cholesterol can lead to heart attack and stroke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Plaque in the arteries of the legs and arms can cause peripheral arterial disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High cholesterol can narrow or block the heart arteries, causing coronary artery disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reduced blood flow to the heart muscle can cause angina, which is chest pain, or a heart attack.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Plaque in the neck arteries that supply the brain can cause carotid artery disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated familial hypercholesterolaemia carries a high risk of early heart disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Raised LDL cholesterol causes a large number of deaths worldwide, mainly through heart disease and stroke.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Cholesterol levels can often be lowered with heart-healthy lifestyle changes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who take cholesterol medicines should keep up their lifestyle changes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Because high cholesterol is usually silent, a blood test is the way to find out if you have it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with a family history of early heart disease or very high cholesterol should seek testing rather than wait for symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask about regular cholesterol tests, as timing depends on your age, risk factors and family history.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does high cholesterol cause symptoms?",
+   "claim": "Usually not; a blood test is the way to find it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the difference between LDL and HDL?",
+   "claim": "LDL builds up as plaque in arteries, while HDL helps clear extra cholesterol from the blood.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can lifestyle changes lower cholesterol?",
+   "claim": "Yes, a healthy diet, weight control and regular activity can lower it, sometimes without medicine.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can high cholesterol run in families?",
+   "claim": "Yes; familial hypercholesterolaemia is an inherited form that causes very high cholesterol.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do I need to fast before a cholesterol test?",
+   "claim": "Current guidance increasingly allows the test without fasting.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page mentions India or South Asia.",
+  "No page lists emergency warning signs; S2 mentions angina and heart attack only as complications.",
+  "When to see a doctor is covered only through advice on getting tested; no page gives other reasons to seek care.",
+  "No page describes long-term outlook in detail.",
+  "S1 and S2 differ in emphasis on alcohol (S1 says it raises triglycerides, S2 says total cholesterol) but do not contradict each other."
+ ],
+ "aliases": [
+  "hypercholesterolaemia",
+  "hyperlipidaemia",
+  "hyperlipoproteinaemia",
+  "dyslipidaemia"
+ ],
+ "stats": {
+  "claims": 87,
+  "multi_source": 31
+ }
+}

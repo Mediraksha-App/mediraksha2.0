@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"Mental health support beyond counselling and support groups is not covered here.\" is reader-facing meta wording.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"No India-specific services are covered here.\" is meta wording.",
+   "fix": "Remove the India question or answer only with \"ask a doctor or clinic near you\"."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"No emergency signs for HIV itself are listed here\" is mild meta wording.",
+   "fix": "Say plainly that no emergency signs are known and to see a doctor."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Everyday contact does not spread it\" generalises the notes' list (kissing, hugging, shaking hands, sharing food, drinks, toilet seats).",
+   "fix": "Name those examples only."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims and post-exposure urgency match the notes; only minor meta-wording and generalisation issues remain.",
+ "reviewed_at": "2026-12-09T17:08:17.283Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

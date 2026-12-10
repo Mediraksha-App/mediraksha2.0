@@ -1,0 +1,912 @@
+{
+ "slug": "alcohol-use-and-alcohol-use-disorder",
+ "name": "Alcohol use and alcohol use disorder",
+ "category": "mental-health",
+ "researched_at": "2026-12-09T18:21:00.332Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Alcohol",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15808,
+   "content_hash": "4909d2d07af1db42",
+   "published": "2024-06-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Alcohol Use Disorder (AUD)",
+   "url": "https://medlineplus.gov/alcoholusedisorderaud.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10444,
+   "content_hash": "540b2ab7a39266cd",
+   "published": "2026-07-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Alcohol use disorder",
+   "url": "https://www.niaaa.nih.gov/alcohols-effects-health/alcohol-use-disorder",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niaaa.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10354,
+   "content_hash": "249b3edb4b7b11f0",
+   "published": "2025-01",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Alcohol misuse",
+   "url": "https://www.nhs.uk/conditions/alcohol-misuse/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7459,
+   "content_hash": "4d58bc0c4a235905",
+   "published": "2026-04-24",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Alcohol use disorder means drinking alcohol in a harmful way.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol use disorder is a medical condition marked by trouble stopping or controlling drinking despite harm to social life, work or health.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People also call it alcoholism, alcohol abuse or alcohol dependence.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be mild, moderate or severe.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe alcohol use disorder is sometimes called alcoholism or alcohol dependence.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol use disorder is described as a brain disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol contains ethanol, a toxic substance that affects the mind and can cause dependence.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alcohol use disorder involves craving, loss of control over drinking and a negative emotional state when not drinking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment and support are available to help a person cut down or stop drinking.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A large number of people worldwide live with alcohol use disorders, and fewer live with alcohol dependence.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alcohol harm affects people other than the drinker as well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alcohol misuse means drinking in a way, place, amount or frequency that could harm the drinker or others.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol misuse includes binge drinking and heavy drinking.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Lasting changes in the brain caused by alcohol misuse keep the disorder going and make relapse more likely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol withdrawal happens when someone who has drunk heavily for a long time suddenly stops.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Withdrawal symptoms are a sign that the body has become dependent on alcohol.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Withdrawal symptoms begin within hours of the last drink and usually last several days.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some withdrawal symptoms may last for a few months, especially after heavy drinking.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Needing more and more alcohol for the same effect is a sign of the disorder.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Severity is graded as mild, moderate or severe, based on how many diagnostic criteria a person meets.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Binge drinking is a form of alcohol misuse, and not everyone who binge drinks has the disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Binge drinking is also described as drinking so much at once that blood alcohol rises to a high level.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fetal alcohol spectrum disorders are conditions in children linked to alcohol use in pregnancy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "How likely a person is to develop alcohol use disorder depends in part on how much, how often and how quickly they drink.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol misuse over time raises the chance of developing the disorder.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genes play a role, but risk comes from the mix of genes and environment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A parent's drinking pattern may influence whether a child later develops the disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most alcohol-related harm comes from heavy episodic or heavy continuous drinking.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Starting to drink at an early age is linked to a higher chance of the disorder later.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Family history of alcohol problems raises risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mental health conditions such as depression, post-traumatic stress disorder and attention deficit hyperactivity disorder are linked to higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A history of childhood trauma makes a person more vulnerable.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Binge drinking puts people at higher risk of the disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heavy drinking raises risk, and moderate drinking is probably not harmful for most adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "No level of alcohol use is entirely risk-free, and even low levels carry some risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The level of risk depends on amount, how often a person drinks, health status, age, sex and the setting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cultural norms, availability of alcohol, economic development and alcohol policy affect drinking patterns in a society.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Drinking more or for longer than planned is a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wanting to cut down or stop but being unable to is a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Spending a lot of time drinking or recovering from drinking is a sign.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A strong craving or need to drink is a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking that interferes with family life, work or school is a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Continuing to drink despite trouble with family or friends is a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Giving up enjoyable or important activities in order to drink is a sign.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Getting into risky situations while or after drinking, such as driving or unsafe sex, is a sign.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Continuing to drink despite feeling depressed or anxious or worsening a health problem is a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Needing more alcohol for the same effect is a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Withdrawal symptoms when alcohol wears off, such as poor sleep, shakiness, restlessness, nausea and sweating, are a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling guilty after drinking, or others voicing concern about drinking, can be a sign.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Needing a drink in the morning can be a sign of craving.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The more signs a person has, the more serious the problem is and the more urgent the need for change.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Withdrawal can include anxiety, racing heartbeat, tremor, confusion, hallucinations and seizures.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe withdrawal after stopping drinking needs emergency care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe withdrawal signs include visible shaking, unusual restlessness or irritability, and confusion.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seeing, hearing or feeling things that are not there, or having a seizure, are signs of severe withdrawal.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol withdrawal is potentially life-threatening.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In severe withdrawal a person should not drive themselves to hospital.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever, seizures or hallucinations can occur in severe withdrawal.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about drinking and how it affects life, and may use a questionnaire about symptoms.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Health professionals use criteria from a diagnostic manual to judge whether the disorder is present and how severe it is.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severity depends on how many criteria a person meets.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Answering yes to two or more screening questions about the past year suggests the disorder may be present.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests may be offered to check whether drinking is affecting health.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person who suspects the disorder should see a health care provider for an evaluation.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Several evidence-based treatments exist, and no single approach suits everyone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment can be outpatient or inpatient and may be given by specialist programmes, therapists or doctors.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Talking therapies, including cognitive behavioural therapy, are part of treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Behavioural treatments aim to change drinking behaviour and build coping skills.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines such as naltrexone, acamprosate and disulfiram can help people stop or cut down.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acamprosate and naltrexone help reduce cravings.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Disulfiram causes unpleasant effects when combined with alcohol.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "These medicines are usually offered once a person has stopped drinking and needs help to stay sober.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Peer mutual-support groups can add support alongside professional care.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medical help for withdrawal can be given at home or in hospital.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with severe disorder may need medical help to stop drinking safely.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors can prescribe medicines to make withdrawal safer and less distressing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The usual aim is to stop drinking, but people who are not ready can be supported to cut down.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support may also cover relationships, employment and housing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Access to screening and treatment for harmful drinking remains very low in many countries.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Stopping drinking is described as the best way to lower the risk of serious health problems.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping a drinking diary or using a tracking app can help cut down.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alternating alcoholic drinks with soft drinks or choosing weaker drinks can help cut down.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Telling others about the plan, avoiding drinking situations and finding new activities can help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support groups and charity services can help people stopping drinking.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who are pregnant or planning pregnancy are advised not to drink alcohol.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Effective alcohol control policies exist and should be used more.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Heavy drinking raises the risk of certain cancers.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol can cause liver disease, including alcohol-related liver disease and cirrhosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol can damage the brain and other organs.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol raises the risk of heart disease, high blood pressure and stroke.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol is linked to depression and anxiety.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol raises the risk of injuries, road crashes and suicide.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking in pregnancy can harm the baby and raises the risk of miscarriage, stillbirth and premature birth.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol is linked to pancreatitis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol is linked to worse outcomes from infections such as tuberculosis and hiv.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term heavy drinking can lead to family, work and money problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alcohol poisoning is a short-term risk of drinking too much.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Younger adults are disproportionately affected by alcohol-related deaths.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Many people with the disorder do recover.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Setbacks are common during treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seeking professional help early can prevent a return to drinking.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Behavioural therapy helps people avoid and cope with triggers such as stress.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines can help deter drinking in high-risk periods such as bereavement or divorce.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stopping drinking can be difficult, and support is available from doctors, charities and peer groups.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Families and carers can get support from dedicated organisations.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you are worried about your own or someone else's drinking.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you want help to stop drinking.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get medical help before stopping if you have withdrawal symptoms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be very dangerous to stop drinking suddenly when dependent on alcohol.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek help if symptoms like anxiety, poor sleep, sweating or sickness appear when you try to stop.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get emergency help for severe withdrawal such as seizures, confusion or hallucinations.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is alcohol use disorder?",
+   "claim": "It is a medical condition in which a person finds it hard to stop or control drinking despite harm.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is alcoholism the same thing?",
+   "claim": "Alcoholism and alcohol dependence are other names, often for severe forms.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can people recover?",
+   "claim": "Many people recover, though setbacks are common.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Is it dangerous to stop drinking suddenly?",
+   "claim": "It can be very dangerous for someone who is dependent, so medical help is advised.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is any amount of alcohol risk-free?",
+   "claim": "No form of alcohol use is risk-free, though most harm comes from heavy drinking.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Which medicines are used?",
+   "claim": "Naltrexone, acamprosate and disulfiram are named.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Treatment aim",
+   "detail": "One page says the usual aim is to stop drinking completely, especially with dependence, while others also describe cutting down as a goal when a person is not ready to stop.",
+   "src": [
+    "S4",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Recommended drinking level",
+   "detail": "One page says moderate drinking is probably not harmful for most adults, while another says no level of drinking is risk-free.",
+   "src": [
+    "S2",
+    "S1"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India or South Asia.",
+  "No page gives a laboratory test that diagnoses the disorder on its own.",
+  "Doses and schedules of medicines are not recorded by design.",
+  "Hotlines and US or UK services named on pages were not recorded.",
+  "Site navigation and boilerplate text on all pages was ignored.",
+  "The WHO page gives global statistics, not guidance for individual patients."
+ ],
+ "aliases": [
+  "alcoholism",
+  "alcohol abuse",
+  "alcohol dependence",
+  "alcohol addiction",
+  "alcohol misuse"
+ ],
+ "stats": {
+  "claims": 111,
+  "multi_source": 48
+ }
+}

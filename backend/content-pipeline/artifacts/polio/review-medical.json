@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "'Poliovirus multiplies inside the gut. From there, it can attack the nervous system.' The link 'From there' adds a sequence the notes do not state; the notes give the two facts separately.",
+   "fix": "Remove 'From there' and keep two separate statements: 'Poliovirus multiplies inside the gut. It can attack the nervous system.'"
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "Reader-facing source wording: 'is described as the main route', 'Droplet spread is described by some as less common, while others list it alongside stool without ranking them.'",
+   "fix": "State the uncertainty plainly, e.g. 'Spread through stool and dirty food or water is the main route. It is not clear how much coughs and sneezes add; droplet spread may be less common.'"
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms / prevention",
+   "problem": "'One estimate says... Another says...' and 'One view is... Another states...' refer to sources rather than stating the conflict plainly.",
+   "fix": "Rephrase, e.g. 'Mild symptoms usually last from a few days to about ten days; estimates vary.' and 'Alcohol-based hand sanitiser may not kill poliovirus, so washing with soap and water is the best choice.'"
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'How people do in the long run when they need ongoing breathing support is not well described.' is meta wording.",
+   "fix": "Rephrase as 'Little is known about long-term outcomes for people who need ongoing breathing support.' or remove."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, numbers and emergency signs match the notes and conflicts are stated honestly; only minor wording fixes are needed.",
+ "reviewed_at": "2026-12-10T06:04:48.974Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

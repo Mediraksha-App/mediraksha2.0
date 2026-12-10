@@ -1,0 +1,72 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Medicines that slow down or delay labour\" adds 'slow down'; the notes only say medicines that delay labour.",
+   "fix": "Write \"Medicines that delay labour\"."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Antibiotics for waters breaking early are listed under treatments that 'aim to support the baby's brain, breathing and ability to fight infection'; the notes give antibiotics as a separate statement, not as part of that protective group.",
+   "fix": "Keep the steroid and labour-delaying medicines under the protective-treatment sentence and give the antibiotics line as its own point."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Kangaroo mother care is glossed as the baby 'held skin to skin on the parent's chest'; the notes say skin-to-skin kangaroo mother care straight after birth and do not mention the chest or a parent other than the mother.",
+   "fix": "Use \"where the baby is held skin to skin with the mother straight after birth\"."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The line on southern Asia and sub-Saharan Africa sits in the risk-factor list, which can read as a personal risk factor; the notes give it as where most preterm births happen worldwide. The section also repeats the causes list.",
+   "fix": "Present it as a plain statement of where most preterm births occur (or move it to the overview) and trim the repeated causes line."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"Caring for a baby who arrived early can be demanding\" is an added generalisation; 'Learning how to care for their baby' narrows the notes' 'education'.",
+   "fix": "Open with the supported line about heavy emotional and financial strain; use \"Education\" or \"Information and education\"."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"Where a baby is born makes a big difference\" is an editorial framing of the low-income versus high-income survival note.",
+   "fix": "Drop the framing sentence and keep the two supported survival statements."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The sign list repeats the symptoms section almost word for word.",
+   "fix": "Refer back briefly to the signs of preterm labour instead of repeating the full list."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Do late-preterm babies also need care?\" is not answered directly; the answer covers outcomes, not care.",
+   "fix": "Rephrase the question as \"Are late-preterm babies at risk too?\""
+  }
+ ],
+ "unsupported_claims": [
+  "'slow down' labour (notes say delay labour)",
+  "kangaroo care 'on the parent's chest'",
+  "'Caring for a baby who arrived early can be demanding'",
+  "'Where a baby is born makes a big difference' (framing only)"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): 'slow down' labour (notes say delay labour)",
+  "Remove or soften (not in the notes): kangaroo care 'on the parent's chest'",
+  "Remove or soften (not in the notes): 'Caring for a baby who arrived early can be demanding'",
+  "Remove or soften (not in the notes): 'Where a baby is born makes a big difference' (framing only)"
+ ],
+ "summary": "Claims, numbers and signs of preterm labour match the notes with no doses, digits next to units or meta wording, and no emergency signs are invented; only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T06:23:41.871Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,449 @@
+{
+ "slug": "constipation",
+ "name": "Constipation",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:45:31.828Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Constipation",
+   "url": "https://www.nhs.uk/conditions/constipation/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4938,
+   "content_hash": "917ce566ded4a2b0",
+   "published": "2023-10-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Constipation",
+   "url": "https://medlineplus.gov/constipation.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7067,
+   "content_hash": "70e2106a8847edbf",
+   "published": "2025-07-21",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Constipation means changes in bowel habits, such as going less often or finding it hard to pass stool.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is common and affects people of all ages.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Almost everyone becomes constipated at some point, and it is usually short-lived and not serious.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can usually be treated with simple diet and lifestyle changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is not necessary to have a bowel movement every day.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Stool can become hard and dry, making it painful to pass.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In long-term constipation, stool can build up in the rectum, the last part of the large intestine (faecal impaction).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With impaction, watery stool may leak around the solid build-up and appear as diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Constipation in babies and children is covered separately from adult constipation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dyssynergic defecation is listed as a common cause of chronic constipation in the resources linked from MedlinePlus.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "There are many possible causes, and sometimes there is no obvious reason.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not eating enough fibre from fruit, vegetables and cereals is a common cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not drinking enough fluids is a common cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being inactive, or sitting or lying for long periods, can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ignoring the urge to go to the toilet can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changes in diet or routine can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines can cause it as a side effect, such as opioid painkillers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress, anxiety or depression can contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rarely, a medical condition such as diverticular disease or bowel cancer can be the cause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Constipation is common during pregnancy and after giving birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is more common in people over 65.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can be easily missed in older people or people with dementia or a learning disability.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Constipation is likely if you pass stool fewer than three times a week or less often than usual.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stool may be unusually large or small, dry, hard or lumpy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may strain, feel pain, or feel you have not fully emptied your bowels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may also have stomach ache, bloating or nausea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In people who cannot easily report symptoms, behaviour changes such as confusion may signal pain or discomfort.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Blood in the stool needs medical attention.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unintentional weight loss, sudden changes in bowel habits or tummy pain should be checked by a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Tests mentioned in linked resources include colonoscopy and lower GI X-ray with barium.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changes in bowel habits should be discussed with a healthcare provider.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Eat a balanced diet with fruits containing sorbitol, such as apples, apricots, grapes and raisins, raspberries and strawberries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drink plenty of water and other fluids and avoid alcohol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Increase fibre gradually, for example with wheat bran, oats or linseed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep a regular toilet time and place, allow plenty of time and do not delay when you feel the urge.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resting your feet on a low stool with knees above hips can make passing stool easier.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being more active, such as a daily walk, helps bowel regularity.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "These measures are safe in pregnancy and may help within days to a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If lifestyle changes do not help, a pharmacist can suggest a suitable laxative, which should be used only for a short time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use laxatives only if your provider says so.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Faecal impaction may be treated with stronger prescribed laxatives, a suppository, a mini enema, or removal of stool by a healthcare professional, which should not be done at home.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Eat more fruit, vegetables and grains that are high in fibre.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drink plenty of water and other liquids.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get enough exercise.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Take time to have a bowel movement when you need to.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ask your provider whether medicines you take may cause constipation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-term constipation can lead to faecal impaction.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Related problems named in linked resources include rectal prolapse and solitary rectal ulcer syndrome.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keep up fibre, fluids, activity and a regular toilet routine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor before stopping any prescribed medicine that may be causing constipation.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if constipation is not improving with treatment or if you are regularly constipated or bloated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have blood in your stool, unexplained weight loss, constant tiredness or tummy pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if constipation is caused by a medicine such as opioid painkillers, or if there are sudden changes in bowel habits.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check with a provider if your bowel habits change.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How do I know if I am constipated?",
+   "claim": "Fewer than three bowel movements a week, or hard, lumpy stool that is painful to pass.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes constipation?",
+   "claim": "Low fibre, low fluids, inactivity, ignoring the urge, medicines, stress and sometimes medical conditions.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "claim": "Increase fibre and fluids, stay active, keep a regular toilet routine and ask a pharmacist about laxatives if needed.",
+   "question": "How can I treat constipation at home?",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do I need a bowel movement every day?",
+   "claim": "No, it is not important to go every day, but report changes in habit.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "When should I see a doctor?",
+   "claim": "If it does not improve, or you have blood in stool, weight loss or sudden bowel changes.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific information.",
+  "Neither page gives diagnostic detail beyond naming tests.",
+  "Children's constipation is not covered in the supplied text."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 54,
+  "multi_source": 9
+ }
+}

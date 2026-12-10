@@ -1,0 +1,30 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "Free light chain tests and bone marrow tests are listed alongside the routine tests, but the notes only name them as diagnostic resources on one page.",
+   "fix": "Say that these tests may also be used, or attribute them to one source."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "Chest pain is listed as a heart symptom with no pointer to urgent care, while the notes give no emergency signs for amyloidosis.",
+   "fix": "Optionally add a general line that sudden or severe chest pain should be treated as an emergency; the existing general emergency sentence is acceptable under the house style."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The notes give no urgent warning signs for amyloidosis, and the article says so honestly; chest pain is listed as a symptom without specific guidance."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The notes give no urgent warning signs for amyloidosis, and the article says so honestly; chest pain is listed as a symptom without specific guidance."
+ ],
+ "summary": "The article follows the notes closely, states the conflicting type classifications and the gaps honestly, and has only minor wording and safety-signposting issues.",
+ "reviewed_at": "2026-12-06T05:27:40.458Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

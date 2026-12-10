@@ -1,0 +1,649 @@
+{
+ "slug": "legionnaires-disease-legionellosis",
+ "name": "Legionnaires disease (legionellosis)",
+ "category": "respiratory",
+ "researched_at": "2026-12-10T05:53:20.257Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Legionellosis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/legionellosis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 15251,
+   "content_hash": "0efc553baad0707d",
+   "published": "6 september 2022",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Legionnaires' disease",
+   "url": "https://www.nhs.uk/conditions/legionnaires-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 2513,
+   "content_hash": "b1df410854145aba",
+   "published": "2023-07-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Legionnaires' Disease",
+   "url": "https://medlineplus.gov/legionnairesdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 7322,
+   "content_hash": "7846fb40c442fe83",
+   "published": "December 2, 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Legionnaires' disease is a lung infection, a form of pneumonia, caused by Legionella bacteria.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is uncommon but can be very serious and sometimes fatal.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The disease was named after an outbreak of pneumonia at an American convention.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Legionellosis covers both the pneumonia form and a milder flu-like form.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cases are often grouped as picked up in the community, while travelling, or in hospital.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Legionnaires' disease is thought to occur worldwide, but its true rate is unknown because many countries lack testing and surveillance.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Legionella bacteria live naturally in fresh water such as lakes and rivers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People usually get ill when the bacteria grow and spread in man-made water systems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacteria grow best in warm water and can survive inside biofilms in water systems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some related species are found in potting mix and soil.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people exposed to the bacteria do not become ill.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Pontiac fever is a milder, flu-like form that does not infect the lungs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pontiac fever gets better on its own, causes fever, chills, headache and muscle aches, and has not been linked with deaths.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Infection happens by breathing in fine mist or droplets of water containing the bacteria.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Air conditioning systems and cooling towers can spread contaminated droplets.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hot tubs, spa pools and whirlpool spas are known sources.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Humidifiers can be a source of infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Showers and taps, especially ones not used often, can spread the bacteria.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection is usually caught in large buildings such as hotels, hospitals or nursing homes rather than at home.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking water with the bacteria does not usually cause infection unless the water is accidentally breathed into the lungs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The disease does not spread from person to person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outbreaks happen when many people are exposed to the same contaminated water source.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older age raises the risk, and most reported cases are in people over fifty.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Current or past smoking raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term lung disease raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term illnesses such as kidney disease or diabetes raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, for example from cancer, transplants or immune-suppressing medicines, raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A recent hospital stay or surgery raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most reported cases are in men.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy drinking is a risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Living in a long-term care facility raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In hospital, breathing tubes, ventilators and feeding tubes increase the risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Cough is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High fever or high temperature is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shortness of breath and chest pain, especially on breathing or coughing, can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headache, chills, tiredness and flu-like symptoms can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diarrhoea, nausea or vomiting can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion or other mental changes can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people cough up phlegm, which may be streaked with blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually appear within about two weeks of exposure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated disease usually gets worse during the first week.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Coughing up blood needs urgent medical advice.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling short of breath or having chest pain on breathing or coughing needs urgent advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cough lasting several weeks needs urgent advice.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A chest X-ray can show whether there is pneumonia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urine or sputum tests can check for Legionella bacteria.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blood test may show whether you have been exposed to the bacteria.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell your doctor where you have been recently, such as a hotel, spa or hospital.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Delayed diagnosis and treatment increase the risk of death.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Legionnaires' disease is treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people need hospital care.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hospital treatment may include antibiotics into a vein, oxygen or a breathing machine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people can finish antibiotic tablets at home once they improve.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early treatment improves the chance of getting better.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pontiac fever does not need antibiotics or other medical treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is currently no vaccine for Legionnaires' disease.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Regular cleaning and maintenance of water devices such as humidifiers and air conditioners lowers risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flushing taps and showers that have not been used for a while reduces stagnant water.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid hot tubs or decorative fountains if you do not know how well they are maintained.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use proper windscreen washer fluid in your car rather than plain water.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Building owners should use water safety plans with regular checks to limit bacterial growth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping hot water hot and cold water cold, or using disinfectants, limits bacterial growth in buildings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hospital ice machines can carry the bacteria and should not be used by highly vulnerable patients.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Serious complications include respiratory failure and kidney failure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shock, sepsis and failure of several organs can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About one in ten people who get the disease die from complications.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The disease is usually more severe in people with weakened immunity.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rarely, severe pneumonia can leave lasting effects on the brain.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover fully, especially those who were healthy beforehand.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recovery can take several weeks or longer before feeling back to normal.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor urgently if you have symptoms such as a lasting cough, chest pain, breathlessness or coughing up blood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I catch Legionnaires' disease from another person?",
+   "claim": "No, it does not spread from person to person.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I get it from drinking water?",
+   "claim": "Usually not, unless the water is accidentally breathed into the lungs.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is it treated?",
+   "claim": "With antibiotics, often in hospital.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Older people, smokers and people with lung disease, long-term illness or weak immunity.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "No vaccine is currently available.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What is Pontiac fever?",
+   "claim": "A milder flu-like illness from the same bacteria that does not infect the lungs.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Time from exposure to symptoms",
+   "detail": "S1 gives an incubation of two to ten days, occasionally up to sixteen in outbreaks, while S3 says symptoms usually appear two to fourteen days after exposure.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Natural water as a source",
+   "detail": "S1 lists lakes, rivers and hot springs as habitats, while S2 says you cannot usually catch it from ponds, lakes and rivers; S3 says illness usually comes from man-made systems. These are consistent on risk but differ in emphasis.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency signs that need immediate emergency care.",
+  "No page describes long-term self-care after recovery.",
+  "No page mentions India or South Asia.",
+  "Diagnostic test details come from only one page."
+ ],
+ "aliases": [
+  "legionellosis",
+  "Legionella pneumonia",
+  "Pontiac fever (milder form)"
+ ],
+ "stats": {
+  "claims": 71,
+  "multi_source": 44
+ }
+}

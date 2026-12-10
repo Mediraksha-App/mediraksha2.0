@@ -1,0 +1,713 @@
+{
+ "slug": "meningitis",
+ "name": "Meningitis",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:50:06.319Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Meningitis",
+   "url": "https://www.nhs.uk/conditions/meningitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9409,
+   "content_hash": "1ac26ebc0a554904",
+   "published": "2026-06-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Meningitis",
+   "url": "https://medlineplus.gov/meningitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7844,
+   "content_hash": "37eea55498b8c46f",
+   "published": "2025-11-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Meningitis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/meningitis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 18011,
+   "content_hash": "d7122861565f8e25",
+   "published": "2026-09-29",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Meningitis is inflammation or infection of the protective layers around the brain and spinal cord.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be very serious and life-threatening, and it can get serious very quickly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many organisms can cause it, including bacteria, viruses, fungi and parasites.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viral meningitis is the most common type, while bacterial meningitis is rarer but more dangerous.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "About one in six people who get bacterial meningitis die.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "About one in five people with bacterial meningitis have severe complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Meningitis can affect anyone at any age.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Epidemics occur around the world, especially in sub-Saharan Africa.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Meningitis often leaves serious long-term health problems.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Viral meningitis starts when a virus enters through the nose or mouth and travels to the brain area.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacterial meningitis often begins with bacteria that cause a cold-like illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacteria that cause meningitis are often carried harmlessly in the nose and throat.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Occasionally these bacteria invade the body and cause meningitis, sepsis and other severe disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial infection in the blood can quickly lead to sepsis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Viral meningitis is common and usually milder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacterial meningitis is rarer and more serious.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fungal and parasitic meningitis also exist.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pneumococcal and meningococcal infections are the most common causes of bacterial meningitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Group B streptococcus is the main threat to newborns.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children and teenagers face most risk from meningococcus, pneumococcus and Haemophilus influenzae.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Meningitis can be caused by many kinds of viruses and bacteria.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Germs spread through close contact, such as kissing, sharing drinks or living in the same home.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many bacteria spread through respiratory droplets and throat secretions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Group B streptococcus can pass from mother to baby during birth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection often spreads from people who carry the germs without being ill.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies and young children are more at risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Teenagers and young adults are more at risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older people are more at risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with a weak immune system, including those with HIV or having chemotherapy, are more at risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crowded settings raise the chance of meningococcal outbreaks, such as mass gatherings, camps, closed institutions and busy markets.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Living conditions and location influence which germs a person is exposed to.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is possible to get meningitis more than once.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Fever and a severe headache are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stiff neck is a common sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sensitivity to bright light is common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nausea and vomiting are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion or being very sleepy and hard to wake can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold hands and feet can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when pressed may appear and can be harder to see on dark skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies may feed poorly, cry in an unusual high-pitched way, be floppy or stiff, or have a bulging soft spot on the head.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early symptoms can look like flu, a stomach bug or a hangover.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms start suddenly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms vary with the cause and how fast the illness progresses.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Meningitis is a medical emergency.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A severe headache with stiff neck, fever, or a sudden high fever needs care right away.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when pressed is a warning sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion, slurred speech or a first seizure needs urgent help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In babies, a weak or continuous cry, poor feeding, floppiness or unusual sleepiness are warning signs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trust your instincts, because a person may not have every symptom.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis usually needs a lumbar puncture, a spinal tap to test the fluid around the brain and spinal cord.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests and scans may also be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lab tests of the fluid or blood find the germ and guide treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture should never delay antibiotics when bacterial meningitis is suspected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests for bacteria can also show which antibiotics are likely to work.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on whether the cause is bacterial or viral.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacterial meningitis needs urgent hospital treatment with antibiotics given into a vein.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The first antibiotic should not wait for lumbar puncture results.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluids and oxygen may be given.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Steroid medicine may be given with the first antibiotic in non-epidemic settings to reduce inflammation and risk of harm to the nervous system.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viral meningitis often gets better on its own and may be managed at home with rest and symptom relief.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines may help some types of viral meningitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other medicines can relieve symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early treatment can prevent serious problems, including death.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccines are the most effective protection against common types of bacterial meningitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccines exist against meningococcus, pneumococcus and Haemophilus influenzae type b.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "No single vaccine protects against every cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "WHO recommends pneumococcal vaccines for all children, and Hib vaccine is in most national childhood programmes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the African meningitis belt, a meningococcal A vaccine nearly removed that strain, and a newer five-strain vaccine was approved in 2023.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Close contacts of someone with meningococcal disease are given antibiotics to clear bacteria and reduce spread.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant mothers at risk of group B streptococcus can be offered antibiotics in labour to protect their babies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Household contacts should wash hands often and avoid sharing cups, utensils and toothbrushes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bacterial meningitis can cause hearing loss, vision problems and seizures.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Memory, concentration, movement and coordination problems can follow bacterial meningitis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial meningitis can cause stroke and brain damage, and can harm other organs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Meningitis can lead to learning difficulties or behaviour problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood infection linked to meningitis can leave scarring and may lead to limb loss.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viral meningitis rarely causes lasting problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "About one in five survivors of bacterial meningitis have lasting after-effects.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people with viral meningitis recover fully.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Survivors with lasting effects may need long-term care and support.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Support services for people disabled by meningitis are often limited, especially in lower-income countries.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Groups for disabled people can offer advice on rights, work and social life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Charities and support organisations can help people affected by meningitis and their families.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help immediately if you think you or your child might have meningitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not wait for every symptom to appear before seeking help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is meningitis?",
+   "claim": "It is inflammation of the layers covering the brain and spinal cord, caused by germs such as viruses or bacteria.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the signs of meningitis?",
+   "claim": "Fever, severe headache, stiff neck, light sensitivity, vomiting, confusion and sometimes a rash that does not fade.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is meningitis an emergency?",
+   "claim": "Yes, it can become serious very quickly and needs urgent care.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is meningitis treated?",
+   "claim": "Bacterial meningitis needs hospital antibiotics; viral meningitis often improves on its own.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can meningitis be prevented?",
+   "claim": "Vaccines protect against several common bacterial causes.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does meningitis cause lasting problems?",
+   "claim": "Bacterial meningitis can leave hearing loss, seizures and other problems, while viral meningitis rarely does.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes meningitis in India or South Asia.",
+  "No page gives a clear time for how long viral meningitis stays contagious.",
+  "The pages do not describe fungal or parasitic meningitis treatment in detail."
+ ],
+ "aliases": [
+  "spinal meningitis"
+ ],
+ "stats": {
+  "claims": 86,
+  "multi_source": 36
+ }
+}

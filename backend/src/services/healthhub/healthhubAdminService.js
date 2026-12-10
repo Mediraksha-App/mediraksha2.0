@@ -107,6 +107,85 @@ export const listAdminConditions = async ({ status, q, page, limit, ids }) => {
   return { items: items.rows, pagination: { page: pg.page, limit: pg.limit, total, totalPages: Math.max(1, Math.ceil(total / pg.limit)) } };
 };
 
+export const listPipelineDraftPreviews = async ({ q, page, limit } = {}, db = pool) => {
+  const pg = clampPage(page, limit);
+  const where = ["m.pipeline_status = 'awaiting_clinical_approval'"];
+  const params = [];
+  const query = String(q || '').trim().slice(0, 100);
+  if (query) {
+    params.push(`%${query.replace(/[\\%_]/g, (m) => `\\${m}`)}%`);
+    where.push(`(c.name ILIKE $${params.length} OR c.slug ILIKE $${params.length})`);
+  }
+  const from = `FROM health_article_meta m
+    JOIN health_conditions c ON c.id = m.condition_id
+    JOIN health_categories cat ON cat.id = c.category_id`;
+  const filter = `WHERE ${where.join(' AND ')}`;
+  const limitParam = params.length + 1;
+  const offsetParam = params.length + 2;
+  const [items, count] = await Promise.all([
+    db.query(
+      `SELECT c.id, c.name, c.slug, c.short_description, c.status AS publication_status,
+              c.review_status, c.content_version, c.updated_at, cat.name AS category_name,
+              NULLIF(m.quality->>'overall', '')::double precision AS quality_score, m.pipeline_run_at
+         ${from} ${filter}
+        ORDER BY c.name LIMIT $${limitParam} OFFSET $${offsetParam}`,
+      [...params, pg.limit, pg.offset]),
+    db.query(`SELECT COUNT(*)::int AS total ${from} ${filter}`, params),
+  ]);
+  const total = count.rows[0].total;
+  return {
+    items: items.rows,
+    pagination: { page: pg.page, limit: pg.limit, total, totalPages: Math.max(1, Math.ceil(total / pg.limit)) },
+  };
+};
+
+export const getPipelineDraftPreview = async (slug, db = pool) => {
+  const { rows } = await db.query(
+    `SELECT c.id, cat.name AS category_name, m.pipeline_status, m.pipeline_run_at, m.quality, m.claim_map,
+            m.seo_title, m.meta_description
+       FROM health_conditions c
+       JOIN health_categories cat ON cat.id = c.category_id
+       JOIN health_article_meta m ON m.condition_id = c.id
+      WHERE c.slug = $1 AND m.pipeline_status = 'awaiting_clinical_approval'`,
+    [slug]);
+  const meta = rows[0];
+  if (!meta) return null;
+
+  const condition = await getAdminCondition(meta.id, db);
+  if (!condition) return null;
+  const revision = condition.pending_revision;
+  const isPipelineRevision = !!revision?.change_summary?.startsWith('AI content pipeline');
+  const draft = isPipelineRevision ? { ...condition, ...revision.payload } : condition;
+  const qualityScore = Number(meta.quality?.overall);
+
+  return {
+    id: condition.id,
+    slug: condition.slug,
+    name: draft.name,
+    short_description: draft.short_description,
+    category_name: meta.category_name,
+    publication_status: condition.status,
+    draft_status: isPipelineRevision ? revision.status : condition.status,
+    draft_type: isPipelineRevision ? 'pending_revision' : 'draft',
+    review_status: draft.review_status,
+    content_version: condition.content_version,
+    updated_at: condition.updated_at,
+    pipeline_status: meta.pipeline_status,
+    pipeline_run_at: meta.pipeline_run_at,
+    quality_score: Number.isFinite(qualityScore) ? qualityScore : null,
+    quality: meta.quality,
+    claim_map: meta.claim_map,
+    seo_title: meta.seo_title,
+    meta_description: meta.meta_description,
+    article: {
+      short_description: draft.short_description,
+      sections: draft.sections,
+      aliases: draft.aliases,
+      references: draft.references,
+    },
+  };
+};
+
 export const getAdminCondition = async (id, db = pool) => {
   const { rows } = await db.query('SELECT * FROM health_conditions WHERE id = $1', [id]);
   if (!rows[0]) return null;
@@ -324,6 +403,34 @@ export const checkPublishable = async (db, id, revision = null) => {
   }
   return problems;
 };
+
+// Owner decision (2026-12-10): a new topic the AI content pipeline finished (pipeline_status
+// awaiting_clinical_approval) may go live before clinical review, marked "not yet reviewed".
+// It must pass every publish check except the review ones, and it stays unreviewed: no
+// reviewer name or review date is recorded, so the public page shows the warning banner and
+// a later approval through the normal workflow is still required to remove it.
+const REVIEW_PROBLEMS = new Set([
+  'content must be reviewed (editorial or medical) before publication',
+  'reviewer name (reviewed_by) is required',
+  'last_reviewed_at is required',
+]);
+export const publishUnreviewedPipelineDraft = (id, actorId = null) => withTx(async (db) => {
+  const cur = (await db.query('SELECT * FROM health_conditions WHERE id = $1 FOR UPDATE', [id])).rows[0];
+  if (!cur) throw new HealthHubError(404, 'Condition not found');
+  if (cur.status !== 'draft') throw new HealthHubError(409, `Condition is "${cur.status}", not a draft`);
+  if (cur.review_status !== 'unreviewed') throw new HealthHubError(409, 'Only unreviewed pipeline drafts are published this way');
+  const meta = (await db.query('SELECT pipeline_status FROM health_article_meta WHERE condition_id = $1', [id])).rows[0];
+  if (meta?.pipeline_status !== 'awaiting_clinical_approval') throw new HealthHubError(409, 'Not a finished AI-pipeline draft');
+  const problems = (await checkPublishable(db, id)).filter((p) => !REVIEW_PROBLEMS.has(p));
+  if (problems.length) throw new HealthHubError(422, 'Draft is not ready to be published', problems);
+  await db.query(
+    `UPDATE health_conditions SET status = 'published', published_at = COALESCE(published_at, NOW()), updated_at = NOW()
+      WHERE id = $1`, [id]);
+  const note = 'Published before clinical review (owner decision); shown with a "not yet reviewed" warning';
+  await audit(db, id, actorId, 'status:draft->published(unreviewed)', { note });
+  await snapshot(db, id, actorId, { summary: note, approval: 'published_unreviewed' });
+  return getAdminCondition(id, db);
+});
 
 // The approving admin's sign-off IS the review: approving records who approved and when, so no separate
 // clinician fields have to be filled in. A review a person already recorded as "medically reviewed" is kept.

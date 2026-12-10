@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"Temporary loss of consciousness and signs of sudden cardiac arrest are also urgent warning signs that need immediate medical help.\" The notes list these only as a sign of hypertrophic cardiomyopathy and a serious complication; they do not state them as emergency instructions, and \"signs of sudden cardiac arrest\" are not described.",
+   "fix": "Keep the cautious wording but attribute it, for example \"Temporary loss of consciousness can be a sign of hypertrophic cardiomyopathy and should be checked urgently\", and avoid implying the notes describe the signs of cardiac arrest."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The subheadings \"Risk factors you can change\" and \"Risk factors you cannot change\" are not in the notes, and pregnancy and being female are placed under \"cannot change\" by the article's own judgement.",
+   "fix": "Optional: use a plain list, or keep the headings but make sure each item matches the notes' wording."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Restrictive cardiomyopathy usually has no known cause\" - the notes say \"often\" unknown and sometimes inherited.",
+   "fix": "Use \"often has no known cause\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the notes on types, mechanisms, treatments and prevention, states the missing India and survival information honestly, includes the chest-pain emergency advice, and has only minor wording points.",
+ "reviewed_at": "2026-12-06T05:00:53.760Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,510 @@
+{
+ "slug": "impetigo",
+ "name": "Impetigo",
+ "category": "infectious",
+ "researched_at": "2026-12-05T09:00:22.610Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Impetigo",
+   "url": "https://medlineplus.gov/impetigo.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 3946,
+   "content_hash": "01bcddbdeab68749",
+   "published": "2025-06-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Impetigo",
+   "url": "https://www.nhs.uk/conditions/impetigo/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 5429,
+   "content_hash": "709b863e845bac47",
+   "published": "2024-06-06",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Impetigo is a skin infection caused by bacteria.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is very contagious but not usually serious.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone can get it, but it is more common in young children.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is most common in children aged between two and six.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With treatment, impetigo often gets better in a few days.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It usually starts when bacteria get into a break in the skin, such as a cut, scratch or insect bite.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sores fill with pus, break open after a few days and form a thick crust.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Impetigo usually infects skin that is already damaged.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Bullous impetigo is when yellow liquid oozes from blisters and hardens, leaving a scaly border around a scab.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ecthyma is a related condition listed with impetigo.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Impetigo is usually caused by staphylococcal (staph) bacteria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can also be caused by streptococcal (strep) bacteria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It spreads by contact with sores or nasal discharge from an infected person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It spreads through skin-to-skin contact.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can be caught by touching infected items such as towels and bedding.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Young age raises the chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Minor injuries such as cuts, scratches or insect bites raise the chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Existing skin conditions such as eczema and scabies can raise the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system increases the risk of problems.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms start with red or pimple-like sores surrounded by red skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It starts with red sores or blisters, though redness may be harder to see on brown and black skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sores can be anywhere but are usually on the face, arms and legs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sores and blisters commonly affect the face around the nose and mouth, and the hands.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sores or blisters quickly burst and leave crusty golden-brown patches.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The patches can look like cornflakes stuck to the skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patches can get bigger and spread to other body parts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The sores are often itchy and are sometimes painful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scratching the sores can spread them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Impetigo can look like cold sores, atopic eczema, shingles or chickenpox.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A pharmacist or GP checks whether symptoms are caused by a more serious skin infection such as cellulitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms that change or get worse after treatment need a GP visit.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A pharmacist or GP checks whether the symptoms are impetigo or a more serious skin infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If impetigo keeps returning, a GP may swab the skin and inside the nose to look for the bacteria.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Impetigo can be treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hydrogen peroxide cream may be prescribed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotic cream or tablets may be prescribed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies and people with a weakened immune system may need antibiotic tablets to prevent more serious problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pharmacist can give the same medicines as a GP for children aged 12 months or over.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For repeat infections a GP may prescribe an antiseptic body wash, a nasal ointment or both.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finish the full treatment even if the impetigo starts to clear.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keep cuts, scratches and insect bites clean, for example washing with warm water and soap.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get treatment for skin conditions such as eczema and scabies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek tips for treatment and prevention from trusted sources.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Infection can cause more serious problems in babies and people with a weakened immune system.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scratching can spread sores and may cause scarring.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Impetigo stops being contagious 48 hours after starting hydrogen peroxide cream or antibiotics.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without treatment it can take between 7 and 21 days to stop being contagious, when patches heal, dry out and crust over.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stay away from work, school or nursery until no longer contagious.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash affected areas with soap and water and dry them thoroughly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash hands frequently, particularly before and after using antibiotic cream.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash flannels, towels, sheets and pillowcases at a high temperature.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash toys with detergent and warm water.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not touch or scratch sores.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid close contact with children, people with diabetes or people with a weakened immune system.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not share flannels, towels, sheets or pillowcases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not prepare food for others, go to the gym or play contact sports while infected.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a pharmacist if you or a child aged 12 months or over has symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if the child is aged 11 months or younger.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if you are breastfeeding and sores are on your breasts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if you have a weakened immune system, for example from chemotherapy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if symptoms change or get worse after treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if impetigo has come back within the past year.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check with the GP surgery before going in, as they may suggest a phone consultation.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is impetigo contagious?",
+   "claim": "Yes, it is very contagious.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes impetigo?",
+   "claim": "Staph or strep bacteria entering broken skin.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is impetigo treated?",
+   "claim": "With antibiotics or hydrogen peroxide cream.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long is impetigo contagious?",
+   "claim": "48 hours after starting treatment, or 7 to 21 days without it.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Who gets impetigo?",
+   "claim": "Anyone, but it is most common in young children.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I prevent impetigo?",
+   "claim": "Keep cuts and bites clean and treat skin conditions.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "Complications beyond brief mentions"
+ ],
+ "aliases": [
+  "bullous impetigo"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 8
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Skin problems can look alike, so a doctor is the right person to say whether spots are acne\" is a general claim not in the notes.",
+   "fix": "Say only that a doctor should confirm, without the look-alike claim."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Tell your doctor if you are pregnant or could be\" is advice the notes do not give; they only say pregnancy has separate advice pages.",
+   "fix": "Say pregnancy has its own advice and ask a doctor."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"creams and washes\" from a pharmacist; notes say only treatments put on the skin.",
+   "fix": "Use \"treatments to put on the skin\"."
+  }
+ ],
+ "unsupported_claims": [
+  "Skin problems can look alike",
+  "Tell your doctor if you are pregnant or could be"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Skin problems can look alike",
+  "Remove or soften (not in the notes): Tell your doctor if you are pregnant or could be"
+ ],
+ "summary": "Article is faithful to the notes with only minor wording and small unsupported asides, and gaps are stated honestly.",
+ "reviewed_at": "2026-12-09T17:57:15.314Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

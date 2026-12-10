@@ -1,0 +1,708 @@
+{
+ "slug": "diarrhoeal-disease",
+ "name": "Diarrhoeal disease",
+ "category": "digestive",
+ "researched_at": "2026-12-09T16:58:35.259Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Diarrhoeal disease",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13356,
+   "content_hash": "d9a33bf71b58cbc4",
+   "published": "2024-03-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Dysentery",
+   "url": "https://www.nhs.uk/conditions/dysentery/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3388,
+   "content_hash": "61dc29752f95e4ad",
+   "published": "2024-07-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Diarrhea",
+   "url": "https://medlineplus.gov/diarrhea.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11433,
+   "content_hash": "3bf53ac22d083549",
+   "published": "2025-06-01",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Diarrhoea means passing three or more loose or liquid stools in a day, or passing stools more often than is normal for that person.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Frequent passing of formed stools is not diarrhoea, nor are loose, pasty stools in breastfed babies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acute diarrhoea is common and usually lasts one or two days, then goes away on its own.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diarrhoea is usually a symptom of an infection of the intestines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diarrhoeal disease is the third leading cause of death in children aged 1 to 59 months, and is both preventable and treatable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Around 443,832 children under 5 and another 50,851 children aged 5 to 9 die from it each year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There are nearly 1.7 billion cases of childhood diarrhoeal disease every year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children who are malnourished or have weakened immunity, and people with HIV, are most at risk of life-threatening diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Diarrhoea can leave the body without the water and salts it needs to survive.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Water and electrolytes are lost through liquid stools, vomit, sweat, urine and breathing, and dehydration occurs when these losses are not replaced.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diarrhoea and malnutrition feed each other: each episode deprives a child of nutrition, and malnourished children fall ill more easily.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other causes of death, such as septic bacterial infections, are now likely to make up a growing share of diarrhoea-related deaths.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are three clinical types: acute watery diarrhoea, acute bloody diarrhoea (dysentery) and persistent diarrhoea lasting 14 days or longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cholera is included in acute watery diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic diarrhoea lasts at least four weeks and can signal a chronic disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dysentery is diarrhoea with blood and sometimes mucus, and it usually gets better on its own within about 7 days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Traveller's diarrhoea affects people visiting developing countries and is caused by contaminated food or water.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Infections with bacteria, viruses and parasites, mostly spread through water contaminated with faeces, are the main cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common viral causes in children under 5 are rotavirus, norovirus, adenovirus and astrovirus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bacterial causes include E. coli, Salmonella, Shigella and Campylobacter, and parasitic causes include Cryptosporidium, Giardia and Entamoeba.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rotavirus is the most common cause of acute diarrhoea in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines such as antibiotics, cancer drugs and magnesium-containing antacids can cause diarrhoea.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food intolerances such as lactose intolerance, diseases like Crohn's disease, and irritable bowel syndrome can cause it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can follow stomach surgery, and sometimes no cause is found.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unhygienic food preparation and storage, unsafe water storage, and fish and seafood from polluted water also contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It spreads from person to person through poor hygiene, such as eating food handled by someone with dysentery or oral or anal sex.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Lack of safe drinking water, sanitation and hygiene raises risk; 780 million people lack improved drinking water and 2.5 billion lack improved sanitation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children under 3 in low-income countries have an average of three episodes a year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Malnutrition makes children more vulnerable to diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travel to developing countries raises the risk of traveller's diarrhoea.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young children, older adults and people with weak immune systems are at greater risk from dehydration.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults in one country average one episode of acute diarrhoea a year and young children two.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Besides loose, watery stools there may be cramps or abdominal pain, an urgent need to use the toilet and loss of bowel control.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If a virus or bacteria is the cause, fever, chills and bloody stools may occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dysentery causes bloody diarrhoea, sometimes with mucus, along with tummy pain and a high temperature.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some dehydration shows as restlessness, irritability, sunken eyes and eager drinking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe dehydration shows as drowsiness or unconsciousness, sunken eyes, inability to drink or drinking poorly, and skin that goes back very slowly when pinched.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Signs of dehydration need prompt medical attention, especially in children, older adults and people with weak immune systems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bloody diarrhoea in an adult or child needs an urgent medical appointment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stools that contain blood or pus, or that are black and tarry, need medical attention.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe abdominal or rectal pain in adults, or a high fever, needs medical attention.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe dehydration or shock needs fluids given through a vein.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can be especially dangerous in newborns and infants, so parents should not hesitate to call a provider.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A provider may do a physical exam, ask about medicines, and test stool or blood for bacteria, parasites or signs of infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stool sample is used to find the cause of dysentery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The provider may ask a person to stop certain foods to see if diarrhoea clears.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic diarrhoea may need further tests for disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If diarrhoea goes away within a few days, finding the cause is usually not necessary.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dehydration is rated on a three-level scale using signs such as sunken eyes, drinking ability and skin pinch.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The key treatment is replacing lost fluids and electrolytes to prevent dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution, a mix of clean water, sugar and salt, is the recommended treatment and is cheap.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults can drink water, fruit juices, sports drinks, caffeine-free sodas and salty broths, then eat soft bland food as they improve.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children should be given oral rehydration solutions.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Zinc supplements shorten an episode by about 25% and reduce stool volume by about 30% in children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Continue nutrient-rich foods, including breast milk, during an episode.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depending on the cause, medicines to treat infection or stop the diarrhoea may be needed.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be needed for dysentery depending on the cause, and anti-diarrhoea medicine should not be used for dysentery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe cases may need hospital treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People should eat when able and do not need to avoid particular foods during dysentery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Safe drinking water, improved sanitation and handwashing with soap lower the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exclusive breastfeeding for the first 6 months of life helps prevent diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Good personal and food hygiene and health education about how infections spread help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rotavirus vaccination prevents rotavirus diarrhoea.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "To avoid traveller's diarrhoea, use bottled, purified or boiled water, make sure food is fully cooked and hot, and avoid unwashed or unpeeled raw fruit and vegetables.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid ice and ice cream when travelling where water is unsafe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "To avoid spreading dysentery, wash hands, hot-wash soiled laundry, clean toilet surfaces daily, and use barrier protection during oral sex.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stay off work, nursery or school until 48 hours after diarrhoea stops.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Dehydration is the most severe threat posed by diarrhoea.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated diarrhoea contributes to malnutrition and stunted growth in children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Septic bacterial infections can now account for an increasing share of diarrhoea deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diarrhoea lasting more than a few days may signal a more serious problem.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most acute diarrhoea resolves on its own in a day or two.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dysentery usually settles within 7 days, with preventing dehydration the main task.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drink enough fluids that you pass urine regularly and do not feel thirsty.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chronic diarrhoea may come and go and may need ongoing assessment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping children well nourished when they are well breaks the cycle of malnutrition and diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact a provider for signs of dehydration.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults should contact a provider if diarrhoea lasts more than 2 days; for children, if it lasts more than 24 hours.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a provider for persistent diarrhoea or blood in the stool.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor for severe abdominal or rectal pain, fever of 102 F or higher, blood or pus in stool, or black tarry stools.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell the doctor if you have recently been abroad.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Parents should not hesitate to call a provider if a child has diarrhoea.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "The WHO page uses a photo of a child with diarrhoea in a hospital in Pakistan after flooding and warns of waterborne disease outbreaks, including cholera, after floods.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What counts as diarrhoea?",
+   "claim": "Three or more loose or liquid stools in a day, or more often than normal for you.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does diarrhoea last?",
+   "claim": "Acute diarrhoea usually lasts one or two days; persistent diarrhoea lasts 14 days or longer and chronic at least four weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the most important treatment?",
+   "claim": "Replacing fluids and salts, usually with oral rehydration solution.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When should I see a doctor?",
+   "claim": "For dehydration signs, blood in stools, severe pain, or if diarrhoea lasts over 2 days in adults or 24 hours in children.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes diarrhoea?",
+   "claim": "Mostly bacteria, viruses or parasites from contaminated food or water, and also some medicines and conditions like IBS.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can I tell if dehydration is severe?",
+   "claim": "Sunken eyes, drowsiness, inability to drink, and skin that goes back slowly when pinched.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can diarrhoea be prevented?",
+   "claim": "Yes, with safe water, sanitation, handwashing, breastfeeding, rotavirus vaccination and food hygiene.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I take anti-diarrhoea medicine?",
+   "claim": "Not for dysentery; ask a doctor or pharmacist first depending on the cause.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is dysentery?",
+   "claim": "Diarrhoea with blood and sometimes mucus, caused by infection.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Anti-diarrhoea medicines",
+   "detail": "The NHS page says not to use anti-diarrhoea medicine for dysentery, while MedlinePlus says medicines to stop diarrhoea may be needed depending on the cause; the guidance depends on whether stool contains blood.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "When to seek care for duration",
+   "detail": "MedlinePlus advises care if adult diarrhoea lasts over 2 days, while the NHS page says dysentery usually settles within 7 days and WHO describes persistent diarrhoea as 14 days or more; these thresholds relate to different situations.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific burden and guidance beyond a photo caption",
+  "Doses and duration of zinc and oral rehydration in practice",
+  "Management of chronic diarrhoea",
+  "Role of probiotics and herbal remedies (only linked as topics)",
+  "Detailed care for older adults",
+  "Which foods help or harm during diarrhoea beyond basic advice"
+ ],
+ "aliases": [
+  "diarrhea",
+  "the runs",
+  "the trots",
+  "dysentery (bloody diarrhoea)"
+ ],
+ "stats": {
+  "claims": 83,
+  "multi_source": 17
+ }
+}

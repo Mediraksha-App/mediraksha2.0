@@ -1,0 +1,857 @@
+{
+ "slug": "coeliac-disease",
+ "name": "Coeliac disease",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:45:31.555Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Coeliac disease",
+   "url": "https://www.nhs.uk/conditions/coeliac-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 28776,
+   "content_hash": "227a56164569482b",
+   "published": "2023-03-31",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Celiac disease",
+   "url": "https://medlineplus.gov/celiacdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10670,
+   "content_hash": "38eb5e7673a75534",
+   "published": "2026-09-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Gluten Sensitivity",
+   "url": "https://medlineplus.gov/glutensensitivity.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5298,
+   "content_hash": "ad6852e9bfd8b5a1",
+   "published": "2024-05-28",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Coeliac disease is a long-term condition in which the immune system attacks the body's own tissue when gluten is eaten.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The attack damages the small intestine so the body cannot absorb nutrients properly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor absorption can lead to malnutrition and other serious health problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gluten is a protein found in wheat, barley and rye.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure, but a gluten-free diet helps control symptoms and prevents long-term complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The condition affects at least 1 in 100 people in the UK, and may be underestimated because mild cases go undiagnosed or are mistaken for other digestive conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reported cases are higher in women than men, and the condition can start at any age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coeliac disease is different from wheat allergy and from gluten sensitivity.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Coeliac disease is an autoimmune condition where the immune system mistakes healthy substances for threats.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The immune system treats a part of gluten called gliadin as a threat and makes antibodies against it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The antibodies inflame the lining of the intestine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The gut lining is normally covered in tiny finger-like villi that increase surface area for digestion.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inflammation flattens the villi, so the intestine cannot take in nutrients well, which causes the symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor absorption can make stools fatty, foul-smelling, greasy and frothy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The disease only happens in people with certain genes who eat gluten.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Refractory coeliac disease is a rarer form where symptoms continue even on a gluten-free diet.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The reasons for refractory coeliac disease are unclear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dermatitis herpetiformis is an itchy blistering rash linked to gluten that occurs in some people with coeliac disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wheat allergy is a food allergy that is different from coeliac disease and does not cause long-term small intestine damage.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gluten sensitivity (non-coeliac) can cause similar symptoms such as belly pain and tiredness, but it does not damage the small intestine.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Coeliac disease is caused by an abnormal immune reaction to gluten.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is not entirely clear why the immune system reacts this way; genetics and environment both seem to play a part.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changes in the HLA-DQ genes are strongly linked to the disease, but these changes are very common, which suggests other triggers are needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wheat, barley and rye contain gluten; foods like bread, pasta, breakfast cereals, cakes and some sauces and ready meals can contain it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most beers are made with barley.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oats do not contain gluten but can cause a reaction if grown or processed alongside wheat, barley or rye.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oats contain a similar protein called avenin, which most people with coeliac disease tolerate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gluten can also be in products people swallow such as vitamins, supplements, toothpaste, mouthwash and lip balm.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Close relatives of people with coeliac disease are at higher risk, and first-degree relatives should be tested.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The risk with a close relative affected is about 10%.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An identical twin of someone with coeliac disease has around a 75% chance of developing it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Type 1 diabetes, autoimmune thyroid disease, Down's syndrome and Turner syndrome raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Williams syndrome is also listed as a risk, along with being white or female.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A digestive infection such as rotavirus in early childhood may raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies not being breastfed when gluten is introduced might have a higher chance of developing the disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is unclear whether other conditions raise the risk directly or share a common underlying cause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms vary from mild to severe and often come and go.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have no noticeable symptoms and the condition is found during testing for something else.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Common gut symptoms are diarrhoea, stomach ache, bloating, wind, indigestion, constipation and vomiting.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight loss in adults, or too little weight gain in children, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "General symptoms include fatigue, which may be due to malnutrition or anaemia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An itchy blistering rash, usually on elbows, knees and buttocks, affects around 1 in 4 people with coeliac disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fertility problems can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nerve problems such as tingling and numbness in the hands and feet can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems with co-ordination, balance and speech (ataxia) can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety, bone or joint pain, and mouth symptoms such as canker sores or dry mouth can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Digestive symptoms are more common in children than in adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children may grow slowly and have delayed puberty, and may be irritable.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lactose intolerance can result from small intestine damage.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe malnutrition can cause fatigue, dizziness and confusion.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe malnutrition can leave the body unable to function normally or recover from wounds and infections.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Testing is advised for persistent unexplained gut symptoms, faltering growth, constant tiredness, unintentional weight loss, severe or lasting mouth ulcers, or unexplained anaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Testing is also advised for people with type 1 diabetes, autoimmune thyroid disease, or adult irritable bowel syndrome.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Routine screening is not done in England; testing is usually for people with symptoms or higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diagnosis usually starts with a blood test for antibodies, followed if needed by a biopsy of the small intestine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People must keep eating gluten while being tested, or the results may be inaccurate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A gluten-free diet should not be started until a specialist confirms the diagnosis, even after a positive blood test.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is sometimes possible to have coeliac disease without the usual antibodies, so a specialist referral may still follow if symptoms continue.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The biopsy is taken during an endoscopy using a thin flexible tube with a camera passed into the small intestine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A local anaesthetic to numb the throat and perhaps a sedative are used for the biopsy procedure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After diagnosis, blood tests can check iron and vitamin levels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A skin biopsy can confirm dermatitis herpetiformis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A DEXA scan can measure bone density if bones may be affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Providers take medical and family history and do a physical exam first.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with suspected gluten sensitivity should be tested to rule out coeliac disease before stopping gluten.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment is a strict gluten-free diet for life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms should improve considerably within weeks, though full gut healing can take up to a few years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A gluten-free diet can heal small intestine damage and prevent further damage in most cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Newly diagnosed people are referred to a dietitian to adjust to the diet and keep it balanced.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Foods to avoid include anything with wheat, barley or rye, including semolina, durum, bulgar, couscous and spelt.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bread, pasta, cereals, biscuits, cakes, pastries, pies, gravies and sauces contain gluten unless labelled gluten-free.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Even a very small amount of gluten can cause unpleasant symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Naturally gluten-free foods include meat, fish (not battered), dairy, fruit, vegetables, potatoes and rice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gluten-free flours such as rice, corn, soy and potato flour are safe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Processed foods may hide gluten in additives such as malt flavouring and modified food starch; some medicines may contain gluten.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cross-contamination can happen when gluten-free food is prepared or served with the same utensils as gluten foods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Labels must be read carefully; do not assume a product is gluten-free if the label does not say so, and ask the maker for an ingredient list if unclear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food labelled gluten-free can contain no more than 20 parts per million of gluten under UK law, which is fine for most people with coeliac disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pure oats labelled gluten-free may be included after discussion with a healthcare professional.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gluten should not be introduced to babies before 6 months; breast milk and infant formula are gluten-free.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Extra vaccinations such as flu and pneumococcal may be needed if the spleen is not working well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamin and mineral supplements may be recommended, for example for iron deficiency anaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Itchy rash may take longer to clear than gut symptoms, and a medicine may be prescribed for up to about 2 years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Refractory coeliac disease is treated by a specialist with steroid or immunosuppressant medicine after other causes are ruled out.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A yearly GP review checks height, weight, symptoms and diet.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "The pages do not describe a way to prevent coeliac disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Complications can be prevented by strictly following a gluten-free diet.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Complications mainly affect people who keep eating gluten or have not yet been diagnosed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Malabsorption can cause iron deficiency anaemia, and vitamin B12 or folate deficiency anaemia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weak, brittle bones (osteoporosis) can result.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Malnutrition can occur, and in children can cause stunted growth and delayed development.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated coeliac disease makes lactose intolerance more likely, and it usually improves once the gut heals on a gluten-free diet.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer is a very rare complication; risks include small bowel cancer and lymphomas, and the added risk is less than once thought.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After following a gluten-free diet for some time, cancer risk matches that of the general population.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poorly controlled coeliac disease in pregnancy can raise pregnancy complications such as low birth weight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nervous system problems such as headaches, balance problems and nerve damage can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reproductive problems include missed periods and miscarriage in women and infertility in men and women.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Many people feel overwhelmed at first, and switching to a gluten-free diet can be confusing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In the first months many people accidentally eat gluten, which can bring symptoms back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Local support groups and charity websites offer advice and practical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gluten-free versions of pasta, pizza bases and bread are available in shops, and some GPs provide bread and flour mixes on prescription.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A balanced, varied gluten-free diet is possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gluten in hair and skin products is not absorbed through the skin, but could cause a reaction if accidentally swallowed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment is recommended even when symptoms are mild or absent, because complications can still occur.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have ongoing unexplained gut symptoms, tiredness, weight loss or poor growth in a child.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to a doctor before starting a gluten-free diet so testing is accurate.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Close relatives of someone with coeliac disease should ask about testing.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is coeliac disease?",
+   "claim": "An autoimmune condition where eating gluten damages the lining of the small intestine.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is there a cure for coeliac disease?",
+   "claim": "No, but a lifelong gluten-free diet controls symptoms and prevents complications.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which foods contain gluten?",
+   "claim": "Foods made from wheat, barley or rye such as bread, pasta, cereals, cakes and many sauces.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can I eat oats with coeliac disease?",
+   "claim": "Most people can eat pure oats labelled gluten-free, but regular oats may be contaminated.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Should I stop eating gluten before testing?",
+   "claim": "No, keep eating gluten until tests are done and a specialist confirms the diagnosis.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is coeliac disease diagnosed?",
+   "claim": "By a blood test for antibodies and often a biopsy of the small intestine.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is coeliac disease the same as gluten sensitivity or wheat allergy?",
+   "claim": "No; gluten sensitivity and wheat allergy do not damage the small intestine.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long until I feel better on a gluten-free diet?",
+   "claim": "Symptoms often improve within weeks, but gut healing can take up to a few years.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Who is at higher risk?",
+   "claim": "Close relatives, and people with type 1 diabetes, thyroid disease, Down's or Turner syndrome.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does a little gluten matter?",
+   "claim": "Yes, even tiny amounts can cause symptoms and raise the risk of complications.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Which grains contain gluten",
+   "detail": "S1 lists wheat, barley and rye as the gluten cereals and says oats are free of gluten but can be contaminated; S2 says gluten is in wheat, barley, rye and other grains without detailing oats.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India or South Asia specific information",
+  "Exact medicine doses and schedules (deliberately not recorded)",
+  "Long-term outlook beyond diet adherence",
+  "Detailed pregnancy diet guidance",
+  "Newer or future therapies beyond gluten-free diet",
+  "How common the condition is outside the UK"
+ ],
+ "aliases": [
+  "celiac disease",
+  "celiac sprue",
+  "gluten-sensitive enteropathy",
+  "nontropical sprue"
+ ],
+ "stats": {
+  "claims": 107,
+  "multi_source": 29
+ }
+}

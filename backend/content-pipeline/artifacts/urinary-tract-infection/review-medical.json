@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"After one other kind, UTIs are the most common infection in the body.\" is awkward wording for second most common.",
+   "fix": "Say UTIs are the second most common type of infection in the body."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"Rinse the vaginal area with water before and after sex\" could be read as internal washing; the notes say wash around the vagina.",
+   "fix": "Use wash around the vagina with water."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The heading \"Bladder infections\" over general self-care, waiting and painkiller advice narrows a statement the notes make for urinary infections generally.",
+   "fix": "Use a general heading such as Treatment of a suspected infection."
+  },
+  {
+   "severity": "minor",
+   "section": "gaps",
+   "problem": "Gaps in the notes (little detail on UTIs in men, no India-specific guidance) are not reflected as uncertainty.",
+   "fix": "Add a short plain line that information on men and local services is limited."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, numbers and emergency signs match the notes with no doses or self-diagnosis encouragement; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T17:23:23.669Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

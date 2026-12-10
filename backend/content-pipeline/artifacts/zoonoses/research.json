@@ -1,0 +1,451 @@
+{
+ "slug": "zoonoses",
+ "name": "Zoonoses",
+ "category": "infectious",
+ "researched_at": "2026-12-10T05:57:55.386Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Zoonoses",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/zoonoses",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 11351,
+   "content_hash": "a9a5198d765cc57e",
+   "published": "2026-12-01",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Animal Diseases and Your Health",
+   "url": "https://medlineplus.gov/animaldiseasesandyourhealth.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5558,
+   "content_hash": "2e82cbb8b7d2f047",
+   "published": "2021-05-21",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Zoonoses are infectious diseases that can pass naturally between animals and people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many diseases that affect people can be traced back to animals or animal products.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Zoonoses make up a large share of new infectious diseases in people worldwide.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There are more than two hundred known kinds of zoonotic germs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Zoonoses are a major public health problem because people live and work closely with animals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Zoonoses can also disrupt the production and trade of animal products.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some zoonotic germs have caused worldwide pandemics, including some flu viruses and the virus that causes COVID-19.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "People can catch a zoonosis directly from an animal.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People can also catch a zoonosis indirectly through the environment, food, water or insects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Touching farm animals or things they have touched, such as fences or buckets, can spread disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some diseases, such as HIV, first came from animals and later spread from person to person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotic use in food animals can encourage drug-resistant germs that spread among animals and people.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Zoonotic germs can be bacteria, viruses, parasites or fungi.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Examples include rabies, Lyme disease, salmonella infection and toxoplasmosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ebola virus disease and salmonellosis can cause repeated outbreaks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bird flu, cat scratch disease, tularemia, psittacosis and rat-bite fever are also listed as animal-related diseases.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Pets, farm animals and wild animals can all pass diseases to people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reptiles such as turtles, snakes and iguanas can pass salmonella bacteria to their owners.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rabies can be caught from an infected dog, and some wild animals may carry rabies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Toxoplasmosis can be caught from handling the litter of an infected cat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ticks carried by deer and deer mice can cause Lyme disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infected insects and ticks can carry zoonotic germs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Farmers, vets, slaughterhouse workers, wildlife handlers, hunters and lab workers may face more exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Markets selling live animals or wild animal meat are particularly high risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People living near wildlife habitats face more exposure to germs carried by bats, rats, foxes or raccoons.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Deforestation, land-use change, farming expansion and urban growth can create chances for zoonotic spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Climate change can increase risk by shifting where animal hosts, vectors and germs are found.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Risk depends on occupation, activities, environment and contact with animals or animal products.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children visiting farms or petting zoos are exposed to farm animal germs.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Diseases caught from animals, including from pets, can make people sick.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some zoonoses can cause severe illness, and the risk of severe illness differs by germ and type of exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Neither page lists shared symptoms of zoonoses; symptoms are described only for specific diseases such as bird flu on linked pages.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Neither page lists emergency warning signs for zoonoses.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Laboratory investigations are part of detecting zoonoses at public health level.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Neither page describes how an individual is tested for a zoonosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Appropriate management of infections and reduced antibiotic use help prevent drug-resistant germs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drug resistance makes zoonoses harder to control.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Many zoonoses can be prevented through vaccination, better hygiene and animal health measures.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Washing hands after contact with animals helps reduce spread.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults should make sure children wash their hands after visiting farms or petting zoos.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping pets' vaccinations up to date reduces the risk of catching disease from them.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping pet areas clean helps reduce risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Enjoy wild animals from a distance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food safety standards, safe drinking water and proper waste removal can prevent spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Safe practices with wildlife, livestock, slaughterhouses and food markets lower the chance of outbreaks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Prevention methods differ depending on the germ.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coordinated action across human, animal and environmental health is part of prevention.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Zoonoses can lead to repeated outbreaks and to pandemics.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The chance of a pet dog or cat making you sick is small.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Good hygiene and clean pet areas let people keep pets while lowering risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnant women, older adults, young children and people with weak immune systems may be at higher risk of severe illness.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact a health care provider if you have questions about your health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Neither page says when to see a health worker after animal contact or an animal bite.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is a zoonosis?",
+   "claim": "An infectious disease that can pass naturally between animals and people.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can my pet make me sick?",
+   "claim": "Pets can pass on diseases, though the chance from a dog or cat is small, and hygiene and up-to-date pet vaccinations lower it.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I lower my risk?",
+   "claim": "Wash hands after touching animals, keep pet areas clean, keep pets vaccinated and enjoy wildlife from a distance.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is more at risk?",
+   "claim": "People who work with animals, live near wildlife or visit live animal markets, and groups like pregnant women and young children.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page lists general symptoms of zoonoses.",
+  "No page lists emergency signs or gives advice on seeing a health worker after animal contact or bites.",
+  "No page describes treatment of individual zoonotic infections.",
+  "No page mentions India or South Asia.",
+  "S2 is mostly a list of links to US agency pages."
+ ],
+ "aliases": [
+  "animal diseases",
+  "zoonotic diseases",
+  "animal diseases and your health"
+ ],
+ "stats": {
+  "claims": 53,
+  "multi_source": 17
+ }
+}

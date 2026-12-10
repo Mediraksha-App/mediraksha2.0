@@ -1,0 +1,54 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Fresh faeces also do not spread them, because the eggs must first spend time in soil\" adds a reason the notes do not tie to this statement, and hookworm spreads via larvae hatched in soil rather than eggs maturing.",
+   "fix": "Drop the 'because' clause or write 'Roundworm and whipworm eggs must first mature in soil, and hookworm eggs must hatch there.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "FAQ 'Can worms spread directly between people?' answer says 'The eggs need to mature in soil', which fits roundworm and whipworm but not hookworm.",
+   "fix": "Write 'No. Eggs must first spend time in soil, where roundworm and whipworm eggs mature and hookworm eggs hatch into larvae.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Most people swallow eggs from soil, food, water or dirty hands\" implies a proportion the notes do not give.",
+   "fix": "Write 'People can swallow eggs from soil, food, water or dirty hands.'"
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"These groups are more likely to be infected\" - the notes say these groups are at high risk, and for workers specifically at high risk of heavy infection.",
+   "fix": "Write 'These groups are at higher risk.'"
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "Gloss \"dysentery (diarrhoea with blood or mucus)\" states a definition not in the notes (correct, but unsourced).",
+   "fix": "Keep only if the clinical reviewer accepts it; otherwise drop the gloss."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The S1/S2 conflict about faeces containing eggs versus larvae is not mentioned; the effectiveness conflict is handled by naming Strongyloides separately, which is acceptable.",
+   "fix": "Optionally note that one source summary mentions larvae in faeces while the main descriptions say eggs."
+  }
+ ],
+ "unsupported_claims": [
+  "'because the eggs must first spend time in soil' as the reason fresh faeces do not spread infection"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): 'because the eggs must first spend time in soil' as the reason fresh faeces do not spread infection"
+ ],
+ "summary": "The article closely follows the notes, including the Strongyloides exceptions, intestinal blockage and severe Strongyloides as urgent situations, with only minor wording and gloss issues.",
+ "reviewed_at": "2026-12-10T06:13:06.711Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

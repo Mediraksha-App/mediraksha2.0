@@ -1,0 +1,690 @@
+{
+ "slug": "arsenic-poisoning",
+ "name": "Arsenic poisoning",
+ "category": "skin",
+ "researched_at": "2026-12-09T15:44:01.398Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Arsenic",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15978,
+   "content_hash": "780193571e9f0023",
+   "published": "2022-12-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Arsenic (ATSDR ToxFAQs)",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=19&toxid=3",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "wwwn.cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9554,
+   "content_hash": "79a10517c63429f4",
+   "published": "2015-03-12",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Arsenic",
+   "url": "https://medlineplus.gov/arsenic.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3473,
+   "content_hash": "3839b7809ad28d35",
+   "published": "2024-09-27",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Arsenic is a natural element found in the earth's crust and is widely spread through air, water and land.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inorganic arsenic is highly toxic, and the main threat to public health is contaminated drinking water and food.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term exposure to arsenic in drinking water and food can cause cancer and skin lesions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Arsenic has also been linked to heart disease and diabetes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High-level exposure to arsenic can cause death.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Arsenic is one of WHO's 10 chemicals of major public health concern.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inorganic arsenic is the most significant chemical contaminant in drinking water worldwide.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Higher-than-average exposure occurs mostly in workplaces, near hazardous waste sites, or in areas with high natural arsenic levels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The most important action in affected communities is to prevent further exposure by providing a safe water supply.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Arsenic cannot be destroyed in the environment; it only changes its form.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In nature, arsenic combines with oxygen, chlorine and sulfur to form inorganic compounds, and in plants and animals with carbon and hydrogen to form organic compounds.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Arsenic can enter air, water and land through wind-blown dust and can get into water through runoff and leaching.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most arsenic in water ends up in soil or sediment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fish and shellfish can accumulate arsenic, but mostly as a much less harmful organic form called arsenobetaine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Arsenic can cross the placenta, has been found in fetal tissues, and is present at low levels in breast milk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tobacco plants can take up arsenic from the soil, so people who smoke can be exposed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Arsenic occurs in an inorganic form, found for example in water, and an organic form, found for example in seafood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inorganic arsenic compounds are highly toxic, while organic arsenic compounds are less harmful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poisoning can be acute (immediate, from high doses) or chronic (from long-term exposure).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Almost nothing is known about the health effects of organic arsenic compounds in humans.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Studies in animals suggest simple organic arsenic compounds are less toxic than inorganic forms, though some methyl compounds can cause diarrhoea and kidney damage.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The greatest public health threat comes from contaminated groundwater used for drinking, food preparation and watering food crops.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inorganic arsenic occurs naturally at high levels in groundwater in several countries, including India, Bangladesh, Pakistan, China, Cambodia, Viet Nam, Argentina, Chile, Mexico and the United States.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fish, shellfish, meat, poultry, dairy and cereals can be dietary sources, but exposure from them is generally much lower than from contaminated groundwater.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Industrial uses include alloying, glass, pigments, textiles, paper, metal adhesives, wood preservatives, ammunition, hide tanning, and to a limited extent pesticides, feed additives and pharmaceuticals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inorganic arsenic compounds are mainly used to preserve wood, and organic compounds are used as pesticides.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure can come from eating food and drinking water with small amounts of arsenic, breathing air containing it, or breathing sawdust or smoke from arsenic-treated wood.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jobs involving arsenic production or use, such as copper or lead smelting, wood treating or pesticide application, can cause exposure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Living in areas with unusually high natural arsenic in rock, soil or groundwater raises exposure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Working in jobs that involve arsenic raises exposure, and workers can carry arsenic home on clothes, skin, hair or tools.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Using arsenic-treated wood in home projects can expose people to sawdust.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unborn babies and young children are vulnerable to harm from arsenic exposure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking tobacco can add to arsenic exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The effects of exposure to any hazardous substance depend on the dose, duration, route of exposure, personal traits and habits, and other chemicals present.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms of long-term exposure differ between individuals, population groups and regions.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Immediate symptoms of acute arsenic poisoning include vomiting, abdominal pain and diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These can be followed by numbness and tingling of the hands and feet and muscle cramping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lower-level exposure can cause nausea and vomiting, fewer red and white blood cells, abnormal heart rhythm, blood vessel damage and pins and needles in hands and feet.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathing high levels of inorganic arsenic can cause a sore throat or irritated lungs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin contact with inorganic arsenic may cause redness and swelling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The first signs of long-term exposure are usually in the skin: colour changes, skin lesions and hard patches on the palms and soles (hyperkeratosis).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term low-level exposure can darken the skin and cause small corns or warts on the palms, soles and torso.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin signs appear after a minimum of about five years of exposure and may be a precursor to skin cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Acute arsenic poisoning with vomiting, abdominal pain, diarrhoea, numbness and muscle cramping can lead to death in extreme cases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very high-level ingestion can be fatal.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Tests can measure arsenic in blood, urine, hair and fingernails.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The urine test is the most reliable for exposure in the last few days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hair and fingernail tests can reflect high exposure over the past 6 to 12 months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These tests show whether arsenic levels are above average but cannot predict whether health will be affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no universal definition of the disease caused by long-term arsenic exposure, which complicates assessing its health burden.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "No method can tell cancers caused by arsenic from cancers caused by other factors.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High-risk populations should be monitored for early signs of arsenic poisoning, usually skin problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A heavy metal blood test is listed as a related test.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The key response described is to stop further exposure by providing safe water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The pages do not describe medical treatments for poisoning itself.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Swap high-arsenic sources such as groundwater for low-arsenic, microbiologically safe sources such as rainwater or treated surface water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low-arsenic water can be used for drinking, cooking and irrigation, and high-arsenic water for bathing and washing clothes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Testing wells and painting tube wells or hand pumps different colours to mark safe and unsafe ones is a low-cost, effective way to quickly cut exposure when paired with education.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blending low-arsenic water with higher-arsenic water can reach an acceptable level.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Arsenic removal systems, at community or household level, can be installed using methods such as oxidation, coagulation-precipitation, absorption, ion exchange and membranes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is limited evidence on how well household arsenic removal systems are used over long periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Education and community engagement are key, including understanding that crops such as rice take up arsenic from irrigation water and food takes it up from cooking water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term action is needed to reduce occupational exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People in areas with high arsenic in water or soil should use cleaner water sources and limit contact with soil.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "When working with arsenic-treated wood, wear dust masks, gloves and protective clothing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Workers exposed to arsenic should shower and change clothes before going home.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-term exposure can cause skin cancer and cancers of the bladder and lungs; the liver is also named.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inorganic arsenic is a confirmed carcinogen, classified as carcinogenic to humans by IARC.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other effects linked to long-term exposure include developmental effects, diabetes, lung disease and cardiovascular disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Arsenic-induced heart attack can be a significant cause of excess deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Arsenic is linked to adverse pregnancy outcomes and infant deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exposure in the womb and early childhood has been linked to higher death rates in young adults from cancers, lung disease, heart attacks and kidney failure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Studies show negative effects on cognitive development, intelligence and memory, and some evidence of lower IQ scores in children.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is some, not definitive, evidence that arsenic can harm pregnant women or unborn babies; in animal studies large doses caused low birth weight, malformations and fetal death.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Families in affected areas can reduce risk by using cleaner water and limiting contact with soil.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Those with long-term exposure should be monitored for early skin changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The pages give no detail on long-term outlook after exposure ends.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "People who have been exposed in areas with high arsenic, or who show skin changes, should be monitored for early signs of poisoning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Community or environmental health departments can answer concerns about exposure.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "India is named among the countries where inorganic arsenic occurs naturally at high levels in groundwater.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bangladesh and Pakistan, neighbouring South Asian countries, are also named.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "How does arsenic get into drinking water?",
+   "claim": "Arsenic occurs naturally at high levels in groundwater in several countries, including India.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What are the first signs of long-term arsenic exposure?",
+   "claim": "Skin changes such as colour changes, lesions and hard patches on palms and soles.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How long does it take for skin signs to appear?",
+   "claim": "After a minimum exposure of about five years.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is arsenic in seafood dangerous?",
+   "claim": "Seafood arsenic is mostly an organic form that is much less toxic.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What cancers does arsenic cause?",
+   "claim": "Skin, bladder and lung cancers, and the liver is also named.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can arsenic exposure be tested?",
+   "claim": "Yes, in blood, urine, hair and nails; urine is best for recent exposure.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the most important step against arsenic poisoning in a community?",
+   "claim": "Providing a safe water supply to prevent further exposure.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What is WHO's guideline value for arsenic in drinking water?",
+   "claim": "A provisional value of 10 micrograms per litre, kept as low as reasonably possible.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can households reduce arsenic risk?",
+   "claim": "Use low-arsenic water for drinking and cooking, test wells, and use removal systems where available.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does arsenic affect children?",
+   "claim": "Early life exposure is linked to cognitive effects and higher mortality in young adults.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Scale of the problem",
+   "detail": "WHO says an estimated 140 million people in at least 70 countries drink water above its provisional 10 micrograms per litre value, while statistical modelling suggests 94 to 220 million are at risk; WHO also says there is no reliable worldwide estimate of the burden.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "gaps": [
+  "Medical treatment of arsenic poisoning",
+  "Long-term outlook after exposure stops",
+  "Safe levels in food and rice",
+  "Country-level data for India beyond being named",
+  "Which individuals are most susceptible genetically",
+  "Home testing of water"
+ ],
+ "aliases": [
+  "arsenicosis",
+  "chronic arsenic poisoning",
+  "arsenic toxicity"
+ ],
+ "stats": {
+  "claims": 81,
+  "multi_source": 17
+ }
+}

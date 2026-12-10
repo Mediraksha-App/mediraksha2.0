@@ -1,0 +1,617 @@
+{
+ "slug": "cholera",
+ "name": "Cholera",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:45:02.967Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cholera",
+   "url": "https://www.nhs.uk/conditions/cholera/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3505,
+   "content_hash": "31729ec3d12972a7",
+   "published": "2024-06-12",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Cholera",
+   "url": "https://medlineplus.gov/cholera.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4931,
+   "content_hash": "5fab94e112969f0c",
+   "published": "2025-12-21",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Cholera",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/cholera",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 16794,
+   "content_hash": "5157714d4ed315d4",
+   "published": "2026-09-29",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Cholera is a bacterial infection that causes diarrhoea and can be severe.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe cholera can cause fatal dehydration within hours if it is not treated.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cholera is easily treatable when fluids are replaced quickly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many infections are mild, and some people have no symptoms at all.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Researchers estimate 1.3 to 4.0 million cases and 21,000 to 143,000 deaths from cholera worldwide each year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In 2025, 47 countries reported 451,499 cases and 7,870 deaths to WHO, the highest number of reported deaths since 1999.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reported figures are lower than researchers' estimates, likely because of limited surveillance and cases going unrecorded.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cholera is described as a global public health threat linked to inequity and lack of development.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The current (seventh) pandemic began in South Asia in 1961 and continues.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bacterium Vibrio cholerae is usually found in water or food contaminated by faeces.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Quick loss of body fluids causes dehydration and shock.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms appear 12 hours to 5 days after infection, with onset usually 2 to 3 days.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infected people with no symptoms can still shed the bacteria in faeces for 1 to 10 days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cholera is not likely to spread directly from person to person.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Only two serogroups, O1 and O139, cause outbreaks, and O1 has caused all recent outbreaks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Both serogroups cause the same illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Illness ranges from none or mild to severe acute watery diarrhoea.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Cholera comes from drinking unclean water.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can come from food, particularly shellfish, that has been in unclean water, or food handled by an infected person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It occurs where water supply and sewage treatment are poor, and outbreaks can follow disasters.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Conflict, displacement, cyclones, floods, drought and lack of investment in water and sanitation contribute to outbreaks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cholera is mostly found in parts of Africa and Asia in places without a clean water supply.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Limited access to safe water, sanitation and good hygiene is the main risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Travelling to areas with poor water and sewage treatment carries a small risk of infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aid and disaster relief workers in areas likely to have outbreaks, and travellers to remote places without access to medical care, are those for whom vaccination is recommended.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The most common symptom is watery diarrhoea.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe cases bring large amounts of watery diarrhoea, vomiting and leg cramps.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling or being sick and tummy pain can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dehydration signs include thirst and dark yellow, strong-smelling urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A minority of patients develop severe acute watery diarrhoea and life-threatening dehydration.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe watery diarrhoea with vomiting and signs of dehydration after being in an area with cholera needs urgent medical care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dehydration and shock can kill within hours without treatment, so care should start right away.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who think they might have cholera should get medical care right away.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors diagnose cholera with a stool sample or rectal swab.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rapid diagnostic tests help detect probable outbreaks, but confirmation needs laboratory testing by culture, serology or PCR.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell the doctor if you have been in an area with cholera in the last few weeks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatment is replacing lost fluid and salts, usually with a drinkable oral rehydration solution.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution is a powder mixed with water that replaces salts, sugars and minerals lost through diarrhoea and is usually available from pharmacies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe cases need fluids through a vein and may need antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people who get fluid replacement quickly recover.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Starting treatment quickly is vital because the disease can progress rapidly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Giving antibiotics to whole communities to prevent cholera is not recommended because it has no proven effect and may add to antimicrobial resistance.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with underlying conditions may need extra care in specific treatment centres.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Safe water, basic sanitation and hygiene are essential to prevent cholera.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash hands often with soap and clean water, especially after using the toilet and before preparing food or eating.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drink only bottled, purified or boiled water, and use it for brushing teeth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid ice in drinks unless made from safe water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eat food that is fully cooked and served hot, and avoid unwashed or unpeeled raw fruit and vegetables.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid shellfish and seafood when travelling in affected areas.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Safe preparation and storage of food and water and safe disposal of faeces help prevent spread.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An oral cholera vaccine can help prevent and control cholera, and is usually only recommended for some travellers and relief workers.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Three WHO-approved oral vaccines exist and they are safe during pregnancy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccine protection lasts for a limited time: up to 2 years in one source and at least 3 years in another.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A global vaccine shortage led to single-dose use since 2022, and supply is still under pressure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Community engagement and adapted funeral practices help limit infection during outbreaks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe dehydration and shock can be fatal if not treated.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment centres aim to keep deaths below 1% of cases.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover with fluid replacement.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reducing cholera over the long term depends on economic development and universal access to safe water, sanitation and hygiene.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor right away if you have severe watery diarrhoea and vomiting after being in an area with cholera.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you show dehydration signs such as thirst and dark, strong-smelling urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell the doctor about travel to areas with cholera in the previous weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone who thinks they may have cholera should get medical care right away.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "The current cholera pandemic started in South Asia in 1961.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The O139 serogroup caused outbreaks in Asia in the past.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cholera is mostly found in parts of Africa and Asia in places without clean water.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What is cholera?",
+   "claim": "A bacterial infection from contaminated water or food that causes watery diarrhoea, sometimes severe.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is cholera treated?",
+   "claim": "By replacing fluids and salts, usually with oral rehydration solution; severe cases need fluids through a vein and antibiotics.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How quickly can cholera become dangerous?",
+   "claim": "Severe cases can be fatal within hours without treatment.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How soon do symptoms start?",
+   "claim": "Usually 2 to 3 days, within a range of 12 hours to 5 days.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does everyone infected get sick?",
+   "claim": "No, many people have no or only mild symptoms.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does cholera spread from person to person?",
+   "claim": "Not usually directly, but it spreads through contaminated water and food.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I avoid cholera while travelling?",
+   "claim": "Drink bottled or boiled water, wash hands, eat well-cooked food and avoid raw salads, shellfish and ice.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "Yes, oral vaccines exist, but they are only recommended for some travellers and relief workers.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is cholera diagnosed?",
+   "claim": "With a stool sample or rectal swab, confirmed in a laboratory.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Duration of protection from the oral cholera vaccine",
+   "detail": "The NHS page says an adult vaccine course protects for up to 2 years, while the WHO fact sheet says protection lasts at least 3 years; vaccines and regimens differ between pages.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Ice in drinks",
+   "detail": "The NHS page says not to have ice in drinks, while MedlinePlus allows ice cubes if made with bottled or purified water.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific case numbers and outbreak guidance",
+  "Long-term outlook after recovery",
+  "Detailed hospital care for children and pregnant women",
+  "Evidence on home remedies",
+  "Risk of infection from specific foods other than shellfish and raw produce"
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 66,
+  "multi_source": 26
+ }
+}

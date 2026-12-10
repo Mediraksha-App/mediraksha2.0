@@ -1,5 +1,6 @@
 import { expandQuery, fuzzyMatch } from './healthhubSearch.js';
 import { pool } from '../../config/db.js';
+import { SECTION_TITLES } from './healthhubSetup.js';
 
 // Public visibility: only these statuses are ever returned to the public.
 // 'needs_update' stays visible (content is preserved until a new version is approved).
@@ -232,6 +233,9 @@ export const getConditionBySlug = async (slug) => {
   const condition = rows[0];
   if (!condition) return null;
 
+  const revised = await getPublicPipelineRevision(condition);
+  if (revised) return revised;
+
   const [sections, references, aliases] = await Promise.all([
     pool.query(
       `SELECT section_type, title, content FROM health_condition_sections
@@ -254,6 +258,76 @@ export const getConditionBySlug = async (slug) => {
     sections: sections.rows,
     references: references.rows,
     aliases: aliases.rows.map((a) => a.alias),
+  };
+};
+
+// Owner decision (2026-12-10): for a live article with a pending automatic (AI-pipeline or source-monitor) revision,
+// show the newer revision to the public instead of the older live text, always marked
+// as not yet reviewed. Nothing in the database is changed or approved by this; the
+// revision still waits for clinical approval in the admin workflow. Set
+// HEALTHHUB_SHOW_UNREVIEWED_REVISIONS=false to go back to showing only the live text.
+export const PIPELINE_REVISION_PREFIX = 'AI content pipeline';
+// Automatic drafts made by the source monitor after a cited page changed are shown the same way.
+export const MONITOR_REVISION_PREFIX = 'Drafted automatically after the source page changed';
+export const showUnreviewedRevisions = () => process.env.HEALTHHUB_SHOW_UNREVIEWED_REVISIONS !== 'false';
+
+export const getPublicPipelineRevision = async (condition, db = pool) => {
+  if (!showUnreviewedRevisions()) return null;
+  const { rows } = await db.query(
+    `SELECT payload FROM health_content_revisions
+      WHERE condition_id = $1 AND status IN ('draft','pending_review')
+        AND (change_summary LIKE $2 OR change_summary LIKE $3)`,
+    [condition.id, `${PIPELINE_REVISION_PREFIX}%`, `${MONITOR_REVISION_PREFIX}%`]
+  );
+  const p = rows[0]?.payload;
+  if (!p || !Array.isArray(p.sections) || !p.sections.some((s) => s?.content?.trim())) return null;
+
+  const order = (x, i) => (Number.isFinite(x?.display_order) ? x.display_order : i);
+  const sections = p.sections
+    .map((s, i) => ({ s, o: order(s, i) }))
+    .filter(({ s }) => s?.content && s.content.trim() !== '')
+    .sort((a, b) => a.o - b.o)
+    .map(({ s }) => ({
+      section_type: s.section_type,
+      // Pipeline revisions store only the section type; use the same headings an approved article gets.
+      title: (typeof s.title === 'string' && s.title.trim()) || SECTION_TITLES[s.section_type]
+        || String(s.section_type || '').replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase()),
+      content: s.content,
+    }));
+
+  const refs = (Array.isArray(p.references) ? p.references : [])
+    .map((r, i) => ({ r, o: order(r, i) })).sort((a, b) => a.o - b.o).map(({ r }) => r);
+  const sourceIds = [...new Set(refs.map((r) => r.source_id).filter(Number.isInteger))];
+  const names = new Map();
+  if (sourceIds.length) {
+    const s = await db.query('SELECT id, name FROM health_sources WHERE id = ANY($1)', [sourceIds]);
+    for (const row of s.rows) names.set(row.id, row.name);
+  }
+  const references = refs.map((r, i) => ({
+    id: `rev-${i}`,
+    reference_title: r.reference_title,
+    reference_url: r.reference_url,
+    publication_date: r.publication_date ?? null,
+    access_date: r.access_date ?? null,
+    attribution_text: r.attribution_text ?? null,
+    licence_status: r.licence_status ?? null,
+    source_name: names.get(r.source_id) ?? null,
+  }));
+
+  const shown = {
+    ...condition,
+    short_description: p.short_description || condition.short_description,
+    review_status: 'unreviewed',
+    reviewed_by: null,
+    last_reviewed_at: null,
+    showing_unreviewed_revision: true,
+  };
+  return {
+    ...shown,
+    freshness: computeFreshness(shown),
+    sections,
+    references,
+    aliases: Array.isArray(p.aliases) ? [...p.aliases].sort((a, b) => a.localeCompare(b)) : [],
   };
 };
 

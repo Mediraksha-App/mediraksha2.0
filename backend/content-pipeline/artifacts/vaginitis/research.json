@@ -1,0 +1,772 @@
+{
+ "slug": "vaginitis",
+ "name": "Vaginitis",
+ "category": "reproductive",
+ "researched_at": "2026-12-10T07:30:33.709Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Vaginitis",
+   "url": "https://medlineplus.gov/vaginitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 9825,
+   "content_hash": "63d3cd97c60d3721",
+   "published": "2024-08-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Vaginitis",
+   "url": "https://www.nhs.uk/conditions/vaginitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4205,
+   "content_hash": "0085e82ae429c17e",
+   "published": "2023-02-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Vaginitis fact sheet (NICHD)",
+   "url": "https://www.nichd.nih.gov/health/topics/factsheets/vaginitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 28894,
+   "content_hash": "3919ab7b45e5668f",
+   "published": null,
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Vaginitis is inflammation or infection of the vagina.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause soreness, itching, pain and changes in vaginal discharge.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaginitis is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can also affect the vulva, the skin outside the vagina.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There are several types of vaginitis, each with its own causes, symptoms and treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaginitis is usually treatable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is also called vulvovaginitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaginitis is different from vulvodynia, which is long-term pain of the vulva.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Vaginitis often follows a change in the normal balance of bacteria or yeast in the vagina.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial vaginosis happens when harmful bacteria outnumber the protective bacteria in the vagina.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A yeast infection happens when too much Candida, a type of fungus, grows in the vagina.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Bacterial vaginosis is the most common vaginal infection in women of reproductive age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yeast infection, also called thrush or candidiasis, is a common type.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trichomoniasis, a sexually transmitted infection, can cause vaginitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaginitis can be caused by an allergy or sensitivity to products, without any infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormone-related vaginitis can cause dryness and irritation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Sprays, douches, spermicides, soaps, detergents or fabric softeners can irritate the vagina.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Soaps and other hygiene products can irritate the vagina.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormone changes during breastfeeding or after menopause can cause vaginal irritation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some vaginal infections are passed on through sex.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "More than one cause of vaginitis can be present at the same time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other sexually transmitted infections such as chlamydia can cause vaginitis symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin conditions such as eczema or lichen planus can cause vaginitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An injury to the vagina or something left inside, such as a tampon, can cause vaginitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Taking antibiotics can upset the vaginal balance and lead to bacterial vaginosis or yeast infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Douching raises the chance of bacterial vaginosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a new sexual partner or many partners can change the vaginal bacteria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Using an intrauterine device (IUD) can change the balance of vaginal bacteria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnancy, poorly controlled diabetes and steroid medicines can lead to yeast overgrowth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some types of contraception can cause hormone changes linked to vaginitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms depend on the type of vaginitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itching or soreness in or around the vagina is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Discharge may change in colour, smell or thickness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain or burning when peeing can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yeast infection causes thick white discharge that can look like cottage cheese, with itching.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yeast discharge often has no smell.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial vaginosis can cause thin discharge with a fishy smell.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trichomoniasis can cause grey-green or yellow-green discharge that may smell bad.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial vaginosis and trichomoniasis may cause no symptoms at all.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain during sex can be a symptom.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vaginal dryness, light bleeding or spotting, and cracked or swollen skin around the vagina can occur.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor or nurse may do a pelvic examination to look at the vagina and surrounding area.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sample of vaginal fluid may be taken to check for infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor looks at the colour, texture and smell of any discharge.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Further lab tests are sometimes needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor may ask about your medical history.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The doctor or nurse may ask about any sexual partners.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms alone are not enough to know the cause, so self-diagnosis should be avoided.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "You can ask the doctor or nurse to stop the examination if it is too uncomfortable.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause of the vaginitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial vaginosis is treated with antibiotics.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexually transmitted infections such as trichomoniasis are treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Both the person and their sexual partners should be treated for trichomoniasis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yeast infections are treated with antifungal creams or medicine placed in the vagina.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Over-the-counter yeast treatments exist, but a health professional should confirm it is a yeast infection first.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "During treatment for bacterial vaginosis, avoid sex or use a condom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If a product causes the problem, stopping that product is the main treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormone-related vaginitis may be helped by hormone treatment such as oestrogen cream.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vaginal moisturisers or lubricants can help vaginitis linked to menopause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid medicine may be used when a skin condition is the cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no over-the-counter treatment for bacterial vaginosis; it needs a prescription.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yeast infection medicine will not cure other types of vaginitis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not douche or clean inside the vagina.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid vaginal sprays and scented hygiene products.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use condoms during sex.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wear loose cotton underwear and avoid clothes that trap heat and moisture.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limiting the number of sexual partners helps protect against sexually transmitted types.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash around the vagina with water only and dry it well.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid hot baths, and use pads rather than tampons during a period.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bacterial vaginosis and trichomoniasis raise the risk of getting HIV and other sexually transmitted infections.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In pregnancy, bacterial vaginosis or trichomoniasis can raise the risk of early labour and preterm birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated vaginitis symptoms can get worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial vaginosis is linked to pelvic inflammatory disease, which can harm the reproductive organs and cause infertility.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial vaginosis makes infection after surgery such as hysterectomy more likely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some sexually transmitted infections can pass from mother to baby around birth.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Self-care steps such as avoiding irritants and wearing cotton underwear can lower the chance of vaginitis coming back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some sexually transmitted infections that cause vaginal discomfort cannot be cured, but symptoms can be controlled.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant women should tell their doctor about vaginitis symptoms and have routine prenatal checks, including infection screening.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have vaginitis symptoms for the first time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms are different from usual, are bothering you a lot or are not improving.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have unusual discharge or symptoms after sex with a new partner.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you also feel hot, cold or shivery or have pain in the lower tummy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid sex until you have seen a doctor or nurse, as it could be a sexually transmitted infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An examination and lab tests are needed to find the specific type, rather than treating symptoms on your own.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trichomoniasis and other sexually transmitted infections need treatment straight away.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes vaginitis?",
+   "claim": "Common causes are bacterial vaginosis, yeast infection, trichomoniasis, irritation from products and hormone changes.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I treat a yeast infection with over-the-counter medicine?",
+   "claim": "Treatments are sold over the counter, but a health professional should confirm it is a yeast infection first.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does my partner need treatment?",
+   "claim": "For trichomoniasis, partners need treatment too to stop reinfection and spread.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can I lower my chances of vaginitis?",
+   "claim": "Avoid douching and scented products, wear cotton underwear and use condoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is vaginitis a concern in pregnancy?",
+   "claim": "Bacterial vaginosis and trichomoniasis can raise the risk of preterm birth.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Definition and scope",
+   "detail": "S1 and S3 define vaginitis as inflammation or infection of the vagina; S2 defines it as soreness and swelling in and around the vagina and includes wider causes such as skin conditions, injury, a retained tampon and chlamydia.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "How often bacterial vaginosis causes no symptoms",
+   "detail": "S1 says you may not have symptoms; S3 says most women with bacterial vaginosis have no symptoms.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Seeing a doctor for recurrent yeast symptoms",
+   "detail": "S1 advises calling a health professional before using over-the-counter yeast treatment even after previous infections; S2 advises seeing a doctor for repeat symptoms only if they are troublesome, different or not improving.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Hormonal causes",
+   "detail": "S1 lists pregnancy, breastfeeding and menopause; S3 lists breastfeeding and menopause; S2 lists menopause, breastfeeding and some contraception.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Treatment of product sensitivity",
+   "detail": "S1 says to identify and stop the product; S3 adds that a medicated cream may be given to relieve symptoms.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Screening for bacterial vaginosis in pregnancy",
+   "detail": "S3 notes treating bacterial vaginosis in pregnancy has not consistently reduced preterm birth, so pregnant women without symptoms are usually not screened; S1 stresses that it is important to treat bacterial vaginosis.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs; S2's advice to seek care for fever, shivering or pelvic pain is non-urgent.",
+  "S1 and S3 share near-identical wording in several sections (symptoms, diagnosis, treatment), so their agreement is less independent than agreement with S2.",
+  "No page mentions India or South Asia.",
+  "S2 recommends UK sexual health clinics; this service detail was left out.",
+  "Specific antibiotic or antifungal medicine names and doses are not recorded."
+ ],
+ "aliases": [
+  "vulvovaginitis"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 50
+ }
+}

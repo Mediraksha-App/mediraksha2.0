@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Your care team decides the type and amount of insulin.' The notes say the team helps pick a routine, not that it decides amounts.",
+   "fix": "Say the care team helps each person choose a routine."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'good daily care keeps it well controlled' is more certain than the notes, which say the condition can be managed.",
+   "fix": "Say it can be managed with good daily care."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Glucose that stays high for years' - 'for years' is not in the notes (they say long-term).",
+   "fix": "Say 'long-term high glucose'."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "Reader-facing 'The information reviewed' wording.",
+   "fix": "Say the exact glucose numbers are not covered here."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article follows the notes closely, reflects gaps honestly and has clear emergency signs; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T16:53:37.784Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

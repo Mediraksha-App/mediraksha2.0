@@ -1,0 +1,948 @@
+{
+ "slug": "osteoarthritis",
+ "name": "Osteoarthritis",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-04T17:56:36.807Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Osteoarthritis - NHS",
+   "url": "https://www.nhs.uk/conditions/osteoarthritis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 27046,
+   "content_hash": "a237497ac149f817",
+   "published": "2023-03-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Osteoarthritis - MedlinePlus",
+   "url": "https://medlineplus.gov/osteoarthritis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 9365,
+   "content_hash": "1a5e42cd2dfe4acc",
+   "published": "2024-01-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Osteoarthritis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/osteoarthritis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 12244,
+   "content_hash": "4a439e3d548421eb",
+   "published": "2023-07-14",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Arthritis",
+   "url": "https://medlineplus.gov/arthritis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 9419,
+   "content_hash": "a2b76b2121d6b0b1",
+   "published": "2025-03-03",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Osteoarthritis is a long-term condition that makes joints painful and stiff.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is the most common type of arthritis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect almost any joint, but most often the knees, hips and small joints of the hands.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can also affect the neck, spine and lower back.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It affects the whole joint, including the tissues around it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Around 528 million people worldwide were living with it in 2019, up 113% since 1990.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The knee is the most frequently affected joint, followed by the hip and the hand.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people with the condition are over 55, and about 60% are women.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Prevalence is expected to keep rising because of ageing populations and increasing obesity and injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is one of the significant contributors to years lived with disability among musculoskeletal conditions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not an unavoidable result of ageing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Typical onset is in the late 40s to mid-50s, though younger people including athletes can be affected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Arthritis is a general term for disorders affecting the joints, and osteoarthritis is one of several types.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Joints normally face a constant low level of damage that the body usually repairs without symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In osteoarthritis the protective cartilage at the ends of the bones breaks down, causing pain, swelling and difficulty moving.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In a healthy joint, smooth cartilage pads the bones and lets them glide easily.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "With the disease the cartilage becomes rough and sometimes wears away entirely so bones rub together.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bony growths or bone spurs can develop around the joint.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reduced movement leads to muscle weakness and wasting, making activities harder.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Excess weight strains weight-bearing joints such as the knees and hips.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Obesity also involves metabolic changes and body-wide inflammation that contribute to joint damage.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The condition is named by the joint involved, such as knee, hip or hand osteoarthritis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Secondary osteoarthritis develops in joints already damaged by another condition such as rheumatoid arthritis or gout.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In the hand it often affects the base of the thumb, the joints nearest the fingertips and the middle finger joints.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other arthritis types include autoimmune forms like rheumatoid arthritis, juvenile, infectious, psoriatic, gout and ankylosing spondylitis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is thought to arise from a mix of factors in the body and the environment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Several things are thought to raise the chance, including injury, age, family history, obesity and being female.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A past joint injury or operation, or overuse before an injury has healed, can contribute.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Risk increases with age.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more common in women, particularly after 50.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese increases risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A previous joint injury or surgery raises risk and is often the cause in younger adults.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated overuse, such as sports with jumping, twisting, running or throwing, or heavy strain from work, raises risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history raises risk, though no single responsible gene has been identified.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A joint that does not line up properly raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Existing joint diseases such as rheumatoid arthritis or gout raise risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Metabolic diseases such as diabetes are listed as risk factors.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptoms are joint pain and stiffness, and trouble moving the joint.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling and tenderness are common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Joints may make a grating or crackling sound or sensation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain often gets worse with joint use and improves with rest.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Morning stiffness is absent or short, lasting under 30 minutes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joints can look larger or knobbly, and range of movement may be limited.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A joint may feel loose or unstable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severity varies widely between people and joints; symptoms may be mild and come and go in episodes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can be linked to activity levels and even weather.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not everyone with the condition has pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people feel pain even at rest, and severe cases can make the joint unusable.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Knee disease usually affects both knees over time, with pain on walking, stairs or hills, and sometimes giving way.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hip disease causes groin or outer hip pain and difficulty with tasks such as putting on shoes or getting in a car.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hand disease causes stiff, painful, swollen fingers with bumps, and difficulty with writing, opening jars or turning keys.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hand pain may fade over time while bumps and swelling remain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms may develop slowly or begin quickly after an injury or strain.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A GP asks about symptoms and examines the joints.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor may suspect it when the person is 45 or older, pain worsens with use, and morning stiffness is absent or under 30 minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long morning stiffness may point to another condition such as rheumatoid arthritis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no specific test for osteoarthritis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "X-rays or blood tests are usually not needed but may be used to rule out other causes such as rheumatoid arthritis or a fracture.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early diagnosis and following a treatment plan is the best way to slow the disease and keep function.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure, but many treatments relieve symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Goals are to ease pain, improve movement and stop it getting worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exercise is one of the most important treatments, combining muscle strengthening with general fitness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular exercise usually improves symptoms even though people fear it will make them worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doing too much too soon or the wrong exercise may damage joints, so a plan from a GP or physiotherapist is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weight loss helps, especially for hip and knee pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Supportive footwear, insoles, braces, splints and walking aids can reduce strain and help daily tasks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A walking stick should be held on the side opposite the affected leg.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Occupational therapists can advise on assistive devices such as tap turners for hand problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hot or cold packs can ease pain in some people.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Manual therapy by a physiotherapist helps keep joints supple.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paracetamol may be tried for short-term pain relief, though many find it does not work well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory painkillers (NSAIDs) reduce pain and swelling, and topical creams can work well for knees and hands.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "NSAID tablets may be unsuitable for people with asthma, stomach ulcer, angina, or previous heart attack or stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oral NSAIDs are usually given with a stomach-protecting medicine because they can damage the stomach lining.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Opioid painkillers may be used briefly for severe pain but cause drowsiness, nausea and constipation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Capsaicin cream may be tried for hand or knee disease when topical NSAIDs have not worked, and can cause a burning feeling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Steroid injections into the joint may be offered when other treatments fail and can ease pain for weeks or months.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery is needed only in a small number of cases where other treatments have failed or daily life is seriously affected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joint replacement, mostly of hip and knee, can reduce pain and restore movement, though symptoms may not vanish completely.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An artificial joint can last up to around 20 years before possibly needing replacement.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other operations include joint fusion, bone realignment (osteotomy) around the knee, and nerve heat treatment for knee pain that wears off as nerves regrow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Glucosamine and chondroitin are not recommended on the NHS because there is no strong evidence they work.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rubefacient creams are not recommended because they have little effect.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Education and counselling help people manage symptoms and work tasks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment often involves several health workers building a rehabilitation plan around the person's needs.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Osteoarthritis cannot be fully prevented, but risk can be lowered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding joint injury and avoiding overuse help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying active and keeping a normal body weight helps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Good posture, varying position and regular breaks from desk work may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weight loss in overweight people may lower the chance of developing it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Chronic pain and loss of movement can restrict meaningful activities and cause distress.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being less active can lead to cardiovascular disease, obesity and diabetes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect sleep, mood, relationships, and participation in home, work and social life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscles can waste when joints are not used, increasing stiffness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe cases may affect ability to work and finances.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "With support, people can lead a healthy, active life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The condition does not necessarily get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Healthy eating and regular exercise keep muscles strong and control weight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines should be taken as prescribed, and over-the-counter remedies or supplements should be checked with the healthcare team.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular reviews with the healthcare team allow symptoms to be discussed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with long-term conditions may be encouraged to have an annual flu vaccination and a pneumococcal vaccination.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking to others with osteoarthritis through groups or online forums can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Self-care and a tailored care plan are important for coping with the physical and mental effects.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying active and keeping a healthy weight reduce symptoms and risk of progression.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe disease may affect work, and financial support may be available.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a GP about persistent joint symptoms so the diagnosis can be confirmed and treatment started.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Consult a provider before using over-the-counter pain relievers or arthritis creams.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ask a doctor if symptoms differ from the usual pattern, as another joint condition may be involved.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor about surgery if other treatments have not helped.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is osteoarthritis?",
+   "claim": "A long-term joint condition where cartilage breaks down, causing pain, stiffness and trouble moving.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "claim": "It cannot be cured, but many treatments reduce symptoms.",
+   "question": "Can osteoarthritis be cured?",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which joints are most affected?",
+   "claim": "The knees, hips and small joints of the hands are most often affected.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does osteoarthritis always get worse?",
+   "claim": "Sources differ: one says it does not necessarily worsen, others describe slow progression.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I exercise with painful joints?",
+   "claim": "Regular, suitable exercise usually improves symptoms and is one of the most important treatments.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does weight matter?",
+   "claim": "Extra weight strains joints, and losing weight can ease symptoms and lower risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does morning stiffness last?",
+   "claim": "It is usually absent or lasts under 30 minutes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Are glucosamine supplements useful?",
+   "claim": "Guidance says there is no strong evidence they work.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "When is surgery needed?",
+   "claim": "Only in a small number of cases where other treatments fail or daily life is seriously affected.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is osteoarthritis just part of ageing?",
+   "claim": "No, it is not an unavoidable consequence of ageing, though risk rises with age.",
+   "src": [
+    "S3",
+    "S1"
+   ]
+  },
+  {
+   "question": "Who gets it more, men or women?",
+   "claim": "Women are affected more than men.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Disease progression",
+   "detail": "NHS says the condition does not necessarily get worse and can sometimes improve, while MedlinePlus says it usually worsens slowly and WHO calls it chronic and often progressive.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Opioid painkillers",
+   "detail": "NHS says opioids may be prescribed briefly for severe pain, whereas WHO says most guidelines suggest opioids are not effective for osteoarthritis.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Acupuncture and complementary therapies",
+   "detail": "NHS says there is a lack of evidence and NICE generally does not recommend them, while MedlinePlus says some research shows acupuncture may relieve pain.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Joints commonly affected",
+   "detail": "NHS lists knees, hips and hands, MedlinePlus adds neck and lower back, and WHO adds spine.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Emergency warning signs specific to osteoarthritis",
+  "India or South Asia specific information",
+  "Home remedies and traditional medicine evidence",
+  "Diet details beyond general healthy eating and weight control"
+ ],
+ "aliases": [
+  "OA",
+  "degenerative joint disease",
+  "osteoarthrosis"
+ ],
+ "stats": {
+  "claims": 110,
+  "multi_source": 37
+ }
+}

@@ -1,0 +1,658 @@
+{
+ "slug": "dengue",
+ "name": "Dengue",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:41:21.253Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "NCVBDC: Dengue (National Centre for Vector Borne Diseases Control)",
+   "url": "https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=1&sublinkid=5776&lid=3690",
+   "org": "Ministry of Health and Family Welfare, India (MoHFW)",
+   "host": "ncvbdc.mohfw.gov.in",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 1613,
+   "content_hash": "7544c20b7974488a",
+   "published": "2026-12-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Dengue and severe dengue - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 17592,
+   "content_hash": "e8d2c861d579d979",
+   "published": "2025-08-21",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Dengue - NHS",
+   "url": "https://www.nhs.uk/conditions/dengue/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5193,
+   "content_hash": "d06ba0eaa0041c6e",
+   "published": "2026-08-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Dengue - MedlinePlus",
+   "url": "https://medlineplus.gov/dengue.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7086,
+   "content_hash": "3a80c5a42a0e6293",
+   "published": "2024-04-19",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Dengue is a viral infection spread from mosquitoes to people.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is also known as dengue fever or break-bone fever.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dengue is more common in tropical and subtropical climates, especially in urban and semi-urban areas.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many infections cause no symptoms or only mild illness, but some people develop severe dengue, which can be fatal.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About half of the world's population is at risk, with an estimated 100 to 400 million infections a year.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cases reported to WHO rose from about half a million in 2000 to 14.6 million in 2024.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The disease is now present in more than 100 countries, and true case numbers are under-reported because most cases are mild.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Outbreaks are more common in rainy seasons.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "After a mosquito bites an infected person, the virus multiplies inside the mosquito before it can be passed on.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Once a mosquito is infectious, it can transmit the virus for the rest of its life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms of severe dengue often appear after the fever has gone away.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who have had dengue before are at higher risk of severe disease on a second infection.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Dengue can be caused by any of four related viruses.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors distinguish ordinary dengue from severe dengue, a serious form that can cause shock, internal bleeding and death.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Dengue is caused by the dengue virus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is passed on by bites from infected female Aedes mosquitoes, mainly Aedes aegypti.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These mosquitoes bite during the day.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dengue does not spread directly from person to person.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely, it can pass from a pregnant mother to her baby, or through blood transfusion, organ transplant or needle-stick injury.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infected person can pass the virus to mosquitoes from about 2 days before symptoms until about 2 days after fever ends, even if they have no symptoms.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A previous dengue infection raises the risk of severe dengue.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnancy and infancy raise the risk of severe dengue.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very young people, older people, pregnant women, and people with conditions such as asthma, diabetes, blood pressure problems or bleeding disorders are at higher risk of serious illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rapid, unplanned urbanisation, crowding, population movement and water-storage practices raise dengue transmission.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Climate change, fragile health systems and weak surveillance are linked to the growing spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Travel to risk areas matters; dengue is found in parts of Africa, Asia, the Americas, the Caribbean, the Pacific, and parts of southern Europe.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people have mild symptoms or none; one source says about 1 in 4 infected people get sick.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin 4 to 10 days after the bite.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common symptoms are high fever, severe headache, pain behind the eyes, muscle and joint pain, nausea, vomiting, swollen glands and rash.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms usually last about 2 to 7 days.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some symptoms resemble flu.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness can persist for several weeks after recovery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe abdominal pain is a warning sign of severe dengue.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repeated or persistent vomiting is a warning sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bleeding from the nose or gums is a warning sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood in vomit or stool is a warning sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rapid breathing, extreme tiredness and restlessness are warning signs.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Intense thirst, pale and cold skin and weakness are also warning signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Warning signs usually start about 24 to 48 hours after the fever goes away.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe dengue can be very serious without quick hospital treatment, so people with these signs should seek care immediately.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A blood test can show whether someone has been infected with dengue.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laboratory options include nucleic acid tests, ELISA antibody tests and rapid diagnostic tests, which differ in quality.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Direct detection of the virus works best within the first week of illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mention any recent travel to a risk area when seeing a health provider.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no specific medicine for dengue; care focuses on easing symptoms.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rest and plenty of fluids are advised.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Paracetamol (acetaminophen) can be used for pain and fever.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ibuprofen and aspirin should be avoided because they can raise the risk of bleeding.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe dengue usually needs hospital care.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early detection and proper medical care greatly lower deaths from severe dengue.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Preventing mosquito bites is the main protection, particularly during the day.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear clothing that covers arms and legs.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use insect repellent, ideally one containing DEET.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use mosquito nets, window screens and closed doors and windows.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mosquito coils and vaporisers can also help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stop mosquito breeding by removing or covering water-holding containers and disposing of waste properly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cover, empty and clean household water containers every week.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A dengue vaccine exists but is only licensed in some countries and recommended for limited groups.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vector surveillance and community engagement improve resilience.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe dengue can cause shock, internal bleeding and death.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dengue in pregnancy may be linked to preterm birth, low birth weight and fetal distress.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "About 1 in 20 people who get sick with dengue develop severe dengue.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover within about a week or two.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fatigue can last for several weeks after recovery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a health provider if you feel unwell after travelling to a place where dengue occurs, and mention the travel.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek care quickly if dengue symptoms appear while travelling.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Watch for severe symptoms during recovery and contact a doctor as soon as possible if they appear.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can dengue spread from person to person?",
+   "claim": "Not directly; it spreads by mosquito bite, though rare spread via pregnancy, blood or organ donation is recorded.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Which painkiller is safe with dengue?",
+   "claim": "Paracetamol (acetaminophen) is advised; ibuprofen and aspirin should be avoided.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "When do dengue symptoms start?",
+   "claim": "Usually 4 to 10 days after an infected mosquito bite.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When should dengue become an emergency?",
+   "claim": "When warning signs like severe belly pain, repeated vomiting, bleeding or blood in vomit or stool appear, often after the fever settles.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What time of day do dengue mosquitoes bite?",
+   "claim": "During the day.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a dengue vaccine?",
+   "claim": "Yes, but it is licensed only in some countries and recommended for limited age groups.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Dengue vaccine eligibility",
+   "detail": "WHO says the available vaccine is recommended only for ages 6 to 16 in high-transmission settings; MedlinePlus says the US-approved vaccine is for ages 9 to 16 who have had dengue before and live in areas where it is common; NHS recommends it for travellers who have had or might have had dengue.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "How long recovery takes",
+   "detail": "WHO says most people recover in 1 to 2 weeks, MedlinePlus says about a week, and NHS says most feel better in a few days.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Share of infections causing illness",
+   "detail": "WHO says most infections have no symptoms or mild illness; MedlinePlus says about one in four infected people get sick.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Person-to-person spread",
+   "detail": "NHS says dengue cannot be caught from another person, while WHO and MedlinePlus note rare maternal, blood product and organ routes.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "S1 (Indian Ministry of Health vector-borne disease page) returned only a chikungunya navigation page with no dengue content, so no India-specific facts could be extracted.",
+  "No page gives India-specific case numbers or guidance.",
+  "No page explains what happens in the severe-dengue hospital treatment in detail."
+ ],
+ "aliases": [
+  "dengue fever",
+  "break-bone fever",
+  "severe dengue"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 34
+ }
+}

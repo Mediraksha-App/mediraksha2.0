@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "Death rates are given as \"roughly 3 in 10\" and \"about 4 in 10\" without saying that the 4 in 10 figure refers to the upper end for outbreaks; the notes also give a 10-40 range in the conflict entry, which is not mentioned.",
+   "fix": "Say that outbreak death rates range widely, with upper estimates around 4 in 10, per WHO."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Jaundice (yellowing of the skin) and a flushed face\" comes from one source (CDC) and is mixed into the later-signs timeline attributed to WHO.",
+   "fix": "Attribute to the CDC or present as \"other reported signs\"."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Ribavirin sentence says the other source \"says it has shown some benefit\"; the notes list the CDC claim as uncertain evidence, with the \"some benefit\" wording only in the conflicts entry. The article does reflect the conflict and gives no dosing or advice to take it.",
+   "fix": "No change needed; optionally add that it should be given only by treating doctors."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article stays within the notes, reports the source conflicts on death rate and ribavirin honestly, gives no treatment instructions, and has clear emergency signs; only minor attribution points remain.",
+ "reviewed_at": "2026-12-09T15:50:58.221Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -22,6 +22,7 @@ function RichText({ text }: { text: string }) {
   for (const raw of text.split("\n")) {
     const line = raw.trim();
     if (!line) { flushList(); flushPara(); }
+    else if (line.startsWith("### ")) { flushList(); flushPara(); blocks.push(<h3 key={`h${blocks.length}`} className="text-base font-bold text-slate-900 pt-2">{line.slice(4).trim()}</h3>); }
     else if (line.startsWith("- ")) { flushPara(); list.push(line.slice(2).trim()); }
     else { flushList(); para.push(line); }
   }
@@ -199,10 +200,18 @@ export default function HealthHubCondition() {
         {data.review_status === "unreviewed" && (
           <div role="note" className="mt-4 flex gap-3 bg-amber-50 border border-amber-200 rounded-2xl p-4 text-sm text-amber-900">
             <ShieldAlert size={18} className="shrink-0 mt-0.5" />
-            <p>
-              This article is awaiting review by a medical professional. It is written for general education and linked to the
-              references below. Please confirm anything important with your doctor.
-            </p>
+            {data.showing_unreviewed_revision ? (
+              <p>
+                <strong>Yet to be reviewed.</strong> This is an updated version of the article that has not yet been checked by a
+                medical professional. It is written for general education and linked to the references below. Please confirm
+                anything important with your doctor.
+              </p>
+            ) : (
+              <p>
+                <strong>Yet to be reviewed.</strong> This article is awaiting review by a medical professional. It is written for general education and linked to the
+                references below. Please confirm anything important with your doctor.
+              </p>
+            )}
           </div>
         )}
 

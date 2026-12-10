@@ -1,0 +1,756 @@
+{
+ "slug": "infertility",
+ "name": "Infertility",
+ "category": "reproductive",
+ "researched_at": "2026-12-09T17:51:21.560Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Infertility",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/infertility",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14955,
+   "content_hash": "f17bd60d6f9ab45c",
+   "published": "2025-11-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Infertility",
+   "url": "https://www.nhs.uk/conditions/infertility/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 27584,
+   "content_hash": "67539c587e2ff77f",
+   "published": "2023-08-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Female Infertility",
+   "url": "https://medlineplus.gov/femaleinfertility.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8075,
+   "content_hash": "9888f63bd46c6ed5",
+   "published": "2025-03-20",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Infertility",
+   "url": "https://medlineplus.gov/infertility.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8491,
+   "content_hash": "e0a6cea4da08525c",
+   "published": "2026-09-14",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Infertility is the failure to achieve a pregnancy after about a year of regular unprotected sex.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The year is shortened to about six months if the woman is over thirty-five.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repeated miscarriage is also counted as infertility.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infertility is common and can affect both men and women.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Roughly one in six people of reproductive age worldwide experience infertility in their lifetime.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Around one in seven couples may have difficulty conceiving.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The cause may lie with the man, the woman, both, or be unexplained.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infertility affects families and communities as well as individuals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many couples who are treated go on to have children.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In women, problems with the ovaries, womb, fallopian tubes or hormone system can lead to infertility.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most female infertility comes from problems producing eggs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In men, problems with releasing semen, low or absent sperm, or sperm that are oddly shaped or move poorly can lead to infertility.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In primary ovarian insufficiency the ovaries stop working before natural menopause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scarred or blocked fallopian tubes stop an egg travelling to the womb.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mucus in the cervix normally thins at ovulation so sperm can swim through, and problems with it can make conception harder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone imbalance can disturb egg or sperm production.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exposure to pollutants and toxins can harm eggs and sperm directly.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary infertility means a pregnancy has never been achieved.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Secondary infertility means at least one earlier pregnancy occurred.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unexplained infertility is when no cause is found in either partner.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Lack of regular ovulation is a common cause in women, often linked to polycystic ovary syndrome.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Thyroid problems can prevent ovulation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blocked or damaged fallopian tubes are a common cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tube damage can follow past sexually transmitted infections, pelvic inflammatory disease or pelvic surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Complications of unsafe abortion or infection after childbirth can also damage the tubes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Womb conditions such as fibroids and endometriosis can affect fertility.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sterilisation blocks the tubes and is rarely reversible in women.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor quality semen, with low sperm numbers or poor movement, is a common male cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blocked sperm ducts can cause male infertility.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Testicle damage from infection, cancer, surgery, injury or undescended testicles can harm semen quality.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low testosterone or other hormone disorders can reduce sperm production.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines can affect fertility, including chemotherapy, anabolic steroids and some other drugs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Illegal drugs such as marijuana and cocaine can affect fertility in both sexes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In a quarter of couples no cause is found.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Roughly a third of the time the problem lies with the woman and a third with the man.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older age lowers fertility, and the decline speeds up from the mid-thirties in women.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking affects fertility and can lower semen quality.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heavy alcohol use affects fertility.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese lowers fertility.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being very underweight can affect ovulation.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sexually transmitted infections such as chlamydia can affect fertility.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exposure to some pesticides, solvents and metals affects fertility, particularly in men.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress can affect the relationship and, if severe, ovulation and sperm production.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Not getting pregnant despite regular unprotected sex is the main sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about health history, sex life, previous pregnancies and how long the couple has been trying.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The doctor asks about medicines, including herbal remedies, and lifestyle habits.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A physical examination may be done.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests are used in women, including hormone tests to check ovulation.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ultrasound scans can check the ovaries, womb and tubes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dye tests of the womb and tubes can find blockages.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laparoscopy is used when a tube problem is likely.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men have a semen test to check sperm.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Both men and women may be tested for chlamydia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Both partners should ideally attend because either can be affected.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause, age and how long the couple has been trying.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Options include treating the underlying cause, medicines, surgery and assisted conception.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines can encourage ovulation in women who do not ovulate regularly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can repair blocked or scarred tubes or treat endometriosis and fibroids.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Assisted conception includes intrauterine insemination and in vitro fertilisation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In vitro fertilisation means an egg is fertilised outside the body and the embryo is placed back in the womb.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Donor eggs or sperm may be an option.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can retrieve sperm for men with blockages.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ovary-stimulating medicine is not recommended for unexplained infertility because it has not been found to raise the chance of pregnancy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Complementary therapies have no evidence showing they work.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Private treatment can be expensive and success is not guaranteed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In vitro fertilisation can raise the chance of twins and ectopic pregnancy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatments such as in vitro fertilisation are unavailable or unaffordable in many low and middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not all cases can be prevented, but healthy habits may lower risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Quitting or avoiding smoking may help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Limiting alcohol may help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight may help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Safe sex to prevent infections may help, except when trying to conceive.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early treatment of sexually transmitted infections helps protect fertility.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some causes of infertility are preventable.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Infertility can bring stress, depression, anxiety and low self-esteem.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Women in particular may face stigma, violence or divorce in some settings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infertility can strain relationships.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Trying to conceive can be an emotional process, and partners should support each other.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Counselling and support groups can help couples cope.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being open and honest with the doctor about sex life can help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if no pregnancy occurs after a year of trying.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Women over thirty-five should seek help sooner.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek help sooner with irregular periods, past pelvic infection, past cancer treatment or earlier fertility concerns.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Female fertility declines with age, so early appointments are advised.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "When is infertility diagnosed?",
+   "claim": "Usually after about a year of regular unprotected sex without pregnancy, or about six months for women over thirty-five.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can men be infertile too?",
+   "claim": "Yes. Problems with sperm cause a large share of cases.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can infertility be prevented?",
+   "claim": "Not always, but healthy habits and protecting against infections may lower risk.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What treatments are there?",
+   "claim": "Medicines, surgery and assisted conception such as in vitro fertilisation.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is the cause always found?",
+   "claim": "No. In some couples no cause is found.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long to try before infertility is defined or care is sought",
+   "detail": "WHO and MedlinePlus define it after about a year; MedlinePlus shortens this to six months over thirty-five; NHS advises seeing a doctor after a year but says infertility is usually diagnosed and treated after two years.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "How common infertility is",
+   "detail": "WHO says about one in six people; NHS says about one in seven couples. They measure different groups.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Whether infertility is preventable",
+   "detail": "WHO says it can often be prevented; MedlinePlus says not all cases can be prevented.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs.",
+  "No page names India or South Asia.",
+  "Day-to-day coping beyond counselling and support groups is thin.",
+  "Success rates of treatments are not given.",
+  "Pages S3 and S4 list many test and treatment links with little detail."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 84,
+  "multi_source": 47
+ }
+}

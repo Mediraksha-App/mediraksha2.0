@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"The viruses only pass to people now and then, so human infection is uncommon\" links two separate note claims with a cause ('so') the notes do not state.",
+   "fix": "Drop 'so' and give the two facts as separate sentences."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"Wash your hands well and often\" is a little firmer than the note, which only says good hand hygiene helps prevent infection.",
+   "fix": "Use 'Keep good hand hygiene' or 'Wash your hands well'."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Care supports the body while it recovers\" suggests recovery is expected, but the notes also say the infection can be fatal and the heart and lung form has a high death rate.",
+   "fix": "Use 'Care supports the body and manages problems as they arise' and drop 'while it recovers'."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"There are two main forms of illness in people\": the notes describe a heart and lung form and a kidney form but never call them the 'two main' forms.",
+   "fix": "Say 'Hantaviruses can cause two forms of illness described here' or 'One form... another form...'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the notes closely: the severity conflict, the urgent sign of breathlessness and the gaps are stated honestly, with only small wording fixes needed.",
+ "reviewed_at": "2026-12-10T06:04:46.361Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

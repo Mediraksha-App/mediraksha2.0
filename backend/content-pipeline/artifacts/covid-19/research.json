@@ -1,0 +1,944 @@
+{
+ "slug": "covid-19",
+ "name": "COVID-19",
+ "category": "infectious",
+ "researched_at": "2026-12-09T17:34:03.904Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "COVID-19",
+   "url": "https://www.nhs.uk/conditions/covid-19/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8655,
+   "content_hash": "38e1c781af7faf74",
+   "published": "2026-11-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "COVID-19",
+   "url": "https://medlineplus.gov/covid19coronavirusdisease2019.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7493,
+   "content_hash": "9a41646604c6956b",
+   "published": "2026-10-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "COVID-19 (who.int)",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19)",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 16614,
+   "content_hash": "969fb05f04969ce8",
+   "published": "2025-11-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "COVID-19 (cdc.gov)",
+   "url": "https://www.cdc.gov/covid/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6097,
+   "content_hash": "cd2c7a6a9dcafaa1",
+   "published": "2024-06-13",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "COVID-19 is an illness caused by a virus called SARS-CoV-2, which is a coronavirus.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people have mild symptoms, but some become severely ill.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people recover on their own without needing treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recovery usually takes a few weeks, though it can take longer for some people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The virus can be very contagious and spreads quickly.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "COVID-19 remains a significant public health concern, with the virus still circulating and hospital stays and deaths still occurring.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The disease has caused millions of deaths worldwide since it first appeared.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The true number of cases worldwide is thought to be higher than the number reported.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus circulates throughout the year without a clear seasonal pattern.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The infection spreads when an infected person breathes out droplets and very small particles that carry the virus.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coughing, sneezing and talking also release virus-containing droplets and particles.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other people can breathe in these droplets, or the droplets can land in their eyes, nose or mouth.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Close contact and shared closed indoor spaces make catching the virus more likely.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus can also enter the body when someone touches a contaminated surface and then touches their eyes, nose or mouth.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person can pass on the virus without having symptoms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People may also spread it in the days before symptoms start.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People are more likely to pass the virus on in the first few days after becoming infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin a few days after exposure and last for around a week or more.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The newer Omicron-type strains have a shorter incubation period than earlier strains.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "COVID-19 can affect parts of the body beyond the lungs and airways.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Viruses keep changing over time, and these changes can produce variants with new traits such as different ways of spreading.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus can sometimes spread from people to animals.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Long COVID, also called post COVID-19 condition, is symptoms that continue after the infectious period has ended.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long COVID can follow mild illness or illness with no symptoms, as well as illness needing hospital care.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms that last longer than twelve weeks are called long COVID.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children can rarely develop a severe inflammatory syndrome a few weeks after infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "COVID-19 is caused by infection with the SARS-CoV-2 virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older adults are more likely to become severely ill.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with a weakened immune system are at higher risk of severe illness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people with certain underlying health conditions are more likely to get very sick.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Risky conditions listed include diabetes, heart disease, lung disease, liver disease, kidney disease and cancer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Obesity and high blood pressure are listed as raising the risk of severe illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnancy is listed as a situation with higher risk of severe illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Taking immune-suppressing medicine or living with HIV raises risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having had an organ transplant puts a person at higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sickle cell disease and Down's syndrome are listed among the highest-risk groups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some nerve and brain conditions, and some autoimmune conditions such as rheumatoid arthritis, are listed as higher risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unvaccinated people are at higher risk of severe illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with certain disabilities are more likely to get very sick.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Health and care workers face higher exposure because of their work.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms include fever, chills and a sore throat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A new continuing cough is a symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss or change of the sense of smell or taste can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shortness of breath is a possible symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness or exhaustion is a possible symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle aches and headaches are possible symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blocked or runny nose can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of appetite, nausea, vomiting and diarrhoea can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Less common symptoms include dizziness, sore eyes, a hoarse voice, numbness or tingling and difficulty sleeping.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms are very similar to those of colds and flu.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "COVID-19 most often causes respiratory symptoms that can feel like a cold, flu or pneumonia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People may feel hot, cold or shivery, and a temperature check is not required to notice this.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The most common long COVID symptoms are fatigue, aches in muscles or joints, breathlessness, headaches and trouble thinking or concentrating.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Difficulty breathing, especially at rest, or being unable to speak in full sentences needs urgent medical attention.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest pain or pressure that does not go away is an emergency sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Collapsing, fainting or losing consciousness calls for emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion or drowsiness is listed as a severe symptom needing prompt attention.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold, clammy, pale or bluish skin is listed as a severe symptom.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of speech or movement is listed as a severe symptom.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coughing up blood is listed as an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A first-ever seizure is listed as an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In babies, the stomach sucking in under the ribs can be a sign of serious breathing trouble.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For emergencies, people should use your local emergency number (112 in India) and not drive themselves to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A rapid lateral flow test can be used when symptoms start.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People at highest risk of severe illness are advised to test as soon as symptoms appear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Testing is covered on a separate page, so these pages give little detail on how diagnosis works.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people with mild illness recover without medical treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medical treatments exist for people at the highest risk of becoming seriously ill.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors choose treatment based on how severe the illness is and the risk of it getting worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Age, symptoms and other health conditions are weighed when choosing treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines taken by mouth are used for people at highest risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person may be able to get antiviral treatment if they test positive and are at highest risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who need hospital care may receive other treatments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "At home, resting and drinking plenty of fluids help recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Common pain and fever medicines can ease aches and lower a high temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Honey may soothe a cough, but it should not be given to babies under one year old.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lying on the side or sitting upright is advised instead of lying on the back with a cough.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staying calm may help, since panic can make breathlessness worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on cough treatments.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination protects against severe illness, hospital stays and death.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccines have saved millions of lives.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccination is advised mainly for people at higher risk, using a risk-based approach.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extra doses may be needed over time for high-risk groups.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccines have limited effect on stopping spread, so a vaccinated person can still pass the virus on.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People should follow local recommendations from national health authorities on vaccination.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying home and away from others when sick or after a positive test helps stop spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands often with soap and water helps prevent spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol-based hand rub or sanitiser is an alternative to washing hands.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A well-fitted mask or face covering helps when it is hard to stay away from others.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Covering coughs and sneezes with a bent elbow or tissue and binning tissues quickly helps prevent spread.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Opening windows and doors to improve indoor airflow helps lower spread.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People at high risk should avoid crowded or poorly ventilated spaces where possible.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infected people should avoid meeting those more likely to become seriously ill, such as people with weakened immunity.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding touching the eyes, nose or mouth with unclean hands reduces risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Using a fan to cool a room is advised against, as it may spread the virus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staying up to date with vaccines and following respiratory virus guidance lowers the risk of catching and spreading COVID-19.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Carers of high-risk people should wear a medical mask and test if they develop symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe COVID-19 can lead to respiratory failure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe COVID-19 can lead to sepsis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe COVID-19 can cause blood clots.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe COVID-19 can cause failure of several organs, including injury to the heart, liver or kidneys, and can lead to death.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long COVID can affect a person's ability to do daily tasks such as work or housework.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A minority of people develop long COVID.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long COVID needs individualized care.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Some people recover within a few weeks, but others take longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long COVID can cause lasting symptoms such as memory problems, fatigue and breathing difficulty.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children with mild symptoms who feel well enough can usually go to school or childcare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People can return to normal activities when they feel better and no longer have a high temperature.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "People at risk of severe disease, or with severe symptoms, should get medical care as soon as possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person should seek help if symptoms get worse or do not get better, or if they are worried.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with underlying conditions should seek medical help early if they are worried about their condition.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A high temperature that lasts several days or will not come down needs advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very dark yellow urine, or passing much less urine than usual, is a reason to get advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies with a high temperature need prompt advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Signs such as a rash, weakness or loss of appetite alongside illness are reasons to get advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pregnant person with concerns can contact their pregnancy or maternity unit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The information on health websites should not replace professional medical advice.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes COVID-19?",
+   "claim": "It is caused by the SARS-CoV-2 coronavirus.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How does COVID-19 spread?",
+   "claim": "It spreads when an infected person breathes out droplets and small particles carrying the virus, and through touching contaminated surfaces then the face.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I spread COVID-19 without symptoms?",
+   "claim": "Yes, people with no symptoms can still spread the virus.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What are the main symptoms?",
+   "claim": "Fever, chills, sore throat, cough, tiredness and changes in smell or taste are among the symptoms.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is at higher risk of severe illness?",
+   "claim": "Older adults, people with weakened immunity and people with certain long-term conditions are at higher risk.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is long COVID?",
+   "claim": "It is symptoms that continue long after the infectious period has ended.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How can I prevent spreading COVID-19?",
+   "claim": "Stay home when sick, wash hands, wear a mask when needed and improve indoor airflow.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does the vaccine stop me spreading it?",
+   "claim": "Vaccines protect well against severe illness but have limited effect on spread.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "How is COVID-19 treated?",
+   "claim": "Most mild cases need rest and fluids, while high-risk people may be offered antiviral medicines.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives details on how doctors diagnose COVID-19 beyond a mention of rapid tests; the MedlinePlus page only links to a testing page.",
+  "No page explains how long COVID is treated or its exact causes.",
+  "No page states how common long COVID is in a way that agrees across pages; only the WHO page gives a rate.",
+  "India or South Asia specific information is not given in any page.",
+  "The MedlinePlus page is mostly a list of links and adds few facts of its own.",
+  "The CDC page has little on symptoms, treatment or urgent signs and points to other pages.",
+  "The NHS page gives UK-specific services and isolation timings that are not recorded here.",
+  "No page covers detailed care for children, pregnancy or breastfeeding beyond brief mentions."
+ ],
+ "aliases": [
+  "coronavirus disease 2019",
+  "coronavirus",
+  "SARS-CoV-2 infection",
+  "long COVID (post COVID-19 condition)"
+ ],
+ "stats": {
+  "claims": 117,
+  "multi_source": 43
+ }
+}

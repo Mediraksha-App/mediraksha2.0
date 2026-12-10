@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "Pregnancy FAQ says measles \"can harm the baby and cause miscarriage, stillbirth or premature birth\"; the notes say it \"may cause\" these.",
+   "fix": "Change \"cause\" to \"may cause\"."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"since routine vaccination stops\" is firmer than the notes, which say disrupted services interrupt routine vaccination.",
+   "fix": "Use \"is interrupted\"."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"is not well covered here\" is reader-facing meta wording about the article itself.",
+   "fix": "Say plainly that details of how doctors confirm measles are limited."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article is supported by the notes, includes the listed emergency signs and states the complication conflict honestly; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T17:26:59.735Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

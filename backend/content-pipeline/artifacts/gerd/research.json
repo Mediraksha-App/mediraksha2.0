@@ -1,0 +1,726 @@
+{
+ "slug": "gerd",
+ "name": "Gastro-oesophageal Reflux Disease (GERD)",
+ "category": "digestive",
+ "researched_at": "2026-12-04T17:54:47.461Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Heartburn and acid reflux - NHS",
+   "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 4979,
+   "content_hash": "96059eef7acb81da",
+   "published": "2023-11-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "GERD - MedlinePlus",
+   "url": "https://medlineplus.gov/gerd.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 9322,
+   "content_hash": "077a229ef488c157",
+   "published": "2025-11-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Heartburn",
+   "url": "https://medlineplus.gov/heartburn.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 5103,
+   "content_hash": "a5684154be08e5f4",
+   "published": "2024-09-17",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Heartburn is a burning feeling in the chest that happens when stomach acid moves up toward the throat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When acid reflux keeps happening, it may be diagnosed as gastro-oesophageal reflux disease (GERD).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "GERD is a long-lasting condition that can cause discomfort and, over time, lead to other health problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Occasional reflux is common, and many people get heartburn from time to time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone can develop GERD, including infants and children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating heartburn matters because reflux over time can damage the food pipe.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can have GERD without having heartburn.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Reflux happens when the muscle at the lower end of the food pipe does not close properly, letting stomach contents flow back up and irritate the pipe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "GERD can occur when the muscle at the bottom of the food pipe becomes weak or relaxes at the wrong time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heartburn is caused by stomach acid backing up into the food pipe, the tube that carries food from mouth to stomach.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Occasional acid reflux (heartburn) is distinguished from the ongoing disease form, GERD.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "GERD can occur with heartburn or without it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "There is often no obvious reason why a person gets heartburn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A weak or poorly timed relaxing lower food-pipe muscle can lead to GERD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heartburn can be brought on or worsened by certain foods and drinks such as coffee, tomatoes, alcohol, chocolate, and fatty or spicy foods.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines, including anti-inflammatory painkillers, can cause or worsen heartburn.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stomach ulcer or a bacterial infection in the stomach can be behind heartburn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone changes involving progesterone and oestrogen can contribute to heartburn.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Being overweight or having obesity makes GERD more likely.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnancy raises the chance of heartburn and GERD.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking, including being around secondhand smoke, raises the likelihood of GERD.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hiatus hernia, where part of the stomach moves up into the chest, is a risk factor.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress and anxiety can cause or worsen heartburn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alcohol can bring on heartburn.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptoms of acid reflux are a burning feeling in the middle of the chest and an unpleasant sour taste in the mouth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heartburn can be felt as burning in the chest or throat.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people notice acid or food tasting at the back of the mouth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cough that keeps returning or a dry cough can occur with reflux.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hoarse voice can be a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hiccups that keep coming back, bad breath, bloating and feeling sick may also occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have asthma-like symptoms from GERD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Trouble swallowing can be a symptom of GERD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms are often worse after eating, when lying down and when bending over.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Chest pain together with shortness of breath, or pain in the jaw or arm, may signal a heart problem and needs medical help right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Crushing chest pain could be a heart attack and calls for immediate help rather than being assumed to be heartburn.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health provider starts by asking about symptoms and medical history.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An upper endoscopy uses a tiny camera to look at the lining of the food pipe and stomach.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A gastroscopy passes a thin tube with a camera down the throat into the stomach to find the cause of severe symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A biopsy takes a small tissue sample for checking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An X-ray can show pictures of the upper digestive system.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An esophageal pH test measures how often and for how long acid backs up into the food pipe.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Esophageal manometry checks how well the food pipe moves food during swallowing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Transnasal esophagoscopy uses a small camera tube to look for damage to the food pipe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests can look for stomach bacteria that may cause heartburn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor can help rule out more serious causes of symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people can manage GERD with lifestyle changes and medicine; surgery is needed only in rare cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating smaller, more frequent meals helps reduce reflux.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Losing weight when overweight can ease symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding personal trigger foods helps, such as spicy foods, chocolate, caffeine and fatty foods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Raising the head of the bed using blocks under the bed legs can help stop acid rising.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Extra pillows are not a good way to raise the upper body because they can raise belly pressure and worsen symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Quitting smoking is part of managing GERD.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antacids and alginates, available from a pharmacist, can ease symptoms and work best taken with or soon after food.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antacids and alginates relieve symptoms only in the short term, do not cure the problem and should not be used regularly for long periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe a proton pump inhibitor, a medicine that lowers how much acid the stomach makes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People should return to the doctor if symptoms come back after finishing a course, as a longer-term prescription may be needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If a proton pump inhibitor does not help, an H2 receptor antagonist is another type of medicine that may be tried.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A stomach bacterial infection causing heartburn can be treated with antibiotics combined with proton pump inhibitors.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When medicines fail or symptoms are severe, a specialist may recommend surgery on the stomach or food pipe to stop reflux.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prescription medicines can be used if over-the-counter ones are not enough.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aspirin-containing antacids can cause bleeding.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Prescribed medicines should not be stopped without talking to a doctor first.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding alcohol and trigger foods can help prevent symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating smaller meals and not eating close to bedtime lowers reflux.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wearing loose clothing around the waist helps.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sleeping on the left side or raising the head of the bed may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Maintaining a healthy weight helps keep symptoms down.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finding ways to relax may reduce heartburn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not smoking reduces reflux risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated GERD can cause inflammation of the food pipe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated GERD can cause scarring of the food pipe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated GERD can lead to Barrett's oesophagus, a change in the tissue lining the food pipe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "GERD can worsen asthma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "GERD can cause a chronic cough or hoarseness.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "GERD is chronic, so day-to-day habits like meal size, meal timing and avoiding triggers matter over the long term.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having a meal and then waiting before lying down helps reduce reflux.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tight clothing around the waist can worsen symptoms and is best avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Learning to relax and cutting down on alcohol may help control symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people need a long-term prescription to keep symptoms away.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if lifestyle changes and pharmacy medicines are not helping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if heartburn occurs on most days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if heartburn comes with food sticking in the throat, frequent vomiting or unexplained weight loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek advice promptly if symptoms are getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heartburn or reflux symptoms about twice a week or more suggest possible GERD and are worth discussing with a provider.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise if heartburn keeps returning, including medicines suitable in pregnancy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the difference between heartburn and GERD?",
+   "claim": "Heartburn is the burning feeling from acid moving up, while GERD is the ongoing form when reflux keeps happening or damages the food pipe.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I have GERD without heartburn?",
+   "claim": "Yes, GERD can occur without heartburn.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is GERD curable with antacids?",
+   "claim": "Antacids ease symptoms in the short term but do not cure the problem and should not be used regularly for long periods.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Should I use extra pillows for reflux at night?",
+   "claim": "No, extra pillows can increase belly pressure; raising the bed head itself is suggested instead.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can heartburn be a heart attack?",
+   "claim": "Chest pain with shortness of breath, jaw or arm pain, or crushing chest pain could be a heart problem and needs immediate help.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What happens if GERD is not treated?",
+   "claim": "It can cause inflammation, scarring, Barrett's oesophagus, worse asthma and long-term cough or hoarseness.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Which foods can trigger reflux?",
+   "claim": "Coffee, tomatoes, alcohol, chocolate, and fatty or spicy foods are named as triggers.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What tests diagnose GERD?",
+   "claim": "Tests include endoscopy, biopsy, X-ray, pH testing, manometry and transnasal esophagoscopy.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Gap between last meal and lying down",
+   "detail": "S1 advises not eating within a longer window before bed than the shorter period after eating that S2 advises avoiding lying down; the two give different time spans.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Symptom frequency suggesting GERD",
+   "detail": "S2 says symptoms two or more times a week suggest GERD, whereas S3 says more than twice a week; wording differs slightly.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Statistics on how common GERD is",
+  "Prevalence or practices specific to India",
+  "Detailed guidance on GERD in infants and children",
+  "Guidance on how long medicines are safe to use long term"
+ ],
+ "aliases": [
+  "acid reflux",
+  "gastroesophageal reflux disease",
+  "GORD",
+  "heartburn",
+  "acid indigestion",
+  "pyrosis"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 34
+ }
+}

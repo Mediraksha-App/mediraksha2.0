@@ -1,0 +1,1231 @@
+{
+ "slug": "depression",
+ "name": "Depression",
+ "category": "mental-health",
+ "researched_at": "2026-12-09T17:34:04.059Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Depression - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/depression",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13726,
+   "content_hash": "e19a92dd1fa4a2dd",
+   "published": "2026-09-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Depression in adults - NHS",
+   "url": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 30000,
+   "content_hash": "5b433476bae5a010",
+   "published": "2023-07-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Depression - MedlinePlus",
+   "url": "https://medlineplus.gov/depression.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14776,
+   "content_hash": "f9bfdda55968b62b",
+   "published": "2025-06-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Depression (nimh.nih.gov)",
+   "url": "https://www.nimh.nih.gov/health/topics/depression",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nimh.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12374,
+   "content_hash": "39cd4568b76d8e05",
+   "published": "2024-12",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Depression is a common mental disorder that is different from ordinary mood changes or a few days of feeling down.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It involves low mood or loss of interest and pleasure in activities for long periods.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression is a real illness and not a sign of weakness, and people cannot simply snap out of it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is described as an illness that can affect anyone, whatever their age.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can disrupt daily life, including sleep, eating, work, school and relationships.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Depression is one of the most common mental disorders in the United States.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO estimates that hundreds of millions of people around the world have depression.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depression is more common in women than in men.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "More than one in ten pregnant women and new mothers are estimated to have depression.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In high-income countries only about a third of people with depression get mental health treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Barriers to care include too little investment, too few trained providers and stigma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depression can lead to suicide, and it is a risk factor for suicidal thoughts and behaviours.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Suicide is the third leading cause of death among young people aged fifteen to twenty-nine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With the right treatment and support, most people with depression can make a full recovery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Effective treatment exists for mild, moderate and severe depression.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Depression is linked to higher health care costs and to conditions such as heart disease and diabetes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Depression develops from a complex mix of social, psychological and biological factors.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Depression can cause more stress and worsen a person's life situation, which can in turn worsen the depression.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Depression and physical health affect each other, and long-term physical conditions can make depression worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who find it hard to manage a physical illness may become depressed as a result.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormonal and physical changes around pregnancy, birth and menopause may help trigger depression.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol affects brain chemistry, which is said to raise the risk of depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "SSRI medicines are thought to work by raising a natural brain chemical called serotonin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Several other antidepressant groups change levels of serotonin and noradrenaline in the brain.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Depression is graded as mild, moderate or severe based on the number and severity of symptoms and the effect on daily life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms range from mild to severe.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A single episode means a first and only episode, while recurrent depression means at least two episodes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bipolar disorder involves depression alternating with periods of mania or excessively high mood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bipolar disorder is treated with different medicines and treatments from other depression.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Major depression has symptoms that last for at least two weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Persistent depressive disorder has milder symptoms that last longer, usually at least two years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seasonal affective disorder follows a seasonal pattern, usually linked to winter.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression can occur during pregnancy and after birth, known as antenatal and postnatal or postpartum depression.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Postnatal depression can affect fathers and partners as well as mothers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Premenstrual dysphoric disorder is a severe form of premenstrual syndrome with depression and anxiety before a period.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A severe form of depression can include psychosis, such as delusions or hallucinations.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "There is no single cause, and different causes often combine to trigger depression.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic, biological, environmental and psychological factors all play a role.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stressful or life-changing events such as bereavement, job loss, divorce or illness can bring on depression.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression can also appear for no obvious reason.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe depression may be partly affected by genes inherited from parents.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term or life-threatening illness, such as heart disease, cancer or long-term pain, can contribute.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe head injury and an underactive thyroid can also cause depression in some people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heavy drinking or drug use as a way of coping can lead to a spiral of depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cannabis may bring on depression, particularly in teenagers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Menopause can sometimes trigger depression, particularly in the first few years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines and medical conditions can cause symptoms that look like depression.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a close relative with depression or another mental health condition raises risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Abuse, severe loss, trauma and other stressful events make depression more likely.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unemployment, job worries or money worries are linked with higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Living in difficult social and economic circumstances is linked with depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutting off from friends and family and facing problems alone raises risk after a stressful event.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loneliness can increase the risk of depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Traits such as low self-esteem or being very self-critical may make a person more vulnerable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Harmful alcohol use and physical inactivity are linked with depression.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women are at higher risk, partly because of hormonal changes in menstruation, pregnancy and menopause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some studies suggest depression becomes more likely with older age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having a long-term physical illness raises the chance of depression.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms include feeling sad, empty, irritable or tearful.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Losing interest or pleasure in activities once enjoyed is a key symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling hopeless or helpless is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling guilty or having low self-worth is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep can be disturbed, with too little or too much sleep.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Appetite or weight can change, usually down but sometimes up.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling very tired or low in energy is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thoughts about death, suicide or self-harm can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Concentration and decision-making can become difficult.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unexplained aches, pains, headaches or digestive problems can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people also feel anxious or worried.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people move or speak more slowly, have constipation or lose interest in sex.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People may avoid friends, drop hobbies or have trouble at home, work or school.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol or drug use may increase.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms are present most of the day, nearly every day, for at least two weeks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression does not look the same in everyone and does not always look like sadness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may seem more irritable than sad, teens may act out or sleep too much, and older adults may show less obvious signs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men may seem angry or irritable instead of sad.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression often comes on gradually, so a friend or family member may notice first.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Grief and depression share features, but grief is a natural response and usually eases with time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Suicidal thoughts, psychosis and feeling hopeless or guilt-ridden are rare in grief.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "If someone thinks they are in immediate danger of harming themselves, they should contact emergency services right away.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hopelessness or suicidal thoughts that start or get worse after starting an antidepressant need a doctor contacted straight away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone with thoughts of suicide or self-harm is advised to talk to a doctor.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no physical test that diagnoses depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A provider asks about symptoms, general health, medical history, family history and daily life.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diagnosis needs symptoms most of the day, nearly every day, for at least two weeks.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "One of the symptoms must be low mood or loss of interest in most activities.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood or urine tests and a physical exam may be done to rule out other conditions such as thyroid problems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A questionnaire or mental health evaluation may be used to assess symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The provider will ask about suicidal thoughts and self-harm.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Honest answers help the doctor judge whether depression is present and how severe it is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talks with a doctor are confidential, except where there is significant risk of harm to the person or others.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment usually involves some mix of self-help, talking therapy and medicine.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The treatment chosen depends on how severe the depression is.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "For mild depression a doctor may suggest watchful waiting, meaning a short wait to see if it improves on its own.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antidepressants are not needed for mild depression and are mainly used for moderate or severe depression.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Guided self-help can be done with workbooks, online courses, manuals or apps, with support.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exercise is described as one of the main treatments for mild depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talking therapies include cognitive behavioural therapy, interpersonal therapy, behavioural activation and problem-solving therapy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cognitive behavioural therapy helps people change unhelpful ways of thinking and behaving.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Behavioural activation links activities to mood and can help when depression has led to withdrawal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Counselling, psychodynamic therapy and couples therapy are also options in some cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talking therapy can be given in person, online or by phone.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Trained lay therapists can deliver brief psychological treatments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For moderate or severe depression, talking therapy combined with antidepressants is often recommended.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe depression may need referral to a specialist mental health team.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Common antidepressant groups include SSRIs, tricyclics, SNRIs and mirtazapine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "SSRIs such as fluoxetine are usually the first medicine type tried.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need to try more than one antidepressant to find one that works.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antidepressants can take time to work and can cause side effects that differ between medicines and people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common SSRI side effects include nausea, headache, dry mouth, tiredness and sleep or sexual problems, which often ease over time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "SNRIs can raise blood pressure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antidepressants should not be stopped suddenly without talking to the provider, as withdrawal symptoms can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antidepressants are not addictive, though stopping suddenly can cause withdrawal symptoms such as dizziness, anxiety and vivid dreams.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antidepressants should not be used in children and need extra caution in teenagers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fluoxetine is the only SSRI that can be given to under-eighteens, and only with specialist approval.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Group mindfulness is recommended as an option for less severe depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "St John's wort is not recommended by doctors because its strength varies and it may interact with other medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Light therapy has been shown to work for seasonal affective disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Electroconvulsive therapy and magnetic stimulation may be considered for severe depression or when other treatments fail.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People can refer themselves to talking therapy services without seeing a doctor, though waits can be long.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Research is aimed at matching treatments to individuals and helping people with treatment-resistant depression.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment choice should consider side effects, local availability and personal preference.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Prevention programmes have been shown to reduce depression.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Examples include school programmes for positive coping, support for parents of children with behaviour problems and exercise programmes for older adults.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most cases of depression cannot be prevented.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Healthy habits such as regular exercise, a steady sleep routine and managing stress can benefit mental health long term.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Getting help at the earliest sign of a problem helps manage symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Researchers are exploring new ways to prevent depression.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Depression can lead to suicide.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can cause problems at school or work and strain relationships.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can create more stress and dysfunction and make the person's life situation worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depression can make existing physical conditions harder to manage and worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking more alcohol to cope can make depression worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Withdrawing from friends and family can deepen low mood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keeping up enjoyable activities and staying connected with friends and family can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular exercise, even a short walk, is recommended.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping regular eating and sleeping habits is advised.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cutting down on alcohol helps, and illicit drugs can make depression worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Giving up smoking and eating healthily are also suggested.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talking to someone trusted about feelings is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups and self-help books can help people understand their depression and feel supported.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Depression may need long-term treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antidepressants are usually continued for some time after symptoms ease, and people with past episodes may need them long term with regular reviews.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people have gone through similar struggles and found help, so a person is not alone.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek care if you have symptoms of depression.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms last most of the day, every day, for more than two weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not delay, because earlier help leads to earlier recovery.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms are not improving or mood is affecting work, interests or relationships.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek help if you have thoughts of suicide or self-harm.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low mood that passes after a short time may not be depression.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact a doctor if antidepressant withdrawal symptoms do not improve or get worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is depression the same as feeling sad?",
+   "claim": "No. Depression is longer lasting and more disruptive than ordinary sadness or a few low days.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long must symptoms last to count as depression?",
+   "claim": "Symptoms are present most of the day, nearly every day, for at least two weeks.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes depression?",
+   "claim": "There is usually no single cause. Life events, genes, personality, illness and other factors can combine.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can depression be treated?",
+   "claim": "Yes. Talking therapy, medicines or both are effective, and self-care helps.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do I always need antidepressants?",
+   "claim": "No. They are not needed for mild depression and are mainly used for moderate or severe depression.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is there a test for depression?",
+   "claim": "There is no physical test. Diagnosis rests on questions about symptoms and daily life, with tests to rule out other conditions.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is depression different from grief?",
+   "claim": "Yes. Grief is a natural response to loss and usually eases with time, while depression is an illness.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can depression be prevented?",
+   "claim": "Sources differ. Prevention programmes can reduce it, but most cases cannot be prevented, though healthy habits help.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does depression affect women more than men?",
+   "claim": "Yes. It is more common in women, though men may show it as anger or irritability.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can depression happen after having a baby?",
+   "claim": "Yes. Postnatal or postpartum depression can affect new mothers and also fathers or partners.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Whether depression can be prevented",
+   "detail": "One page says prevention programmes have been shown to reduce depression. Another says most cases cannot be prevented, though healthy habits help long term.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Where treatment starts",
+   "detail": "One page says psychological treatments are the first treatments, while another lists watchful waiting, exercise and guided self-help first for mild depression. Both agree antidepressants are not the starting point for mild depression.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India or South Asia specific information, so india_context is empty.",
+  "No page lists emergency warning signs other than suicidal thoughts and immediate danger of self-harm.",
+  "No page gives long-term outlook figures or relapse rates.",
+  "Details of depression in children and teenagers are limited to brief mentions.",
+  "Page S4 is a short overview with mostly research and resource links and adds little clinical detail.",
+  "Hotlines and services specific to the UK and US on the pages were not recorded."
+ ],
+ "aliases": [
+  "depressive disorder",
+  "major depressive disorder",
+  "clinical depression",
+  "unipolar depression",
+  "persistent depressive disorder",
+  "dysthymia",
+  "manic depression (bipolar disorder)",
+  "winter depression (seasonal affective disorder)"
+ ],
+ "stats": {
+  "claims": 151,
+  "multi_source": 75
+ }
+}

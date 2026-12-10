@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"No other complications are described.\" reads as meta wording about the source material.",
+   "fix": "Remove the sentence or say plainly that vision loss is the main complication."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"If glaucoma is suspected, you should be sent to an eye specialist\" is slightly broader than the notes, which refer people told they have glaucoma to a specialist.",
+   "fix": "Say that people told they have glaucoma are referred to a specialist eye doctor for further tests."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "The gloss \"uveitis (swelling inside the eye)\" is not in the notes.",
+   "fix": "Keep the term without the gloss, or confirm the gloss is accurate."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Treatment can slow or stop further damage\" picks the stronger of the conflicting statements.",
+   "fix": "Use \"Treatment can slow damage and early treatment can often stop it\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, conflicts and gaps are stated, and urgent signs are clear, with only minor wording points.",
+ "reviewed_at": "2026-12-09T18:23:04.621Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

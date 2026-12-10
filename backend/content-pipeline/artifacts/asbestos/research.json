@@ -1,0 +1,486 @@
+{
+ "slug": "asbestos",
+ "name": "Asbestos",
+ "category": "respiratory",
+ "researched_at": "2026-12-05T09:00:20.173Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Asbestos",
+   "url": "https://medlineplus.gov/asbestos.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 4383,
+   "content_hash": "bde1ebe252090f67",
+   "published": "2024-09-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Asbestos",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/asbestos",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 13935,
+   "content_hash": "2ed115e07c03b3de",
+   "published": "2026-08-11",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Asbestos is a group of naturally occurring minerals made of long, thin fibres.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It was widely used, for example as insulation and in building materials, because it is strong and heat resistant.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It occurs naturally in the environment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "All forms of asbestos, including chrysotile, cause cancer in humans.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asbestos can cause deaths and serious ill-health in workers and others exposed to the fibres.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asbestos-related diseases can be prevented.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are six main forms, and the main form in current use is chrysotile, or white asbestos.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Asbestos fibres are too small to see.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When asbestos is disturbed, fibres can float in the air and be breathed in, and some lodge in the lungs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High exposure over a long time lets fibres build up in the lungs, causing scarring and inflammation that can affect breathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is a long delay between exposure and the development of disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lung diseases linked to asbestos usually develop over many years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fibres are released where asbestos products are degraded, for example during maintenance, demolition and waste disposal.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Asbestosis is scarring (fibrosis) of the lungs that makes it hard to breathe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mesothelioma is a rare cancer of the lining of the lungs or abdomen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lung cancer is linked to asbestos.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asbestos also causes cancer of the larynx and ovaries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are six main forms of asbestos, all judged to cause cancer in humans.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Breathing in asbestos fibres over a long period causes asbestos-related disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure comes from mining and processing asbestos and from making and using asbestos-containing products.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Products include vehicle brake shoes, brake pads and clutches, and building materials such as asbestos-cement roof tiles.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who become ill from asbestos are usually exposed at work over long periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone in construction, maintenance or demolition of buildings containing asbestos is potentially at risk, even decades after installation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A substantial share of manual construction workers globally are thought to be exposed, though the evidence is of low quality and more study is needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone trimming or fitting asbestos-containing products is potentially at risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking cigarettes increases the risk of asbestos-related lung disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Combined exposure to tobacco smoke and asbestos greatly raises lung cancer risk, and heavier smoking brings more risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some deaths and ill health are attributed to exposure outside the workplace.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Damage to buildings from natural disasters is a particular concern where asbestos building materials were used.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Asbestos disease can affect breathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scarring in asbestosis makes breathing difficult.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Asbestos causes chronic respiratory diseases and other adverse effects on the lungs.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Early diagnosis is a stated aim, and WHO supports improving early diagnosis services for asbestos-related diseases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Registries of exposed people and medical surveillance of exposed workers are recommended.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "WHO supports improving treatment and rehabilitation services for asbestos-related diseases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pages do not describe specific medical treatments for individual asbestos diseases.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "The most efficient prevention is to stop using all forms of asbestos.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "More than 50 WHO member states have legally banned asbestos use.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low-hazard materials can replace asbestos, including many non-fibre conventional building materials.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many fibre substitutes for chrysotile pose relatively low hazard, though some were found to have high cancer hazard.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Workers need protection during maintenance where asbestos is in place and during removal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Waste containing asbestos should be treated as hazardous waste.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking cigarettes increases risk, so not smoking helps.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Awareness-raising, disease surveillance and training for medical staff, labour inspectors and occupational health professionals need long-term maintenance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Information about the hazards of asbestos-containing materials should be provided.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asbestos at home or in buildings should not be disturbed because fibres can become airborne.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Asbestos can lead to asbestosis, mesothelioma and lung cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Occupational asbestos exposure causes more than 200 000 deaths each year globally, over 70% of deaths from work-related cancers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asbestos exposure causes a loss of nearly 4 million disability-adjusted life years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Deaths and ill health will continue for many years even after a country bans asbestos, due to the long latency.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Asbestos-related diseases develop over many years after exposure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposed workers benefit from medical surveillance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Workers will need protection from asbestos during building maintenance or removal for many years to come.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "People with possible asbestos exposure and breathing problems should speak to a health care provider.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is asbestos?",
+   "claim": "A group of naturally occurring mineral fibres once widely used in insulation and building materials.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why is asbestos harmful?",
+   "claim": "Its tiny fibres can be inhaled, lodge in the lungs and cause scarring, inflammation and cancer.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which diseases does asbestos cause?",
+   "claim": "Asbestosis, mesothelioma, lung cancer, and cancers of the larynx and ovaries.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is any form of asbestos safe?",
+   "claim": "No, all forms including chrysotile are judged to cause cancer.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Workers in mining, construction, maintenance, demolition and asbestos product manufacturing.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does smoking make it worse?",
+   "claim": "Yes, smoking increases the risk and raises lung cancer risk when combined with asbestos.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long until disease appears?",
+   "claim": "Disease usually appears many years after exposure.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can asbestos disease be prevented?",
+   "claim": "Yes, mainly by ending asbestos use and preventing exposure.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How many countries have banned asbestos?",
+   "claim": "More than 50 WHO member states have prohibited it.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Specific symptoms of each asbestos disease",
+  "Specific medical treatments",
+  "Information specific to India or South Asia",
+  "Specific diagnostic tests",
+  "Emergency warning signs"
+ ],
+ "aliases": [
+  "chrysotile",
+  "white asbestos"
+ ],
+ "stats": {
+  "claims": 54,
+  "multi_source": 10
+ }
+}

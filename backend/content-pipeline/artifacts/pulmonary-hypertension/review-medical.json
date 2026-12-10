@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"One source calls it uncommon\" - the notes say the condition is described as rare. The notes are also internally inconsistent about which page says this (the overview note cites S2, the conflict note says one page calls it rare and the other does not describe frequency).",
+   "fix": "Use the notes' word, \"rare\", and keep the attribution as \"one source\"."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention / living_with",
+   "problem": "\"The sources we used do not describe...\" and \"The sources we used give no survival figures\" are meta statements about sources that the reader cannot see.",
+   "fix": "Reword for the reader, for example \"There is no known way to prevent pulmonary hypertension\" is too strong, so say \"A way to prevent it is not described here\", and \"Survival figures are not given here; ask your specialist\"."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"harm the heart's right-hand pumping chambers\" - the notes say the right side of the heart. \"Chambers\" (plural) is a small gloss beyond the notes.",
+   "fix": "Use \"the right side of the heart\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NHS page is dated May 2023, so treatment details such as newer procedures may have been updated."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Faithful to the notes with no doses, clear emergency signs and an explicit instruction not to stop medicines alone; only minor wording points.",
+ "reviewed_at": "2026-12-06T05:00:58.481Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

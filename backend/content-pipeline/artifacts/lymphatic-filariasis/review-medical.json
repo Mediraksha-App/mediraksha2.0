@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "The gloss \"a set of illnesses that mostly affect poorer regions\" describes neglected tropical diseases as a group. The notes only say that this disease hits poor communities hardest.",
+   "fix": "Drop the gloss, or say only that lymphatic filariasis hits poor communities hardest."
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "The silent, sudden-attack and long-term forms are described twice, once in the symptoms part and again in the types part.",
+   "fix": "Keep one statement of the three forms."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The meta line has been removed, as required. However, the article no longer tells readers plainly that no specific emergency signs, and no advice on urgent care for flare-ups, are given for this condition (both are listed as gaps).",
+   "fix": "Optionally add one plain sentence without meta wording, e.g. 'No specific emergency warning signs are known for this condition; see a doctor about any flare-up.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The meta line about emergency signs is gone. Every claim, name and the DEC conflict match the notes, with no doses or numbers added, and only minor wording points remain.",
+ "reviewed_at": "2026-12-10T06:23:23.063Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

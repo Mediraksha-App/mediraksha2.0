@@ -1,0 +1,513 @@
+{
+ "slug": "toxoplasmosis",
+ "name": "Toxoplasmosis",
+ "category": "infectious",
+ "researched_at": "2026-12-05T09:00:27.519Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Toxoplasmosis",
+   "url": "https://medlineplus.gov/toxoplasmosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 4847,
+   "content_hash": "ecad5113b555b7be",
+   "published": "2025-12-20",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Toxoplasmosis",
+   "url": "https://www.nhs.uk/conditions/toxoplasmosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 4506,
+   "content_hash": "cfbd3c1f6ba10cd8",
+   "published": "2023-08-25",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Toxoplasmosis is an infection caused by a parasite called Toxoplasma gondii.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is a common infection that people can pick up from infected cat faeces or infected meat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most infected people never become ill, but the parasite can cause serious problems in some people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Over 60 million people in the United States are said to carry the parasite.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The people most at risk of serious problems are those with weak immune systems and babies whose mothers get infected for the first time during pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Serious problems can involve damage to the brain, eyes and other organs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The infection is usually not serious and normally gets better on its own.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "If the infection passes from a pregnant woman to her baby, it can cause serious complications for the baby.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In people with weakened immunity, the infection may affect the eyes, brain, heart or lungs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A mother who is infected for the first time while pregnant can pass problems on to her unborn baby.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Congenital toxoplasmosis is the form present in babies who were infected before birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most infections cause no symptoms, while a smaller group have flu-like illness and a few have more serious symptoms.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Contact with waste from an infected cat can lead to infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating meat that is raw or not cooked well enough can cause infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Using utensils or cutting boards that have touched contaminated raw meat can spread the parasite.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking contaminated water can cause infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An infected organ transplant or blood transfusion can pass on the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Soil contaminated by cat faeces can be a source of infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The infection cannot be caught by stroking a cat, owning a cat, or contact with a person who has the infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Catching the infection during pregnancy raises the risk of serious problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having a weakened immune system, for example from HIV or chemotherapy, raises the risk of serious problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking immunosuppressant medicines is an example of a weakened immune system that increases risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having more severe symptoms such as confusion, blurred vision or slurred speech marks a higher-risk situation.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Toxoplasmosis usually causes no symptoms and most people do not know they have had it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have flu-like symptoms including fever, headache, sore throat, body aches, swollen glands, tiredness and nausea or vomiting.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "More serious symptoms can include confusion, blurred vision, slurred speech and unsteady walking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people who carry the parasite do not get sick.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden confusion or sudden slurred speech needs emergency help right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blurred vision or difficulty walking calls for urgent medical advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone pregnant or with a weakened immune system who has any symptoms of toxoplasmosis should seek urgent advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person with emergency signs should not drive themselves; someone else should drive them or an ambulance should be called, and they should bring their medicines.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may use blood tests to check whether a person has been infected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A toxoplasma blood test is a recognised test for this infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If a pregnant woman tests positive, she can be referred for more tests to see whether the baby has been infected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infection of the baby is described as very rare.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people with toxoplasmosis get better without treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines are available for pregnant women and for people with weak immune systems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines including antibiotics are usually given to people who are pregnant, have weak immunity, or have eye symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Newborn babies with toxoplasmosis are treated with antibiotics and sometimes other medicines for symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person who is seriously ill may need treatment in hospital.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wearing gloves while gardening and washing hands afterwards helps avoid infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Washing hands before preparing food and before eating helps prevent infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Washing hands, knives and chopping boards well after handling raw meat reduces risk.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Washing fruit and vegetables well removes traces of soil that may carry the parasite.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cooking meat thoroughly, especially lamb, pork and venison, helps prevent infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid raw or undercooked meat and cured meats.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid cat faeces in litter and soil where possible; use gloves for litter trays and wash hands afterwards.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unpasteurised goats' milk and products made from it should be avoided, and pregnant sheep or lambs should not be touched.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cats should not be fed raw or undercooked meat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These precautions matter most for people who are pregnant or have a weakened immune system.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Infection during pregnancy can cause miscarriage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infection that spreads to the baby can cause serious complications.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In weakened immunity, eyes, brain, heart or lungs can be affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Complications can include damage to the brain, eyes and other organs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Because most people recover without treatment, many need no ongoing management.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who are pregnant or have weak immunity can lower their risk by following food and hygiene precautions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breastfeeding and toxoplasmosis is covered by dedicated guidance for mothers.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor soon if you are pregnant or have a weakened immune system and have any symptoms of toxoplasmosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek medical help if you have blurred vision or difficulty walking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pregnant woman can also contact her midwife for advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get emergency help immediately for sudden confusion or slurred speech.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes toxoplasmosis?",
+   "claim": "It is caused by the parasite Toxoplasma gondii, usually picked up from cat faeces, undercooked meat, contaminated water or soil.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I catch toxoplasmosis from petting a cat?",
+   "claim": "No, stroking or owning a cat does not spread it, though contact with cat faeces can.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Does toxoplasmosis always need treatment?",
+   "claim": "No, most people recover without treatment, but medicines are given to pregnant women, people with weak immunity and those with eye symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why is toxoplasmosis a concern in pregnancy?",
+   "claim": "It can cause miscarriage and can cause serious complications if it reaches the baby.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can toxoplasmosis spread through blood or organ donation?",
+   "claim": "Yes, an infected organ transplant or blood transfusion can pass it on.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can I prevent toxoplasmosis?",
+   "claim": "Cook meat well, wash hands, produce and kitchen tools, and avoid cat faeces.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can toxoplasmosis spread from person to person?",
+   "claim": "Contact with an infected person does not spread it.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Duration of illness and recovery time",
+  "Long-term outlook after congenital infection",
+  "Specific diagnostic test details beyond blood tests",
+  "India-specific information",
+  "Vaccination"
+ ],
+ "aliases": [
+  "Toxoplasma infection",
+  "congenital toxoplasmosis"
+ ],
+ "stats": {
+  "claims": 61,
+  "multi_source": 10
+ }
+}

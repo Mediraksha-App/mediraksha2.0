@@ -1,0 +1,595 @@
+{
+ "slug": "cataract",
+ "name": "Cataract",
+ "category": "eye",
+ "researched_at": "2026-12-04T17:54:47.406Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cataracts - NHS",
+   "url": "https://www.nhs.uk/conditions/cataracts/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 3768,
+   "content_hash": "d5438c83f909f7df",
+   "published": "2025-03-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Cataract - MedlinePlus",
+   "url": "https://medlineplus.gov/cataract.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 8745,
+   "content_hash": "661a1e0ccccd2766",
+   "published": "2025-11-25",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A cataract is a clouding of the normally clear lens inside the eye, which leads to blurred vision and, if untreated, loss of sight.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cataracts mostly affect older adults and can be treated with surgery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cataracts can affect one or both eyes, and symptoms may differ between the two eyes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cataract does not spread from one eye to the other.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cataracts are very common in older adults; one source says that by age 80 more than half of Americans have one or have had surgery for one.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The cloudy lens blocks light from reaching the back of the eye, making it harder to see clearly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most cataracts form as part of normal ageing, when protein in the lens clumps together.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Over time the protein clumps grow larger and thicker, so vision gets worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The lens may turn yellow or brown, which changes how colours are seen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cataracts usually develop slowly, so symptoms appear gradually.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The pages mainly describe age-related cataract in adults; they note that cataracts in children are covered separately.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Most cataracts come from the normal ageing process.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cataracts can also develop after an eye injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cataracts can develop after surgery on the eye for another condition, such as glaucoma.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Being aged 60 or over raises the chance of cataracts, and the risk keeps rising with age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A past eye injury or eye surgery increases the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having another eye condition, such as uveitis or being very short-sighted, can raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term use of steroid medicines increases the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking increases the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having a parent, brother or sister with cataracts increases the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being a woman is listed as a risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lots of unprotected sun exposure raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term conditions such as type 2 diabetes, severe dermatitis and high blood pressure can increase risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetes in general is named as a health problem that raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking excessive amounts of alcohol is listed as a risk factor.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Blurred or cloudy vision is a common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Trouble seeing at night is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People may find reading, watching television or other daily tasks harder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eyes may be uncomfortable in, or sensitive to, bright light and glare.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Glare from headlights, lamps or sunlight can seem too bright.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Double vision can occur, and one source says it may fade as the cataract grows larger.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Glowing rings (halos) may appear around lights.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Colours can look faded, especially blue.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People may need their glasses or contact lens prescription changed more often than usual.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cataracts may go unnoticed at first because they develop slowly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These symptoms can also point to other eye problems, so they should be discussed with a health provider.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A comprehensive eye exam is the best way to check for cataracts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The provider runs several tests of vision and eye health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A dilated eye exam uses special drops to widen the pupils so the provider can see the tissues at the back of the eye clearly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An optician who suspects cataracts will refer the person to an eye specialist for more tests or treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular eye exams matter because cataracts can be missed early on.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Cataracts usually do not need treatment straight away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stronger glasses and brighter lighting may help for a while.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery is the only way to remove a cataract.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery becomes an option when cataracts interfere with daily activities such as reading, driving or watching television.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The decision on surgery depends on how much the cataract affects daily life and whether one or both eyes are involved.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In surgery the cloudy lens is replaced with an artificial lens called an intraocular lens (IOL).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cataract surgery is done under local anaesthetic, so the person is awake but feels no pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people can go home the same day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When both eyes have cataracts, they are treated on separate days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There may be a wait for surgery, and the eye specialist can say how long.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For most people surgery improves vision.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wearing sunglasses and a wide-brimmed hat to block ultraviolet sunlight may help delay cataracts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Protecting the eyes from injury, for example when using power tools or playing certain sports, is advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating a healthy diet with plenty of fruit, vegetables, leafy greens, nuts and whole grains is suggested.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People worried about their risk can ask their provider what they can do to lower it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment, cataracts eventually cause sight loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated cataracts can lead to severe or even permanent vision loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious complications of cataract surgery are rare.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Cataracts get worse over time, so vision usually declines gradually.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stronger glasses and brighter reading light can help in the early stages.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Recovery from cataract surgery is quick.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Whether someone can keep driving depends on whether their eyesight meets the legal minimum standard; an optician can advise if unsure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular eye exams help catch changes early.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See an optician or eye care provider if you notice symptoms of cataracts.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talk to a provider about symptoms such as blurry vision or halos, since they could also signal other eye problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Discuss surgery with a doctor or eye specialist when cataracts start to get in the way of everyday activities.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is a cataract?",
+   "claim": "It is a clouding of the eye's clear lens that blocks light and makes vision blurry.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes cataracts?",
+   "claim": "Most come from ageing, when lens protein clumps together; eye injury or eye surgery can also cause them.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the first signs of a cataract?",
+   "claim": "Blurred vision, trouble seeing at night, glare, halos around lights, faded colours and frequent glasses changes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can a cataract spread from one eye to the other?",
+   "claim": "No, a cataract does not spread between eyes, though both eyes can be affected.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can cataracts be treated without surgery?",
+   "claim": "Stronger glasses and brighter light may help early on, but only surgery removes a cataract.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is cataract surgery done?",
+   "claim": "The cloudy lens is replaced with an artificial lens under local anaesthetic, and most people go home the same day.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is cataract surgery safe?",
+   "claim": "Recovery is quick and serious complications are rare.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How are cataracts diagnosed?",
+   "claim": "Through a comprehensive eye exam including a dilated eye exam.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can cataracts be prevented?",
+   "claim": "Sunglasses, a wide-brimmed hat, eye protection from injury and a healthy diet may help lower risk or delay them.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What happens if a cataract is left untreated?",
+   "claim": "It gets worse over time and can cause severe or permanent vision loss.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is more likely to get cataracts?",
+   "claim": "Older adults, smokers, people with diabetes, a family history, past eye injury or surgery, long-term steroid use or heavy sun exposure.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Types of cataract (such as nuclear, cortical or congenital forms) are not described in detail",
+  "No emergency warning signs are listed on either page",
+  "No India or South Asia specific information",
+  "Specific surgical risks and recovery steps are not detailed",
+  "Long-term outlook after surgery beyond improved vision is not described"
+ ],
+ "aliases": [
+  "cataracts"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 28
+ }
+}

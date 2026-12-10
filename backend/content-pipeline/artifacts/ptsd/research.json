@@ -1,0 +1,703 @@
+{
+ "slug": "ptsd",
+ "name": "Post-traumatic stress disorder (PTSD)",
+ "category": "mental-health",
+ "researched_at": "2026-12-09T17:51:31.692Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Post-traumatic stress disorder (PTSD)",
+   "url": "https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/overview/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8493,
+   "content_hash": "da70057015457ef8",
+   "published": "2026-04-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Post-traumatic stress disorder",
+   "url": "https://medlineplus.gov/posttraumaticstressdisorder.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10628,
+   "content_hash": "c67cad6600ecb232",
+   "published": "2023-10-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Post-traumatic stress disorder",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/post-traumatic-stress-disorder",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14544,
+   "content_hash": "7c61f361d668fc87",
+   "published": "2026-09-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Post-traumatic stress disorder (PTSD)",
+   "url": "https://www.nhs.uk/mental-health/conditions/ptsd-post-traumatic-stress-disorder/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8493,
+   "content_hash": "da70057015457ef8",
+   "published": "2026-04-08",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Post-traumatic stress disorder (PTSD) is a mental health condition that can follow a very frightening, stressful or distressing event.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people exposed to a potentially traumatic event do not go on to develop PTSD.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling distress after a traumatic event is common and does not by itself mean a person has PTSD.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "PTSD usually gets better for most people, but for some it is more severe and lasts longer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatments exist and are effective, but many people in low- and middle-income countries never seek any treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Barriers to care include not knowing PTSD can be treated, few mental health services, stigma and a shortage of trained providers.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Fear during a traumatic event sets off the body's fight-or-flight response, which raises alertness, heart rate and breathing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people recover from this naturally with time, but people with PTSD stay stressed and frightened long after the event.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding reminders may feel helpful but can make re-experiencing symptoms stronger over time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "PTSD comes from social, psychological and biological factors acting together.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Complex PTSD (CPTSD) has the same main symptoms as PTSD plus extra difficulties with emotions, self-image and relationships.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Complex PTSD can follow child abuse or neglect, ongoing domestic abuse, or repeatedly witnessing violence.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "PTSD symptoms are grouped into re-experiencing, avoidance, arousal and reactivity, and changes in thinking and mood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "PTSD is caused by living through a traumatic event, such as a serious accident, assault, abuse, war or a very difficult birth.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Trauma can come from a serious health problem such as intensive care, or from some jobs such as police or healthcare work.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may have lived the event, seen it happen to someone else, or heard about it happening to someone close.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Events that are not strictly dangerous, such as the sudden death of a loved one, can also lead to PTSD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Researchers do not know why some people develop PTSD and others do not.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "PTSD rates are higher after exposure to war or violent conflict and after sexual violence.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Women are more likely to develop PTSD than men.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Earlier trauma, including trauma in childhood, raises the chance of PTSD.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having little or no social support after the event raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A traumatic event that lasts a long time or is repeated raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling horror, helplessness or extreme fear during the event raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Extra stress afterwards, such as loss of a loved one, injury, or loss of a job or home, raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A history of mental illness or substance use raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of mental health conditions, younger age and lower education can increase the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A serious physical injury during the event, or seeing harm done to others, can increase the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "PTSD can develop at any age.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is repeated distressing thoughts about the event, as flashbacks, intrusive images, or nightmares.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flashbacks can make a person feel or act as if the event is happening again.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoidance means staying away from people, places, thoughts or feelings that remind the person of the event.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hypervigilance means feeling very anxious and always looking out for danger, even when not at risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being easily startled, tense or on edge, and having trouble sleeping or angry outbursts are common.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low mood, irritability, losing interest in enjoyed activities and negative thoughts about oneself can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people cannot fully remember the traumatic event.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Guilt or blame, and trouble concentrating, can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headaches, tummy problems or pain with no physical cause can occur, and may be more common in some cultures.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can begin straight after the event or months or years later, and they may come and go.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In many people symptoms begin immediately or within a month of the event.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In children, symptoms can include re-enacting the event in play, bad dreams, sleep problems and wetting the bed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children may lose interest in usual activities, talk about death, have tummy aches and headaches, and blame themselves.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "If someone is having a mental health crisis or emergency, they should get urgent help straight away.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If doctors worry a person may harm themselves or others, hospital stay or home crisis team support may be needed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and then refers the person to a mental health specialist.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The specialist asks about mood, behaviour, health and family history.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A provider experienced with mental illness does a mental health screening and may also do a physical exam.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms must cause great distress or interfere with work, home or social life to count as PTSD.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A diagnosis needs symptoms from several groups lasting at least a month.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatments are talk therapy, medicines, or both.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Trauma-focused cognitive behavioural therapy and eye movement desensitisation and reprocessing (EMDR) are the main therapies named.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Psychological therapy is the first choice and can be given one-to-one or in groups, in person or online.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some therapies use safe, supported exposure to memories of the event.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines are usually an antidepressant and can cause side effects.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other medicines may help with sleep problems and nightmares.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A treatment that works for one person may not work for another.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person should not stop a PTSD medicine unless a doctor says so, even if they feel better.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some PTSD medicines are not safe in pregnancy, so tell the doctor about pregnancy or plans for it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Self-help manuals, websites and apps can also deliver some therapies.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Support from friends, family or a support group lowers the risk of PTSD.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a coping strategy and being able to act despite fear are protective resilience factors.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "People with PTSD may also have depression, anxiety, substance use problems and suicidal thoughts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Physical tension and harmful alcohol use linked to PTSD are also risk factors for physical illness such as heart disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keeping normal daily routines as far as possible is advised.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talking to trusted people about the event, when ready, can help.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A diary can help spot triggers for flashbacks such as certain smells or sounds.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing exercises and stress management skills can help.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Staying active and exercising regularly are advised.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Healthy sleep habits and a balanced diet are advised.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding recreational drugs and too much alcohol is advised, since they can make symptoms worse.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support groups can help, but forum comments are personal experience and not medical advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Charities offer support for people with PTSD and for their families and carers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have PTSD symptoms or if treatment is not helping.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If symptoms last longer than four weeks, cause great distress or disrupt work or home life, PTSD may be present.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you are worried about someone else, encourage them to speak to a doctor.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is PTSD?",
+   "claim": "PTSD is a mental health condition that can develop after a very frightening or distressing event.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does everyone who goes through trauma get PTSD?",
+   "claim": "No, most people exposed to traumatic events do not develop PTSD and most recover naturally.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When do PTSD symptoms start?",
+   "claim": "Symptoms often start soon after the event but can appear months or years later.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is PTSD treated?",
+   "claim": "Trauma-focused therapy, EMDR and medicines, usually antidepressants, are the main treatments.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can PTSD get better?",
+   "claim": "It usually gets better for most people, though some have more severe or longer-lasting symptoms.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is complex PTSD?",
+   "claim": "It shares PTSD symptoms but follows ongoing or repeated trauma and adds problems with emotions, self-image and relationships.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Who is more likely to develop PTSD?",
+   "claim": "Women, people with earlier trauma and people with little social support afterwards are more likely.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Timing of symptom onset",
+   "detail": "One page says symptoms typically begin immediately or within one month of the event, while others say they can also appear months or years later.",
+   "src": [
+    "S3",
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page names India or South Asia.",
+  "No page lists specific emergency signs beyond a mental health crisis or risk of harm.",
+  "No page gives overall recovery rates in a form comparable across pages.",
+  "No page covers how to support a child with PTSD in detail.",
+  "Pages S1 and S4 are the same NHS page, so claims from them count as one page.",
+  "Navigation and boilerplate text was ignored."
+ ],
+ "aliases": [
+  "PTSD",
+  "post-traumatic stress",
+  "complex PTSD (CPTSD)"
+ ],
+ "stats": {
+  "claims": 75,
+  "multi_source": 45
+ }
+}

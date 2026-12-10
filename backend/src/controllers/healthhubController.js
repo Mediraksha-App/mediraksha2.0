@@ -11,6 +11,7 @@ import {
   HealthHubError, validateConditionPayload, listAdminConditions, getAdminCondition, createCondition,
   updateCondition, transitionCondition, upsertCategory, listSources, updateSource,
   listVersions, getVersion, discardRevision, getReviewQueue, createSource, rollbackToVersion, acceptReview, acceptAllReviews,
+  listPipelineDraftPreviews, getPipelineDraftPreview,
 } from '../services/healthhub/healthhubAdminService.js';
 import {
   runMonitor, getMonitorStatus, listTasks, createManualTask, resolveTask,
@@ -162,6 +163,22 @@ export const adminList = wrap('admin-list', async (req, res) => {
   const idList = ids ? String(ids).split(',').map((x) => parseInt(x, 10)).filter((n) => Number.isInteger(n) && n > 0).slice(0, 50) : undefined;
   const result = await listAdminConditions({ status: status && String(status), q: q && String(q).slice(0, 100), page, limit, ids: idList });
   res.json({ success: true, data: result.items, pagination: result.pagination });
+});
+
+export const adminPipelineDrafts = wrap('admin-pipeline-drafts', async (req, res) => {
+  const result = await listPipelineDraftPreviews({
+    q: req.query.q && String(req.query.q),
+    page: req.query.page,
+    limit: req.query.limit,
+  });
+  res.json({ success: true, data: result.items, pagination: result.pagination });
+});
+
+export const adminPipelineDraftPreview = wrap('admin-pipeline-draft-preview', async (req, res) => {
+  if (!SLUG_RE.test(req.params.slug)) return notFound(res, 'Draft');
+  const draft = await getPipelineDraftPreview(req.params.slug);
+  if (!draft) return notFound(res, 'Draft');
+  res.json({ success: true, data: draft });
 });
 
 export const adminGet = wrap('admin-get', async (req, res) => {

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"These worldwide figures cover all fractures combined\" refers to figures, but the paragraph gives only a trend, not figures.",
+   "fix": "Say the worldwide trends described cover all fractures combined, not fragility fractures alone."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Osteoporosis is a major cause of fragility fractures\" repeats the overview, and \"Hip and spine fractures are considered the most serious\" repeats the types section in complications.",
+   "fix": "Trim the repeated sentences."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Breaks in the small bones of the spine\" adds the word \"small\", which the notes do not use.",
+   "fix": "Say \"Breaks in the bones of the spine\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The earlier major issue is fixed (the sentence about little clear guidance on confirming a broken bone is gone) and the earlier minor wording on missed periods and worldwide estimates is corrected; only minor wording issues remain and every claim is supported by the notes.",
+ "reviewed_at": "2026-12-10T06:44:07.919Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 3
+}

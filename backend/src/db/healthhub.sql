@@ -299,3 +299,34 @@ CREATE INDEX IF NOT EXISTS idx_health_catalog_status ON health_source_catalog(st
 ALTER TABLE health_source_catalog DROP CONSTRAINT IF EXISTS health_source_catalog_source_key_check;
 ALTER TABLE health_source_catalog ADD CONSTRAINT health_source_catalog_source_key_check CHECK (source_key IN ('nhs','medlineplus','who'));
 
+
+-- Content pipeline (phase 6): richer article structure. Three new section types are allowed in addition to the
+-- original ten; existing rows are untouched. Re-applied only when the constraint does not yet know them.
+DO $$
+BEGIN
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_constraint
+     WHERE conname = 'health_condition_sections_section_type_check'
+       AND pg_get_constraintdef(oid) LIKE '%living_with%'
+  ) THEN
+    ALTER TABLE health_condition_sections DROP CONSTRAINT IF EXISTS health_condition_sections_section_type_check;
+    ALTER TABLE health_condition_sections ADD CONSTRAINT health_condition_sections_section_type_check
+      CHECK (section_type IN ('overview','understanding','symptoms','causes','risk_factors','types','diagnosis','treatment',
+                              'complications','prevention','living_with','when_to_seek_care','faq'));
+  END IF;
+END $$;
+
+-- Content pipeline: editorial metadata and the latest automated quality report for each article. Never public;
+-- it does not affect publication (status / review fields on health_conditions stay the only publication gate).
+CREATE TABLE IF NOT EXISTS health_article_meta (
+  condition_id     INTEGER PRIMARY KEY REFERENCES health_conditions(id) ON DELETE CASCADE,
+  seo_title        VARCHAR(120),
+  meta_description VARCHAR(320),
+  keywords         TEXT[] NOT NULL DEFAULT '{}',
+  reading_minutes  INTEGER,
+  pipeline_status  VARCHAR(40) NOT NULL DEFAULT 'not_started',
+  quality          JSONB NOT NULL DEFAULT '{}',
+  claim_map        JSONB NOT NULL DEFAULT '{}',
+  pipeline_run_at  TIMESTAMP,
+  updated_at       TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

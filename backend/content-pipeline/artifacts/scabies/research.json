@@ -1,0 +1,694 @@
+{
+ "slug": "scabies",
+ "name": "Scabies",
+ "category": "skin",
+ "researched_at": "2026-12-09T17:51:32.310Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Scabies",
+   "url": "https://www.nhs.uk/conditions/scabies/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4997,
+   "content_hash": "9cba89c28dc6d160",
+   "published": "2023-11-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Scabies",
+   "url": "https://medlineplus.gov/scabies.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4674,
+   "content_hash": "779680be66be5153",
+   "published": "2025-01-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Scabies",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/scabies",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 17095,
+   "content_hash": "1ff62196e315ef18",
+   "published": "2023-05-31",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Scabies is an itchy skin condition caused by tiny mites.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone can get scabies, and it has nothing to do with poor hygiene.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scabies is found all over the world.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is most common in hot tropical places and where many people live close together.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It spreads quickly where crowding means frequent skin-to-skin contact.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scabies is not usually a serious condition, but it does need treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treating scabies early is the best way to stop outbreaks and spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hundreds of millions of people are thought to have scabies at any one time worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scabies has been listed as a neglected tropical disease since 2017.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The mites burrow into the top layer of skin, where the adult female lays eggs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The eggs hatch within days and grow into adult mites within a couple of weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The itch and rash come from an allergic reaction to mite proteins and droppings left in the burrows.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people carry only a small number of mites.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The mites usually die within a few days away from human skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scratching can let bacteria into the skin and lead to skin sores called impetigo.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Besides common scabies, there is a severe form called crusted scabies, also called Norwegian scabies.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crusted scabies tends to affect people with a weakened immune system.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crusted scabies causes a crusted, flaky or scaly rash, often on the elbows, knees, hands and feet.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crusted scabies often does not itch.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crusted scabies is very contagious and carries thousands or millions of mites.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crusted scabies is described as life threatening and can cause secondary infections.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Scabies is caused by the microscopic mite Sarcoptes scabiei.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It spreads through close skin contact, including sexual contact.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scabies can spread among household members and sex partners.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "You cannot catch scabies from pets; pets get a different mite problem called mange.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sharing clothes, towels and bedding can sometimes spread scabies, mostly when the person has crusted scabies.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can take weeks to show, so the mites can spread before the first person has symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who live or work closely together, such as in nurseries, student halls, child-care centres, hospitals and nursing homes, are at more risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A weakened immune system raises the chance of crusted scabies.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children and older people in resource-poor areas are at higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Overcrowded places such as camps for displaced people are at particularly high risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact with someone who has crusted scabies carries the highest risk of passing it on.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeat infestations are common.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is intense itching, especially at night.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A raised rash or pimple-like spots appear on the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiny burrows can be seen as lines in the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash is common between the fingers and around the wrists.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In adults the rash usually spreads over the body but spares the head and neck.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies, young children and older people may get the rash on the head, neck, palms and soles.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Spots are harder to see on brown or black skin but can be felt, and may leave darker marks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scratching can cause sores.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin weeks after the mites first get into the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A health professional usually diagnoses scabies by looking at the rash and finding burrows.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin scrapings or a skin scope can support the diagnosis but are generally not needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Close contacts may have skin signs before they feel any itch.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many other things can cause an itchy rash, so it can be hard to be sure it is scabies.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment is a cream or lotion applied over the whole body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can recommend the cream or lotion for most people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tablets taken by mouth are used in more severe cases and are not for pregnant women or small, light children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment must be repeated because it does not kill the eggs, and newly hatched mites must be killed too.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Everyone in the household should be treated at the same time, even without symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexual partners should also be treated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children under two should see a doctor rather than use pharmacy treatments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell the pharmacist if you are pregnant or breastfeeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clothes, bedding and towels should be washed in hot water and dried in a hot dryer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Items that cannot be washed can be sealed in a bag for a period of days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crusted scabies needs intense treatment with both creams and tablets.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antiseptics or antibiotics are used if the skin becomes infected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment kills the mites quickly, but the itch can carry on for a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Itching may get worse for a week or two after treatment starts.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoid close skin contact with someone who has scabies, especially if they have an itchy rash.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not share bedding, clothing or towels with someone who has scabies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treat all household members when one person has scabies.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After treatment, clean and vacuum or sweep rooms, especially after crusted scabies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Giving whole communities treatment can lower scabies where it is very common.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outbreaks in hospitals, care homes and similar places need early confirmation and public health involvement.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Scratching can cause skin infections such as impetigo.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scabies can make eczema or psoriasis worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin infection can spread deeper and cause abscesses or a bloodstream infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scabies can lead to serious complications such as heart and kidney problems, especially in tropical settings.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney damage after scabies skin infection can last for years in some children.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Adults and older children can go back to work or school once treatment has started, after avoiding close contact for the first day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children under five can go back to nursery a day after the first treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Itching can last for some weeks even after the mites are dead.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a child under two has symptoms or someone in the household has scabies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if the skin may be infected or you also have eczema.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a crusted, flaky rash on elbows, knees, hands or feet.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if itching is still there a few weeks after finishing treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is scabies caused by poor hygiene?",
+   "claim": "No. Anyone can get scabies and it has nothing to do with poor hygiene.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I catch scabies from my pet?",
+   "claim": "No. Pets get a different mite problem called mange.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why does everyone at home need treatment?",
+   "claim": "Symptoms can take weeks to appear, so people may carry and pass on mites without knowing.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Why does scabies itch more at night?",
+   "claim": "The pages say the itch is worse at night but do not explain why.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is scabies treated?",
+   "claim": "Creams or lotions are applied to the whole body and repeated, and the household is treated together.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Why is my skin still itchy after treatment?",
+   "claim": "The itch can last a few weeks after the mites are killed.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Time before symptoms appear",
+   "detail": "One page says the rash can take up to eight weeks to appear; another says symptoms usually begin four to six weeks after infestation.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Spread through bedding and clothes",
+   "detail": "One page advises not sharing bedding, clothing and towels; another says spread this way is unlikely with common scabies but may matter with crusted scabies; a third says it can sometimes happen.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "How long to seal unwashable items",
+   "detail": "One page says at least a few days in a sealed bag; another says about a week.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "How serious scabies is",
+   "detail": "One page calls it not usually serious; another stresses serious complications, mainly in tropical, resource-poor settings.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs for common scabies.",
+  "No page names India or South Asia, so no India context is recorded.",
+  "Why the itch is worse at night is not explained.",
+  "Long-term outlook beyond the itch lasting weeks is not described.",
+  "Navigation and boilerplate text on all pages was ignored."
+ ],
+ "aliases": [
+  "Norwegian scabies (crusted scabies)"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 35
+ }
+}

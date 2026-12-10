@@ -161,6 +161,7 @@ export const seedMoreConditions = async () => {
 
 export const SECTION_TITLES = Object.freeze({
   overview: 'Overview',
+  understanding: 'Understanding the condition',
   symptoms: 'Symptoms',
   causes: 'Causes',
   risk_factors: 'Risk factors',
@@ -169,7 +170,9 @@ export const SECTION_TITLES = Object.freeze({
   treatment: 'Treatment',
   complications: 'Complications',
   prevention: 'Prevention',
+  living_with: 'Living with the condition',
   when_to_seek_care: 'When to seek medical attention',
+  faq: 'Frequently asked questions',
 });
 
 // Called once at startup. Failure is logged and must never stop the server.

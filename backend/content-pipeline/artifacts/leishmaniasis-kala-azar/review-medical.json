@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"If you have signs like these, see a doctor\" is softer than the note that anyone suspected of visceral leishmaniasis should get medical care immediately. The urgency is stated elsewhere but is weakened here.",
+   "fix": "Use 'If you have signs like these, get medical care straight away'."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"No vaccine for people is described\" (also in the FAQ) reads as meta wording and is unclear for readers.",
+   "fix": "Say plainly 'There is no information here on a vaccine for people', or 'No vaccine for people is available to list', in neutral wording that does not point to the source documents."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "FAQ 'What is kala-azar?' gives only the visceral meaning, though the name conflict is explained earlier.",
+   "fix": "Optionally add 'The name is sometimes used for leishmaniasis in general.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The claims match the notes, the kala-azar naming conflict and the lack of listed emergency signs are handled honestly, and there are no doses or cure promises beyond what the notes say. Only minor wording fixes are needed.",
+ "reviewed_at": "2026-12-10T06:04:47.496Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

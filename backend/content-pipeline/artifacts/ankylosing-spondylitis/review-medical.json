@@ -1,0 +1,24 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "“Never stop or change a medicine on your own; this is a decision for your specialist” is general medication advice not stated in the supplied notes.",
+   "fix": "Remove this sentence, or keep only treatment details directly supported by the notes."
+  }
+ ],
+ "unsupported_claims": [
+  "The general instruction not to stop or change any medicine without a specialist's advice."
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): The general instruction not to stop or change any medicine without a specialist's advice."
+ ],
+ "summary": "The article is consistent with the notes on AS symptoms, diagnosis, treatment and emergency signs; only a minor unsupported medication-advice sentence needs attention.",
+ "reviewed_at": "2026-12-06T10:39:08.357Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

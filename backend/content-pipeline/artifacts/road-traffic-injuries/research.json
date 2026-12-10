@@ -1,0 +1,537 @@
+{
+ "slug": "road-traffic-injuries",
+ "name": "Road traffic injuries",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-09T17:26:52.135Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Road traffic injuries",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14429,
+   "content_hash": "e0d6371cec30c9fe",
+   "published": "2026-07-20",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Transportation safety (CDC)",
+   "url": "https://www.cdc.gov/transportation-safety/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5424,
+   "content_hash": "b30f7035926ae6aa",
+   "published": "2026-04-23",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Road safety (WHO)",
+   "url": "https://www.who.int/health-topics/road-safety",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11822,
+   "content_hash": "e80cb48714243647",
+   "published": null,
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Road traffic crashes kill more than a million people around the world each year.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many more people survive crashes with non-fatal injuries, and many of them are left with a disability.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Road traffic injuries are the leading cause of death for children and young adults from five to twenty-nine years old.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Two thirds of road deaths are among people of working age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "More than half of road deaths are among vulnerable road users such as pedestrians, cyclists and motorcyclists.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About nine in ten road deaths happen in low- and middle-income countries, which hold a smaller share of the world's vehicles than of its road deaths.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Road death rates are highest in the WHO African region and lowest in the European region.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Even in high-income countries, people from lower socioeconomic backgrounds are more likely to be involved in crashes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Males are typically about three times more likely than females to be killed in road crashes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Crashes cost most countries about three percent of their yearly national income.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment costs and lost work by people who are killed or disabled place a heavy economic burden on injured people, their families and nations.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Road traffic injuries can be prevented.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A United Nations target aims to halve road deaths and injuries by 2030.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Motor vehicle crashes are treated as a public health concern both within one country and across the world.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A higher average speed makes a crash more likely and makes its consequences worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Each small rise in average speed brings a larger rise in the risk of a fatal crash.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pedestrian struck by a vehicle is far more likely to die as the vehicle's speed goes up.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Delays in finding and treating people after a crash make their injuries more severe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Care after a crash is very time-sensitive, and delays of minutes can make the difference between life and death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The safe system approach says transport systems should allow for human error and for how easily people suffer serious injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The cornerstones of that approach are safe roads and roadsides, safe speeds, safe vehicles and safe road users.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Road traffic injuries affect people inside vehicles and people outside them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pedestrians, cyclists and motorcyclists are grouped together as vulnerable road users.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drivers, passengers, cyclists and pedestrians can each take steps to stay safe on the road.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Driving after alcohol or other psychoactive substances raises the risk of a crash that causes death or serious injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crash risk from drinking starts at low blood alcohol levels and climbs sharply as the level rises.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The crash risk from drug-driving differs depending on which drug is used.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mobile phone use while driving is a growing road safety concern.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Phone distraction slows reaction times and makes it harder to stay in lane and keep a safe following distance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hands-free phones are not much safer than hand-held ones, and texting raises crash risk considerably.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unsafe vehicles and unsafe road design raise the risk of injury for people in and outside vehicles.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Where traffic laws on drink-driving, seat-belts, speed, helmets and child restraints are not enforced, they do little to cut deaths and injuries.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poor post-crash care also adds to the harm from crashes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Not using motorcycle helmets, seat-belts or child restraints raises the risk of death and injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drivers who use a mobile phone are about four times as likely to crash as drivers who do not.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Amphetamine use is linked to a much higher risk of a fatal crash.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Roads that lack proper facilities for pedestrians, cyclists and motorcyclists are an unsafe setting for those users.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vehicles without basic safety features such as airbags, seat-belts and electronic stability control carry a considerably higher injury risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people hurt in road crashes are left with a lasting disability.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Road crashes can cause brain injury, and correct helmet use lowers that risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Anyone hurt in a crash needs prompt care, because minutes can decide whether they live.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "Better care for injured people depends on timely care before reaching hospital and on good quality care both before and in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Specialist training programmes are one way to raise the quality of this care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Better post-crash care for victims is one of the effective ways to cut harm from road crashes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Preventing road injuries needs joined-up action by governments across transport, police, health and education, along with private companies and civil society groups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Effective steps include safer roads, road safety in land-use and transport planning, safer vehicles, better post-crash care, laws on key risks and public awareness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Measures proven to reduce the risk of road traffic injuries and deaths exist.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Correct helmet use can greatly cut the risk of death and of brain injury in a crash.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wearing a seat-belt can cut the risk of death for people in vehicles by as much as half.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Child restraints sharply reduce deaths among infants.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Footpaths, cycling lanes, safe crossing points and traffic calming can be critical for lowering injury risk among pedestrians, cyclists and motorcyclists.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vehicle rules on front and side impact protection, electronic stability control, airbags and seat-belts could save many lives.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Traffic laws should be kept up to date and enforced with suitable penalties.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The United Nations Decade of Action for Road Safety aims to cut road deaths and injuries by at least half by 2030, and WHO acts as its secretariat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Road crashes can end in death.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Survivors may be left disabled, which hurts their ability to work and their families' finances.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Family members may need to take time off work or school to care for an injured person.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Losing income and paying for treatment can weigh heavily on injured people and their families.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Because care after a crash is time-sensitive, quick access to care before hospital and in hospital matters for anyone injured.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Delays in noticing and treating an injured person can make injuries more severe.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How many people die in road crashes each year?",
+   "claim": "More than a million people die each year, and many more survive with injuries or disability.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is most at risk on the road?",
+   "claim": "Pedestrians, cyclists and motorcyclists make up more than half of road deaths, and children and young adults are hit hard.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can road traffic injuries be prevented?",
+   "claim": "Yes, road traffic injuries can be prevented, and proven measures exist.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does driving faster raise the risk?",
+   "claim": "Higher speed makes crashes more likely and more severe.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do helmets and seat-belts help?",
+   "claim": "Correct helmet use and seat-belts can greatly cut the risk of death.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is hands-free phone use safe while driving?",
+   "claim": "Hands-free phones are not much safer than hand-held phones.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes the symptoms or specific signs of different road injuries.",
+  "No page explains how doctors diagnose or treat particular injuries.",
+  "No page gives first aid steps for people at the scene of a crash.",
+  "No page describes recovery, rehabilitation or long-term outlook for survivors.",
+  "No page names India or South Asia, so no India-specific notes were recorded.",
+  "Pages S2 and S3 add little clinical detail; S2 is mostly United States statistics and navigation text, and S3 is mostly a topic overview with news and navigation text."
+ ],
+ "aliases": [
+  "road traffic crashes",
+  "motor vehicle crashes",
+  "road traffic accidents"
+ ],
+ "stats": {
+  "claims": 60,
+  "multi_source": 29
+ }
+}

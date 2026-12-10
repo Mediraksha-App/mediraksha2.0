@@ -99,7 +99,8 @@ export const availableLanguages = async (conditionId) =>
 
 /** Returns the public article in the requested language when a valid translation exists, otherwise English. */
 export const withLanguage = async (condition, requested) => {
-  const available = await availableLanguages(condition.id);
+  // Translations were made from the live text; they do not match an unreviewed revision shown in its place.
+  const available = condition.showing_unreviewed_revision ? [] : await availableLanguages(condition.id);
   const base = { ...condition, language: 'en', available_languages: ['en', ...available] };
   const lang = parseLang(requested);
   if (!lang || lang === 'en') return base;

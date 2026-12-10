@@ -1,0 +1,793 @@
+{
+ "slug": "food-allergy",
+ "name": "Food allergy",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:51:18.870Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Food allergy",
+   "url": "https://www.nhs.uk/conditions/food-allergy/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6399,
+   "content_hash": "478882ef1bacecfc",
+   "published": "2026-08-20",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Food allergy",
+   "url": "https://medlineplus.gov/foodallergy.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11394,
+   "content_hash": "942754020b6469f7",
+   "published": "2025-11-19",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Anaphylaxis",
+   "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5985,
+   "content_hash": "c6ba3a021d27e3ec",
+   "published": "2023-06-21",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Anaphylaxis",
+   "url": "https://medlineplus.gov/anaphylaxis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3878,
+   "content_hash": "02c5ae907dd54480",
+   "published": "2025-12-04",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A food allergy is an abnormal reaction of the immune system to certain foods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food allergy reactions are often mild but can be serious or life-threatening for some people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Both children and adults can have food allergies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some children outgrow their food allergies, and some people develop them as adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person can be allergic to more than one food.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A food allergy is different from a food intolerance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food intolerance mostly causes digestive symptoms such as bloating and tummy pain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A food intolerance is not an immune system reaction.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis is a life-threatening allergic reaction that starts very quickly.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The immune system overreacts to a food that is harmless.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is not clear why this overreaction happens.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In anaphylaxis, the body reacts seriously to something it is allergic to.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis can affect many organs, including skin, nose, mouth, throat, chest, heart, gut and nervous system.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Oral allergy syndrome, also called pollen food syndrome, causes an itchy mouth and throat after eating raw fruit, vegetables or nuts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oral allergy syndrome is not usually serious, and well-cooked fruit and vegetables help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis is the most severe form of allergic reaction.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Cows' milk, eggs, peanuts and tree nuts are among the most common allergy foods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wheat and shellfish are also common triggers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Soy is a listed common trigger.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sesame is also listed as a common cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fish is listed as a common cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person can be allergic to any food, including celery, mustard, sesame and lupin flour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis can also be triggered by medicines, insect stings and latex.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines linked to anaphylaxis include antibiotics and anti-inflammatory painkillers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis is most often caused by foods, especially peanuts, as well as medicines and stinging insects.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exercise is another listed cause of anaphylaxis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes no cause for anaphylaxis can be found.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having eczema raises the chance of a food allergy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having asthma or other allergies such as hay fever raises the chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having a close relative with allergies, asthma or eczema raises the chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genes may influence whether a food allergy develops.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms can affect any part of the body, and several parts at once.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Common symptoms include itchy skin, hives and swelling of the lips, face and eyes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathing symptoms include coughing, wheezing, breathlessness and a hoarse voice.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stomach symptoms include feeling sick, being sick, tummy pain and diarrhoea.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dizziness or lightheadedness can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A runny, blocked or itchy nose and sneezing can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tingling or itching in the mouth can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms may begin straight after eating or days later.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin within minutes to a couple of hours after eating the food.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms are not always the same for each person or each time, and can depend on how much was eaten.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most food allergy symptoms are not serious.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden swelling of the lips, mouth, throat or tongue needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Very fast breathing or struggling to breathe needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A tight throat or trouble swallowing needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blue, grey or pale skin, tongue or lips needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Suddenly becoming very confused, drowsy or dizzy needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fainting and not being able to be woken needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child who is limp, floppy or not responding as usual needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A swollen, raised or itchy rash may come with these signs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis can cause narrowed airways, severe breathing trouble, a big drop in blood pressure, shock and loss of consciousness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other anaphylaxis signs include feeling faint, cold skin and a weak pulse.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms, family history and medical history, including other allergies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to a specialist for allergy tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests can include skin-prick tests and blood tests.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An elimination diet, where the suspected food is avoided to see if symptoms improve, may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An oral food challenge is described as the most accurate food allergy test.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A food and symptoms diary can help find triggers.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure for food allergy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The only way to prevent a reaction is to avoid the food, including foods with it as an ingredient.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antihistamines are used for mild reactions.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Corticosteroids may also be used to reduce symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adrenaline, called epinephrine in some places, treats severe reactions.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People may be prescribed adrenaline auto-injectors, and a nasal spray form is also mentioned.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A specialist gives an allergy action plan explaining how to manage the allergy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children with peanut allergy may be offered immunotherapy, but they should still avoid peanuts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis needs immediate hospital treatment, which can include adrenaline, oxygen and fluids through a vein.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Before leaving hospital after anaphylaxis, people should get adrenaline auto-injectors or a prescription for them.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People may be referred to an allergy specialist for tests and advice after anaphylaxis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Check food labels and restaurant menus carefully.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell restaurant and cafe staff about your allergy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell friends, family, school, nursery and work about your allergy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell airlines and cabin staff before you fly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not eat foods without checking their ingredients.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not cut foods out of your diet without speaking to a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Carry adrenaline auto-injectors at all times if prescribed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Check auto-injector expiry dates and replace them before they expire.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Practise with a trainer injector and teach others how to use it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid leaving auto-injectors somewhere too hot or too cold.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wearing a medical alert bracelet is a good idea.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Anaphylaxis is the serious complication of food allergy.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can lead to shock and loss of consciousness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Someone who has had anaphylaxis may have another reaction.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Learn to use your auto-injector and carry it everywhere.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use the auto-injector even if symptoms seem mild when you suspect anaphylaxis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After using an auto-injector or nasal spray, seek emergency help even if you feel better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not stand or walk during anaphylaxis, even if you feel better.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Further support is available from allergy charities.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you or your child may have a food allergy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number for signs of a serious allergic reaction.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital in a serious reaction.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If anaphylaxis is suspected, use an adrenaline auto-injector straight away if you have one, then call for an ambulance.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "While waiting, lie down and raise the legs, or sit up if breathing is hard.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If symptoms have not improved after a few minutes, a second auto-injector can be used.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the difference between food allergy and food intolerance?",
+   "claim": "Allergy is an immune reaction and can be serious, while intolerance causes mainly digestive symptoms and is not immune-driven.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can a food allergy be cured?",
+   "claim": "There is no cure; avoiding the food is the only way to prevent a reaction.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is food allergy diagnosed?",
+   "claim": "By history, skin and blood tests, elimination diets and sometimes an oral food challenge.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the most common food allergens?",
+   "claim": "Cows' milk, eggs, peanuts, tree nuts, wheat and shellfish are among the most common.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can children outgrow food allergies?",
+   "claim": "Some children outgrow them, and adults can also develop them.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What should I do in a severe reaction?",
+   "claim": "Use an auto-injector if you have one and call the local emergency number straight away.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How soon do symptoms start?",
+   "claim": "Usually within minutes to a couple of hours, though some people react days later.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Timing of symptoms",
+   "detail": "One page says symptoms may start straight after eating or days later; another says they usually begin within minutes to two hours.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Common allergy foods",
+   "detail": "Lists differ slightly: one includes fish and sesame as common, the other lists peas and chickpeas.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives how common food allergy is.",
+  "No page covers prevention by early feeding in babies.",
+  "No page mentions India or South Asia.",
+  "Long-term outlook is only covered for children outgrowing allergies."
+ ],
+ "aliases": [
+  "food hypersensitivity",
+  "anaphylactic shock"
+ ],
+ "stats": {
+  "claims": 94,
+  "multi_source": 42
+ }
+}

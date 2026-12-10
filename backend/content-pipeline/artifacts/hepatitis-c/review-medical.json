@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "emergency/gaps",
+   "problem": "\"Health organisations do not describe specific emergency warning signs\" and \"was not available\" are mildly meta wording.",
+   "fix": "Say plainly that no emergency signs are listed and advise seeing a doctor; the 112 line is fine."
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "Acute/chronic definitions appear twice.",
+   "fix": "State the stages once."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Testing is the only way to know\" is a mild inference from 'most people have no symptoms' and the blood test being used to test.",
+   "fix": "Say 'Most people have no symptoms, so a blood test is needed to find out.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the notes, states the symptom-timing conflict honestly and handles the missing emergency signs correctly; only minor wording and repetition remain.",
+ "reviewed_at": "2026-12-09T16:58:24.290Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

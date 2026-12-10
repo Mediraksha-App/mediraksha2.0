@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"often several parts at once\" - the notes say symptoms can affect several parts at once, not 'often'.",
+   "fix": "Drop 'often'."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"A specialist may carry out the allergy tests\" - the notes say a doctor may refer you to a specialist for tests.",
+   "fix": "Say a doctor may refer you to a specialist for allergy tests."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "The conflict about common foods (peas and chickpeas listed by one page only) is not stated.",
+   "fix": "Note that lists of common allergy foods differ between pages."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "Reader-facing gap wording ('We do not have information...', 'Long-term outlook is only covered for children...') is awkward meta wording.",
+   "fix": "Rephrase plainly, e.g. 'It is not known from this article whether early feeding affects risk.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article follows the notes closely with accurate emergency signs and no doses; only minor wording issues.",
+ "reviewed_at": "2026-12-09T18:05:48.313Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

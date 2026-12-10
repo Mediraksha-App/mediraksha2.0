@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Autoimmune diseases are more common in people with vitiligo\" reverses the direction in the notes (vitiligo is more common in people with autoimmune diseases).",
+   "fix": "Say vitiligo is more common in people who have autoimmune diseases."
+  },
+  {
+   "severity": "minor",
+   "section": "mechanism / faq",
+   "problem": "\"Another source says\" and \"One source says\" are reader-facing meta wording.",
+   "fix": "Say plainly that it is not known what destroys the colour-making cells, or that explanations differ."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "Gloss of uveitis as \"swelling inside the eye around the iris\" adds a detail not in the notes.",
+   "fix": "Say inflammation of the iris, or uveitis."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NHS page review date has passed, so details may have changed; the article does not say so."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article follows the notes closely, states no emergency signs honestly and has only minor wording issues.",
+ "reviewed_at": "2026-12-09T18:00:29.901Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

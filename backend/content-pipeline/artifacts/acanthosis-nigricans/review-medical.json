@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'an underactive thyroid ... can also cause it' firms up the note, which says an underactive thyroid 'can be linked with' it.",
+   "fix": "Say 'is linked with' for the thyroid."
+  },
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "'grow faster and build up' adds speed to the note's 'grow and thicken'.",
+   "fix": "Say 'push skin cells to grow and thicken'."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The child heart and metabolic risk line rests on Wikipedia alone. It is a cautious association rather than advice, so it is acceptable as background.",
+   "fix": "Optional: keep only 'a marker of insulin resistance'."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'though this is uncommon' for medicines settles a mild conflict, because one page lists medicines without giving a frequency.",
+   "fix": "Optional: say medicines 'can sometimes' cause it."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The earlier majors are fixed: the causes and medicines text no longer uses expert attribution, and the Wikipedia-only line on cancer timing is removed. The urgent cancer-form signs and the seek-care advice match the notes, and only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T08:05:38.821Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

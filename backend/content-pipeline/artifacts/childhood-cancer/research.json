@@ -1,0 +1,587 @@
+{
+ "slug": "childhood-cancer",
+ "name": "Childhood cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-10T07:30:33.155Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Childhood cancer",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/cancer-in-children",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 15837,
+   "content_hash": "ff6bacfa6b23240b",
+   "published": "2026-03-10",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Cancer in Children",
+   "url": "https://medlineplus.gov/cancerinchildren.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 8770,
+   "content_hash": "d235ed67ffc2ed94",
+   "published": "2022-09-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Cancer in Children and Adolescents (NCI)",
+   "url": "https://www.cancer.gov/types/childhood-cancers/child-adolescent-cancers-fact-sheet",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 29948,
+   "content_hash": "36ce1718b20ad61f",
+   "published": "2024-08-27",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Childhood cancer is cancer that develops in children and teenagers.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer is a leading cause of death from disease in children and teenagers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer in children and teenagers is rare.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Childhood cancers differ in important ways from cancers in adults.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many types of childhood cancer can be cured.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Survival for children with cancer has improved greatly over recent decades.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child's chance of survival depends heavily on the country they live in and access to care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Survival remains poor for some cancer types, such as a rare brain tumour called diffuse intrinsic pontine glioma.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Cancer begins when changes in a cell's genes make it grow and divide without control.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The extra cells can form a lump or tumour.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer cells can invade nearby tissue and spread to other parts of the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Benign tumours are not cancer, while malignant tumours are.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In children, cancer-causing gene changes can arise during development, before or after birth.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Leukaemia is the most common cancer in children.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain tumours are among the most common childhood cancers.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lymphomas are among the more common cancers in children and teenagers.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Soft tissue sarcomas are among the more common childhood cancers.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bone cancer is among the cancers seen in children and teenagers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lymphomas and thyroid cancer are more common in teenagers than in younger children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neuroblastoma and Wilms tumour are solid tumours that affect children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Retinoblastoma is an eye cancer that develops mainly in children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The most common types of cancer differ by age group.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Unlike many adult cancers, most childhood cancers have no known cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Environmental causes of childhood cancer have been hard to identify, and very few are linked to lifestyle or environment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Around one in ten children with cancer has an inherited genetic tendency to the disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some inherited syndromes, such as Li-Fraumeni syndrome, raise a child's risk of cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some eye cancers in children are caused by an inherited gene change.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Certain long-term infections, such as HIV, Epstein-Barr virus and malaria, are risk factors for childhood cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children with Down syndrome are much more likely to develop leukaemia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exposure to ionising radiation can lead to leukaemia and other cancers in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-rays during pregnancy or CT scans in childhood have been linked to a slight rise in risk of leukaemia and brain tumours.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A father's smoking and parents' workplace exposure to some pesticides have been linked to some childhood leukaemias.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Relatives of a child with cancer may have a higher cancer risk if the cancer is due to an inherited condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Warning symptoms can include fever, severe and persistent headaches, bone pain and weight loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms depend on the type of cancer and how advanced it is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Childhood cancers may appear suddenly without early symptoms.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A correct diagnosis is essential because each cancer needs a specific treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Finding cancer early makes treatment more likely to work and improves the chance of survival.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Screening is generally not helpful for childhood cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genetic testing or counselling may be offered when a child's cancer may be inherited.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Siblings of a child with an inherited eye cancer may be offered regular eye checks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Main treatments include surgery, chemotherapy and radiation therapy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the type of cancer and how far it has spread.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stem cell transplants and targeted therapy may also be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children with cancer need care from a dedicated team with specific training in childhood cancer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Psychological and social support is part of care for children with cancer and their families.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most childhood cancers can be cured with low-cost generic medicines along with surgery and radiotherapy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children with cancer often need attention to growth, learning and nutrition during treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Palliative care relieves symptoms and improves quality of life, and should start at diagnosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many children are treated at specialist children's cancer centres that also run clinical trials.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Taking part in a clinical trial is voluntary and decided by the family with the care team.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Childhood cancer generally cannot be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccination against hepatitis B and human papillomavirus helps prevent cancers later in adult life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A mother's folate intake, breastfeeding and routine childhood infections have been linked with lower risk of some childhood cancers.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Cancer treatment can cause long-term health effects that appear months or years later.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Late effects can include second cancers, hearing loss and heart failure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment side effects can sometimes be fatal, especially where care is limited.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Children who finish treatment need ongoing check-ups to watch for the cancer returning and for long-term effects.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Survivors should keep a record of their diagnosis and treatment and share it with future doctors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Survivor programmes can help with fertility, peer support, education and finances.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not all children can be cured, but suffering can be relieved for everyone.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Families who notice warning symptoms in a child should have them checked promptly, since early detection improves outcomes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Families can ask their child's doctor for a referral to a children's cancer centre.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the most common cancer in children?",
+   "claim": "Leukaemia is the most common childhood cancer.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes cancer in children?",
+   "claim": "Most childhood cancers have no known cause; around one in ten are linked to an inherited genetic tendency.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can childhood cancer be cured?",
+   "claim": "Many types can be cured, but survival depends a lot on access to care.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is childhood cancer treated?",
+   "claim": "Mainly with surgery, chemotherapy and radiation therapy, chosen by cancer type and spread.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is follow-up needed after treatment ends?",
+   "claim": "Yes, ongoing check-ups watch for relapse and long-term effects of treatment.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Role of environmental causes",
+   "detail": "S1 says very few childhood cancers are caused by environmental or lifestyle factors; S3 lists several environmental exposures linked to childhood cancer, such as radiation, a father's smoking and parental pesticide exposure, while noting such causes are hard to identify.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Prevention",
+   "detail": "S1 says childhood cancer generally cannot be prevented; S3 describes factors (folate, breastfeeding, routine infections) associated with lower risk. These are associations, not proven prevention.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Scope and age definitions",
+   "detail": "S1 covers ages up to nineteen globally; S3 separates children, adolescents and young adults and uses US data; S2 gives no age range.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Common types listed",
+   "detail": "Pages list different sets of common cancers: S1 names neuroblastoma and Wilms tumour; S2 names soft tissue sarcoma; S3 lists germ cell tumours and melanoma among others.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives direct advice on when to see a doctor; when_to_seek_care uses the closest points (early detection of warning symptoms in S1, referral in S3).",
+  "No page lists emergency warning signs.",
+  "Symptoms are covered only briefly (S1 warning symptoms, S2 general statement).",
+  "Diagnostic tests (such as blood tests, scans or biopsy) are not described by any page.",
+  "No page mentions India or South Asia; S1 discusses low- and middle-income countries in general.",
+  "S2 is mostly a link list with a short summary.",
+  "US-specific statistics, phone services and NIH Clinical Center details in S3 were left out."
+ ],
+ "aliases": [
+  "cancer in children",
+  "cancer in children and adolescents",
+  "paediatric cancer"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 26
+ }
+}

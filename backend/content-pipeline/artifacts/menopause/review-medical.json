@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The risk-factor bullets and the types bullets appear without introductory lines, so the lists are unlabeled.",
+   "fix": "Add a plain lead-in line for each list."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Hot flushes, night sweats, sleep problems, mood changes and vaginal dryness are common\" broadens what the notes call common (only sleep problems and weight gain are called common).",
+   "fix": "Say these symptoms can occur."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, conflicts and gaps are reflected faithfully; only minor labelling and wording issues remain.",
+ "reviewed_at": "2026-12-09T18:00:19.888Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "Heart and blood vessel problems and kidney damage are placed under 'Effects on adults', but the notes do not restrict them to adults (only raised blood pressure is stated for adults).",
+   "fix": "Move heart/blood vessel problems and kidney damage to 'Other effects', keeping high blood pressure under adults."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Specific medicines for lead poisoning are not well described. How long recovery takes is also unclear.' reads as a statement about medical knowledge rather than a plain gap, and is slightly meta.",
+   "fix": "Replace with: 'Ask a doctor about treatment options and what recovery may look like.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "FAQ lists 'air' as a source; the notes describe breathing in lead particles from burning or stripping lead-containing materials, not air in general.",
+   "fix": "Say 'breathing in lead dust or fumes from burning or stripping lead-containing materials'."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Lead poisoning happens when lead gets into the body' is a definition the notes do not give; the notes stress that harm can occur at any level of exposure.",
+   "fix": "Rephrase to 'Lead can get into the body in many ways:'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, risk groups and emergency signs match the notes closely; only minor scoping and wording fixes are needed.",
+ "reviewed_at": "2026-12-10T06:04:47.086Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

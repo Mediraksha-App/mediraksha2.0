@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"several common antibiotics no longer work against\" implies acquired resistance, which the notes do not describe.",
+   "fix": "Say MRSA resists several common antibiotics."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Advice varies on whether every staph infection needs treatment\" frames a scope difference (general staph vs MRSA inside the body) as a disagreement, and the line that staph infections usually clear on their own could be read as applying to MRSA.",
+   "fix": "Say general staph skin infections often clear on their own, but an MRSA infection inside the body needs antibiotics straight away; drop 'advice varies'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Spread, risk groups, treatment, prompt-care triggers and emergency signs all match the notes exactly; only minor framing issues remain.",
+ "reviewed_at": "2026-12-10T07:11:45.677Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,530 @@
+{
+ "slug": "eczema",
+ "name": "Eczema",
+ "category": "skin",
+ "researched_at": "2026-12-09T17:51:17.786Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Atopic eczema",
+   "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7682,
+   "content_hash": "fa71cb149be2f436",
+   "published": "2024-09-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Eczema",
+   "url": "https://medlineplus.gov/eczema.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6777,
+   "content_hash": "a3e80d55424e5849",
+   "published": "2025-06-15",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Rashes",
+   "url": "https://medlineplus.gov/rashes.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6720,
+   "content_hash": "afa9d68486c81fd4",
+   "published": "2025-06-17",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Atopic eczema (atopic dermatitis) is a common skin condition that causes itchy skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eczema is a general term for several types of skin swelling, and it is also called dermatitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Atopic eczema is most common in babies and young children, but adults can have it too.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eczema is not contagious, so it cannot be caught or passed on.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Atopic eczema cannot be cured, but treatment can help manage symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eczema often lasts a long time and may get better or worse over time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms tend to improve as children grow older.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In some people the skin stays dry and easily irritated into later life.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Scratching can make skin redder, more swollen and even itchier.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eczema comes in periods of worse symptoms, called flare-ups, and better periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with eczema may also develop hay fever and asthma.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Atopic dermatitis is the most common type of eczema.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other types include contact dermatitis, discoid eczema, pompholyx and varicose eczema.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact dermatitis is a common rash that appears where skin touches an irritant or something it is allergic to.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of atopic eczema is not always known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eczema is likely caused by both genetic and environmental factors.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Flare-ups can be made worse by soap, detergent, pets, some fabrics, pollen, house-dust mites or certain foods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heat, temperature changes, skin infections, stress and hormonal changes such as in pregnancy can also worsen eczema.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rashes in general can come from irritating substances, allergies, or other medical problems.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Eczema is more likely if one or both parents have atopic eczema.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eczema is more likely if you or a close relative has asthma or hay fever.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Certain genes can make people more likely to get rashes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Eczema makes the skin itchy, dry, cracked, crusty, scaly or thickened, and it can blister or bleed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The affected skin can look red, white, purple, grey, lighter or darker, depending on skin tone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is common on the elbows, knees and hands, and on the face in babies and toddlers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eczema often appears on the face, inside the elbows, behind the knees, and on the hands and feet.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can start at any age but usually begin in babies and young children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many rashes are itchy, red, painful or irritated and may lead to blisters or raw patches.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Eczema that is blistered, crusty, leaking fluid or has pus-filled spots needs an urgent doctor visit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eczema that is painful, swollen or warm needs an urgent doctor visit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eczema that suddenly gets worse or bigger needs an urgent doctor visit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A high temperature or feeling generally unwell with eczema needs an urgent doctor visit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These signs can mean the eczema is infected or that a more serious condition called eczema herpeticum has developed, and treatment such as antibiotics may be needed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Because rashes have many causes, it is important to work out which kind you have before treating it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bad rash, a rash that does not go away, or a rash with other symptoms should be seen by a health professional.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatments are emollients (moisturising creams, lotions, ointments and gels) and topical steroid creams, lotions or gels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depending on severity, other treatments such as special dressings or medicines may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment for eczema may include medicines, skin creams, light therapy and good skin care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rash treatment may include moisturisers, lotions, baths, cortisone creams for swelling and antihistamines for itching.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on mild eczema with small, dry, slightly itchy areas.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor can prescribe some treatments or refer to a skin specialist (dermatologist).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone whose eczema affects their mental health may be referred to a mental health specialist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Some types of eczema can be prevented by avoiding skin irritants such as certain soaps, fabrics and lotions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding stress and things you are allergic to, such as certain foods, pollen and animals, can also help prevent some types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding triggers such as soap, detergent, some fabrics and pets can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Eczema skin can become infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eczema herpeticum is a more serious condition that can develop.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Living with atopic eczema can be difficult.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Apply emollients as often as possible and keep doing so even when the eczema improves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wash with an emollient instead of soap.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep cool, since heat makes eczema itchier.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep nails short and use anti-scratch mittens on babies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Try gently rubbing an itchy area with a finger instead of scratching.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not share emollients, and use a spoon or pump rather than putting fingers in the pot.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid aqueous cream, as it can irritate skin and make eczema worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not change your diet unless a doctor tells you to.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Emollients on fabrics can catch fire more easily, so avoid smoking and naked flames.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you or your child have symptoms of atopic eczema.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if treatments are not helping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if a rash is bad, does not go away, or comes with other symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is eczema?",
+   "claim": "Eczema is a group of skin conditions that cause dry, itchy, inflamed skin, and atopic eczema is the most common type.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is eczema contagious?",
+   "claim": "No, eczema is not contagious.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can eczema be cured?",
+   "claim": "Atopic eczema cannot be cured, but treatment helps manage it and it often improves with age.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What triggers eczema flare-ups?",
+   "claim": "Triggers include soaps, detergents, pets, some fabrics, pollen, heat, infections, stress and hormonal changes.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is eczema treated?",
+   "claim": "Mainly with emollients and steroid creams, with other treatments depending on severity.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When is eczema an urgent problem?",
+   "claim": "If it is crusty, leaking, painful, warm, suddenly worse, or comes with fever, it may be infected and needs urgent care.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is eczema linked to asthma?",
+   "claim": "People with eczema may also develop hay fever and asthma, and a family history of them raises eczema risk.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Outlook in children",
+   "detail": "One page says atopic eczema cannot be cured though symptoms tend to ease with age, while another says it may get better or go away in childhood but sometimes the skin stays dry and irritable.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page explains how eczema is diagnosed.",
+  "No page gives details of light therapy or wet wrap treatment beyond naming them.",
+  "No page names India or South Asia.",
+  "The rashes page is general and does not describe eczema in detail, so it was used only for general rash points.",
+  "Navigation and link-list text was ignored."
+ ],
+ "aliases": [
+  "atopic eczema",
+  "atopic dermatitis",
+  "dermatitis"
+ ],
+ "stats": {
+  "claims": 60,
+  "multi_source": 8
+ }
+}

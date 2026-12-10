@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"They happen when a stone causes a blockage\" is firmer than the notes, which say a blockage can lead to these (and that something, usually a stone, blocks the duct).",
+   "fix": "Say a blockage can lead to these complications."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Tummy pain has many possible causes\" is not stated in the notes.",
+   "fix": "Use the see-a-doctor / self-diagnosis wording only."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "The article does not say that no prevention advice is given or that recovery after surgery is not covered.",
+   "fix": "Add a plain line that prevention is not covered."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Emergency signs and facts match the notes; only minor wording and gap-statement issues.",
+ "reviewed_at": "2026-12-09T18:00:18.056Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "FAQ answer on STI is garbled and repeats itself: \"though sex can trigger it or pass it on. But sex can trigger it or pass it on, and it raises the risk of getting other infections.\"",
+   "fix": "Rewrite as one clear sentence stating the two views."
+  },
+  {
+   "severity": "minor",
+   "section": "wording",
+   "problem": "Reader-facing meta wording such as \"One source says\", \"Sources disagree\", \"No source here explains\".",
+   "fix": "State the differences plainly, for example \"Health bodies differ\" or \"It is not known\"."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"These steps may lower the chance of BV\" is a softer prevention claim not stated in the notes, which only say the steps are advised.",
+   "fix": "Say these steps are advised."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Clinically faithful to the notes with conflicts stated, needing only minor wording and FAQ cleanup.",
+ "reviewed_at": "2026-12-09T17:57:16.108Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

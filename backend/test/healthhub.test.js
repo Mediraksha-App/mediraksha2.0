@@ -1,7 +1,9 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import { escapeLike, clampPage, computeFreshness, PUBLIC_STATUSES } from '../src/services/healthhub/healthhubService.js';
-import { slugify, validateConditionPayload } from '../src/services/healthhub/healthhubAdminService.js';
+import {
+  getPipelineDraftPreview, listPipelineDraftPreviews, slugify, validateConditionPayload,
+} from '../src/services/healthhub/healthhubAdminService.js';
 import { CATEGORIES, CONDITIONS, SOURCES } from '../src/data/healthhubContent.js';
 
 describe('HealthHub query helpers', () => {
@@ -51,6 +53,72 @@ describe('HealthHub admin validation', () => {
     assert.deepEqual(validateConditionPayload({ featured: true }, { partial: true }), []);
   });
   test('slugify', () => assert.equal(slugify('Hypertension (High Blood Pressure)'), 'hypertension-high-blood-pressure'));
+});
+
+describe('HealthHub clinical-review previews', () => {
+  test('listing is restricted to the clinical-approval pipeline status', async () => {
+    const calls = [];
+    const db = {
+      query: async (sql, params) => {
+        calls.push({ sql, params });
+        return sql.startsWith('SELECT COUNT') ? { rows: [{ total: 1 }] } : { rows: [{ id: 7, slug: 'example' }] };
+      },
+    };
+    const result = await listPipelineDraftPreviews({ q: 'a%_', page: 2, limit: 5 }, db);
+    assert.match(calls[0].sql, /m\.pipeline_status = 'awaiting_clinical_approval'/);
+    assert.match(calls[1].sql, /m\.pipeline_status = 'awaiting_clinical_approval'/);
+    assert.deepEqual(calls[0].params, ['%a\\%\\_%', 5, 5]);
+    assert.deepEqual(result.items, [{ id: 7, slug: 'example' }]);
+    assert.equal(result.pagination.total, 1);
+  });
+
+  test('detail only resolves pipeline drafts and previews the pending revision, not published text', async () => {
+    const pendingPayload = {
+      name: 'Pending title',
+      short_description: 'Pending description for reviewer preview.',
+      review_status: 'unreviewed',
+      sections: [{ section_type: 'overview', title: 'Overview', content: 'Pending draft text.' }],
+      aliases: ['Pending alias'],
+      references: [{ reference_title: 'Source', reference_url: 'https://example.org' }],
+    };
+    const condition = {
+      id: 7, slug: 'example', name: 'Published title', short_description: 'Published text stays live.',
+      status: 'published', review_status: 'unreviewed', content_version: 3, updated_at: '2025-01-01',
+    };
+    const db = {
+      query: async (sql) => {
+        if (sql.includes('FROM health_conditions c') && sql.includes('health_article_meta')) {
+          return { rows: [{
+            id: 7, category_name: 'General', pipeline_status: 'awaiting_clinical_approval',
+            pipeline_run_at: '2025-01-02', quality: { overall: 91 }, claim_map: {},
+          }] };
+        }
+        if (sql === 'SELECT * FROM health_conditions WHERE id = $1') return { rows: [condition] };
+        if (sql.includes('health_condition_sections')) return { rows: [] };
+        if (sql.includes('health_condition_aliases')) return { rows: [] };
+        if (sql.includes('health_condition_references')) return { rows: [] };
+        if (sql.includes('health_related_conditions')) return { rows: [] };
+        if (sql.includes('health_content_revisions')) {
+          return { rows: [{ payload: pendingPayload, change_summary: 'AI content pipeline draft', status: 'draft' }] };
+        }
+        throw new Error(`Unexpected query: ${sql}`);
+      },
+    };
+    const result = await getPipelineDraftPreview('example', db);
+    assert.equal(result.publication_status, 'published');
+    assert.equal(result.draft_type, 'pending_revision');
+    assert.equal(result.article.short_description, pendingPayload.short_description);
+    assert.equal(result.article.sections[0].content, 'Pending draft text.');
+    assert.equal(result.quality_score, 91);
+  });
+
+  test('detail does not return articles outside the clinical-approval queue', async () => {
+    const db = { query: async (sql) => {
+      assert.match(sql, /m\.pipeline_status = 'awaiting_clinical_approval'/);
+      return { rows: [] };
+    } };
+    assert.equal(await getPipelineDraftPreview('not-in-queue', db), null);
+  });
 });
 
 describe('HealthHub seed content integrity', () => {

@@ -1,0 +1,589 @@
+{
+ "slug": "acute-cholecystitis",
+ "name": "Acute cholecystitis",
+ "category": "digestive",
+ "researched_at": "2026-12-10T07:17:58.222Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Acute cholecystitis",
+   "url": "https://www.nhs.uk/conditions/acute-cholecystitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 8844,
+   "content_hash": "e5e7fb7fde0dcf52",
+   "published": "2023-02-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "2020 WSES guidelines for acute calculous cholecystitis (PMC, CC BY 4.0)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643471/",
+   "org": "National Institutes of Health (NIH)",
+   "host": "pmc.ncbi.nlm.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 30000,
+   "content_hash": "a872f636349da468",
+   "published": "2020-11-05",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Gallstones: symptoms and causes (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5312,
+   "content_hash": "a10f2f04014fd131",
+   "published": "November 2017",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Cholecystitis, acute (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/cholecystitis,acute/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 9326,
+   "content_hash": "de26b2b96897d507",
+   "published": "2026-06-12",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Acute cholecystitis is inflammation of the gallbladder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most cases are caused by gallstones.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gallstones are common in the general population.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most gallstones never cause symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gallstones can occasionally lead to complications such as inflammation of the gallbladder.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute cholecystitis is potentially serious because of the risk of complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The gallbladder is a small, pear-shaped organ under the liver that stores and concentrates bile.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bile is a liquid made by the liver that helps digest fats.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "When a gallstone blocks the outflow from the gallbladder, bile builds up inside it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The trapped bile raises the pressure in the gallbladder and makes it inflamed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An inflamed gallbladder can sometimes become infected with bacteria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If a bile duct stays blocked for more than a few hours, gallstone complications can develop.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Calculous cholecystitis, caused by a gallstone or thick bile sludge blocking the gallbladder opening, is the most common and usually less serious type.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acalculous cholecystitis is gallbladder inflammation without gallstones; it is less common but usually more serious.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Gallstones are usually made of cholesterol, and too much cholesterol in bile can lead to stones forming.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gallstones may also form if bile has too much bilirubin or too few bile salts, or if the gallbladder does not empty properly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Biliary sludge is a mix of bile and tiny cholesterol and salt crystals that can block the gallbladder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acalculous cholecystitis usually follows a serious illness, infection or injury that damages the gallbladder.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Obesity raises the risk of gallstones.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some kinds of dieting, such as rapid weight loss diets, can raise the risk of gallstones.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Risk factors for acalculous cholecystitis include damage during major surgery, serious injuries or burns, sepsis, severe malnutrition and dehydration.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is pain in the upper right part of the tummy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The affected area of the tummy is usually tender.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain often comes on suddenly and sharply and can spread towards the right shoulder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breathing in deeply can make the pain worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The pain usually lasts for hours rather than going away quickly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever can be a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nausea and vomiting can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yellowing of the skin and the whites of the eyes (jaundice) can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other possible symptoms include sweating, loss of appetite and a bulge in the tummy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gallbladder attacks from gallstones often follow heavy meals and tend to happen in the evening or at night.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Tummy pain lasting several hours needs prompt medical attention.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jaundice together with tummy pain needs prompt medical attention.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever with tummy pain needs prompt medical attention.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chills, tea-coloured urine or pale stools during or after a gallbladder attack need medical care right away.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors may check for a sign called Murphy's sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In this test, the person breathes in deeply while the doctor presses below the ribs, and sudden pain suggests cholecystitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests can show signs of inflammation in the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan of the tummy is the usual first imaging test.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "No single sign or test is enough on its own to confirm or rule out the condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis combines the person's history, a physical examination, lab tests and imaging.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gallstone symptoms can look like other conditions such as appendicitis, ulcers or pancreatitis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Surgery to remove the gallbladder (cholecystectomy) is the main treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early keyhole (laparoscopic) removal of the gallbladder is often recommended.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "When surgery is not suitable, the gallbladder can be drained instead.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment usually starts in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Initial care involves not eating or drinking, fluids through a drip, and pain relief.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics are given if an infection is suspected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The gallbladder can be removed through one larger cut or by keyhole surgery through several small cuts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery is still advised for many higher-risk people, including older people and people with heart, kidney or liver disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Partial (subtotal) removal of the gallbladder is a safe option when full removal is difficult.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gallstones that cause no symptoms do not need treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Lowering the risk of gallstones can lower the risk of acute cholecystitis, though it cannot always be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A healthy, balanced diet with fewer high-cholesterol foods may help prevent gallstones.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping to a healthy weight through diet and exercise is advised, with gradual rather than rapid weight loss.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment, blocked ducts and the inflammation they cause can become life-threatening.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gallbladder tissue can die (gangrenous cholecystitis), which can lead to an infection spreading through the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The gallbladder can split open, spreading infection in the tummy (peritonitis) or forming a pus pocket (abscess).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These complications need emergency surgery to remove the gallbladder.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "After one gallbladder attack, more attacks are likely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People can lead a normal life without a gallbladder, as the liver still makes bile.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have bloating and diarrhoea after certain foods once the gallbladder is removed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor as soon as possible if you have sudden, severe tummy pain, especially if it lasts more than a few hours.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early diagnosis matters because serious complications can develop if treatment is delayed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Conditions that look like gallstone pain, such as appendicitis or pancreatitis, also need a doctor's care as soon as possible.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes acute cholecystitis?",
+   "claim": "Most cases happen when a gallstone blocks the gallbladder and trapped bile makes it inflamed.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the main symptoms?",
+   "claim": "Pain and tenderness in the upper right tummy, often with fever, nausea or vomiting.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it treated?",
+   "claim": "Treatment starts in hospital, and removing the gallbladder, often early by keyhole surgery, is the main treatment.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can you live normally without a gallbladder?",
+   "claim": "Yes, the liver still makes bile, though some people get bloating or diarrhoea after certain foods.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How common gallstones are",
+   "detail": "S1 says gallstones affect more than one in ten adults, S4 (an adapted copy of S1) says about one in ten, and S2 gives a range that starts at one in ten. The figures roughly agree; the wording differs.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "topic": "How often the inflamed gallbladder becomes infected",
+   "detail": "S1 says it can sometimes become infected, while S4 says this happens in about one in five cases.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Drainage versus surgery in high-risk people",
+   "detail": "S1 offers drainage when surgery is not an option; S2 says the role of drainage has shrunk and early keyhole surgery should be standard even in many high-risk people, keeping drainage for those truly unsuitable for surgery.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "S4 is an NHS Wales adaptation of S1 with near-identical text, so it is not counted as an independent source; claims are tagged S1 only.",
+  "S2 is a surgical guideline cut off partway through its diagnosis section; its antibiotic, timing and drainage sections are not included, so no antibiotic advice is taken from it.",
+  "S3 covers gallstones and gallbladder attacks; it is used only where it describes gallbladder inflammation or complications.",
+  "No page gives India or South Asia information (S2 lists an author from India, but this is an affiliation, not content).",
+  "No page describes outlook or recovery time in detail beyond life without a gallbladder."
+ ],
+ "aliases": [
+  "gallbladder inflammation",
+  "acute calculous cholecystitis",
+  "acute calculus cholecystitis",
+  "calculous cholecystitis",
+  "acalculous cholecystitis"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 24
+ }
+}

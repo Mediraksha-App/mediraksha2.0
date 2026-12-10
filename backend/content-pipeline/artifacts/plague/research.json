@@ -1,0 +1,582 @@
+{
+ "slug": "plague",
+ "name": "Plague",
+ "category": "infectious",
+ "researched_at": "2026-12-10T05:55:01.122Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Plague",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/plague",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 15047,
+   "content_hash": "f1acd5178839de37",
+   "published": "29 September 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Plague",
+   "url": "https://medlineplus.gov/plague.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4420,
+   "content_hash": "8aa249e2c0f59949",
+   "published": "2025-11-30",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Plague is an infection caused by the bacterium Yersinia pestis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The bacteria live mainly in small mammals such as rats and in the fleas that feed on them.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In the past plague caused huge deadly outbreaks, including the Black Death in medieval Europe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Today plague can be treated with antibiotics, and it has become uncommon.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Plague can be a very severe disease, and untreated cases often end in death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Human plague is still regularly found in several countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In recent years most reported human cases have come from Africa, especially the Democratic Republic of the Congo and Madagascar.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "As an animal disease, plague is present on every continent except Oceania.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Plague is a disease that animals can pass to people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In bubonic plague the bacteria enter at a flea bite and travel through the lymph system to the nearest lymph node, where they multiply.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The infected lymph node becomes swollen, tense and painful and is called a bubo.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In septicaemic plague the bacteria multiply in the bloodstream.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In pneumonic plague the bacteria infect the lungs and cause pneumonia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bubonic plague can progress and spread to the lungs or the bloodstream.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Septicaemic plague can develop from any of the other forms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are three main forms of plague: bubonic, septicaemic and pneumonic.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bubonic plague is the most common form.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pneumonic plague is the most serious form.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Rodents and the fleas living on them are the main source of human plague.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People can catch plague from the bite of an infected flea.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Plague can also be caught through bites from infected rats.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unprotected contact with infected body fluids, tissues or contaminated materials can spread plague.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with pneumonic plague can pass the infection to others through the air.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Person-to-person spread of bubonic plague is rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pneumonic plague is very contagious and can cause serious outbreaks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "There is a risk of human plague wherever the bacteria, an animal host and fleas exist alongside people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Handling animal carcasses increases the chance of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Laboratory staff and health workers who are often exposed are considered high-risk groups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Close contacts of people with pneumonic plague and household members of people with bubonic plague are at risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Fever is a common early symptom of plague.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms vary depending on the form of plague.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bubonic plague usually brings sudden fever, chills, head and body aches, and weakness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painful, tender, swollen lymph glands are a typical sign of bubonic plague.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nausea and vomiting can occur in bubonic plague.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In advanced bubonic plague the swollen glands can become open sores filled with pus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pneumonic plague causes severe breathing symptoms such as shortness of breath and cough, often with blood in the phlegm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pneumonic plague symptoms can start very quickly after infection, sometimes within a day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Septicaemic plague can cause fever, chills and bleeding under the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Septicaemic plague may turn the skin bluish and cause tissue death in the fingers, toes or other extremities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start within about a week of infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Untreated pneumonic plague can kill very quickly, within a day or so of symptoms starting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Septicaemic plague can lead to shock, organ failure and severe breathing difficulty.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Laboratory tests are needed to diagnose plague.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The preferred approach is to find the bacteria in a sample of pus from a bubo, blood or sputum.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rapid dipstick test that detects a plague antigen is widely used in Africa and South America.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Plague is treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics together with supportive care work well if the disease is diagnosed in time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early diagnosis and treatment are essential for survival and for reducing complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Recovery rates from pneumonic plague are high when it is found and treated very early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Patients with pneumonic plague should be isolated, and giving them masks can reduce spread.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "People should be told when plague is present in animals in their area.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Protecting against flea bites and not handling dead animals help prevent plague.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding direct contact with infected body fluids and tissues lowers risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Health workers caring for pneumonic plague patients should wear protective equipment and receive preventive antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Close contacts of pneumonic plague patients and household members of bubonic plague patients should be monitored and given preventive antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular hand-washing with soap and water or alcohol hand rub is recommended during outbreaks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fleas should be controlled before rodents, because killing rodents first makes fleas move to new hosts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Monitoring animal populations and acting fast on animal outbreaks has helped reduce human outbreaks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Better living conditions have helped make plague uncommon.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Safe burial practices are part of outbreak control.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Septicaemic plague can cause organ failure, tissue damage and bleeding under the skin or into organs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pneumonic and septicaemic plague are fatal if not treated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pneumonic plague can be used as a bioterror agent.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pneumonic plague causes a severe lung infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "With prompt antibiotic treatment plague can be cured.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Anyone who may have plague needs fast diagnosis and treatment because delay can be fatal.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "WHO has produced plague guidelines specific to the Indian sub-continent, because animal hosts and transmission risks differ by region.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Plague epidemics have occurred in Asia as well as Africa and South America.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes plague?",
+   "claim": "A bacterium carried by rats and other small mammals and their fleas.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can plague spread between people?",
+   "claim": "Pneumonic plague can spread from person to person through the air; bubonic plague rarely does.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is plague curable?",
+   "claim": "Yes, antibiotics work well if treatment starts early.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is plague diagnosed?",
+   "claim": "Through laboratory tests on samples such as pus, blood or sputum.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is there a plague vaccine?",
+   "claim": "The pages differ: one says there is none, while WHO only advises vaccination for high-risk groups.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Vaccine availability",
+   "detail": "S2 states there is no vaccine for plague, while S1 says WHO does not recommend vaccination except for high-risk groups such as laboratory and health-care workers, implying a vaccine exists.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "How bubonic plague affects the body",
+   "detail": "S1 describes bacteria travelling to the nearest lymph node to form a painful bubo, while S2 says bubonic plague inflames the tonsils, adenoids, spleen and thymus.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Death rate when untreated",
+   "detail": "S1 gives different ranges for untreated plague in its key facts and overview sections.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes long-term recovery or after-effects for survivors.",
+  "No page gives advice on when an individual should seek care or what warning signs mean an emergency for the public.",
+  "No page gives data on plague cases in India itself.",
+  "S2 is mainly a links page with a short summary."
+ ],
+ "aliases": [
+  "bubonic plague",
+  "pneumonic plague",
+  "septicaemic plague",
+  "Black Death"
+ ],
+ "stats": {
+  "claims": 68,
+  "multi_source": 24
+ }
+}

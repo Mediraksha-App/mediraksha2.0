@@ -1,0 +1,58 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "Overview",
+   "problem": "'can lead to kidney failure, and rarely to death' adds a frequency word; the notes say 'sometimes ... and even death' and give HUS a fatality figure, so 'rarely' softens a warning.",
+   "fix": "Write 'can lead to kidney failure and even death.'"
+  },
+  {
+   "severity": "minor",
+   "section": "Food",
+   "problem": "'Outbreaks have mostly been traced to' lists dried cured salami and unpasteurised apple cider; the notes name only ground meat, raw milk and faecally contaminated vegetables as the main sources, while salami and cider are foods implicated in outbreaks.",
+   "fix": "Split into 'Most outbreaks come from' (minced meat, raw milk, soiled vegetables) and 'Other foods linked to outbreaks include' (burgers, salami, apple cider, raw-milk cheese and yogurt)."
+  },
+  {
+   "severity": "minor",
+   "section": "FAQ 'How do people catch STEC?'",
+   "problem": "'Mostly from ... unwashed raw vegetables or unsafe water' puts water among the main sources and implies washing makes produce safe; the notes say the only effective way to remove STEC from food is a killing step such as cooking.",
+   "fix": "Write 'Mostly from undercooked minced meat, raw milk and vegetables soiled with dung. Unsafe water, infected people and farm animals can also spread it.'"
+  },
+  {
+   "severity": "minor",
+   "section": "Complications",
+   "problem": "'three things happen at once' adds a timing detail not in the notes.",
+   "fix": "Write 'HUS involves three problems:'."
+  },
+  {
+   "severity": "minor",
+   "section": "FAQ 'How long does it take to get better?'",
+   "problem": "States recovery in five to ten days without the caveat that some people develop HUS.",
+   "fix": "Add 'A small number develop serious complications such as HUS.'"
+  },
+  {
+   "severity": "minor",
+   "section": "Diagnosis / living with",
+   "problem": "Gaps in the notes (how infection is confirmed, staying off work or school) are not mentioned.",
+   "fix": "Add a short plain line that how doctors confirm the infection is not covered here and to ask a doctor."
+  }
+ ],
+ "unsupported_claims": [
+  "'rarely' as a frequency for death",
+  "Salami and apple cider presented as among the main outbreak sources"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The WHO source is dated 2018; figures for HUS should be checked against current guidance by the clinician reviewer"
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): 'rarely' as a frequency for death",
+  "Remove or soften (not in the notes): Salami and apple cider presented as among the main outbreak sources"
+ ],
+ "summary": "Claims, numbers and urgent signs match the WHO and MedlinePlus notes, and the antibiotic caution is reported correctly; only minor wording and source-ranking fixes are needed.",
+ "reviewed_at": "2026-12-10T05:54:59.170Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

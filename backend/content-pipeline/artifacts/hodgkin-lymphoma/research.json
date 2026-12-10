@@ -1,0 +1,640 @@
+{
+ "slug": "hodgkin-lymphoma",
+ "name": "Hodgkin lymphoma",
+ "category": "cancer",
+ "researched_at": "2026-12-05T09:00:22.352Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hodgkin Lymphoma",
+   "url": "https://medlineplus.gov/hodgkinlymphoma.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 8496,
+   "content_hash": "0350b9c0b6162fc1",
+   "published": "2023-12-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Hodgkin lymphoma",
+   "url": "https://www.nhs.uk/conditions/hodgkin-lymphoma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 15597,
+   "content_hash": "2b84effa7cb71f88",
+   "published": "2025-10-14",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hodgkin lymphoma is a type of cancer that develops in the lymph system.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The lymph system is part of the immune system and helps protect the body from infection and disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It affects lymphocytes, the white blood cells that help fight infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is one of the two main types of lymphoma; the other is non-Hodgkin lymphoma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Each of the two main lymphoma types starts in different types of white blood cells.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is not common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can usually be cured if found and treated early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is a risk that it may come back after treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The lymph system is made of tissues and organs that produce, store and carry white blood cells.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It includes bone marrow, lymph nodes, lymphatic vessels, spleen, thymus and tonsils.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lymphocytes travel through thin lymph vessels and glands called lymph nodes throughout the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The disease can cause painless lumps in the glands, usually in the neck, armpit or groin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests show how far the cancer has spread, which is called staging.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two types of Hodgkin lymphoma: classical and nodular lymphocyte predominant (NLPHL).",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hodgkin lymphoma and non-Hodgkin lymphoma are the two main kinds of lymphoma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Advanced Hodgkin lymphoma is sometimes harder to treat and may not be curable.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause of Hodgkin lymphoma is unknown.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some factors increase the chance of developing it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is most common in early adulthood (ages 20 to 39) and late adulthood (65 and over).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It mainly affects young people or people aged 75 and over, with higher risk in the early 20s or late 70s.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Males have a slightly higher risk than females.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Past Epstein-Barr virus infection, especially in childhood or teenage years, raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Epstein-Barr virus is the cause of glandular fever.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A parent or sibling with Hodgkin lymphoma raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, from a condition such as HIV or from treatment, raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being overweight raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone can get Hodgkin lymphoma.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A painless lump or swelling in the neck, armpit or groin is the most common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever for no known reason or a high temperature can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drenching night sweats, meaning very heavy sweating during sleep, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight loss with no known reason can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Itchy skin can occur, especially after bathing or drinking alcohol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fatigue can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain in the glands of the neck, armpit or groin after drinking alcohol can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many of these symptoms are common and have many other causes, so having them does not definitely mean lymphoma.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "The provider asks about symptoms and medical history and checks for lumps or anything unusual.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests such as a complete blood count, blood chemistry, lactate dehydrogenase and erythrocyte sedimentation rate may be done.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests can also rule out other conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Imaging such as CT and PET scans may be done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A lymph node biopsy is the main test.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy takes a sample of cells from the lymph nodes using a thin needle and checks it for cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Local or general anaesthetic is usually used so the biopsy is not painful.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A bone marrow biopsy may also be done.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may refer a person to a hospital specialist for further tests.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An urgent referral for possible cancer does not definitely mean the person has cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Biopsy results should usually come within about 2 weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Further tests help decide the treatment needed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatments include chemotherapy, radiation therapy, targeted therapy and cancer immunotherapy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Targeted therapy uses drugs that attack specific cancer cells with less harm to normal cells.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The treatment depends on the type, where it is, whether it has spread, symptoms and general health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A combination of radiotherapy, chemotherapy and targeted medicines may be offered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy uses medicines to kill cancer cells and is sometimes given with steroid medicine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy may be a first treatment, with or without radiotherapy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A different chemotherapy may be used if the first does not work.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy uses high-energy radiation to kill cancer cells in the lymph nodes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy may be given after or with chemotherapy, or if there are large areas of lymphoma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Targeted medicines or immunotherapy may be used if the cancer returns, if treatment does not work, or for NLPHL.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A stem cell transplant replaces damaged blood cells with healthy ones and may be used if the cancer comes back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For slow-growing NLPHL, treatment can sometimes be delayed with regular monitoring, called watch and wait.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For most people treatment gets rid of the lymphoma completely, and treatment may still work if it returns.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some treatment can affect fertility, so people who want children later should speak to their team beforehand.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the cancer cannot be cured, treatment aims to slow its growth and spread, help symptoms and help the person live longer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Cancer may return after treatment and need more treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some treatments can affect the ability to have children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced disease can be harder to treat and not curable.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Being told you have Hodgkin lymphoma can feel overwhelming and cause anxiety.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A team of specialists supports the person, usually including a clinical nurse specialist as the main contact.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The team explains treatments, benefits and side effects, builds a treatment plan and helps manage side effects.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bringing someone along for support when getting results can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Palliative or symptom control teams help manage symptoms and comfort if the cancer cannot be cured.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer charities and support groups offer information and support.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer-related fatigue and life after treatment are listed as topics to learn about.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for any symptoms of Hodgkin lymphoma, because early detection makes treatment more likely to succeed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A painless lump in the neck, armpit or groin should be checked.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is Hodgkin lymphoma?",
+   "claim": "A cancer of the lymph system that affects white blood cells called lymphocytes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the first signs of Hodgkin lymphoma?",
+   "claim": "A painless swollen lymph node in the neck, armpit or groin is the most common first symptom.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes Hodgkin lymphoma?",
+   "claim": "The cause is unknown, though some factors raise risk.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is Hodgkin lymphoma curable?",
+   "claim": "It can usually be cured if found and treated early.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "The main test is a lymph node biopsy, with blood tests and scans.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Young adults and older adults, males, people with past Epstein-Barr infection or a family history.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the types?",
+   "claim": "Classical and nodular lymphocyte predominant Hodgkin lymphoma.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "Yes, there is a risk of relapse, and further treatment may still clear it.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Does treatment affect fertility?",
+   "claim": "Some treatment can, so speak to the specialist team before treatment.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What is watch and wait?",
+   "claim": "For slow-growing NLPHL, treatment may be delayed while tests monitor the lymphoma.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age groups most affected",
+   "detail": "One page says it is most common at ages 20-39 and 65 and older; the other says it mainly affects young people or those aged 75 and over, citing early 20s or late 70s.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Prevention",
+  "Emergency warning signs",
+  "India-specific information",
+  "Survival statistics",
+  "Detailed staging"
+ ],
+ "aliases": [
+  "Hodgkin disease",
+  "Hodgkin's lymphoma"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 17
+ }
+}

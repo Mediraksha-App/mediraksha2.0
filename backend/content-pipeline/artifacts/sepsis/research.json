@@ -1,0 +1,712 @@
+{
+ "slug": "sepsis",
+ "name": "Sepsis",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:50:07.822Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sepsis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14507,
+   "content_hash": "e5199b395960d73e",
+   "published": "2024-05-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Sepsis",
+   "url": "https://medlineplus.gov/sepsis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7455,
+   "content_hash": "185fb975fac8e652",
+   "published": "2023-11-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Sepsis",
+   "url": "https://www.nhs.uk/conditions/sepsis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8744,
+   "content_hash": "4f4a2c0ef1b8a789",
+   "published": "2026-05-14",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Sepsis is the body's extreme reaction to an infection, and it harms the body's own organs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a medical emergency that can lead to shock, organ failure and death if not treated quickly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Worldwide, sepsis is one of the most common causes of death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reliable population-level data on sepsis are hard to collect.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Around the year 2020 data showed tens of millions of cases and about eleven million deaths a year, roughly one in five of all deaths worldwide.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Close to half of all sepsis cases worldwide occur in children under five.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rates of sepsis and sepsis deaths are highest in lower-middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sepsis can follow care in a health facility, and it is one of the most frequent harms during care delivery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sepsis can also cause long-lasting health problems that need treatment and support.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "An infection sets off a chain reaction throughout the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The immune system overreacts and starts to damage the body's own tissues and organs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In severe cases blood pressure drops to a dangerous level and several organs can fail, which is called septic shock.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sepsis can develop very fast, often over a few hours.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Septic shock is the most serious form, with dangerously low blood pressure and organ failure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Bacterial infections are the most common cause of sepsis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viruses, parasites and fungi can also lead to sepsis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections in the lungs, belly, kidneys or bladder are common starting points.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A small infected cut or an infection after surgery can start sepsis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people develop sepsis without knowing they had an infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin infections and infected wounds can lead to sepsis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The exact cause of sepsis is not fully known, and risk may depend on infection type, age, genes and other conditions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drug-resistant germs are a major reason infections stop responding to treatment and turn into sepsis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone with an infection can get sepsis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older adults are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Very young children and newborns are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant women, and women who recently gave birth, are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with a weakened immune system, for example from HIV or cancer treatment, are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term conditions such as diabetes, lung disease, kidney disease and cirrhosis raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hospital patients, especially those in intensive care, are at higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Burns, wounds, catheters, injecting drugs and misusing alcohol raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People living with HIV, tuberculosis or malaria face higher risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Fever or a very low body temperature with shivering can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fast breathing or trouble breathing is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion is a common sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fast heart rate, weak pulse or low blood pressure can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Extreme pain or discomfort, or muscle pain, can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin may feel clammy and sweaty, or look pale, blue, grey or blotchy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Passing little or no urine can be a sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In children, signs include fast breathing, fits, pale skin, unusual sleepiness and feeling cold to touch.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young children may refuse feeds, vomit often or pass no urine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can be harder to notice in babies, people with dementia, and those who struggle to communicate.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not every person has every symptom, so a general feeling that something is seriously wrong matters.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many sepsis signs also occur in other conditions, which makes early diagnosis hard.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sepsis is a medical emergency, and anyone who may have it should get care straight away.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Emergency signs in children include very fast breathing, a fit, blue or grey skin, being very sleepy or hard to wake, and no urine for many hours.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Emergency signs in adults include confusion or slurred speech, very fast breathing, blue or blotchy skin and a very high or very low temperature.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when pressed is a warning sign, though it is rare in sepsis and can point to meningitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek care at once if an infection is getting worse or is not getting better.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors take a history, ask about symptoms and check temperature, blood pressure, heart rate and breathing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lab tests look for signs of infection or organ damage.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scans such as X-ray or CT may be used to find where the infection is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Health workers also try to find the source of the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early diagnosis greatly improves the chance of survival.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment works best when it starts early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics, or other germ-killing medicines when the cause is not bacterial, are central to treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluids through a vein are used to support blood pressure and flow to organs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oxygen may be given to help breathing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines that raise blood pressure are sometimes needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious cases may need kidney dialysis or a breathing tube.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need surgery to remove tissue damaged by the infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sepsis is treated in hospital, sometimes in a specialist care unit where patients are closely watched.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drug resistance can make treatment harder.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "The best way to lower the risk of sepsis is to avoid infections and treat infections early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Good hygiene, including handwashing and safe food preparation, helps.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Recommended vaccines help prevent infections that lead to sepsis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clean water and safe toilets lower infection risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping cuts clean and covered until they heal helps.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Looking after long-term health conditions helps lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics should be used only when appropriate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hospitals and clinics should follow strong infection control rules.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breastfeeding newborns and eating a healthy diet are listed as helpful steps.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Septic shock, organ failure and death can follow sepsis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Post-sepsis syndrome can bring tiredness, hearing loss, nerve damage and problems with the heart, kidneys or lungs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Post-sepsis syndrome can also bring low mood, anxiety, memory loss and trouble concentrating.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Post-sepsis problems often last many months, and some people take much longer to recover.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sepsis can damage the immune system and make later infections more likely.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery from sepsis can take weeks or months.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being patient, sleeping well, eating a balanced diet and building up exercise slowly can help recovery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping a diary of sleep, activity and symptoms can help track progress.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talking to family or friends about feelings can help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment for post-sepsis problems targets the symptoms and may include physiotherapy and counselling.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical care right away if you think you might have sepsis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person who had sepsis in the past year should seek advice quickly if infection symptoms appear.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is sepsis?",
+   "claim": "Sepsis is an extreme reaction of the body to an infection that can damage organs.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the first signs of sepsis?",
+   "claim": "Fever or low temperature, fast breathing, confusion and a fast heartbeat are common early signs.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is at higher risk of sepsis?",
+   "claim": "Older adults, very young children, pregnant women and people with weak immunity or long-term illness face higher risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is sepsis treated?",
+   "claim": "It is treated early in hospital with antibiotics, fluids into a vein, oxygen and other support as needed.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can sepsis be prevented?",
+   "claim": "Preventing and treating infections early, good hygiene and vaccines lower the risk.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does recovery from sepsis take?",
+   "claim": "Recovery can take weeks or months, and some people have lasting effects.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age at which older adults face higher risk",
+   "detail": "One page names adults aged 65 or older as higher risk, while another names people over 75.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives a clear time window for how fast treatment must start.",
+  "No supplied page describes sepsis in the Indian setting.",
+  "No page explains how doctors test for specific germs in detail.",
+  "No page gives a clear survival figure for a person who gets treated promptly.",
+  "Sepsis forms other than septic shock are not described as separate types."
+ ],
+ "aliases": [
+  "septicemia"
+ ],
+ "stats": {
+  "claims": 83,
+  "multi_source": 37
+ }
+}

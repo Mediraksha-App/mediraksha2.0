@@ -1,0 +1,608 @@
+{
+ "slug": "learning-disabilities",
+ "name": "Learning disabilities",
+ "category": "mental-health",
+ "researched_at": "2026-12-10T07:30:33.350Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Learning Disabilities",
+   "url": "https://medlineplus.gov/learningdisabilities.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 8086,
+   "content_hash": "baa326db366b559f",
+   "published": "2024-11-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Learning disabilities",
+   "url": "https://www.nhs.uk/conditions/learning-disabilities/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 19850,
+   "content_hash": "c16a1c558b03e392",
+   "published": "2025-09-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Learning Disabilities fact sheet (NICHD)",
+   "url": "https://www.nichd.nih.gov/health/topics/factsheets/learningdisabilities",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 30000,
+   "content_hash": "773eaa8cd42a5041",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "What are some signs of learning disabilities? (NICHD)",
+   "url": "https://www.nichd.nih.gov/health/topics/learning/conditioninfo/signs",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 24876,
+   "content_hash": "fb2f7f2cd97b0a4b",
+   "published": "2018-09-11",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "In the US usage, learning disabilities are conditions that affect how a person learns to read, write, speak or do maths.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the US usage, a learning disability is not related to how intelligent a person is.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the US usage, a person can have more than one learning disability.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the US usage, learning disabilities are separate from learning problems caused by intellectual or developmental disabilities, or by vision, hearing, emotional or motor problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Different organisations may define learning disability differently.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In UK usage, a learning disability affects the way a person learns new things throughout their life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, a person with a learning disability may have difficulty understanding complicated information, learning some skills, or looking after themselves.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, a learning disability is different for everyone, and many people with one work, have relationships and live alone.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In the US usage, learning disabilities come from differences in the brain that affect how it takes in and processes information.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These brain differences are most often in how the brain works, and sometimes in its structure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In UK usage, a learning disability can happen when brain development is affected before birth, during birth or in early childhood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Dyslexia is a learning disability that causes trouble reading words accurately, spelling and recognising words.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dysgraphia is a learning disability that affects handwriting and writing down thoughts.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dyscalculia is a maths learning disability that makes basic arithmetic concepts hard to understand.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems with speaking, such as apraxia of speech, can be a form of learning disability in the US usage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Central auditory processing disorder causes trouble understanding and remembering language-related tasks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nonverbal learning disorders involve good verbal skills but difficulty reading facial expressions and body language.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In UK usage, a profound and multiple learning disability means a severe learning disability together with other disabilities that greatly affect communication and independence.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "In the US usage, the brain differences behind learning disabilities are usually present at birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In the US usage, genetics, exposure to substances such as lead, and substance use during pregnancy can play a part.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In UK usage, the cause of a learning disability is not always known.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, causes can include the mother being ill in pregnancy, lack of oxygen to the baby's brain during birth, or genetic changes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, illness such as meningitis or injury in early childhood can cause a learning disability.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "In UK usage, everyone with Down's syndrome has some level of learning disability.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, many people with cerebral palsy and many autistic people have a learning disability, as do some people with epilepsy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, conditions such as spina bifida that affect a baby's development can lead to a learning disability.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common signs include problems with reading, writing or maths.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems paying attention can be a sign of a learning disability.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Difficulty understanding what others say or expressing thoughts can be a sign.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Trouble following directions can be a sign of a learning disability.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Clumsiness can be a sign of some learning disabilities.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other signs include poor memory, trouble telling time and problems staying organised.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may act impulsively, act out, or be easily distracted.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs of a learning disability do not go away or improve over time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many children struggle with reading or writing at some point, which does not by itself mean a learning disability.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs vary from person to person, and a person may not have every sign of a given disability.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In UK usage, some children start walking or talking later than others, which on its own is nothing to worry about.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "In the US usage, learning disabilities are often not found until a child is at school.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A learning disability is diagnosed through an evaluation by a professional.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An evaluation may include a physical exam, questions about family history, and tests of intellectual and school performance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Assessment should take into account whether a child is learning in a second language or speaks a regional dialect.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Because there are many types, it is hard to estimate how many people have learning disabilities.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In UK usage, a learning disability may be identified before birth or in early childhood, though some people are diagnosed as adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, a diagnosis can help a person get the support they need.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "In the US usage, educational support such as special education and tailored teaching is the main way to help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Assistive technology, such as software that reads text aloud, can support learning.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Interventions can help many people read, write, speak and calculate as well as others.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tutors or speech and language therapists can help some children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mental health professionals can help a child cope with low self-esteem and frustration.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children who also have a condition such as ADHD need treatment for it as well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In UK usage, health, education and social care services work with the family to plan support for a child.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, adults may have their support needs assessed by local social care services.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Children with a learning disability may struggle with low self-esteem and frustration.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Learning disabilities often occur alongside other conditions such as ADHD, which can make learning harder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In UK usage, people with a learning disability often have poorer physical and mental health than others.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, problems such as epilepsy, constipation, swallowing difficulty, and eyesight or hearing problems are more common.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "In the US usage, learning disabilities can last a lifetime, but people can succeed with the right educational support.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Learning to advocate for yourself, such as asking for extra test time, can help in college and work.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Teachers may suggest ways parents can help with homework.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In UK usage, regular health checks with a doctor or nurse can help find health problems early.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, health services should make reasonable adjustments, such as simpler words, pictures or longer appointments.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, a hospital passport records a person's health needs, communication and the adjustments they need.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, people who struggle to talk may use sign language, symbols or picture-based systems to communicate.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In UK usage, many people with profound and multiple learning disabilities can still take part in decisions about their lives.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "If your child is struggling with learning, talk to their teacher or a health professional about an evaluation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The earlier a learning disability is found and addressed, the better a child is likely to do at school.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In UK usage, if you think your child is learning to do things later than other children, speak to a doctor or health visitor.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does a learning disability mean a child is less intelligent?",
+   "claim": "In the US usage, no: learning disabilities are not related to intelligence. In UK usage the term describes reduced intellectual ability, so the answer depends on which meaning is used.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are common types of specific learning disabilities?",
+   "claim": "Dyslexia (reading), dysgraphia (writing) and dyscalculia (maths) are among the most common.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "When are learning disabilities usually noticed?",
+   "claim": "In the US usage, often once a child is at school and struggling.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How are learning disabilities helped?",
+   "claim": "Mainly through special education, tailored teaching and assistive technology.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who can diagnose a learning disability?",
+   "claim": "Through an evaluation by a professional, often arranged via the school or a health professional.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Definition of learning disability",
+   "detail": "S2 (NHS) uses the UK meaning: a lifelong reduced intellectual ability affecting understanding, learning skills and independent living, linked to conditions such as Down's syndrome. S1, S3 and S4 (MedlinePlus, NICHD) use the US meaning: specific difficulties such as dyslexia that are unrelated to intelligence, and S3 explicitly excludes intellectual and developmental disabilities. These describe different conditions, so no claim is merged across S2 and S1/S3/S4.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Relationship to intelligence",
+   "detail": "S1 and S3 say a learning disability has nothing to do with intelligence; S2's meaning concerns difficulty with understanding and learning that can need lifelong support.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Timing of identification",
+   "detail": "S1 and S3 say learning disabilities are usually found once a child is at school; S2 says a learning disability may be identified before birth or in early childhood, or later in adulthood. This reflects the different definitions.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Causes",
+   "detail": "S1 lists genetics, lead exposure and substance use in pregnancy; S2 lists illness in pregnancy, lack of oxygen at birth, genetic changes and childhood illness or injury. Both mention genetics but for different conditions.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Because of the two meanings, claims from S2 (UK meaning) are kept separate and never counted as multi-source with S1, S3 or S4.",
+  "S3 repeats part of S4's signs text word for word; those duplicated sign claims are tagged to S4 only.",
+  "No page describes prevention of either kind of learning disability.",
+  "No page lists emergency or urgent warning signs.",
+  "No page mentions India or South Asia.",
+  "S1 is a summary page followed mostly by links.",
+  "UK-specific services in S2 (registers, councils, legal decision-making roles) and US education law details in S3 were left out."
+ ],
+ "aliases": [
+  "learning differences",
+  "learning disorders",
+  "specific learning disabilities (US usage)"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 17
+ }
+}

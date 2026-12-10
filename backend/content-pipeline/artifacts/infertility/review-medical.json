@@ -1,0 +1,44 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "Reader-facing meta wording: \"Sources give different figures\", \"One source says\", \"Sources differ on this\".",
+   "fix": "State the differing figures or views directly without naming sources."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Most female infertility comes from problems making eggs\" rests on one page and sits beside tube blockage described as a common cause.",
+   "fix": "Soften to \"Problems making eggs are a common cause\" or attribute lightly."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Sperm problems account for a large share of cases\" is vaguer than the notes (roughly a third male, a third female).",
+   "fix": "Say the problem lies with the man in roughly a third of cases."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Can infertility be prevented? Not always\" picks one side of the noted conflict.",
+   "fix": "Say views differ: some causes are preventable but not all cases can be prevented."
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "Types and risk-factor lists have no introductory line or heading, so they read abruptly.",
+   "fix": "Add short lead-in lines."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, numbers and the age and timing conflicts match the notes; only minor wording and structure fixes are needed.",
+ "reviewed_at": "2026-12-09T18:00:18.769Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

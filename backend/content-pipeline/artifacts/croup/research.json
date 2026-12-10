@@ -1,0 +1,460 @@
+{
+ "slug": "croup",
+ "name": "Croup",
+ "category": "respiratory",
+ "researched_at": "2026-12-05T09:00:20.819Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Croup",
+   "url": "https://medlineplus.gov/croup.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 3860,
+   "content_hash": "52d1fe39676ff731",
+   "published": "2026-06-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Croup",
+   "url": "https://www.nhs.uk/conditions/croup/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 3629,
+   "content_hash": "4db2d36495491383",
+   "published": "2023-08-02",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Croup is swelling of the vocal cords and windpipe that leads to a barking cough, a hoarse voice and trouble breathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is a common illness that mainly affects the airways of babies and young children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Croup is usually mild, but a child with suspected croup should still be assessed by a clinician because treatment may be needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most cases of viral croup are mild and can be managed at home.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spasmodic croup and viral croup are other names used for the condition.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Croup often begins like a cold, and then the vocal cords and windpipe swell, which produces the hoarseness and cough.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The swollen airway can cause high-pitched noisy sounds when the child breathes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely, the swelling can become serious enough to interfere with the child's breathing.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Spasmodic croup and viral croup are listed as forms or names of the condition.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is usually a virus, often a parainfluenza virus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Allergies and reflux are other possible causes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children aged between 6 months and 3 years have the highest chance of getting croup.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children in that age band may also have more severe symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Croup is more common in the fall and winter.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies and young children are mainly affected.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A barking cough, which may sound like a seal, is a typical sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hoarse voice is a typical sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The child may have difficulty breathing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A high-pitched, rasping noise when breathing in can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cold-like symptoms such as a temperature, runny nose and cough usually come first.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There may also be a fever.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms are usually worse at night.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually last about three to five days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The croup symptoms usually appear after a few days of cold-like illness.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Struggling to breathe is an emergency sign; it may show as grunting noises, the tummy sucking in under the ribcage, or breathing that sounds different.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blue, grey, pale or blotchy skin, lips or tongue is an emergency sign; on brown or black skin it may be easier to see on the palms or soles.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child who is sleepier than normal or hard to wake needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child who is unusually quiet and still needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A limp, floppy child who is not responding as usual needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A very upset or restless child who has trouble breathing and cannot be calmed needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An unwell child who is drooling more than usual, finds it hard to swallow, or wants to sit rather than lie down needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive the child to hospital yourself; get someone else to drive or call the local emergency number (112 in India) and bring any medicines you take.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Other conditions can look like croup, including colds, bronchiolitis and whooping cough.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cold, with runny nose, sneezing, cough and temperature, can resemble early croup.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bronchiolitis involves cold-like symptoms, wheezing, fast breathing and not feeding.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Whooping cough involves cold-like symptoms with bouts of coughing and the child may make a whoop sound when breathing in.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor or health helpline confirms whether the child has mild croup.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A doctor may give a medicine that shortens the illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child who is more seriously ill, or who is very young, may occasionally be sent to hospital.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mild croup usually gets better by itself within about two days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For mild croup at home, sit the child upright and avoid letting them lie down.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Comforting and calming a distressed child helps, because crying can make symptoms worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Give the child plenty of fluids.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check on the child regularly, including during the night.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Common pain and fever relievers can ease a high temperature or discomfort.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not put the child in a steamy room or have them breathe in steam.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Rarely, croup becomes serious and interferes with breathing.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most children recover at home, with symptoms lasting a few days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping the child calm, upright and well hydrated, and checking on them overnight, is the main home approach.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "If you are worried about your child's breathing, contact a health care provider right away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek an urgent appointment or phone advice if you think your child may have croup.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice again if the child is getting worse or not improving after seeing a doctor.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is croup?",
+   "claim": "Croup is swelling of the vocal cords and windpipe that causes a barking cough, hoarse voice and breathing difficulty.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What causes croup?",
+   "claim": "It is usually caused by a virus, often parainfluenza virus, and less often by allergies or reflux.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Who is most likely to get croup?",
+   "claim": "Children aged 6 months to 3 years are at highest risk, and it is more common in fall and winter.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How long does croup last?",
+   "claim": "Symptoms usually last about three to five days, and mild croup often improves within about two days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why is croup worse at night?",
+   "claim": "Both pages say symptoms are usually worse at night, but they do not explain why.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I use steam for croup?",
+   "claim": "One page advises against putting the child in a steamy room or having them inhale steam.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I help my child at home?",
+   "claim": "Keep them upright, calm and well hydrated, and check on them often, including at night.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What other illnesses look like croup?",
+   "claim": "Colds, bronchiolitis and whooping cough can have similar symptoms.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Prevention of croup is not covered by either page.",
+  "How doctors examine or test for croup is not described beyond clinician confirmation.",
+  "India-specific information is not covered.",
+  "Why symptoms are worse at night is not explained.",
+  "Typical hospital treatments are not described."
+ ],
+ "aliases": [
+  "spasmodic croup",
+  "viral croup",
+  "barking cough"
+ ],
+ "stats": {
+  "claims": 52,
+  "multi_source": 6
+ }
+}

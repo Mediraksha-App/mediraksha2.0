@@ -1,0 +1,42 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types / prevention / faq",
+   "problem": "Reader-facing source wording: 'Accounts of this form differ. Another description says...', 'One account says none exists.' and in the FAQ 'One account says there is no vaccine.'",
+   "fix": "State the conflict plainly without referring to accounts or descriptions, e.g. 'Experts describe this form in different ways; it may also inflame the tonsils, adenoids, spleen and thymus.' and 'It is not clear whether a plague vaccine is available. WHO advises vaccination only for people at high risk, such as lab staff and health workers.'"
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'No specific warning signs for the public are described for plague.' is meta wording and reads oddly right after listing how fast pneumonic and septicaemic plague can worsen; a reader may take it to mean there is nothing to watch for.",
+   "fix": "Drop the 'are described' sentence; keep the fast-worsening facts and the advice to get urgent care, then the 112 line for anyone who becomes seriously unwell."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with / india_context",
+   "problem": "'No long-term recovery course or lasting effects are described...' and 'No figures on plague cases within India itself are described.' use meta 'are described' wording.",
+   "fix": "Rephrase plainly, e.g. 'Little is known about long-term effects in people who survive plague.' and 'Recent figures on plague cases within India are not available.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Is plague curable? Yes.' is a flat answer; the notes tie cure to prompt antibiotic treatment and say untreated pneumonic and septicaemic plague are fatal.",
+   "fix": "Answer 'Yes, if antibiotics are started promptly. Delay can be fatal.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "Optionally make clear that anyone with symptoms listed for plague after possible exposure to fleas, rodents or a pneumonic plague patient should get medical care urgently, as the notes stress fast diagnosis and treatment."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: Optionally make clear that anyone with symptoms listed for plague after possible exposure to fleas, rodents or a pneumonic plague patient should get medical care urgently, as the notes stress fast diagnosis and treatment."
+ ],
+ "summary": "Claims match the notes closely, conflicts are reflected, and only minor meta-wording and phrasing fixes are needed.",
+ "reviewed_at": "2026-12-10T06:04:48.745Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

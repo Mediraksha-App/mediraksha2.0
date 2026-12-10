@@ -1,0 +1,20 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Doctors advise continuing.' follows the side-effect list without context.",
+   "fix": "Optionally say to talk to the doctor about side effects before changing anything."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, no doses or cure promises, and urgent signs and gaps are stated honestly.",
+ "reviewed_at": "2026-12-09T17:08:29.998Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

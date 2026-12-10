@@ -1,0 +1,680 @@
+{
+ "slug": "hay-fever",
+ "name": "Hay fever",
+ "category": "ent",
+ "researched_at": "2026-12-06T05:01:45.612Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hay fever",
+   "url": "https://www.nhs.uk/conditions/hay-fever/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 3603,
+   "content_hash": "0b40d486e384d064",
+   "published": "2024-03-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hay fever",
+   "url": "https://medlineplus.gov/hayfever.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 6317,
+   "content_hash": "e08624b09c539880",
+   "published": "2026-10-29",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Allergic rhinitis",
+   "url": "https://www.nhs.uk/conditions/allergic-rhinitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 4809,
+   "content_hash": "4d106df9e2d8599b",
+   "published": "2026-01-08",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hay fever is a common allergy that causes sneezing, coughing and itchy eyes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is an allergic reaction to pollen, the fine powder that plants produce.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Allergic rhinitis is when the nose becomes irritated by something a person is allergic to, such as pollen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is currently no cure for hay fever, but symptoms can be eased.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For most people allergic rhinitis is easy to treat with medicines from a pharmacist.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hay fever is also called pollen allergy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hay fever can last for weeks or months, unlike a cold which usually goes away after 1 to 2 weeks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Trees, weeds and grasses release tiny pollen grains into the air in spring, summer and fall.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some pollen lands in the nose and throat and triggers the allergy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The reaction happens when pollen comes into contact with the mouth, nose, eyes and throat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start within minutes of contact with the allergen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Histamine is the substance involved in allergic reactions.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Seasonal allergic rhinitis is hay fever, triggered by pollen from trees, grass and weeds.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Perennial allergic rhinitis is a year-round form listed in research topics.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Non-allergic rhinitis is different and is caused by things such as a cold, very hot or cold temperatures and humidity.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Hay fever is caused by an allergic reaction to pollen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergic rhinitis can also be caused by house dust mites.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dander, which is flakes of dead skin in animal fur, can cause allergic rhinitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mould can cause allergic rhinitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wood dust, flour dust and latex can cause allergic rhinitis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Allergy is more likely if family members have allergies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having eczema or asthma, or family with these, makes allergy more likely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms are worse when it is warm, humid and windy, when pollen counts are highest.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoke or being around smoke makes hay fever symptoms worse.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Sneezing and coughing are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A runny or blocked nose is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itchy, red or watery eyes are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itching in the throat, mouth, nose and ears can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Itchy roof of the mouth can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of smell can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain around the sides of the head and forehead, headache and tiredness can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Postnasal drip and dark circles under the eyes can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms are usually worse between late March and September in the UK.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms resemble a cold.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Worsening asthma alongside allergic rhinitis calls for a doctor visit.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pages do not describe emergency signs for hay fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A provider may diagnose hay fever from a physical exam and symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin tests or blood tests are sometimes used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A GP or specialist may investigate if the cause is not clear or symptoms are severe.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergy skin tests and allergy blood tests are recognised tests.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A pharmacist can advise on treatments for hay fever.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antihistamines come as drops, tablets or nasal sprays.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroid nasal sprays can help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some antihistamines cause drowsiness; non-drowsy options can be asked about.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Decongestant nasal sprays or drops can unblock the nose, but should not be used by children under 6.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Using nasal decongestant sprays for too long can make a blocked nose worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Salt water nasal rinses can help clean the nose.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nose rinses should use distilled or sterilized water with saline.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A GP may prescribe a steroid treatment or different prescription medicine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If treatments fail, a GP may refer for immunotherapy, where small amounts of pollen are given to build up immunity.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Immunotherapy usually starts a few months before the hay fever season.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Allergy shots can reduce sensitivity to pollen and give long-term relief.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Hay fever cannot be prevented, but symptoms can be eased when pollen counts are high.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Put petroleum jelly around the nostrils to trap pollen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear wraparound sunglasses, a mask or a wide-brimmed hat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shower and change clothes after being outside.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep windows and doors shut as much as possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vacuum regularly and dust with a damp cloth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use a pollen filter in car air vents and a HEPA filter in the vacuum.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid cutting grass or walking on grass.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not keep fresh flowers in the house.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not dry clothes outside.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep pets out of the house or bedrooms where possible, as they carry pollen indoors.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Check pollen counts to plan activities.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For other allergens, use synthetic bedding and wash it regularly on a hot wash.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep the home dry and well ventilated and deal with damp to reduce mould and dust mites.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash pets regularly and groom them outside.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Symptoms can affect sleep and everyday life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergic rhinitis may worsen asthma in people who have it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Overuse of decongestant sprays can make blocked nose worse.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Avoid triggers where possible.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms often return each hay fever season.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hay fever symptoms can last weeks or months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoke makes symptoms worse so avoid it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stay at home and avoid contact with others if you have a high temperature or feel unwell.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a GP if hay fever symptoms get worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a GP if symptoms do not improve after pharmacy medicines.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a GP if asthma is getting worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a GP if symptoms affect sleep and daily life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a GP if you are unsure what is causing symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is hay fever?",
+   "claim": "An allergy to pollen causing sneezing, runny nose and itchy eyes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can hay fever be cured?",
+   "claim": "No, but symptoms can be eased with self-care and medicines.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is hay fever different from a cold?",
+   "claim": "Hay fever can last weeks or months, while a cold usually passes in 1 to 2 weeks.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "When is hay fever worst?",
+   "claim": "When pollen counts are high, often warm, humid and windy days.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is hay fever diagnosed?",
+   "claim": "From symptoms and exam, sometimes with skin or blood tests.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What helps hay fever?",
+   "claim": "Antihistamines, steroid nasal sprays, nose rinses and avoiding pollen.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is immunotherapy for hay fever?",
+   "claim": "Small amounts of pollen are given gradually to build immunity, usually starting before the season.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can pets make hay fever worse?",
+   "claim": "Yes, pets can carry pollen into the house.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is allergic rhinitis the same as hay fever?",
+   "claim": "Hay fever is allergic rhinitis caused by pollen; other allergens cause it too.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Do allergies run in families?",
+   "claim": "Yes, family history raises the chance of allergy.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Prevalence in India or South Asia",
+  "Pollen seasons outside UK and US",
+  "Emergency warning signs",
+  "Long-term outlook"
+ ],
+ "aliases": [
+  "pollen allergy",
+  "allergic rhinitis",
+  "seasonal allergies",
+  "seasonal allergic rhinitis"
+ ],
+ "stats": {
+  "claims": 80,
+  "multi_source": 22
+ }
+}

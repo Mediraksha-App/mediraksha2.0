@@ -18,7 +18,7 @@ const USER_AGENT = 'MediRakshaHealthHubDrafter/1.0 (content drafting)';
 const TIMEOUT_MS = 20000;
 const MAX_REDIRECTS = 4;
 const MAX_SOURCE_CHARS = 30000;
-const SHINGLE = 8;
+export const SHINGLE = 8;
 const MAX_ATTEMPTS = 3;
 const CATEGORIES = ['cardiovascular', 'neurological', 'respiratory', 'digestive', 'endocrine', 'musculoskeletal', 'skin',
   'kidney-urinary', 'eye', 'ent', 'infectious', 'mental-health', 'blood', 'cancer', 'reproductive'];
@@ -154,8 +154,8 @@ export const sharedRun = (output, source) => {
   }
   return null;
 };
-const DOSE = /\b\d+(\.\d+)?\s?(mg|mcg|µg|ml|g|iu|units?|tablets?|pills?|capsules?|drops?|puffs?)\b|\bmg\/kg\b|\btwice daily\b|\bthree times a day\b/i;
-const HOTLINE = /\b(999|911|111|112\s*\/|0800|0808|116\s?123|14416)\b|\bNHS\s?111\b|\bA&E\b|\bGP\b/;
+export const DOSE = /\b\d+(\.\d+)?\s?(mg|mcg|µg|ml|g|iu|units?|tablets?|pills?|capsules?|drops?|puffs?)\b|\bmg\/kg\b|\btwice daily\b|\bthree times a day\b/i;
+export const HOTLINE = /\b(999|911|111|112\s*\/|0800|0808|116\s?123|14416)\b|\bNHS\s?111\b|\bA&E\b|\bGP\b/;
 
 export const validateDraft = (d, sourceText) => {
   if (!d || typeof d !== 'object') return 'the answer was not a JSON object';

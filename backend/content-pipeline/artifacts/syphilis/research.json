@@ -1,0 +1,699 @@
+{
+ "slug": "syphilis",
+ "name": "Syphilis",
+ "category": "infectious",
+ "researched_at": "2026-12-09T17:51:33.034Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Syphilis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/syphilis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12870,
+   "content_hash": "59170e9494d3bdd7",
+   "published": "2025-05-29",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Syphilis",
+   "url": "https://www.nhs.uk/conditions/syphilis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6514,
+   "content_hash": "86b72055dcd920d7",
+   "published": "2026-03-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Syphilis",
+   "url": "https://medlineplus.gov/syphilis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5401,
+   "content_hash": "edb3bdd1fed2db6c",
+   "published": "2024-06-05",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Syphilis is a bacterial sexually transmitted infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If it is not treated, it can cause serious and sometimes life-threatening problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Syphilis can be cured.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Syphilis can be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people have no symptoms or do not notice them.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gay men and other men who have sex with men are affected more than other groups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Syphilis affects the genital area, lips, mouth or anus in both men and women.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Syphilis is caused by a bacterium called Treponema pallidum.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Syphilis moves through stages: primary, secondary, latent and tertiary.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Without treatment the infection stays in the body even when symptoms fade.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Syphilis sores make it easier to get or pass on HIV.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary syphilis is the first stage and brings a painless sore called a chancre.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary syphilis brings a non-itchy rash, often on the palms and soles.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Latent syphilis often has no symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tertiary syphilis is the final stage and can damage the brain and heart.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital syphilis is syphilis passed from a mother to her baby.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neurosyphilis, ocular syphilis and otosyphilis can occur at any stage.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Syphilis spreads during oral, anal or vaginal sex.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It spreads through contact with an infectious sore.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can pass from mother to baby during pregnancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can spread through a blood transfusion.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can spread through shared needles when injecting drugs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spread through blood or organ transplant is rare where donations are screened.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spread mostly happens in the early stages of the infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Sex without a condom with an infected partner raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having a partner with syphilis or another sexually transmitted infection raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sharing used needles when injecting drugs raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Men who have sex with men are disproportionately affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A new sexual partner without condom use is a reason to be tested.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early syphilis usually causes one small, painless sore.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The sore may appear on the genitals, anus, mouth, lips or elsewhere.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The sore can go unnoticed, especially inside the body, and heals by itself.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nearby lymph nodes may swell.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rash on the palms and soles, not usually itchy, can follow.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "White or grey growths or lesions can appear in warm, moist areas.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Flu-like symptoms, swollen glands, white mouth patches and patchy hair loss can occur later.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can come and go and may fade without treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people notice nothing for years.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies born with syphilis can have rashes, anaemia, bone problems, blindness, deafness, seizures and developmental delay.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A test is the only way to confirm syphilis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests are used to detect it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A swab from a sore can be checked for the bacterium.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rapid tests give results in minutes and can allow treatment at the same visit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other sexually transmitted infections are often tested for at the same time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Self-test kits that are sent to a lab may be available.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnant women are offered syphilis screening.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People at higher risk should be tested regularly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies of mothers with syphilis should be examined, as there is no single test for congenital syphilis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Syphilis is treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Penicillin given by injection is the first-choice treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other antibiotics can be used as a second choice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Penicillin is the only recommended treatment in pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment can start before test results are known.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The length of treatment depends on the stage of the infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Syphilis is easy to cure with antibiotics when caught early.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have flu-like symptoms soon after treatment starts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Repeat tests are needed over the following months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sexual partners need to be told, tested and treated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Partners can be told without naming the person.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People should avoid sex until a short time after they and their partner finish treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies born with syphilis, or whose mothers had untreated syphilis, need treatment right away.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Using condoms correctly every time is the best way to prevent syphilis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Condoms greatly reduce the risk but do not remove it completely, because sores can be outside the covered area.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A dam or a covering can be used for oral sex.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not having sex is the most reliable way to avoid infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not share needles when injecting drugs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not share sex toys unless they are washed and covered with a new condom.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Testing and treating pregnant women early prevents congenital syphilis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Telling partners helps stop new infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Polyurethane condoms can be used by people allergic to latex.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated syphilis can damage the heart, brain, nerves, eyes, liver, bones and joints, sometimes many years later.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Late syphilis can cause death.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neurosyphilis can cause strong headache, muscle problems and dementia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eye syphilis can cause eye pain, blurry vision or blindness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ear involvement can affect hearing or balance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Syphilis raises the risk of catching HIV and other sexually transmitted infections.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In pregnancy it can cause miscarriage, stillbirth, premature birth and newborn death.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies can have lifelong health problems.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek testing if you or a partner have symptoms or a partner has told you of syphilis or another sexually transmitted infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek testing if you had sex with a new partner without a condom or used a shared needle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek care if you are pregnant or planning pregnancy and think you may have syphilis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who suspect syphilis should speak to a health professional.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can syphilis be cured?",
+   "claim": "Yes, antibiotics can cure it, most easily when found early.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can you have syphilis without symptoms?",
+   "claim": "Yes, many people have no symptoms or do not notice them.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is syphilis spread?",
+   "claim": "Through oral, anal or vaginal sex, from mother to baby, and sometimes through blood or shared needles.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is syphilis diagnosed?",
+   "claim": "By blood tests, and sometimes swabs from sores.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do condoms prevent syphilis?",
+   "claim": "Correct, consistent use greatly lowers the risk, but does not remove it.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What happens if syphilis is not treated?",
+   "claim": "It can damage the heart, brain, nerves and other organs years later.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can syphilis harm a baby?",
+   "claim": "Yes, untreated syphilis in pregnancy can cause miscarriage, stillbirth or illness in the baby.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page lists emergency warning signs, so urgent_signs is empty.",
+  "Pages do not describe syphilis in India or South Asia.",
+  "No page covers day-to-day living with syphilis.",
+  "Exact timing of symptoms differs slightly between pages and was recorded loosely.",
+  "UK-specific testing services and free-care details were not recorded."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 82,
+  "multi_source": 38
+ }
+}

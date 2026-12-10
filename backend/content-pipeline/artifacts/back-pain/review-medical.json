@@ -1,0 +1,70 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"In some areas, you may be able to go straight to a physiotherapy service without seeing a doctor first.\" This comes from one page describing UK self-referral to community musculoskeletal services. With the country removed it reads as general advice for readers in India, and nothing in the notes says such access exists there. It is hedged and not harmful, so it is not a major issue, but it is a health-service arrangement from one country.",
+   "fix": "Drop the sentence. If access to physiotherapy is mentioned at all, keep to the supported point that physiotherapy may be offered if pain does not settle after a few weeks."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Pregnancy and foot problems appear in a list of things that 'may play a part'. The notes only record them as linked topic titles and say plainly that no risk-factor list is given beyond injury and underlying conditions. The hedging and the 'little detailed information' lead-in soften this, but a link to a topic is not evidence that it is a risk factor, and this is weakest for foot problems.",
+   "fix": "Keep injury, underlying spine conditions and posture or work set-up. Either drop pregnancy and foot problems or say only that back pain can occur during pregnancy, without calling either a risk factor."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"This can cause symptoms in the legs, or problems with the bladder, bowel or sexual function. These need emergency care.\" The urgent sign in the notes is symptoms in BOTH legs. As written, any leg symptom (for example one-sided sciatica) reads as an emergency, which does not match the notes.",
+   "fix": "Say 'symptoms in both legs', or point readers to the emergency list in when to seek care."
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "\"The reason for back pain is often unclear\" is slightly stronger than the note, which says the cause is 'not always obvious'.",
+   "fix": "Use 'It is not always clear what causes back pain.'"
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Spinal stenosis, a herniated disc and other spine injuries are related problems that may also be involved.\" The notes give these only as linked topics. Also, a herniated disc is the same thing as the slipped disc already listed, so this reads as an extra cause.",
+   "fix": "Shorten to note that spinal stenosis and spine injuries are related spine problems, and do not repeat the slipped disc under another name."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The conflict over timing is stated fairly: both thresholds are given ('a few weeks of home care' versus 'severe, or not improved after three days') and neither is preferred. However, the bullet list above it gives only the few-weeks threshold as a plain rule, so a reader who skims the list may miss the shorter one.",
+   "fix": "Optionally change the first bullet to 'Your back pain is severe or is not improving' and leave the 'Advice differs' paragraph as it is."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"A day or two in bed is the most to aim for\" makes bed rest sound like a goal. The note says only that more than one or two days in bed can make pain worse.",
+   "fix": "Use 'Try not to stay in bed for more than a day or two, as longer can make it worse.'"
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "The acute/chronic and lower/upper back explanations appear twice, once in understanding and again in types.",
+   "fix": "Keep the full explanation in one section and shorten the other."
+  }
+ ],
+ "unsupported_claims": [
+  "Pregnancy and foot problems presented as things that may play a part in back pain (the notes list them only as linked topics)",
+  "Any leg symptom from a spinal problem framed as needing emergency care (the notes specify both legs)",
+  "Spinal stenosis, herniated disc and spine injuries framed as possible causes (the notes give only linked topics)"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Pregnancy and foot problems presented as things that may play a part in back pain (the notes list them only as linked topics)",
+  "Remove or soften (not in the notes): Any leg symptom from a spinal problem framed as needing emergency care (the notes specify both legs)",
+  "Remove or soften (not in the notes): Spinal stenosis, herniated disc and spine injuries framed as possible causes (the notes give only linked topics)"
+ ],
+ "summary": "Accurate and well hedged, with complete emergency and same-day signs and a fair account of the few-weeks versus three-days conflict. The only issues are minor wording points, including the UK physiotherapy self-referral line, which should be dropped.",
+ "reviewed_at": "2026-12-10T07:04:41.770Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

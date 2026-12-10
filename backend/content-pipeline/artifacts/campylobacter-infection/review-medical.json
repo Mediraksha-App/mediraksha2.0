@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"Most people feel well again within a week\" drops the 'usually' qualifier.",
+   "fix": "Say 'usually within a week'."
+  },
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"keep passing them on in their stools\" implies onward transmission; the notes only say carriers keep shedding the bacteria.",
+   "fix": "Say they keep shedding the bacteria without symptoms."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"get medical advice early\" for high-risk groups and \"testing is the way to know the cause\" go slightly beyond the notes, which give no advice on when to see a doctor.",
+   "fix": "Keep the general see-a-doctor line and state only that these groups are more likely to become seriously ill."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Causes, symptoms, treatment, complications and prevention match the notes, and no emergency signs are invented; only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T07:11:38.548Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,562 @@
+{
+ "slug": "gangrene",
+ "name": "Gangrene",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-05T09:00:21.839Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Gangrene",
+   "url": "https://medlineplus.gov/gangrene.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 3898,
+   "content_hash": "561876639dd794b8",
+   "published": "2026-09-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Gangrene",
+   "url": "https://www.nhs.uk/conditions/gangrene/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 4222,
+   "content_hash": "8fc7cfecab948694",
+   "published": "2026-03-26",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Gangrene is the death of tissue in the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It happens when a body part loses its blood supply.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can affect a toe, finger or other body part.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a serious condition that needs immediate attention.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can occur as a complication of diabetes, circulation conditions, serious infection or injury.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Gangrene is mainly caused either by the blood supply to a body part becoming blocked or by infection, usually after a serious injury or wound.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gangrene can occur on the surface, such as the skin, or inside the body in muscles or organs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking, heavy alcohol use and injecting drugs can damage blood vessels and so affect blood supply.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Gangrene can be external, on the skin surface, or internal, in muscles or organs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gas gangrene and necrotizing soft tissue infections are listed as related forms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gangrenous cholecystitis is mentioned in research articles.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Serious injuries can cause gangrene.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood circulation problems such as atherosclerosis and peripheral arterial disease can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes can lead to gangrene.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious infection can lead to gangrene.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Consistently high blood sugar from conditions like diabetes raises the likelihood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Conditions affecting blood supply, such as peripheral arterial disease or atherosclerosis, raise the likelihood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system raises the likelihood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking raises the likelihood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking lots of alcohol raises the likelihood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injecting drugs raises the likelihood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Skin may look blue or black.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The affected part may turn dark red, purple or black, which can be harder to see on brown or black skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain may gradually worsen or come as a sudden severe pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Numbness can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The skin around the area may feel cold to the touch.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The skin around the area may swell.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sores that produce foul-smelling discharge can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blisters and sores can leak unpleasant-smelling pus or blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Internal gangrene can cause fever and feeling unwell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Internal gangrene can cause swelling and pain in the area.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Suspected gangrene needs immediate emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person with suspected gangrene should not drive themselves; they should ask someone to drive them or call an ambulance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "They should bring any medicines they take.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden severe pain in an affected area is a warning sign.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever and feeling unwell with a swollen, painful area may signal internal gangrene.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Septic shock is listed as a related emergency topic.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Several tests may be done in hospital.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy takes a small sample of skin or muscle to test for things such as infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scans may include ultrasound, X-rays, CT and MRI.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Angiography, a type of X-ray, looks at blood vessels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In very serious cases surgery may be needed to check whether gangrene has spread inside the body.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment includes surgery, antibiotics and oxygen therapy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can remove dead tissue (debridement).",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vascular surgery can restore blood supply to the affected area.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics treat any infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painkillers reduce pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines to improve blood supply to the area may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oxygen therapy, breathing pure oxygen inside a small chamber, may help speed healing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In severe cases amputation may be necessary.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Amputation is considered if other treatments have not helped or are unlikely to help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reconstructive surgery, often using skin from another part of the body, may follow tissue removal.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Having a condition affecting blood supply, like diabetes, increases the chance, but steps can reduce the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Quit smoking if you smoke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eat a healthy diet, exercise regularly and lose weight if overweight or obese.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep taking treatments for diabetes, high blood pressure or high cholesterol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with diabetes should check their feet every day for swelling or skin colour changes and report changes to a doctor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Attend diabetes check-ups and screening appointments.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Gangrene may require amputation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Internal gangrene can make a person ill with fever.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Septic shock is listed as a related issue.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gangrene may spread inside the body in very serious cases.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Reconstructive surgery may be needed later to repair areas where tissue was removed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ongoing management of diabetes, blood pressure and cholesterol helps reduce the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Daily foot checks are advised in diabetes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek emergency care immediately if you think you have gangrene.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tell a doctor about any changes in the feet if you have diabetes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is gangrene?",
+   "claim": "Death of body tissue that happens when a body part loses its blood supply.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes gangrene?",
+   "claim": "Blocked blood supply, serious injury or infection, and conditions like diabetes and atherosclerosis.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What does gangrene look like?",
+   "claim": "The skin may turn dark red, purple, blue or black, with numbness, pain and foul-smelling discharge.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is gangrene an emergency?",
+   "claim": "Yes, it needs immediate attention.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is gangrene treated?",
+   "claim": "With surgery, antibiotics and oxygen therapy, and sometimes amputation.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I lower my risk of gangrene if I have diabetes?",
+   "claim": "Check your feet daily, keep taking your treatments, quit smoking and attend check-ups.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is gangrene diagnosed?",
+   "claim": "With blood tests, biopsy, scans and angiography.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Outlook and recovery are not described.",
+  "India-specific information is not given.",
+  "Distinct named types such as dry or wet gangrene are not described.",
+  "How quickly gangrene develops is not stated."
+ ],
+ "aliases": [
+  "tissue death",
+  "necrosis"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 11
+ }
+}

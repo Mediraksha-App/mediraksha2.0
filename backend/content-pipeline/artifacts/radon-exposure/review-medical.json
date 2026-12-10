@@ -1,0 +1,46 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Under-floor venting described as a pipe and fan that 'pull radon from below the building and send it outside' - the notes say only that it draws radon out from beneath the building.",
+   "fix": "Write 'a pipe and fan draw radon out from beneath the building.'"
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'So a neighbour's result does not tell you about your own home' is an inference beyond the note that levels can differ a lot between neighbouring buildings.",
+   "fix": "Write 'So a neighbour's result may not reflect the level in your own home.'"
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'Ask them whether any checks are suitable for you' may imply that screening for radon-exposed people exists; the notes record no guidance on lung cancer screening or check-ups after exposure.",
+   "fix": "Keep the advice to talk to a doctor but drop the suggestion of checks, or state plainly that no specific check-up guidance for radon exposure is given."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'Radon enters buildings from the ground beneath them' slightly generalises; the notes also name building materials and water as sources (which the article does mention afterwards).",
+   "fix": "Write 'Radon can enter buildings from the ground beneath them.'"
+  }
+ ],
+ "unsupported_claims": [
+  "Venting system 'sends it outside'",
+  "A neighbour's result 'does not tell you' about your home",
+  "Implied existence of suitable medical checks after radon exposure"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Venting system 'sends it outside'",
+  "Remove or soften (not in the notes): A neighbour's result 'does not tell you' about your home",
+  "Remove or soften (not in the notes): Implied existence of suitable medical checks after radon exposure"
+ ],
+ "summary": "The article is accurate to the notes, presents the ventilation and safe-level conflicts honestly and handles the lack of emergency signs correctly, with only minor wording points.",
+ "reviewed_at": "2026-12-10T06:12:57.107Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

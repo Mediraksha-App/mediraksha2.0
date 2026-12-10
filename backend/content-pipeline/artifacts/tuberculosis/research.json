@@ -1,0 +1,703 @@
+{
+ "slug": "tuberculosis",
+ "name": "Tuberculosis (TB)",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:45:18.411Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Central TB Division, Government of India",
+   "url": "https://tbcindia.mohfw.gov.in/",
+   "org": "Ministry of Health and Family Welfare, India (MoHFW)",
+   "host": "tbcindia.mohfw.gov.in",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4353,
+   "content_hash": "e37b3af572a0f6e8",
+   "published": "December 3, 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Tuberculosis - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 16158,
+   "content_hash": "63a84567df218d69",
+   "published": "2026-11-12",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Tuberculosis (TB) - NHS",
+   "url": "https://www.nhs.uk/conditions/tuberculosis-tb/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6188,
+   "content_hash": "a7b42d74c6b7b3db",
+   "published": "2026-09-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Tuberculosis - MedlinePlus",
+   "url": "https://medlineplus.gov/tuberculosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13302,
+   "content_hash": "8ea2b6fc6987cc04",
+   "published": "2024-08-26",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Tuberculosis, or TB, is an infection caused by bacteria that mostly affects the lungs.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also affect the kidneys, brain, spine and skin.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "TB is preventable and can be cured with antibiotics, but it can be fatal without proper treatment.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "TB is the world's leading deadly infectious disease from a single germ, with over a million deaths in 2025.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "About ten and a half million people fell ill with TB in 2025, including over a million children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Around a quarter of the world's people are thought to have been infected with TB bacteria, but most do not become ill.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "TB mostly affects adults in their most productive years, though all ages are at risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "TB spreads through the air when a person with TB disease in the lungs or throat coughs, sneezes, talks or sings.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Catching it usually takes breathing in the germs from someone over a long time, such as a household member.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "TB is not spread by touching, kissing or sharing food or dishes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "TB disease develops when the bacteria multiply in the body and affect different organs.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Disease can appear weeks to years after infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two states: latent (inactive) infection with no illness, and active TB disease.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with latent TB have no symptoms and cannot pass it to others.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Latent TB can turn into active disease later, especially if the immune system weakens.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drug-resistant TB does not respond to standard medicines and needs different treatment.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Multidrug-resistant TB is resistant to the two most effective first-line medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Extensively drug-resistant TB can leave very few treatment choices.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "TB is caused by a bacterium called Mycobacterium tuberculosis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drug resistance arises when TB medicines are used wrongly, are of poor quality, or are stopped too early.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "HIV greatly raises the chance of getting sick with TB, and people with HIV are about twelve times more likely to fall ill.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes raises the risk of TB disease.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Undernutrition raises the risk of TB disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tobacco use and harmful alcohol use raise the risk.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies and children under five are more likely to develop disease after infection.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Close contact with someone who has active TB, at home or work, raises the chance of infection.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Living in or coming from places where TB is common, working in health care, or living in shelters, prisons or care homes raises the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines that weaken the immune system, such as those after a transplant or for some autoimmune diseases, raise the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having had TB that was not treated properly before raises the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A cough lasting longer than about three weeks, sometimes with blood, is the classic sign of TB in the lungs.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever, night sweats, weight loss, tiredness and loss of appetite are common.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest pain can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms depend on which part of the body is affected.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "TB elsewhere can bring swollen glands, joint swelling, headaches, stomach pain, vomiting or confusion.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms often build gradually and can stay mild for months, so TB can spread without people knowing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may have trouble gaining weight or growing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with active disease have no symptoms but can still spread TB.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A stiff neck with severe headache, pain from bright light, a seizure, sudden confusion, or weakness or loss of movement may mean TB has reached the brain, and needs your local emergency number (112 in India).",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coughing up blood needs urgent medical help the same day.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "WHO recommends rapid molecular or point-of-care tests first, which can give early results within about two days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A skin test or a blood test can show whether someone carries TB germs.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If infection is found, further tests check whether the germs are active, usually sputum samples and a chest X-ray for lung disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other parts of the body may need scans, biopsies, or urine and tissue tests.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Testing for drug resistance is needed to confirm drug-resistant TB.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with HIV should be tested for TB, because latent TB can turn active quickly.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Screening is advised for people at higher risk, such as close contacts and people with HIV.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Both latent TB infection and TB disease are treated with antibiotics.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment for TB disease lasts many months.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Commonly used first-line antibiotics include rifampicin, isoniazid, pyrazinamide and ethambutol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stopping early is dangerous because the TB bacteria can become resistant and the illness can return.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drug-resistant TB needs special medicines that take longer and cause more side effects.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Newer shorter all-oral regimens are being used more for drug-resistant TB.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid medicine may be added when TB has spread to the brain, spinal cord or the area around the heart.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with TB in the lungs or throat may need to stay home for a few weeks to avoid spreading it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "TB preventive treatment can stop infection from becoming disease and should be completed if prescribed.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "The BCG vaccine is given to babies and young children in some countries and protects against serious forms of TB in children.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with TB should cover the mouth and nose when coughing and dispose of tissues properly.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Good airflow, such as opening windows, helps protect people nearby.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seeking care early for symptoms helps stop the spread and improves recovery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ventilated spaces and respirators help reduce spread in health facilities.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "TB can be fatal if not treated properly.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "TB that reaches the brain can cause meningitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "TB is the leading cause of death among people with HIV.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated or poorly treated TB can become drug-resistant and hard to cure.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Finishing the full course of medicine, even after feeling better, is the key to cure.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Taking pills as directed means TB disease can almost always be cured.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Providers closely watch treatment for side effects and to check the medicines are working.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "About half of people treated for TB, with their households, face costs that are very heavy for their income.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Over eight in ten TB cases and deaths happen in low- and middle-income countries.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for a cough lasting more than three weeks, unexplained tiredness, fever or night sweats that persist, poor appetite, or weight loss.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have spent a lot of time with someone who has TB with symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek medical care early if you have a long cough, fever and unexplained weight loss.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "India accounts for about a quarter of all new TB cases worldwide, the largest share of any country.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The WHO South-East Asia region had the largest share of new TB cases in 2025.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "India's national TB programme states that free diagnosis and treatment are available at all health facilities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "India's national TB programme urges people with TB to complete their treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What is TB?",
+   "claim": "It is a bacterial infection that mainly affects the lungs but can reach other organs.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How does TB spread?",
+   "claim": "Through the air, when someone with TB disease in the lungs or throat coughs, sneezes, talks or sings.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is TB curable?",
+   "claim": "Yes, antibiotics can cure it when taken as directed, though it can be fatal if untreated.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is the difference between latent and active TB?",
+   "claim": "Latent TB causes no symptoms and does not spread, while active TB makes you ill and can spread if it is in the lungs.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What are the main symptoms?",
+   "claim": "A long cough, fever, night sweats, tiredness and weight loss are common.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Why must I finish the medicine even if I feel better?",
+   "claim": "Stopping early lets the bacteria survive and become resistant, so TB can return and be harder to treat.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can touching or sharing food spread TB?",
+   "claim": "No. It spreads through the air, not through touching, kissing or sharing dishes.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Length of treatment",
+   "detail": "The pages give somewhat different treatment lengths for TB disease and for latent TB, depending on the regimen and the source.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "The India national TB programme page (S1) is mainly site navigation and news links, so it adds little beyond a free-treatment message.",
+  "No page describes India-specific symptoms checks, screening routes or local vaccination policy.",
+  "Pregnancy and TB, and care of children with TB, are not covered in the supplied text.",
+  "Costs of tests and treatment for individuals are not explained apart from a global note on household costs.",
+  "Side effects of TB medicines are mentioned only briefly.",
+  "Support schemes for patients in India are not described in the supplied text."
+ ],
+ "aliases": [
+  "TB",
+  "tuberculosis disease",
+  "active TB",
+  "latent TB infection",
+  "inactive TB"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 40
+ }
+}

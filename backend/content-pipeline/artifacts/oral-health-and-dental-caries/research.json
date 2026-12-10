@@ -1,0 +1,680 @@
+{
+ "slug": "oral-health-and-dental-caries",
+ "name": "Oral health and dental caries",
+ "category": "ent",
+ "researched_at": "2026-12-09T17:51:30.713Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Oral health",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/oral-health",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15990,
+   "content_hash": "de80251a1eca240b",
+   "published": "2025-03-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Gum disease",
+   "url": "https://www.nhs.uk/conditions/gum-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4138,
+   "content_hash": "6f43fd383a1fb420",
+   "published": "2026-04-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Gum Disease",
+   "url": "https://medlineplus.gov/gumdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5988,
+   "content_hash": "9f74263241cb976b",
+   "published": "2025-12-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Tooth decay",
+   "url": "https://www.nhs.uk/conditions/tooth-decay/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3425,
+   "content_hash": "4bcad851675bbaae",
+   "published": "2025-08-13",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Oral diseases affect billions of people and are largely preventable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated tooth decay in adult teeth is described as the most common health condition worldwide.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most oral health problems are tooth decay, gum disease, tooth loss and oral cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most oral health conditions can be treated well if caught early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gum disease is very common.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tooth decay is common in children.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oral disease can cause pain, discomfort and tooth loss.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oral diseases fall hardest on poorer and socially disadvantaged people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dental care is often costly and not covered in national health benefit packages.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Tooth decay starts when plaque forms on the tooth surface.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Plaque turns sugars from food and drink into acids that slowly destroy the tooth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bacteria build a sticky plaque layer that damages the tooth surface over time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gum disease is caused by a build-up of plaque on the teeth that irritates the gums.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Plaque that is not removed by brushing and cleaning between teeth builds up.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "In advanced gum disease the gums pull away from the teeth and form pockets that become infected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated advanced gum disease destroys the bone, gums and connective tissue that support the teeth.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Gingivitis is a mild form of gum disease with red, swollen gums that bleed easily.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Periodontitis is the more serious form of gum disease.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated gingivitis can lead to periodontitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other oral conditions include tooth loss, oral cancers, mouth and tooth injuries, cleft lip and palate, and a severe mouth and face disease called noma.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Tooth decay is often caused by too much sugary food and drink and not cleaning teeth regularly.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not enough fluoride exposure contributes to tooth decay.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor oral hygiene is a main cause of gum disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oral diseases are linked to sugar, tobacco and alcohol use and poor hygiene.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oral cancer is linked to tobacco, alcohol and areca nut use.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A diet high in free sugars raises the risk of tooth decay.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tobacco use raises the risk of gum disease and oral cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor oral hygiene is a major risk factor for gum disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes is linked with gum disease in both directions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular dental check-ups are especially advised for people who are pregnant or have type 2 diabetes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol use is a risk factor for oral diseases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low income and social disadvantage are strongly linked with more and worse oral disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor access to dental care raises the risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early tooth decay may cause no symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A hole in a tooth may cause toothache.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Teeth may feel sharp pain with hot, cold or sweet food and drink.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tooth decay can show as white, brown or black spots on a tooth.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gums that bleed when brushing, flossing or eating hard foods are a sign of gum disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gum disease can make gums red, swollen and sore.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bad breath and a bad taste in the mouth can come with gum disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gums may shrink and teeth may become loose or fall out in worse gum disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Gum disease with very sore and swollen gums, loose or falling teeth, mouth ulcers or red patches, or a lump in the mouth or on the lip calls for an urgent dentist appointment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A painful build-up of pus from an infected tooth or gum is called a dental abscess.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A dentist checks the teeth and gums.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A dentist may refer a person to a specialist for further tests and treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A dental exam and dental X-ray are among the tests used for gum disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on how severe the problem is.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early gum disease is treated with advice on cleaning teeth, including interdental brushes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dentists advise people with gum disease to stop smoking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hygienist can clean the teeth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious gum disease may need deep cleaning under the gums, antibiotics, tooth removal or gum surgery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gingivitis can usually be reversed with daily brushing, flossing and regular dental cleanings.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A dentist can use fluoride treatments to reverse early tooth decay.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A hole in a tooth will probably need a filling.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Decay that reaches the soft pulp inside the tooth may need root canal treatment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes the affected tooth has to be removed.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Brush with fluoride toothpaste at least twice a day.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Spit after brushing and do not rinse.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Clean between teeth every day with floss or interdental brushes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Have regular dental check-ups even without problems.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not have too much sugary food or drink.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not smoke or use tobacco in any form.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not use mouthwash straight after brushing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eat a balanced diet low in free sugars and high in fruit and vegetables, with water as the main drink.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing alcohol helps protect oral health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Protective gear during sports and cycling or motorcycle riding reduces facial injuries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use sugar-free medicines.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children should learn to look after their teeth and gums from an early age.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Tooth decay can lead to infection and tooth loss.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gum disease can lead to loose teeth, tooth loss and a dental abscess.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Losing teeth can be psychologically upsetting, socially damaging and limit how well the mouth works.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paying for dental care is a leading cause of heavy health costs for families.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular check-ups help keep problems from building up even when the mouth feels fine.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Daily brushing and cleaning between teeth is the main long-term habit.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a dentist if you have toothache or sharp tooth pain with food or drink.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a dentist if gums are painful, swollen or bleed when brushing.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a dentist if you have bad breath, or if a child has sore, bleeding gums.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a dentist if you have not had a check-up for two years, or one year if under eighteen.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek an urgent dentist appointment if gum disease comes with very sore swollen gums, loose teeth, mouth ulcers or red patches, or a lump.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes tooth decay?",
+   "claim": "Plaque bacteria turn sugars into acid that damages teeth, helped by high sugar intake, too little fluoride and poor cleaning.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can early gum disease be reversed?",
+   "claim": "Gingivitis can usually be reversed with daily brushing, flossing and regular dental cleanings.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "How often should I brush?",
+   "claim": "Brush at least twice a day with fluoride toothpaste.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "What are signs of gum disease?",
+   "claim": "Bleeding, red, swollen or sore gums, bad breath, shrinking gums and loose teeth.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is tooth decay treated?",
+   "claim": "Fluoride for early decay, fillings for holes, root canal treatment or removal if deeper.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Does tooth decay always hurt?",
+   "claim": "Early tooth decay may cause no symptoms.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Is smoking bad for teeth and gums?",
+   "claim": "Tobacco use is a risk factor for gum disease and oral cancer, and dentists advise stopping.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives a self-care plan for managing pain at home.",
+  "Pages do not describe how oral disease affects people in India or South Asia.",
+  "Tests for tooth decay are not described.",
+  "Page S1 is a broad WHO fact sheet; some of its content (noma, clefts, oral cancer) goes beyond decay and gum disease.",
+  "UK-specific content on NHS charges, free care, and local phone services is not relevant and was not recorded."
+ ],
+ "aliases": [
+  "tooth decay",
+  "dental caries",
+  "cavities",
+  "gum disease",
+  "periodontal disease"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 30
+ }
+}

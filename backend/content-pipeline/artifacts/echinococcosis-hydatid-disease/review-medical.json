@@ -1,0 +1,50 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"No specific emergency warning signs are listed for this disease.\" is reader-facing meta wording: 'are listed' points to an unseen source list rather than telling the reader anything, and it was not requested in the revision.",
+   "fix": "Delete this sentence. Keep the life-threatening line from the notes, the advice to see a doctor and the single 112 line for someone who becomes seriously unwell."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"found by chance on an X-ray done for another reason\" adds 'done for another reason'; the notes only say cysts are sometimes found by chance on X-ray.",
+   "fix": "Say cysts are sometimes found by chance on an X-ray."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Surgery may cure it if the growth is limited to one area\" slightly reinterprets the notes, which say surgery may cure it if the lesion is confined.",
+   "fix": "Say surgery may cure it if the growth has not spread beyond where it started (is confined)."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"can be prevented through community measures\" adds the framing 'community measures'; the notes say cystic echinococcosis is preventable and that prevention programmes focus on the listed steps.",
+   "fix": "Say it is preventable and that prevention programmes focus on these steps."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "The question \"How do people get hydatid disease?\" narrows to the cystic form, but the infection routes in the notes (eggs in food, water or soil; contact with animal hosts) are stated for echinococcosis in general.",
+   "fix": "Ask 'How do people get echinococcosis?' so the answer matches the scope of the notes."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"Where you live matters for both forms\" is an editorial generalisation; the notes give geographic distribution, not a statement about personal risk by place of residence.",
+   "fix": "Introduce the list as where each form is found."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, form-specific details (cystic vs alveolar hosts, organs, outcomes, treatment) and numbers match the notes with no invented facts; only minor wording issues remain, including the meta 'no specific emergency warning signs are listed' line, which should be removed.",
+ "reviewed_at": "2026-12-10T06:21:43.347Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 3
+}

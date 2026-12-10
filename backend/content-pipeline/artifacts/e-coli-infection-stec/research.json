@@ -1,0 +1,537 @@
+{
+ "slug": "e-coli-infection-stec",
+ "name": "E. coli infection (STEC)",
+ "category": "digestive",
+ "researched_at": "2026-12-10T05:41:55.801Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "E. coli",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/e-coli",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 14346,
+   "content_hash": "a9c68da73db94b68",
+   "published": "2018-02-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "E. coli Infections",
+   "url": "https://medlineplus.gov/ecoliinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4873,
+   "content_hash": "b7c63ef008f95926",
+   "published": "2024-11-14",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "E. coli is a bacterium that normally lives in the intestines of humans and warm-blooded animals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most E. coli strains are harmless, but some can make people sick.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shiga toxin-producing E. coli (STEC) is a type that can cause severe foodborne disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The worst types cause bloody diarrhoea and can sometimes lead to kidney failure and even death.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious problems are most likely in children and in adults with weak immune systems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In most cases STEC illness clears up by itself, but it can lead to a life-threatening condition, especially in young children and the elderly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "E. coli O157:H7 is the most important STEC type for public health, although other types cause cases and outbreaks too.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "STEC makes toxins called shiga toxins, named for their similarity to toxins from Shigella dysenteriae.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "STEC can grow across a wide temperature range, with the best growth near body temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some STEC can grow in acidic foods and in foods with low water activity.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "STEC is heat-sensitive and is destroyed when all parts of food reach 70 degrees Celsius or higher.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection spreads by swallowing the bacteria, for example in contaminated food or water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some E. coli types cause travellers' diarrhoea.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "STEC is the type linked to severe disease with bloody diarrhoea.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "O157:H7 is the best-known STEC serotype because it is easy to tell apart biochemically from other E. coli.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "STEC outbreaks mainly come from raw or undercooked ground meat, raw milk, and vegetables contaminated with faeces.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cattle appear to be the main animal reservoir; sheep, goats and deer are also significant reservoirs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other mammals and birds, including pigs, horses, dogs, cats, chickens and turkeys, have also been found infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Foods implicated in outbreaks include undercooked hamburgers, dried cured salami, unpasteurised apple cider, and yogurt and cheese made from raw milk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A growing number of outbreaks involve raw produce such as sprouts, spinach, lettuce, coleslaw and salad, contaminated by animal faeces during growing or handling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Faecal contamination of water, and cross-contamination from meat to surfaces and kitchen utensils, can also cause infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "STEC has been found in ponds, streams, wells and water troughs, and can survive for months in manure and trough sediment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection can come from drinking contaminated water or from recreational water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swallowing water in a swimming pool contaminated with human waste can cause infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Person-to-person spread through the oral-faecal route is an important way the infection passes on.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people carry STEC without any signs of illness yet can infect others.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Young children and the elderly are most at risk of the severe complication haemolytic uraemic syndrome (HUS).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children and adults with weak immune systems are most likely to have kidney failure or death.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Visiting farms or venues where the public touches farm animals is an important risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eating raw or undercooked meat, raw milk or unpasteurised juices raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Typical symptoms are abdominal cramps and diarrhoea, which may become bloody.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever and vomiting may occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nausea and fatigue can also occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin 3 to 8 days after infection, most often after 3 to 4 days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people recover within about 10 days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most cases get better without treatment in 5 to 10 days.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Bloody diarrhoea is a reason to seek medical care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe abdominal cramps are a reason to seek medical care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney failure, which can follow severe infection, is a life-threatening problem.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The pages do not describe how doctors confirm an E. coli infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most infections improve without specific treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics are not part of treatment for STEC disease and may possibly raise the risk of later HUS.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Prevention needs control measures at every stage of the food chain, from farm to household kitchen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The only effective way to remove STEC from foods is a killing step such as cooking, pasteurisation or irradiation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The WHO five keys to safer food are keep clean, separate raw and cooked, cook thoroughly, keep food at safe temperatures, and use safe water and raw materials.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cook food thoroughly so the centre reaches at least 70 degrees Celsius.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cook meat well, wash fruits and vegetables before eating or cooking, and avoid unpasteurised milk and juices.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash fruits and vegetables carefully, especially if eaten raw, and peel them where possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Small children and the elderly should avoid raw or undercooked meat, raw milk and raw-milk products.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular handwashing, especially before preparing or eating food and after using the toilet, is highly recommended.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Handwashing matters most for people who care for small children, the elderly or immunocompromised people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking-water sources and recreational water should be protected from animal waste.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Farm workers growing produce are advised to keep personal hygiene, protect fields from animal faeces, use treated faecal waste, manage irrigation-water risks, and keep harvest equipment clean and dry.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hygienic slaughter practice reduces carcass contamination but cannot guarantee that STEC is absent from products.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Haemolytic uraemic syndrome (HUS) is a life-threatening complication, particularly in young children and the elderly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HUS involves acute kidney failure, destruction of red blood cells and a low platelet count.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Up to 10% of people with STEC infection may develop HUS, and 3 to 5% of HUS cases are fatal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HUS is the most common cause of acute kidney failure in young children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "About 25% of HUS patients have neurological problems such as seizure, stroke or coma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Around half of HUS survivors have long-term kidney effects, usually mild.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "E. coli infection can sometimes cause kidney failure and death.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The pages do not cover long-term daily management.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Anyone with bloody diarrhoea or severe abdominal cramps should see a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Are all E. coli harmful?",
+   "claim": "No, most strains are harmless, but some such as STEC can cause serious food poisoning.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How do people get STEC infection?",
+   "claim": "Mainly from undercooked ground meat, raw milk, contaminated raw vegetables, contaminated water, or contact with infected people or animals.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the symptoms of E. coli infection?",
+   "claim": "Cramps, diarrhoea that may be bloody, vomiting, fever, nausea and tiredness.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does recovery take?",
+   "claim": "Most people recover within 5 to 10 days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Should antibiotics be taken for STEC?",
+   "claim": "Antibiotics are not part of treatment and may possibly raise the risk of HUS.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What is haemolytic uraemic syndrome?",
+   "claim": "A serious complication with kidney failure, red blood cell destruction and low platelets, mostly affecting young children and the elderly.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can I prevent E. coli infection?",
+   "claim": "Cook food thoroughly, avoid raw milk, wash produce, keep raw and cooked food apart, and wash hands often.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When should I see a doctor?",
+   "claim": "If you have bloody diarrhoea or severe abdominal cramps.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "How the infection is diagnosed",
+  "Supportive care and home management details",
+  "Whether and when to stay away from work or school",
+  "India or South Asia specific information",
+  "Treatment of HUS in hospital",
+  "Long-term outlook after a mild infection"
+ ],
+ "aliases": [
+  "Escherichia coli",
+  "STEC",
+  "Shiga toxin-producing E. coli",
+  "E. coli O157:H7",
+  "haemorrhagic colitis"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 10
+ }
+}

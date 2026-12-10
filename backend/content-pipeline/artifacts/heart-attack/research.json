@@ -1,0 +1,785 @@
+{
+ "slug": "heart-attack",
+ "name": "Heart attack",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-09T16:45:03.558Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Heart attack",
+   "url": "https://www.nhs.uk/conditions/heart-attack/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6629,
+   "content_hash": "df0a05fb77133ba9",
+   "published": "2026-03-31",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Heart attack",
+   "url": "https://medlineplus.gov/heartattack.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12409,
+   "content_hash": "55ac6ee73ab7db6b",
+   "published": "2026-09-10",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Heart attack",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/heart-attack",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15227,
+   "content_hash": "f1adf48ecb34727e",
+   "published": "2026-09-10",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A heart attack happens when blood flow to the heart is blocked, and it is a life-threatening emergency that needs hospital treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Also called myocardial infarction, it is a type of heart disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without blood, the heart cannot get oxygen, and the affected heart muscle starts to die within minutes if the blockage is not treated.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Quick treatment may prevent or limit damage to the heart muscle.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reaching emergency care within the first hours greatly improves the chance of survival and recovery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A heart attack is one of the most serious forms of acute coronary syndrome, which covers urgent problems caused by reduced blood flow to the heart.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ischaemic heart disease is the leading cause of death worldwide, responsible for roughly nine million deaths in the year two thousand twenty-one.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart attack and stroke together cause most deaths from cardiovascular disease, and most of these deaths occur in low- and middle-income countries.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A heart attack can be fatal and cannot always be treated successfully.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Fatty material called plaque builds up inside the artery walls over many years, a process called atherosclerosis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A plaque can rupture and a blood clot forms around it, blocking the artery.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The build-up can develop silently for decades before a clot forms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A less common mechanism is a severe spasm, or tightening, of a heart artery that cuts off flow.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Angina is a milder, usually temporary chest pain caused by reduced flow rather than complete blockage.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A heart attack is a circulation problem in part of the heart, whereas cardiac arrest is an electrical fault in which the heart stops beating.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A heart attack can trigger cardiac arrest, but many do not, and both are emergencies.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Heart attacks are sometimes split into two main types based on the electrocardiogram pattern and extent of damage.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "ST-elevation heart attack usually involves a complete blockage of an artery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Non-ST-elevation heart attack usually involves a partial blockage, and both types need urgent treatment with different approaches.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A silent heart attack causes little or no pain and may only be found later on routine tests.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Heart attacks are usually caused by a blood clot that stops enough blood reaching the heart.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The most common underlying cause is coronary artery disease, with a build-up of cholesterol and other material in the arteries.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coronary artery spasm is a less common cause.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking or tobacco use raises the risk of a heart attack.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol or raised blood fats raise the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes or raised blood sugar raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Overweight, obesity and physical inactivity raise the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a close relative who had a heart attack raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Age, sex, family history and race or ethnicity are risk factors that cannot be changed.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stress is listed as a risk factor that can be managed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unhealthy diet, harmful alcohol use and air pollution also contribute.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poverty, rapid urban growth and limited access to healthy food and health services make risk factors more likely to go unnoticed and untreated.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The classic symptom is chest pain or discomfort that feels like crushing, squeezing, pressure, tightness or fullness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The chest discomfort can spread to the arms, neck, jaw, shoulders or back.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest discomfort usually lasts more than a few minutes and may go away and come back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shortness of breath is common and can sometimes be the only symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nausea, vomiting, dizziness, light-headedness and cold sweat can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people feel indigestion or heartburn instead of obvious chest pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pale, blue or grey skin can occur, and this may be easier to see on the palms on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A racing or pounding heart can be a symptom.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women, older people and people with diabetes are more likely to have atypical symptoms, such as unexplained tiredness or breathlessness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms vary from mild to severe and differ between people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Chest pain that feels tight or squeezing needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest pain spreading to the arms, neck or jaw needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe difficulty breathing, such as gasping or being unable to speak, is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pale, blue or grey lips or skin is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person who has passed out and is not responding normally needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone with heart attack symptoms should call emergency services even if unsure, and not wait to see if symptoms pass.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person should not drive themselves to hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "While waiting for help, sit and rest in a comfortable position with knees bent and back supported.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep checking that the person is responding and breathing, and start CPR if they stop responding and breathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aspirin may be taken while waiting if available, but not by someone with an aspirin allergy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors diagnose a heart attack using symptoms, an electrocardiogram and blood tests.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blood test for troponin, a protein released when heart muscle is damaged, is used.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An echocardiogram can show whether the heart has been damaged.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A coronary angiogram shows exactly where the blockage is, and the blockage may be treated in the same procedure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart imaging tests may also be used.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Heart attack treatment takes place in hospital and depends on how severe it is.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The priority is to restore blood flow to the heart as quickly as possible.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Angioplasty opens the blocked artery with a catheter and usually places a stent to keep it open.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clot-dissolving medicines can be given when angioplasty cannot be reached quickly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood thinners may be used to break up and prevent clots, and oxygen therapy may be given.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bypass surgery reroutes blood around a severely blocked artery using a healthy blood vessel.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term medicines after a heart attack include antiplatelets, statins, beta blockers and medicines for blood pressure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These long-term medicines treat the causes of the heart attack and lower the chance of another.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cardiac rehabilitation, combining exercise, risk management and psychological support, improves outcomes but is underused in low-resource settings.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A heart attack cannot always be prevented, but lifestyle changes can lower the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most heart attacks can be prevented by controlling a few behavioural and medical risk factors, according to one page.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not smoking or quitting smoking lowers the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping cholesterol and blood pressure at healthy levels helps.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Managing blood sugar in people with diabetes helps.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating a balanced diet low in salt and saturated fat, staying active and keeping a healthy weight help.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limiting alcohol and learning healthy ways to cope with stress are advised.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Prevention works best when started early and continued through life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treating high blood pressure and cholesterol in primary care is effective and cheap compared with treating a heart attack.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Having had one heart attack raises the chance of having another.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Death is possible during or after a heart attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A heart attack can trigger sudden cardiac arrest.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anxiety and low mood can follow a heart attack.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery differs between people; some recover in several weeks with little lasting effect, while others take months or years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People usually need rest and time off work after a heart attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cardiac rehabilitation and lifestyle changes help recovery, and can be done in person or remotely.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people can return to normal activities once recovered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling anxious or low after a heart attack is common, and a person can ask their doctor for support.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Emotional support from others who have had a heart attack can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Patients should talk to their provider about steps to lower the risk of another heart attack.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Anyone with possible heart attack symptoms should get emergency help immediately.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being suddenly more breathless than usual calls for urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest pain with nausea or vomiting calls for urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest pain with a racing, slow, skipping or fluttering heartbeat calls for urgent advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the difference between a heart attack and cardiac arrest?",
+   "claim": "A heart attack is blocked blood flow to the heart muscle, while cardiac arrest is the heart suddenly stopping because of an electrical fault.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the warning signs of a heart attack?",
+   "claim": "Chest pressure or squeezing, pain spreading to arms, neck or jaw, breathlessness, nausea and cold sweat are common signs.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can a heart attack happen without chest pain?",
+   "claim": "Yes, some people, especially women, older people and those with diabetes, have mainly breathlessness, tiredness or indigestion-like discomfort, or even a silent attack.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes a heart attack?",
+   "claim": "Usually a clot forms on a ruptured fatty plaque in a heart artery and blocks blood flow.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can a heart attack be prevented?",
+   "claim": "Not always, but controlling smoking, blood pressure, cholesterol, blood sugar, weight and activity lowers the risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does recovery take?",
+   "claim": "It varies from several weeks to months or years depending on the person.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is a heart attack treated?",
+   "claim": "With hospital treatment to reopen the artery, such as angioplasty, clot-dissolving medicines or bypass surgery, followed by long-term medicines and rehabilitation.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I drive myself to hospital?",
+   "claim": "No, call emergency services instead.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Whether most heart attacks are preventable",
+   "detail": "One page says most heart attacks can be prevented by controlling a few risk factors, while another says a heart attack cannot always be prevented.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India or South Asia specifically for heart attack.",
+  "No page gives a clear time window for how long chest discomfort should last before calling help, beyond saying more than a few minutes.",
+  "Detailed explanation of what individual test results mean is not given.",
+  "Silent heart attack is only briefly described."
+ ],
+ "aliases": [
+  "myocardial infarction",
+  "MI",
+  "acute myocardial infarction"
+ ],
+ "stats": {
+  "claims": 91,
+  "multi_source": 41
+ }
+}

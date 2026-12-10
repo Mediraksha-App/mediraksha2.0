@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The subheadings \"Risk factors you can change\" and \"Risk factors you cannot change\" are classifications not in the notes, and \"The notes do not explain why\" refers to 'the notes', which a reader will not know about.",
+   "fix": "Use a plain \"Risk factors\" list and say \"the sources do not explain why\"."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"as your doctor directs\" after the folic acid advice is added wording not in the notes.",
+   "fix": "Say \"Folic acid is advised before pregnancy and up to 12 weeks of pregnancy\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article follows the notes, reflects both conflicts (the week definition and age-related risk), makes the reduced-movement warning clear with the 112 wording, and has only minor wording issues.",
+ "reviewed_at": "2026-12-06T05:27:51.827Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

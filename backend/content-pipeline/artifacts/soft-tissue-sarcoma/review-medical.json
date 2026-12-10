@@ -1,0 +1,42 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'A specific genetic test and staging tests may also be used' is now too vague to tell the reader anything. Removing the TP53 name does not make the text wrong or unsafe: no claim depends on the name, and the general point (genetic testing may follow) is already made in the sentence before. The sentence just repeats that point less clearly.",
+   "fix": "Either name it as in the notes ('a TP53 gene test') or drop the sentence, because 'genetic testing' is already mentioned."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "'There is no known way to prevent soft tissue sarcoma' is firmer than the notes, which only say that the pages do not describe prevention and that the cause is largely unknown.",
+   "fix": "Say that no ways to prevent it are described and that its cause is largely unknown."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors / types",
+   "problem": "Li-Fraumeni syndrome, Agent Orange, dermatofibrosarcoma protuberans and Ewing sarcoma are only 'listed as related' topics in the notes. Calling them 'linked with this cancer' or 'related conditions with a genetic link' is slightly firmer than that.",
+   "fix": "Use the softer 'listed as related to this cancer' wording, or keep them out of the main risk list."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'A clinical nurse specialist is usually your main contact' describes a UK care arrangement that may not apply to readers in India.",
+   "fix": "Reword to 'a named member of your care team, such as a specialist nurse, may be your main contact'."
+  }
+ ],
+ "unsupported_claims": [
+  "There is no known way to prevent soft tissue sarcoma (the notes only say the pages do not describe prevention)"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): There is no known way to prevent soft tissue sarcoma (the notes only say the pages do not describe prevention)"
+ ],
+ "summary": "Symptoms, risks, diagnosis and treatment match the notes, and the main safety advice (get any lump checked) is clear; removing the TP53 name loses no important accuracy, so only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T07:07:25.123Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

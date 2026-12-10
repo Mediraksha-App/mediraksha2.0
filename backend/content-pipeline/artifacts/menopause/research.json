@@ -1,0 +1,799 @@
+{
+ "slug": "menopause",
+ "name": "Menopause",
+ "category": "reproductive",
+ "researched_at": "2026-12-09T17:51:23.377Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Menopause",
+   "url": "https://www.nhs.uk/conditions/menopause/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 17618,
+   "content_hash": "50424d33e515d91a",
+   "published": "2026-05-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Menopause",
+   "url": "https://medlineplus.gov/menopause.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13149,
+   "content_hash": "184cbc3114072f9e",
+   "published": "2026-08-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Menopause",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/menopause",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15344,
+   "content_hash": "26572661cd7e5430",
+   "published": "2024-10-16",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Menopause is a natural part of life when periods stop because hormone levels fall.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Menopause is reached after a full year without a period.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After menopause a woman cannot get pregnant, except rarely with specialised fertility treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most women reach menopause somewhere in the late forties to mid fifties.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Perimenopause is the lead-up to menopause, when periods change.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Menopause can affect anyone who has periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Menopause marks the end of the reproductive years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Menopause is one point in a continuum of life stages rather than a disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Perimenopause can last several years.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Menopause can be a time to reassess health, lifestyle and goals.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Menopause is caused by a fall in hormone levels.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "During the transition the ovaries make less oestrogen and progesterone, and these changes cause the symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Menopause is linked to loss of ovarian follicle function, so the ovaries stop releasing eggs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lower oestrogen can reduce bone density, which can lead to weak bones and osteoporosis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lower oestrogen can raise cholesterol and increase the risk of heart disease and stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women's lower heart disease risk compared with men gradually fades after menopause as oestrogen falls.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The thinning of the vaginal wall after menopause makes tears more likely.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Early menopause means menopause before age forty-five.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Premature menopause means menopause before age forty.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Postmenopause is the time after menopause has been reached.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Induced menopause can follow surgery to remove both ovaries or treatments such as chemotherapy or radiation therapy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Primary ovarian insufficiency is when the ovaries stop working normally at a young age, and some people still have irregular periods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Early menopause can be caused by surgery to remove the ovaries.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes the reason for early menopause is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removing the womb alone stops periods but does not cause menopause unless the ovaries are also removed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy or hormone therapy for breast cancer may bring on menopause earlier.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of early menopause, smoking and certain health conditions are linked to early or premature menopause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Premature menopause may result from chromosomal differences or autoimmune disorders.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not possible to predict when one woman will reach menopause.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of early menopause is linked to earlier menopause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking is linked to earlier menopause and can make symptoms worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being overweight or having obesity can make hot flashes worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Age at menopause is linked with certain demographic, health and genetic factors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women from a black ethnic background are more likely to have severe hot flushes that last longer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms differ for everyone, and some people have hardly any.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "For some people symptoms are severe and affect daily life, relationships and work.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Periods often change first, becoming more or less frequent, and heavier or lighter, before stopping.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hot flushes are a sudden feeling of heat in the face, neck and chest, often with sweating.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hot flushes can bring palpitations or anxiety and can happen at night as night sweats.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep problems are common and can make people irritable, stressed and anxious.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mood changes such as mood swings, low mood, anxiety or depression can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Memory and concentration problems, or brain fog, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight gain is common, often around the stomach and upper body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaginal dryness can cause burning, irritation, itching and painful sex.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urinary problems such as more urinary tract infections and loss of bladder control can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other symptoms include worse headaches or migraines, muscle and joint aches, hair thinning, dry itchy skin, reduced sex drive and mouth or teeth problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can continue after menopause, such as joint pain and vaginal dryness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually last for many years and can change over time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Menopause can weaken pelvic support structures and raise the risk of pelvic organ prolapse.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "There is no routine test for perimenopause or menopause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may diagnose it based on age and symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone blood tests such as FSH and oestrogen levels are listed as related tests.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormonal contraception can make it harder to tell whether menopause has been reached because it affects periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many women have already stopped bleeding before menopause because of surgery or hormonal medicines, but can still have menopausal changes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Some people do not need treatment for menopause symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes may be enough to manage symptoms for some people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone replacement therapy, with oestrogen as the main type, can help manage symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oestrogen can be given as tablets, patches, gels, sprays, rings, implants or creams.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women who still have a womb and take oestrogen also need progestogen to protect the womb.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone therapy has benefits and risks, so it should be discussed with a provider.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone therapy may help prevent osteoporosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Testosterone may help low sex drive for some people and is available from menopause specialists.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Non-hormonal medicines can help hot flushes, including some antidepressants.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cognitive behavioural therapy can help with low mood, anxiety, sleep problems and hot flushes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Water-based lubricants and vaginal moisturisers help vaginal dryness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines for urinary incontinence or to treat or help prevent osteoporosis may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Herbal remedies and supplements have little evidence for how well they work or how safe they are.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some supplements and herbal remedies can have harmful effects or interact with other medicines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check with a doctor before taking herbal supplements or complementary medicines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Weight-bearing and strength exercise helps protect against weakening bones.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Calcium-rich foods and sunlight on the skin support bone health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stopping smoking and cutting down alcohol also help bone health.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Weakening bones can lead to osteoporosis and fractures.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Risk of heart disease and stroke can rise after menopause.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnancy is still possible during perimenopause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexually transmitted infections, including HIV, can still be caught during and after menopause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding after periods have stopped for a year can be a sign of cancer, though it is not usually serious.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular rest, sleep routines and a balanced diet can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular exercise can help sleep, mood and general health.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Relaxation such as yoga, tai chi, meditation or deep breathing can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talking with family, friends or colleagues going through the same thing can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping the bedroom cool, wearing light layers, using a fan and avoiding triggers can ease hot flushes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spicy food, caffeine and alcohol can make symptoms worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not use oil-based lubricants with condoms because they can damage condoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HRT is not contraception, so contraception is still needed while pregnancy is possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Menopause is often not discussed in families, workplaces or health care, and some women feel embarrassed to ask for help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Culture and social norms can shape how a woman experiences menopause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early advice can reduce the effect of menopause on health, relationships and work.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have menopause symptoms and want to know your options.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a fast or noticeable heartbeat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you still have periods but bleeding is heavier than before.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Any vaginal bleeding after a full year without a period needs to be checked, even if it happens once or is light.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact a provider if lifestyle changes are not enough.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "At what age does menopause usually happen?",
+   "claim": "Most women reach menopause in the late forties to mid fifties, but it can happen earlier.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How do I know I have reached menopause?",
+   "claim": "Menopause is reached after a full year without a period.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are common menopause symptoms?",
+   "claim": "Hot flushes, night sweats, sleep problems, mood changes and vaginal dryness are common.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I still get pregnant during perimenopause?",
+   "claim": "Yes, pregnancy is still possible during perimenopause.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is vaginal bleeding after menopause normal?",
+   "claim": "Any bleeding after periods have stopped for a year should be checked by a doctor.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What treatments help menopause symptoms?",
+   "claim": "Lifestyle changes, hormone replacement therapy and non-hormonal medicines or therapy can help.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Are herbal remedies for menopause safe?",
+   "claim": "There is little evidence on how well they work or how safe they are.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "When perimenopause ends",
+   "detail": "S1 says perimenopause ends when menopause is reached, while S3 says it ends one year after the final period.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Primary ovarian insufficiency versus early menopause",
+   "detail": "S1 groups early menopause and premature ovarian insufficiency together, while S2 says primary ovarian insufficiency is different from early menopause because periods and pregnancy may still occur.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Terms for menopause before forty",
+   "detail": "S2 and S3 call menopause before forty premature, while S1 uses early menopause or premature ovarian insufficiency for before forty-five.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs for menopause.",
+  "The WHO page lists no treatment details.",
+  "Page S3 is mostly a public health overview; its navigation and regional menus were ignored.",
+  "No page gives clear risk factors that doctors can change.",
+  "No page names India; only a regional menu of the WHO site mentions South-East Asia, which was ignored."
+ ],
+ "aliases": [
+  "change of life",
+  "menopausal transition",
+  "perimenopause"
+ ],
+ "stats": {
+  "claims": 93,
+  "multi_source": 45
+ }
+}

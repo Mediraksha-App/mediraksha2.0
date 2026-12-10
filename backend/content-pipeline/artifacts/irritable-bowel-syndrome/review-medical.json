@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"No other complications are described.\" and \"No way of preventing IBS from developing is described.\" read as meta wording.",
+   "fix": "Rephrase as plain statements, for example that no known way to prevent IBS has been identified."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"press on your tummy\" while the notes say the doctor may feel the tummy.",
+   "fix": "Use \"feel your tummy\"."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "Triggers, causes and risk lists repeat the same items several times.",
+   "fix": "Merge the repeated lists."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims are supported by the notes and urgent signs match; only minor wording and repetition points remain.",
+ "reviewed_at": "2026-12-09T18:00:19.173Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

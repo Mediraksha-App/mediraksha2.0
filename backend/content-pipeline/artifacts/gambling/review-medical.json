@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'A doctor can talk through practical steps for daily life and what to expect after treatment' and 'A doctor can explain how the condition is assessed' hint at content the notes list as gaps (self-management, outlook, clinical assessment) without giving any.",
+   "fix": "Replace with a plain gap statement or simply 'Talk to a doctor about your situation.'"
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'Many people who gamble never run into trouble' is slightly firmer than the note 'do not develop a problem'.",
+   "fix": "Use 'Many people who gamble do not develop a problem.'"
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "The list introduced as harm 'beyond the person who gambles' includes 'Mental illness and suicide', which the notes describe as harm to the gambler's own health.",
+   "fix": "Introduce the list as 'Gambling harm can affect the person who gambles and others' or move mental illness and suicide out of it."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'If you or someone you know has thoughts of suicide, speak to a doctor straight away' goes beyond the notes, which only state a raised suicide risk; acceptable as general safety wording.",
+   "fix": "Keep, as it is cautious safety advice; do not add specific services."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Earlier issues are fixed ('many' not 'most', no meta sentences); claims match the notes, with minor points about gap-filler doctor lines and list framing.",
+ "reviewed_at": "2026-12-10T06:08:45.411Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

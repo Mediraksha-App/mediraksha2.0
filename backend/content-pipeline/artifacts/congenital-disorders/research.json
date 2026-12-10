@@ -1,0 +1,733 @@
+{
+ "slug": "congenital-disorders",
+ "name": "Congenital disorders",
+ "category": "blood",
+ "researched_at": "2026-12-04T17:56:36.673Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Congenital disorders",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/birth-defects",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 15305,
+   "content_hash": "3b760ca918ee74f6",
+   "published": "2023-02-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Birth Defects",
+   "url": "https://medlineplus.gov/birthdefects.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 12361,
+   "content_hash": "1caeb51f220e2a9a",
+   "published": "2024-01-26",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Congenital disorders are structural or functional problems that arise during life in the womb.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "They are also called congenital abnormalities, congenital malformations or birth defects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital means present at or before birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They can be found before birth, at birth, or sometimes only later in infancy, as with hearing defects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "They range from mild to severe, and the effect on a child depends mostly on which organ or body part is involved and how severe the problem is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some defects look obvious, such as cleft lip or club foot, while others such as heart conditions need special tests to find.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "They cause an estimated 240 000 newborn deaths each year within the first 28 days of life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They cause a further 170 000 deaths in children between 1 month and 5 years old.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They can lead to long-term disability, affecting individuals, families, health systems and societies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "As deaths from other causes fall, congenital disorders make up a growing share of newborn and under-5 deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nine in ten children born with a serious congenital disorder live in low- and middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The most common severe congenital disorders are heart defects, neural tube defects and Down syndrome.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A birth defect is a problem that happens while the baby develops in the mother's body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most birth defects form in the first three months of pregnancy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A change or missing part in a gene can stop it working properly, as in fragile X syndrome.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A missing chromosome or part of one causes Turner syndrome, and an extra chromosome causes Down syndrome.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alcohol misuse in pregnancy can cause fetal alcohol spectrum disorders.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Zika virus infection in pregnancy can cause a serious brain defect.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not getting enough folic acid before and during pregnancy is a key factor in neural tube defects.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Failure to detect an underactive thyroid at birth can lead to serious intellectual disability.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Structural defects change how the body looks, such as cleft lip, neural tube defects and club foot.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Functional defects change how the body works, for example metabolic disorders and hearing defects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic causes include chromosomal abnormalities such as Down syndrome and single-gene defects such as cystic fibrosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart defects, cleft lip or palate and club foot are named examples of congenital disorders.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Metabolic, blood and hormone disorders can also be present from birth, and many have no visible effects at first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Congenital cataract and congenital hypothyroidism are further examples.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Causes can be genetic, infectious, nutritional or environmental, often in combination.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is often hard to identify the exact cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most congenital disorders have unknown causes, including heart defects, cleft lip or palate and club foot.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A minority are due to genetic abnormalities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infections during pregnancy such as syphilis, rubella and Zika can cause defects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiation, certain pollutants and certain drugs including alcohol can cause defects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mother's nutrition deficiencies such as low iodine or folate, and illness such as diabetes, can play a part.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Researchers think most birth defects come from a complex mix of factors.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Parents who are related by blood have a higher chance of rare genetic disorders and nearly double the risk of newborn and childhood death and intellectual disability.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low income is an indirect risk, linked to poorer nutrition, more exposure to infection and alcohol, and poorer access to care and screening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "About 94% of severe congenital disorders occur in low- and middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Older maternal age raises the chance of chromosomal problems including Down syndrome.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking, drinking alcohol or using street drugs in pregnancy raises risk.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medical conditions such as obesity or uncontrolled diabetes before and during pregnancy raise risk.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking certain medicines in pregnancy raises risk.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having a relative with a birth defect raises risk, and a genetic counsellor can explain personal risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms vary widely because the defects differ, and some show only later in life when the child develops problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some defects are visible straight away, while others such as hearing loss or metabolic problems may not be obvious early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Some defects are diagnosed during pregnancy with prenatal testing, which is why regular prenatal care matters.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Others are found after birth through newborn screening.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ultrasound can screen for Down syndrome and major structural problems in the first trimester and severe anomalies in the second.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Maternal blood tests can help predict risk of chromosomal abnormalities or neural tube defects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chorionic villus sampling and amniocentesis can diagnose chromosomal problems and infections in high-risk women.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Preconception screening with family history and carrier screening can identify couples at risk, and is especially valuable where marriage between relatives is common.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Newborn screening helps detect problems early and reduces illness and death through earlier referral and treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Newborns can be screened for hearing loss, congenital cataract, and some metabolic, blood and hormone disorders.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Which conditions are screened for varies by country according to how common they are and cost.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Newborn screening is increasingly done even in low- and middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Some congenital disorders can be treated with medical or surgical care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatments vary and may include surgery, medicines, assistive devices, physical therapy and speech therapy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery with good follow-up can often reduce the danger or illness from conditions such as heart defects, club foot and cleft lip or palate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Outcomes are better when problems are caught early and managed through referral, sometimes at specialist centres.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early treatment of congenital hypothyroidism allows full physical and mental development.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early hearing screening lets language and communication skills develop better, and early cataract surgery improves the chance of sight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children often need many services and several specialists, with the primary care provider coordinating care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term support may include physical, speech and occupational therapy and support from family and community.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Access to care varies by country and health system level, though complex care is spreading in low- and middle-income settings.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not all congenital disorders can be prevented, but some can.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Start prenatal care as soon as pregnancy is suspected and keep up regular visits.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adequate folic acid before and during pregnancy helps prevent neural tube defects, and iodine intake matters too.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staple food fortification or supplements can supply folic acid or iodine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid alcohol, tobacco and street drugs during pregnancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Discuss any medicines, supplements or herbal products with a provider during pregnancy.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccination, especially against rubella, protects children and women.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Screening for infections such as rubella, varicella and syphilis, and treating them, helps prevent defects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnant women may avoid travel to regions with infection outbreaks linked to congenital disorders.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing exposure to heavy metals and pesticides during pregnancy helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Controlling diabetes and other medical conditions before and during pregnancy lowers risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A healthy diet and healthy weight in adolescent girls and mothers helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines and medical radiation in pregnancy should be used only when justified after weighing risks and benefits.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe disorders can cause death in the newborn period or early childhood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They can lead to long-term disability.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Missed diagnosis of treatable conditions such as congenital hypothyroidism risks serious intellectual disability.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Consanguinity can raise the chance of intellectual disability and other anomalies.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Children with congenital disorders often need ongoing, varied care and several specialists.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Therapies such as physical, speech and occupational therapy can be needed in the long term.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support from families and communities is important.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Assistive devices can help children with disabilities.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Outcomes depend on the organ involved and how severe the defect is.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek regular prenatal care from early in pregnancy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talk to a provider before taking any medicine or supplement in or before pregnancy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Consider talking to a genetic counsellor about the chance of a baby having a birth defect, especially with family history.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get medical conditions such as diabetes under control before becoming pregnant.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What are congenital disorders?",
+   "claim": "Structural or functional problems that occur during life in the womb and may be found before birth, at birth or later.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes birth defects?",
+   "claim": "Genes, chromosomes, infections, nutritional gaps and harmful exposures can be causes, but often the cause is unknown.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can birth defects be prevented?",
+   "claim": "Some can, through folic acid, vaccination, good prenatal care and avoiding alcohol, tobacco and harmful exposures.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which birth defects are most common?",
+   "claim": "Heart defects, neural tube defects and Down syndrome are the most common severe ones.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How are they found?",
+   "claim": "Through prenatal tests such as ultrasound and blood screening, and newborn screening after birth.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can they be treated?",
+   "claim": "Some can be treated with surgery, medicines, devices and therapies, and early detection improves outcomes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does maternal age matter?",
+   "claim": "Older maternal age raises the chance of chromosomal problems such as Down syndrome.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why is folic acid important?",
+   "claim": "Lack of folic acid before and during pregnancy is a key factor in neural tube defects.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does marriage between relatives matter?",
+   "claim": "Parents related by blood raise the risk of rare genetic disorders and of infant death and disability.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Which infections in pregnancy can cause defects?",
+   "claim": "Syphilis, rubella and Zika are named.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Role of genetics",
+   "detail": "WHO says a minority of congenital disorders are caused by genetic abnormalities and most have unknown causes, while MedlinePlus says most birth defects are caused by a complex mix including genetics.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India or South Asia specific figures and services",
+  "Emergency warning signs",
+  "Specific symptoms by defect type",
+  "Maternal age threshold stated by WHO (only described as advanced)",
+  "Long-term outlook by type of disorder"
+ ],
+ "aliases": [
+  "birth defects",
+  "congenital abnormalities",
+  "congenital malformations",
+  "congenital anomalies"
+ ],
+ "stats": {
+  "claims": 89,
+  "multi_source": 27
+ }
+}

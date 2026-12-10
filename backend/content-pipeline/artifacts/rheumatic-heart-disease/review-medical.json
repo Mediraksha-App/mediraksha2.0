@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Treatment aims to manage its effects.\" is not stated in the notes.",
+   "fix": "Drop the sentence or say only that surgery and medicines may be used."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"That in turn prevents the heart damage.\" is an inference; the notes say prompt treatment prevents rheumatic fever.",
+   "fix": "Say that preventing rheumatic fever is how the heart damage is avoided only if the notes support it, or remove."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Yes. This is why long-term antibiotics and early care for sore throats are advised.\" adds a causal link the notes only partly make.",
+   "fix": "State that it can come back and that long-term antibiotics are used after rheumatic fever."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"On darker skin\" differs slightly from the notes' \"brown or black skin\".",
+   "fix": "Use wording close to the notes."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article tracks the notes closely, states that no emergency signs are listed, and has only minor wording issues.",
+ "reviewed_at": "2026-12-09T17:03:53.083Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

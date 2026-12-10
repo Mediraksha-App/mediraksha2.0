@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "The phrase ?high-arched a high-arched palate? repeats a descriptor.",
+   "fix": "Remove the duplicated wording during copy editing."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "A sentence begins with lowercase ?males? after a full stop.",
+   "fix": "Capitalize the sentence opening."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The unsupported first-degree specificity has been corrected to match the notes; remaining issues are copy-editing only.",
+ "reviewed_at": "2026-12-09T07:09:58.552Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

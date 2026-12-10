@@ -1,0 +1,577 @@
+{
+ "slug": "pancreatic-cancer",
+ "name": "Pancreatic cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-05T09:00:24.608Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Pancreatic Cancer",
+   "url": "https://medlineplus.gov/pancreaticcancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 8468,
+   "content_hash": "273ff01f337cd1e5",
+   "published": "2025-09-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Pancreatic cancer",
+   "url": "https://www.nhs.uk/conditions/pancreatic-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 15487,
+   "content_hash": "6dd315bfd689a9e3",
+   "published": "2026-11-17",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "The pancreas is a gland behind the stomach and in front of the spine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The pancreas makes juices that help digest food and hormones such as insulin that help control blood sugar.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pancreatic cancer is cancer found anywhere in the pancreas.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pancreatic cancer usually begins in the cells that make the digestive juices.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is hard to catch early because it does not cause symptoms right away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on location, size, spread and general health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pancreatic cancer is often found late and spreads quickly, so it can be hard to treat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Tumours cannot be seen or felt in routine exams because the pancreas is hidden behind other organs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The cancer can block the bile duct or the first part of the small intestine, causing jaundice and sickness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Disease that spreads is described by its stage, which reflects size and spread.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Pancreatic neuroendocrine (islet cell) tumours are a related form listed separately.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stages, types and grades of pancreatic cancer are used to describe it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pancreatic cancer can be hereditary in some families.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It is not always clear what causes pancreatic cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone can get pancreatic cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain hereditary disorders are risk factors.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term diabetes raises risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain hereditary disorders raise risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being over 65 raises risk, and it is not very common under 40.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of pancreatic cancer raises risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early pancreatic cancer may have no symptoms or ones that are hard to spot.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Yellowing of the skin and eyes (jaundice) can occur, with itchy skin, darker urine and paler stools.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain in the abdomen and back can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain may be worse when eating or lying down and better when leaning forward.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unintended weight loss and loss of appetite can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fatigue or low energy can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A high temperature or feeling hot, cold or shivery can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Digestive symptoms include nausea, diarrhoea, constipation and bowel changes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Indigestion symptoms such as bloating can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms are common to other conditions, so having them does not mean cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with conditions like IBS should be checked if symptoms change or worsen.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Yellow skin or eyes, possibly with itching, dark urine and pale stools, needs an urgent GP appointment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors use a physical exam, blood tests, imaging tests and a biopsy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A GP may feel the tummy and ask for a urine or blood test.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A GP may make an urgent referral to a specialist, which does not definitely mean cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scans can include ultrasound (sometimes from inside using an endoscope), CT, PET and MRI.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy collects a small sample of pancreatic cells to check for cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A laparoscopy is a small operation to look inside the tummy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "ERCP passes an endoscope through the mouth to the first part of the intestine to take X-rays of the pancreas.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tumour marker tests such as CA 19-9 are listed among tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Results can take a few weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Specialists use tests to find the cancer's size and spread, called the stage.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatments include surgery, radiation, chemotherapy and targeted therapy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Targeted therapy attacks specific cancer cells with less harm to normal cells.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment depends on size, type, location, spread and general health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If found early and not spread, surgery may remove the cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery removes part or sometimes all of the pancreas and possibly parts of nearby organs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Recovery from surgery can take a long time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery to relieve symptoms does not cure the cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bypass or unblocking operations relieve jaundice and sickness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy uses medicines to kill cancer cells and may be used before or after surgery or to control symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy uses high-energy rays and is not often used but may be combined with chemotherapy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Supportive treatments include enzyme replacement tablets, pain relief and anti-sickness medicine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A specialist team including a clinical nurse specialist coordinates care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clinical trial options may be discussed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Pancreatic cancer cannot always be prevented, but healthy changes can lower the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lose weight if overweight.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cut down on red and processed meat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cut down on alcohol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Try to quit smoking.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The cancer may spread and become advanced, which may be impossible to cure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blockage of the bile duct or intestine can cause jaundice and sickness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating problems and weight loss can occur.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular check-ups and scans occur during and after treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patients should report worrying symptoms without waiting for the next check-up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For advanced cancer the aim is to limit the cancer and symptoms and help people live longer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A palliative care or symptom control team helps manage symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diet changes help with digestion after treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bringing someone to appointments can help with support.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Supportive care addresses pain, diet and physical challenges.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get checked if you have symptoms; finding it early can make it easier to treat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if you have noticeable unintended weight loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if symptoms are worsening or not improving.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the pancreas?",
+   "claim": "It is a gland behind the stomach that makes digestive juices and hormones.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why is pancreatic cancer hard to catch early?",
+   "claim": "It causes no early symptoms and the pancreas is hidden behind other organs.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the risk factors?",
+   "claim": "Smoking, long-term diabetes, chronic pancreatitis, obesity, older age and family history.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it treated?",
+   "claim": "Treatments include surgery, chemotherapy, radiotherapy, targeted therapy and supportive care.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "Survival statistics",
+  "Emergency signs beyond jaundice"
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 76,
+  "multi_source": 10
+ }
+}

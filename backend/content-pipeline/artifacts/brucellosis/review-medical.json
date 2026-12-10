@@ -1,0 +1,58 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "Overview",
+   "problem": "'People pick it up from sick animals' - the notes say 'infected animals'; infected animals are not described as visibly sick, so 'sick' could mislead readers into thinking healthy-looking animals are safe.",
+   "fix": "Write 'from infected animals'."
+  },
+  {
+   "severity": "minor",
+   "section": "How it spreads",
+   "problem": "'The third, less often, is breathing in bacteria' adds a frequency ranking the notes do not give.",
+   "fix": "Drop 'less often'."
+  },
+  {
+   "severity": "minor",
+   "section": "Complications",
+   "problem": "'The main concern is relapse' ranks relapse as the main complication; the notes only state relapse is possible and list complications of untreated infection as a gap.",
+   "fix": "Write 'The infection can come back (relapse) after treatment ends.'"
+  },
+  {
+   "severity": "minor",
+   "section": "Treatment",
+   "problem": "'newborn babies and young children' is vaguer than the notes ('children under 8').",
+   "fix": "Write 'children under eight'."
+  },
+  {
+   "severity": "minor",
+   "section": "Overview",
+   "problem": "'In some countries, such as the UK, it is very rare' generalises a UK-only statement.",
+   "fix": "Write 'It is very rare in the UK.'"
+  },
+  {
+   "severity": "minor",
+   "section": "General",
+   "problem": "The notes list India-specific information and advice for rural India as gaps; the article does not say so, which matters for an Indian audience with livestock and raw-milk exposure.",
+   "fix": "Add one plain line that information on how common brucellosis is in India was not available, and that anyone with the listed exposures and symptoms should see a doctor."
+  }
+ ],
+ "unsupported_claims": [
+  "Airborne spread described as 'less often'",
+  "Relapse described as 'the main concern'"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The WHO source is dated 2020; antibiotic regimen detail should be checked by the clinician reviewer against current guidance"
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Airborne spread described as 'less often'",
+  "Remove or soften (not in the notes): Relapse described as 'the main concern'"
+ ],
+ "summary": "Faithful to the WHO and NHS notes with no doses, correct treatment caveats and an honest statement that no emergency signs are listed; only minor wording fixes are needed.",
+ "reviewed_at": "2026-12-10T05:54:56.362Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

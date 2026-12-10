@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Pregnancy and some types of contraception are also mentioned in some descriptions\" is near-meta source wording.",
+   "fix": "State it plainly: \"Pregnancy and some types of contraception may also cause hormone changes linked to vaginitis.\""
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"Advice on bacterial vaginosis in pregnancy varies. Treating it is seen as important.\" The note that treatment is important (S1) is general, not specific to pregnancy.",
+   "fix": "\"Treating bacterial vaginosis is seen as important. Yet treating it in pregnancy has not always...\""
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "The types list appears after causes and risk factors and partly repeats them.",
+   "fix": "Optional: move types earlier or trim the repetition."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, conflicts and see-a-doctor signs match the notes, no emergency signs are invented, and no doses or numbers are used. Only minor wording points remain.",
+ "reviewed_at": "2026-12-10T07:36:18.516Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

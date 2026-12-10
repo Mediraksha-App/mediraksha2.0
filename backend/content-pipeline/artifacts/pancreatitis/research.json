@@ -1,0 +1,738 @@
+{
+ "slug": "pancreatitis",
+ "name": "Pancreatitis",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:08:36.526Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Acute pancreatitis",
+   "url": "https://www.nhs.uk/conditions/pancreatitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4921,
+   "content_hash": "d7f27bfc51aa8184",
+   "published": "2026-03-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Pancreatitis",
+   "url": "https://medlineplus.gov/pancreatitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6737,
+   "content_hash": "d599eda99d003647",
+   "published": "2024-09-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Acute pancreatitis",
+   "url": "https://www.nhs.uk/conditions/acute-pancreatitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4921,
+   "content_hash": "d7f27bfc51aa8184",
+   "published": null,
+   "evidence_level": null
+  },
+  {
+   "id": "S4",
+   "title": "Chronic pancreatitis",
+   "url": "https://www.nhs.uk/conditions/chronic-pancreatitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7269,
+   "content_hash": "f85cb16f9d3ae153",
+   "published": "2025-10-20",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Pancreatitis is inflammation of the pancreas.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be acute, starting suddenly, or chronic, lasting a long time.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Both forms are serious and can lead to complications.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pancreas sits in the middle of the tummy and helps with digestion.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The pancreas also makes hormones such as insulin.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acute pancreatitis is a serious condition that needs urgent hospital treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis is a long-term condition in which the pancreas is inflamed, scarred and painful.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Pancreatitis happens when digestive enzymes start digesting the pancreas itself.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pancreas sends digestive juices into the small intestine through a tube called the pancreatic duct.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In chronic disease, repeated inflammation can leave the pancreas permanently scarred.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Damage and scarring can make it hard to absorb nutrients from food.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Acute pancreatitis comes on suddenly and is different from chronic pancreatitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis does not heal or improve and gets worse over time.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The most common causes of acute pancreatitis are gallstones and drinking a lot of alcohol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gallstones can block the opening of the pancreas.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Less common causes of acute pancreatitis include injury to the pancreas, such as during surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause acute pancreatitis, including certain steroids, heart medicines and epilepsy medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lupus, mumps, pancreatic cancer and high blood calcium can also cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The most common cause of chronic pancreatitis is heavy alcohol use.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other causes of chronic pancreatitis include genes, such as the one linked to cystic fibrosis, and other inherited disorders.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cystic fibrosis genes are the most common cause in children.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking, an immune system attack on the pancreas, and some medicines are linked to chronic pancreatitis.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "High levels of calcium or fats in the blood can cause chronic pancreatitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pancreas that did not develop properly at birth can also be a cause.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes the cause is not clear.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Drinking a lot of alcohol raises the risk of both acute and chronic pancreatitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking is linked to chronic pancreatitis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis mainly affects adults and is more common in people who drink or smoke a lot.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A family history of pancreatitis may matter, since doctors ask about close relatives.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person who has had acute pancreatitis once can get it again.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom of acute pancreatitis is pain in the tummy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acute pancreatitis may also bring a high temperature, feeling sick or being sick.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain can start suddenly and not go away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The pain can be severe, sharp or knife-like.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The pain is often in the upper tummy and can spread to the sides and back.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain may feel worse after eating, moving or lying down.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The pain may feel better when leaning forward or bringing the knees to the chest.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acute pancreatitis can feel like other conditions such as appendicitis or a stomach ulcer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The main symptom of chronic pancreatitis is also tummy pain, which may be constant or come and go.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic pain may be better sitting and leaning forward and worse after eating.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis can cause nausea, vomiting and diarrhoea.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis can cause oily, very smelly stools that float.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis can cause weight loss without trying.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling bloated, extra thirst or needing to pass urine a lot can occur in chronic pancreatitis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden, severe tummy pain that spreads to the back needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bloating that does not go away or keeps coming back with sudden severe pain needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A fast heartbeat or difficulty breathing with sudden severe tummy pain needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blue or bruised skin around the belly button, waist or upper outer thigh needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive yourself; ask someone else to drive or call for an ambulance.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Acute pancreatitis is usually diagnosed with blood tests and sometimes a CT scan.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor who suspects it will send the person to hospital for tests straight away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no single test for chronic pancreatitis, and other causes may need to be ruled out first.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may feel the tummy, check for yellow skin or eyes, check weight, and arrange blood or stool tests.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A specialist may arrange a CT scan, ultrasound or a gastroscopy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests for enzymes such as amylase and lipase are listed as ways to look for pancreatitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Acute pancreatitis is treated in hospital, where the person is watched for infection and other problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment may include fluids and nutrients through a vein, and painkillers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be used, for example if there is an infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The cause is also treated, such as surgery for gallstones or support to stop drinking alcohol.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people with acute pancreatitis begin to get better within about a week.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe cases or ones with complications may need a longer hospital stay.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is currently no cure for chronic pancreatitis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment for chronic pancreatitis aims to manage symptoms and related problems.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic care can include painkillers, medicines to help absorb nutrients, enzymes, and a special diet.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes medicines such as insulin may be needed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may remove cysts or unblock the pancreas or bile ducts.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Care may involve a doctor, specialists, nurses and dietitians.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Drinking less alcohol, or none, can help prevent acute pancreatitis coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stopping smoking can help prevent acute pancreatitis coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eating a healthy, low-fat diet can help prevent acute pancreatitis coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In chronic pancreatitis, avoiding alcohol and smoking can help slow further damage.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Most people with acute pancreatitis recover fully, but some develop serious complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acute pancreatitis can be life-threatening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cysts can form in the pancreas, and they may need removal if infected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pancreatic necrosis, where part of the pancreas dies, may need surgery and antibiotics to prevent sepsis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Repeated acute pancreatitis can turn into chronic pancreatitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis can lead to poor nutrient absorption, weight loss and weak bones.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic pancreatitis can lead to a type of diabetes from too little insulin, called type 3c diabetes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blockages in the pancreas or bile ducts can cause pain or gallbladder inflammation.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with chronic pancreatitis have a higher risk of pancreatic cancer.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Chronic pancreatitis can have a big impact on life, and pain and sickness can be stressful.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with chronic pancreatitis need regular check-ups, tests and scans for problems such as diabetes or weak bones.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition can affect how long a person lives, but this differs for each person.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people live with chronic pancreatitis for many years.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The damage usually gets worse over time and cannot be reversed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eating a healthy, balanced diet, not drinking alcohol and not smoking can help.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support groups can help with the physical and emotional side of living with it.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Ask for urgent medical help if you get sudden, severe tummy pain that does not go away or keeps coming back.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek urgent help if sudden severe pain comes with a high temperature, or feeling hot, cold or shivery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you think you might have chronic pancreatitis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is pancreatitis?",
+   "claim": "It is inflammation of the pancreas, either acute or chronic.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "What causes acute pancreatitis?",
+   "claim": "The most common causes are gallstones and heavy alcohol use.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes chronic pancreatitis?",
+   "claim": "The most common cause is heavy alcohol use, and genes, smoking and immune problems are also linked.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is acute pancreatitis an emergency?",
+   "claim": "It needs urgent treatment in hospital.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can chronic pancreatitis be cured?",
+   "claim": "There is currently no cure, but treatment can manage symptoms and related problems.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Can pancreatitis come back?",
+   "claim": "Yes, someone who has had acute pancreatitis once can get it again.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can I lower the chance of acute pancreatitis coming back?",
+   "claim": "Drink less or no alcohol, stop smoking and eat a healthy, low-fat diet.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Page S3 is an exact duplicate of S1 and counts once.",
+  "No page gives India or South Asia information.",
+  "No page says how common pancreatitis is.",
+  "No page explains how to tell acute pain from other causes beyond similar-condition warnings."
+ ],
+ "aliases": [
+  "acute pancreatitis",
+  "chronic pancreatitis"
+ ],
+ "stats": {
+  "claims": 90,
+  "multi_source": 27
+ }
+}

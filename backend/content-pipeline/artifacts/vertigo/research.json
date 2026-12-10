@@ -1,0 +1,472 @@
+{
+ "slug": "vertigo",
+ "name": "Vertigo",
+ "category": "ent",
+ "researched_at": "2026-12-09T17:51:33.916Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Vertigo",
+   "url": "https://www.nhs.uk/conditions/vertigo/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3964,
+   "content_hash": "e41bbd500e1835b2",
+   "published": "2023-05-02",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Dizziness and &lt;span class=\"qt0\"&gt;Vertigo&lt;/span&gt;",
+   "url": "https://medlineplus.gov/dizzinessandvertigo.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8044,
+   "content_hash": "2daa9c3ecc53e69a",
+   "published": "2026-08-25",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Vertigo is the feeling that you or everything around you is spinning.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vertigo is more than just feeling dizzy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dizziness and vertigo are often mixed up but are not the same thing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dizziness can mean feeling lightheaded, woozy or unsteady on your feet.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vertigo is strong enough to affect balance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vertigo often gets better without treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dizziness and vertigo can happen to anyone but are more common with older age.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Inner ear problems that affect balance are the most common causes of vertigo.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sometimes dizziness or vertigo is a symptom of another condition.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Benign paroxysmal positional vertigo (BPPV) is a form where specific head movements bring on vertigo.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "BPPV is described as the most common cause of vertigo.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Labyrinthitis is an inner ear infection caused by a cold or flu virus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vestibular neuritis is inflammation of the vestibular nerve.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Meniere's disease is a rare inner ear condition that sometimes involves ringing in the ear or hearing loss.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Common causes include inner ear problems such as BPPV and Meniere's disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Migraine can cause vertigo.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause vertigo as a side effect.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sudden drop in blood pressure, dehydration, getting up too quickly and motion sickness are listed causes of dizziness and vertigo.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A head injury or ear surgery can lead to dizziness or vertigo.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes the cause of vertigo is not known.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older people are more likely to have dizziness because they often have more health conditions and take more medicines.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A vertigo attack can last from a few seconds to hours.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe vertigo can last many days or months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dizziness and vertigo may get worse when you walk, stand up or move your head.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dizziness and vertigo can make you lose your balance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other symptoms can include nausea, vomiting, sweating, trouble walking and ringing in the ears.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anxiety can make vertigo worse.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Vertigo with double vision or loss of vision needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vertigo with hearing loss, trouble speaking, or arm or leg weakness, numbness or tingling needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden or severe dizziness or vertigo with vision problems, slurred speech or weakness needs emergency help right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vision problems, speech trouble and weakness with vertigo may be signs of a more serious condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vertigo with a severe headache, being sick or feeling very sick, or a very high temperature calls for an urgent doctor appointment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms to try to find the cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A simple test moving quickly from sitting to lying down may be done to check balance and can bring on symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The provider asks about medicines and may do a physical exam, checking hearing, balance and walking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An imaging test may be needed if a stroke is suspected or after a head injury.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person may be referred to a specialist for further tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people with vertigo get better without treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Balance exercises may be given to help correct balance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be prescribed if an infection is the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antihistamines can sometimes help with vertigo symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines may be part of treatment depending on the cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dizziness often gets better on its own.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Moving your head carefully and slowly may reduce how often vertigo happens.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Getting out of bed slowly and sitting on the edge of the bed before standing may help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Falls are a risk, so a walking stick may help someone at risk of falling.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Lying still in a quiet, dark room can reduce the spinning feeling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sit down straight away when you feel dizzy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Turn on the lights if you get up at night.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sleeping with the head slightly raised on extra pillows may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Try to relax, because anxiety can make vertigo worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid bending over to pick things up and avoid stretching the neck, for example to reach a high shelf.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Squat down to lower yourself instead of bending over.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if vertigo will not go away or keeps coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if vertigo affects daily life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If dizziness keeps happening, a provider can help find the cause and the right treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the difference between dizziness and vertigo?",
+   "claim": "Dizziness is feeling lightheaded, woozy or unsteady, while vertigo is the feeling that you or the room is spinning.",
+   "src": [
+    "S2",
+    "S1"
+   ]
+  },
+  {
+   "question": "Does vertigo go away on its own?",
+   "claim": "Most people with vertigo get better without treatment, but see a doctor if it keeps coming back.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What causes vertigo?",
+   "claim": "Inner ear problems are the most common cause, and migraine and some medicines can also cause it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What should I do during a vertigo attack?",
+   "claim": "Lie still in a quiet, dark room, or sit down straight away and move your head slowly.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "When is vertigo an emergency?",
+   "claim": "Vertigo with vision problems, trouble speaking or weakness needs emergency help.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Neither page gives how common vertigo is.",
+  "Neither page explains how BPPV is treated in detail beyond exercises.",
+  "S1 gives UK-specific driving advice; this was not recorded.",
+  "No page explains how long recovery takes for each cause.",
+  "No page mentions India or South Asia."
+ ],
+ "aliases": [
+  "dizziness and vertigo",
+  "spinning sensation"
+ ],
+ "stats": {
+  "claims": 57,
+  "multi_source": 8
+ }
+}

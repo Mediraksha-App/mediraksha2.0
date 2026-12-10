@@ -1,0 +1,20 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "fix": "Correct the malformed text and remove encoding artifacts while preserving the clinical meaning.",
+   "section": "Mechanism and symptoms",
+   "problem": "Several encoding artifacts and awkward phrases appear, including “muscles become” and a missing or duplicated term.",
+   "severity": "minor"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The myasthenia gravis article follows the notes, apart from minor text corruption and grammar.",
+ "reviewed_at": "2026-12-06T11:15:46.878Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

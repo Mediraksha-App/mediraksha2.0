@@ -1,0 +1,597 @@
+{
+ "slug": "autism",
+ "name": "Autism",
+ "category": "neurological",
+ "researched_at": "2026-12-09T17:45:29.680Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Autism",
+   "url": "https://www.nhs.uk/conditions/autism/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 26950,
+   "content_hash": "4bfc60ac98f4466f",
+   "published": "2026-05-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Autism spectrum disorder",
+   "url": "https://medlineplus.gov/autismspectrumdisorder.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8512,
+   "content_hash": "ba0e2c1dbd1921c4",
+   "published": "2025-06-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Autism",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15001,
+   "content_hash": "b00405c3cf43306d",
+   "published": "2025-09-17",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Autism, also called autism spectrum disorder (ASD), is a difference in how the brain develops that shapes how a person experiences and relates to the world.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a lifelong condition that begins early in childhood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is called a spectrum because people have a wide range of features, abilities and needs.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect communication, understanding others, thinking, learning, attention and responses to light, sound, smell, taste and touch.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Autism is something a person is born with and is not an illness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The term now includes what used to be called Asperger syndrome and pervasive developmental disorders.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In 2021 about 1 in 127 people worldwide were estimated to be autistic, and the true figure varies across studies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Characteristics may show in early childhood, yet diagnosis often comes much later.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some autistic people live independently, while others have severe disabilities and need lifelong support.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Autism can affect education and employment, and demands on families can be significant.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Autism is described as a group of conditions linked to how the brain develops.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Intellectual ability among autistic people varies widely, from profound impairment to superior levels.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some autistic people mask, adapting their behaviour so signs are less visible, which can be exhausting and stressful.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Autism is a spectrum, so features and support needs differ greatly between people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older terms such as Asperger syndrome and childhood disintegrative disorder are now covered under ASD.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The causes are not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Research suggests both genes and environment play important roles.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can sometimes run in families.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exposures seen more often in children with autism or their parents include older parental age, diabetes in pregnancy, prenatal exposure to air pollution or certain heavy metals, prematurity, severe birth complications and low birth weight.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Prenatal exposure to certain seizure medicines appears more often in children with autism, but more research is needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccines do not cause autism, and the MMR vaccine has been shown extensively not to cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The study that suggested a vaccine link was proven wrong and fraudulent and was withdrawn.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vaccine preservative thiomersal and aluminium additive do not raise autism risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines do not cause autism.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a family member who is autistic can make it more likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many genetic and environmental factors probably make a child more likely to be autistic.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Young children may speak later than others, speak little or only in single words, not respond to their name, or repeat words and phrases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They may use less eye contact, fewer expressions and gestures, and respond unexpectedly to other people's feelings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They may show little interest in other children, find it hard to join play and not take part in pretend play.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Repetitive actions such as rocking, spinning or hand flapping (stimming) and very strong interests are common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changes in routine or new situations can upset them.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sensory differences include strong or absent reactions to lights, sounds, smells, tastes and textures, and restricted food preferences.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Girls may be harder to spot because they mask, copy others and show fewer repetitive behaviours.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Older children may have few close friends, take things literally, miss sarcasm, speak in a formal style and rely on rules.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults may find talking to people hard, read facial expressions or tone poorly, keep fixed routines and have specialist interests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Autistic adults may also face problems at school or work, making friends or relationships, and mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have restricted interests, spend a lot of time ordering things, or repeat the same sentence.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Meltdowns, physical aggression or self-harm can happen when a child is overwhelmed, and the child may need extra help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A GP can refer children and adults to a local autism team for an assessment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For children, the school or a health visitor may need to make the referral.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can take a few months or longer to get an assessment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child's assessment may include questions about development and medical history, observing communication and play, checking for other conditions such as ADHD or epilepsy, and reports from school.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adult assessment may include questionnaires, questions on early life, behaviour and daily life, and input from someone who knew you as a child.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After assessment a report states whether the person is autistic, their strengths and needs and any other conditions found.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you disagree with the result you can ask for an explanation or a second opinion.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "At well-child check-ups providers should check development, and if signs appear the child gets a comprehensive evaluation by a team of specialists.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Monitoring child development as part of routine mother and child care is recommended.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure or treatment for autism itself, but there are ways of managing it and getting support.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no single standard treatment, and starting early can lead to better results.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Options include behaviour and communication therapies, skills training and medicines to control symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early evidence-based psychosocial interventions can improve communication and social skills.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speech and language therapy, occupational therapy and mental health support may be available.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Health, education, employment and social care sectors should work together.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Autistic people more often have epilepsy, anxiety, depression, eating disorders or ADHD.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "They face more unmet health-care needs and are more likely to die prematurely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "They are at greater risk of violence, injury and abuse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "They may be more prone to chronic conditions through inactivity and poor diet.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Autistic fatigue or burnout can occur from coping with daily life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stigma and discrimination can deny autistic people health care, education and community participation.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Do not try to change a child's behaviour unless it is harmful to them or others.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep surroundings comfortable by managing light and noise, and stick to familiar routines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Give advance notice of changes, introduce change slowly, and plan ahead to avoid triggers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children need space and time to rest and recover.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many autistic children can attend mainstream school with the right support, such as a quiet area or extra time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support with daily social skills should start slowly without forcing activities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Autistic adults may benefit from workplace adjustments such as a quieter area, home working or chosen communication methods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support in college or university and help with finances or social care may be available, depending on location.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support needs can change over time and across situations.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Training and support for caregivers improves wellbeing of both carers and autistic people.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Speak to a GP if you think your child or you might be autistic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Raise development concerns with your child's provider at check-ups.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is autism?",
+   "claim": "A lifelong difference in brain development that affects communication, behaviour and sensory experience.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes autism?",
+   "claim": "The causes are unknown, with genes and environment both thought to play a role.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do vaccines cause autism?",
+   "claim": "No; extensive research shows vaccines do not cause autism.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can autism be cured?",
+   "claim": "No, but support and therapies help people manage and thrive.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How common is autism?",
+   "claim": "About 1 in 127 people worldwide in 2021, with estimates varying.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "How is autism diagnosed?",
+   "claim": "Through an assessment by a team of professionals after referral.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Treatment wording",
+   "detail": "NHS says there is no treatment or cure, while MedlinePlus says there is no single standard treatment but lists therapies and medicines to increase abilities and control symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information or services.",
+  "WHO notes the prevalence in many low- and middle-income countries is unknown.",
+  "Adult-specific long-term outcome data are limited."
+ ],
+ "aliases": [
+  "autism spectrum disorder",
+  "ASD",
+  "pervasive developmental disorder",
+  "Asperger syndrome"
+ ],
+ "stats": {
+  "claims": 71,
+  "multi_source": 15
+ }
+}

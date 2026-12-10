@@ -1,0 +1,57 @@
+{
+ "pass": true,
+ "flags": [],
+ "warnings": [
+  "Images: none used in this article, so no image licences are involved.",
+  "Clinical accuracy still requires sign-off by a qualified clinician (this check is not legal or medical certification).",
+  "4 source conflict(s) recorded; a reviewer should confirm how the article words them.",
+  "evidence gaps noted by research: Because of the two meanings, claims from S2 (UK meaning) are kept separate and never counted as multi-source with S1, S3 or S4.; S3 repeats part of S4's signs text word for word; those duplicated sign claims are tagged to S4 only.; No page describes prevention of either kind of learning disability.; No page lists emergency or urgent warning signs."
+ ],
+ "similarity": [
+  {
+   "source": "S1",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "overlap_6gram": 0.002,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 2
+  },
+  {
+   "source": "S2",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0.006,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 7
+  },
+  {
+   "source": "S3",
+   "org": "National Institutes of Health (NIH)",
+   "overlap_6gram": 0.002,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 2
+  },
+  {
+   "source": "S4",
+   "org": "National Institutes of Health (NIH)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  }
+ ],
+ "max_overlap": 0.006,
+ "references_checked": 4,
+ "authoritative_references": 4,
+ "sources_cited": [
+  "S1",
+  "S2",
+  "S3",
+  "S4"
+ ],
+ "orgs": [
+  "MedlinePlus (U.S. National Library of Medicine)",
+  "NHS (UK National Health Service)",
+  "National Institutes of Health (NIH)"
+ ],
+ "images": "none",
+ "disclaimer_note": "Automated similarity and compliance screening only. It is not a legal opinion or certification.",
+ "checked_at": "2026-12-10T07:42:20.213Z"
+}

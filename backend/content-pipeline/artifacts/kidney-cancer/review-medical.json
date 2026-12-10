@@ -1,0 +1,40 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Side pain that keeps coming back or stays\" - the notes say only pain in the side that does not go away.",
+   "fix": "Use \"Side pain that does not go away\"."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Most of these symptoms are common\" - the notes say \"many\" are common with many other causes.",
+   "fix": "Change \"Most\" to \"Many\"."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"A parent, brother, sister or other close family member\" - the notes say only \"a close relative\".",
+   "fix": "Use \"A close relative who has had kidney cancer\"."
+  }
+ ],
+ "unsupported_claims": [
+  "Side pain that \"keeps coming back\"",
+  "\"Most\" symptoms are common (notes: many)"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "One source (MedlinePlus) is dated 2020; the pain-medicine misuse risk factor rests on that source alone and is labelled as such."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Side pain that \"keeps coming back\"",
+  "Remove or soften (not in the notes): \"Most\" symptoms are common (notes: many)"
+ ],
+ "summary": "The article is faithful to the notes with clear urgent-care advice and honest uncertainty, with only minor wording drift.",
+ "reviewed_at": "2026-12-06T05:00:56.428Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,422 @@
+{
+ "slug": "eye-injuries",
+ "name": "Eye injuries",
+ "category": "eye",
+ "researched_at": "2026-12-10T07:11:42.533Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Eye Injuries",
+   "url": "https://medlineplus.gov/eyeinjuries.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2019-07-25T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 6439,
+   "content_hash": "c9cd733fed376a02",
+   "published": "2019-07-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Eye injuries",
+   "url": "https://www.nhs.uk/conditions/eye-injuries/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-03-11T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 2994,
+   "content_hash": "b4f7babbf9c9e975",
+   "published": "2026-03-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Eye Conditions and Diseases",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 3090,
+   "content_hash": "81ea79903083d3b1",
+   "published": null,
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Eye injuries range from minor irritation of the eye's surface to damage serious enough to need emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eye injuries can affect your sight, and severe ones can cause vision loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most eye injuries can be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The shape of the face helps protect the eyes from injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Minor eye injuries, such as getting shampoo or dust in the eye, often get better on their own within about a day.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Pain from a chemical in the eye can make you shut it, which traps the chemical against the eye and can cause more damage.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Chemicals can harm the eye and need medical help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The most common eye injury is something irritating the outer surface of the eye.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heat can burn the eyes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Specific eye injuries include black eye, corneal abrasion, a foreign object in the eye, hyphema, corneal laceration and blowout fracture.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Work with tools, such as carpentry or power tools, can lead to eye injuries.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strong household chemicals such as oven cleaner or bleach can injure the eye.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mowing the lawn can send objects into the eye at high speed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cosmetics or household products can get into the eyes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Industrial jobs make injuries to the eye surface more likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wearing contact lenses makes injuries to the eye surface more likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Playing sports or working in certain jobs can raise the risk of eye injury.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Eye injuries can be painful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An eye injury can change your sight.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A strong chemical in the eye needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sharp object piercing the eye needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Something hitting the eye at high speed needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Any change in sight after an eye injury needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe eye pain needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache or sensitivity to light after an eye injury needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling sick or vomiting after an eye injury needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being unable to move the eye or keep it open needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood or pus coming from the eye needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Tests linked to eye injuries include dilating eye drops, a fluorescein eye stain and a slit-lamp exam.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "If a chemical gets in your eye, wash it out with water straight away.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep rinsing the eye while you wait for medical help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Take the chemical's container with you, as the label may help with treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash the eye with clean water if something is in it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Use clean water that is not hot, from a tap, shower or bottle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hold the eye open and run plenty of water over it for a long time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Make sure the flow of water is not too strong.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Follow the advice on the packaging if cosmetics or household products get in your eyes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painkillers such as paracetamol or ibuprofen can ease pain or discomfort.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not try to remove an object that has pierced the eye.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not touch or rub the eye until it is better.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not wear eye make-up or contact lenses until the eye has healed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "People who play sports or work in certain jobs may need eye protection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Chemical injuries can get worse if the chemical stays trapped against the eye.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help if a chemical gets in your eye or something pierces it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to the emergency department; ask someone to drive you or call an ambulance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor urgently if an eye injury is not getting better after a day.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you are worried about an eye injury, especially in a child.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if an eye injury is very painful.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An optician can also give advice about an eye injury.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What should I do if a chemical gets in my eye?",
+   "claim": "Wash it with water straight away and keep rinsing while you get medical help.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do minor eye injuries need treatment?",
+   "claim": "Minor injuries such as dust or shampoo in the eye often settle on their own within about a day.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I remove an object stuck in my eye?",
+   "claim": "No. Do not try to remove anything that has pierced the eye.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "S3 is a general index of eye conditions with no content on eye injuries, so it was not used; in effect only two pages (S1 and S2) give usable information.",
+  "S1 is short and partly a list of links; the types and diagnosis tests it names come only from link titles, with no detail.",
+  "No page explains how eye injuries are diagnosed or treated by doctors.",
+  "No page describes long-term outlook or living with an eye injury.",
+  "Prevention is limited to a general note about eye protection; no detail on what protection to use.",
+  "No page mentions India or South Asia.",
+  "S2's UK emergency and advice services were left out; emergencies are directed to the local emergency number."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 49,
+  "multi_source": 10
+ }
+}

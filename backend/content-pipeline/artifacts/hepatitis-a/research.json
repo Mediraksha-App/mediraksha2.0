@@ -1,0 +1,625 @@
+{
+ "slug": "hepatitis-a",
+ "name": "Hepatitis A",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:50:05.442Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hepatitis A",
+   "url": "https://www.nhs.uk/conditions/hepatitis-a/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5324,
+   "content_hash": "705da9593b0ae475",
+   "published": "2026-04-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Hepatitis A",
+   "url": "https://medlineplus.gov/hepatitisa.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7700,
+   "content_hash": "3c1968ac05c59330",
+   "published": "2023-10-20",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Hepatitis A",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14639,
+   "content_hash": "ef1346994652cee6",
+   "published": "2026-07-28",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hepatitis A is a liver infection caused by a virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hepatitis is swelling of the liver that can harm how well it works.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Illness can range from mild to severe.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people recover fully and are then protected for life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people feel better within a few months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is a short-term illness, unlike hepatitis B and C, and it does not turn into long-term liver disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A very small share of people die from sudden liver failure.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The virus leaves the body in stool of an infected person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person catches it by swallowing the virus in food or water.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus can survive in the environment and withstand food-processing steps meant to control bacteria.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually appear a few weeks after infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "It is one form of viral hepatitis and is sometimes called HAV.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cases cannot be told apart from other acute viral hepatitis by symptoms alone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people relapse with a second acute episode after recovering, then recover again.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Drinking unclean water or eating food washed or grown in it can spread the virus.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating food handled by an infected person who did not wash their hands after the toilet can spread it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Close physical contact with an infected person can spread it, including some sexual contact and sharing drug equipment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Casual contact between people does not spread the virus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outbreaks from water are uncommon and usually linked to sewage-contaminated or poorly treated water.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Poor sanitation and a lack of safe water raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Travelling to places where the infection is common raises the risk, especially without vaccination.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Living with or caring for an infected person raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men who have sex with men are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who use recreational or injected drugs are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Healthcare and sewage workers may be at risk through their jobs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with long-term liver disease or a blood clotting disorder are listed as higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Experiencing homelessness raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms include fever, tiredness, feeling sick, vomiting and loss of appetite.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tummy pain and diarrhoea are common, and constipation can also occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urine can turn dark and stools can turn pale or clay-coloured.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin and the whites of the eyes can turn yellow, called jaundice.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jaundice may be harder to see on brown and black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Itchy skin and a raised rash can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Joint pain and muscle pain can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults get symptoms more often than children.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young children often have no noticeable symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually last under two months, though some people stay ill for up to about half a year.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Worsening illness with signs of liver failure needs hospital care.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone who is pregnant, older, or has a liver condition should get urgent medical advice if they think they have it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor takes a history, examines the person and orders blood tests.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests look for antibodies the body makes against the virus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A test for the virus genetic material can find infection early, before antibodies appear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus test can also track how the infection progresses and clears.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests may be repeated to check the liver is working properly.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no specific antiviral medicine for hepatitis A.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care is supportive: rest, plenty of fluids and healthy food.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines may ease symptoms such as pain, sickness or itching.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People should avoid unnecessary medicines that can harm the liver, such as paracetamol.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hospital care is needed only for severe illness or acute liver failure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recovery can be slow and take weeks or months.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "To avoid infecting others, limit contact with other people for about a week after symptoms or jaundice began.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "While infectious, do not prepare food for others, avoid alcohol, and avoid sex without a condom or dam.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent hepatitis A.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands well after the toilet and before eating or preparing food helps prevent it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When travelling, drinking bottled water and avoiding shellfish and uncooked fruit and vegetables can lower risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Safe drinking water, proper sewage disposal and food safety reduce spread in communities.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Condoms and dental dams plus good hygiene lower the risk from sexual contact.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "No vaccine is licensed for infants under one year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Available vaccines give similar protection and have comparable side effects.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The UK offers the vaccine only to people at high risk, because infection is uncommon there.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Rarely, hepatitis A causes liver failure, which is often fatal.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Liver failure is more common in adults over fifty and in people with another liver disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A small number of people have further liver problems after infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severity and deaths are higher in older age groups.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who also have HIV, hepatitis B or hepatitis C face a more severe infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover on their own at home with rest and fluids.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staying cool, wearing loose clothes and avoiding hot showers can ease itching.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults should stay off work and children off school or nursery while infectious.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms and have travelled to an area where it is common, or had contact with someone infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have symptoms and share needles, have a clotting disorder, or work in a risky job.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell the doctor you think you might have hepatitis A.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How is hepatitis A spread?",
+   "claim": "It spreads when stool from an infected person gets into food, water or onto hands, and through close contact.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does hepatitis A become chronic?",
+   "claim": "No, it does not cause long-term liver disease, and most people recover fully.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a specific treatment?",
+   "claim": "No antiviral exists; care is rest, fluids, nutrition and symptom relief.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "Vaccination, handwashing and safe food and water are the main ways.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long am I infectious?",
+   "claim": "Usually for about a week after symptoms or jaundice began.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Do children get symptoms?",
+   "claim": "Young children often have no noticeable symptoms, but they can still carry the virus.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long illness lasts",
+   "detail": "One page says it usually clears within a few months, another says symptoms usually last under two months, and a third says recovery can take weeks or months.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page names India or South Asia, so India-specific facts are not covered.",
+  "No page explains how to choose between vaccine types or who gets which.",
+  "Exact medicine safety guidance is not given beyond avoiding unnecessary liver-affecting medicines."
+ ],
+ "aliases": [
+  "HAV",
+  "hepatitis A virus infection"
+ ],
+ "stats": {
+  "claims": 71,
+  "multi_source": 29
+ }
+}

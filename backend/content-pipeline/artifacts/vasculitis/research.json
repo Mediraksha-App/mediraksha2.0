@@ -1,0 +1,635 @@
+{
+ "slug": "vasculitis",
+ "name": "Vasculitis",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-10T07:07:26.317Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Vasculitis",
+   "url": "https://medlineplus.gov/vasculitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2024-04-21T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 7124,
+   "content_hash": "6a201d091980c05c",
+   "published": "2024-04-22",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Vasculitis",
+   "url": "https://www.nhs.uk/conditions/vasculitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-02-16T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 8872,
+   "content_hash": "a236735ebfb716af",
+   "published": "2023-02-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Vasculitis",
+   "url": "https://www.nhlbi.nih.gov/health/vasculitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": "2023-05-21T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 8539,
+   "content_hash": "23bbc239acee39b5",
+   "published": "2023-05-22",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Vasculitis means inflammation of the blood vessels.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vasculitis is a group of conditions rather than a single disease, and there are many types.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vasculitis can affect both arteries and veins.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vasculitis can range from a minor skin problem to a serious illness that affects organs such as the heart or kidneys.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The conditions grouped as vasculitis are described as rare.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Another name for vasculitis is angiitis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In vasculitis the immune system attacks healthy blood vessels by mistake.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inflamed blood vessels can become narrowed, which makes it harder for blood to flow through.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An inflamed blood vessel can become completely blocked so blood cannot pass.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A weakened, inflamed vessel wall can stretch and bulge outwards, forming an aneurysm.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflamed vessel walls may lead to blood clots forming.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In IgA vasculitis, an antibody called IgA builds up in blood vessels of the skin, joints, gut and kidneys, causing inflammation and leaking of blood.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Granulomatosis with polyangiitis, once called Wegener's granulomatosis, mainly affects the nose and sinus or throat area, the lungs and the kidneys.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Giant cell arteritis, also called temporal arteritis, often affects the arteries at the side of the head.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eosinophilic granulomatosis with polyangiitis is also known as Churg-Strauss syndrome.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "IgA vasculitis, formerly called Henoch-Schonlein purpura, is more common in children and can affect the skin, kidneys and bowel.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kawasaki disease is a type of vasculitis that mainly affects young children.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Microscopic polyangiitis often affects the kidneys and lungs.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polyarteritis nodosa is a type that affects medium-sized arteries, including those supplying the gut and kidneys.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Takayasu arteritis affects the aorta, the main artery from the heart, and its major branches.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Behcet's disease can cause ulcers in the mouth and on the genitals.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Buerger's disease reduces blood flow to the arms and legs.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cogan's syndrome affects the eyes and inner ears.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hypersensitivity vasculitis affects the skin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hypersensitivity vasculitis is usually caused by a reaction to a medicine, such as NSAIDs or some antibiotics.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vasculitis can affect the blood vessels of the brain, called central nervous system vasculitis or primary angiitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cryoglobulin-associated vasculitis is linked with hepatitis C infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cryoglobulin-associated vasculitis is caused by abnormal proteins in the blood called cryoglobulins.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rheumatoid vasculitis is vasculitis linked to rheumatoid arthritis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Polymyalgia rheumatica is closely related to temporal arteritis and causes pain and stiffness in the shoulders, neck and hips.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Retinal vasculitis affects small blood vessels in the eye and can cause vision problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vasculitis is called primary when no cause is found and secondary when something else causes it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Vasculitis can be triggered by an infection, a medicine or another illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Often the cause of vasculitis is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Autoimmune disorders and injury are listed as possible triggers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polyarteritis nodosa can sometimes be triggered by an infection such as hepatitis B.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Henoch-Schonlein purpura is thought to be triggered by the body reacting to an infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Temporal arteritis and polymyalgia rheumatica mostly affect adults over fifty.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Takayasu arteritis mainly affects young women.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Granulomatosis with polyangiitis, microscopic polyangiitis and polyarteritis nodosa tend to develop in middle-aged or older people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Buerger's disease is closely linked to smoking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Polymyalgia rheumatica is more common in women than men.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Behcet's disease is more common in people from Greece, Turkey, the Middle East, China and Japan.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Takayasu arteritis is more common in Asia.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Fever is a common general symptom of vasculitis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with vasculitis may feel generally unwell or tired.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight loss can be a symptom of vasculitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rash can be a symptom of several types of vasculitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms vary depending on the type and on which part of the body is affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle and joint pain can occur in several types, including polyarteritis nodosa.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tummy pain can occur in types such as polyarteritis nodosa and Henoch-Schonlein purpura.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling is listed as a usual symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Temporal arteritis can cause headaches, soreness around the temples, jaw pain while eating and double vision.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Granulomatosis with polyangiitis can cause sinus inflammation, nosebleeds, crusting in the nose, shortness of breath and coughing up blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some types can affect the nerves and cause pins and needles, numbness or weakness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Kawasaki disease causes a high temperature lasting several days, sometimes with rash, swollen neck glands, cracked lips, red fingers or toes and red eyes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A Henoch-Schonlein purpura rash looks like small bruises or reddish-purple spots and may be harder to see on brown or black skin.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Temporal arteritis can lead to stroke or blindness if it is not treated quickly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If an aneurysm caused by vasculitis bursts, it can cause dangerous bleeding inside the body.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Tests listed for vasculitis include ANCA, CRP and ESR blood tests and CT or MR angiography scans of blood vessels.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Steroid medicines are a main treatment for many types of vasculitis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The main aim of treatment is to stop the inflammation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines that reduce the activity of the immune system are used for some types, such as granulomatosis with polyangiitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicine can improve symptoms and help prevent flares and complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kawasaki disease is mainly treated with intravenous immunoglobulin and aspirin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be given to children unless a doctor advises it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Henoch-Schonlein purpura often gets better without treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Giant cell arteritis can reduce blood flow to the optic nerve and cause loss of vision.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vasculitis can cause kidney problems, and polyarteritis nodosa can lead to kidney failure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated granulomatosis with polyangiitis can cause organ failure and can be fatal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Polyarteritis nodosa can cause bleeding and ulcers in the gut and high blood pressure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some types can damage the heart muscle or the coronary arteries.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "With treatment, vasculitis can go into remission, a period when the disease is not active.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Microscopic polyangiitis is a long-term condition.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical advice quickly if you think you might have temporal arteritis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Temporal arteritis needs to be treated quickly, so suspected cases should not wait.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes vasculitis?",
+   "claim": "It can be triggered by an infection, a medicine or another illness, but often the cause is unknown.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is vasculitis treated?",
+   "claim": "Steroid medicines are a main treatment, aiming to stop the inflammation.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can vasculitis go away?",
+   "claim": "With treatment it can go into remission, and some types such as Henoch-Schonlein purpura often get better without treatment.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Name of Henoch-Schonlein purpura",
+   "detail": "S2 uses the name Henoch-Schonlein purpura; S3 calls it IgA vasculitis and says that is the newer name.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Description of temporal arteritis",
+   "detail": "S2 says it inflames the arteries at the temples; S3 says giant cell arteritis mostly affects the aorta and its major branches, often including the temporal artery.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page explains how vasculitis is diagnosed in practice; S1 only lists links to tests, and S3's diagnosis section is not included.",
+  "No page gives prevention advice.",
+  "Little detail on daily life or long-term outlook; S3's living-with section is not included in the supplied text.",
+  "No page mentions India or South Asia; S3 only says Takayasu arteritis is more common in Asia.",
+  "when_to_seek_care is thin: the only direct advice is about suspected temporal arteritis (S2); the Kawasaki aspirin warning is the closest other point. No general emergency signs are given.",
+  "Polymyalgia rheumatica age and population details come from one page only (S2)."
+ ],
+ "aliases": [
+  "angiitis"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 37
+ }
+}

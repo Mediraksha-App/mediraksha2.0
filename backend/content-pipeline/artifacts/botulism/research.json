@@ -1,0 +1,804 @@
+{
+ "slug": "botulism",
+ "name": "Botulism",
+ "category": "neurological",
+ "researched_at": "2026-12-04T17:54:47.167Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Botulism",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/botulism",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 16958,
+   "content_hash": "068349d27801fd99",
+   "published": "2023-09-25",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Botulism",
+   "url": "https://www.nhs.uk/conditions/botulism/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 4566,
+   "content_hash": "e052b83fe3ff9fc0",
+   "published": "2026-03-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Botulism",
+   "url": "https://medlineplus.gov/botulism.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 4349,
+   "content_hash": "9bbf0ed9a1d9e2d0",
+   "published": "2025-12-07",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Botulism is a rare but serious illness caused by a toxin made by the bacterium Clostridium botulinum.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The toxins block nerve function and can lead to paralysis of the muscles, including those used for breathing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Botulinum toxins are among the most lethal substances known.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "All forms of botulism can be deadly and are medical emergencies.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Botulism needs immediate hospital treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Foodborne botulism is rare but can be fatal if not diagnosed quickly and treated with antitoxin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Botulism does not pass from person to person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The bacterium occurs naturally in soil.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people recover fully if treated quickly.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bacterium makes toxins when oxygen is low.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Its spores are heat-resistant and widespread in the environment, including soil and river and sea water; without oxygen they germinate, grow and release toxin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms come from the toxin rather than the bacterium itself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The toxin acts on the nervous system and causes descending, flaccid paralysis that can end in respiratory failure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Paralysis spreads downward from the head to the rest of the body and can affect breathing muscles.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are seven toxin types (A to G); four (A, B, E and rarely F) cause human illness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In infants, swallowed spores germinate and colonise the gut and release toxin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most adults and children over about six months are protected because natural gut defences develop over time.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Foodborne botulism comes from eating food containing pre-formed toxin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infant botulism occurs when babies swallow spores that grow in the gut.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wound botulism occurs when spores or bacteria in a wound make toxin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inhalation botulism is rare, does not occur naturally, and is linked to accidental or deliberate release of toxin in aerosols.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Iatrogenic botulism results from too much botulinum toxin injected during cosmetic or medical treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Botulism of undetermined origin mostly affects adults with no identifiable food or wound source, and may follow gut changes from surgery or antibiotic therapy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Waterborne botulism is theoretically possible but considered low risk because water treatment destroys the toxin.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Botulism occurs when the bacteria or their toxin get into the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Foodborne cases are linked to food that was improperly processed, cooked or stored.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Home-canned, preserved or fermented foods are a common source.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Toxin has been found in low-acid preserved vegetables such as green beans, spinach, mushrooms and beets.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Toxin has also been found in fish products (canned tuna, fermented, salted or smoked fish) and meats such as ham and sausage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Occasionally commercially prepared foods are involved, and the foods involved differ between countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Growth and toxin formation happen in low-oxygen foods under certain storage temperature and preservative conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The bacterium does not grow in acidic conditions (pH below 4.6), though acidity does not destroy toxin already formed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Boiling destroys the toxin but spores can survive boiling for hours.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infants can be infected from spores in honey, soil or sand.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wound botulism has been linked to injecting drugs, particularly black tar heroin, and to wounds contaminated with soil.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies under six months are most at risk of infant botulism.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeding honey to infants is linked to infant botulism.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Injecting illegal drugs raises the risk of wound botulism.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating home-canned or home-preserved foods without extra care raises risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cosmetic or medical toxin injections given by an untrained person are a risk for iatrogenic botulism.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Altered gut flora after surgery or antibiotic therapy may allow adult intestinal infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Blurred or double vision is typical.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drooping eyelids occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty swallowing and speaking, or slurred speech, occurs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dry mouth is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle weakness occurs, particularly in the face.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early foodborne symptoms include marked fatigue, weakness and vertigo.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vomiting, diarrhoea, constipation and abdominal swelling may also occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weakness can progress to the neck, arms, breathing muscles and lower body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no fever and no loss of consciousness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Foodborne symptoms usually appear within 12 to 36 hours, with a possible range from 4 hours to 8 days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infant symptoms include constipation, poor feeding or appetite, a weak or altered cry, floppiness, loss of head control, and being unusually quiet or sleepy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wound botulism symptoms are similar but may take up to two weeks to appear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inhalation botulism symptoms appear within one to three days.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Suspected botulism symptoms in you or your child need emergency care; call your local emergency number (112 in India).",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A limp or floppy child needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drooping eyelids, trouble swallowing or speaking, or facial muscle problems need emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being unable to move part of the body needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe difficulty breathing needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms after a botulinum toxin injection in the past four weeks need emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; the emergency call handler will advise.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis is usually based on clinical history and examination, then confirmed in the laboratory.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Laboratory confirmation can show toxin in serum, stool or food, or grow the bacterium from stool, a wound or food.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Botulism is sometimes misdiagnosed because it resembles stroke, Guillain-Barre syndrome or myasthenia gravis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Suspect food samples should be collected quickly, sealed and sent to laboratories.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antitoxin should be given as soon as possible after clinical diagnosis, and early use lowers deaths.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment is given in hospital through a drip into a vein to stop symptoms worsening.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe cases need supportive care, especially mechanical ventilation, which may be needed for weeks or months.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics are not needed except in wound botulism.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wound botulism may also need medicine for infection and surgery to remove infected tissue.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A botulism vaccine exists but is rarely used because its effectiveness is not fully evaluated and it has had negative side effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The antitoxin stops worsening but does not reverse paralysis or weakness that already happened.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If inhalation exposure is suspected, clothing should be removed and bagged and the patient should shower immediately.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Prepare, cook and store food safely.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Be very careful when canning food at home.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat sterilisation or commercial canning kills spores, whereas boiling alone may not.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Refrigeration combined with salt or acidity prevents bacterial growth and toxin formation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Commercial pasteurisation may not kill all spores, so safety depends on preventing growth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "WHO's five keys: keep clean, separate raw and cooked, cook thoroughly, keep food at safe temperatures, use safe water and raw materials.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not give honey to babies under 12 months.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not eat food from bulging or damaged tins, jars or bottles.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not eat food that smells bad or is past its use-by date.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clean and cover cuts and grazes properly, and get prompt care for infected wounds.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not inject illegal drugs; seek help for addiction.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Choose a trained and qualified person for cosmetic injection procedures.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Respiratory failure from paralysis of breathing muscles is the main life-threatening complication.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Foodborne botulism can be fatal in 5 to 10 percent of cases without prompt treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some survivors have long-term tiredness, breathlessness, difficulty lifting things and mental wellbeing problems.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover fully if treated quickly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weakness and paralysis improve over weeks or months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathing problems and muscle strength can take up to a year to recover.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have ongoing fatigue, breathlessness, weakness and low mental wellbeing.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek emergency care immediately if botulism symptoms appear, since all forms are medical emergencies.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek prompt medical care for infected wounds.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is botulism?",
+   "claim": "A rare, serious illness caused by a toxin from Clostridium botulinum that can paralyse muscles.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the symptoms of botulism?",
+   "claim": "Blurred or double vision, drooping eyelids, trouble swallowing and speaking, dry mouth and muscle weakness.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can botulism spread from person to person?",
+   "claim": "No, it does not pass between people.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How do people get botulism?",
+   "claim": "From contaminated food, wounds, infant gut infection, inhalation or excess toxin injection.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why can't babies eat honey?",
+   "claim": "Honey can carry spores that cause infant botulism.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is botulism treated?",
+   "claim": "With antitoxin as early as possible and supportive care such as a ventilator.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does botulism take to appear?",
+   "claim": "Foodborne symptoms usually appear in 12 to 36 hours.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Does boiling food make it safe?",
+   "claim": "Boiling destroys the toxin, but spores can survive boiling.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can home canning be made safer?",
+   "claim": "Take extra care with preparation; the bacterium does not grow in acidic food.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can people recover fully?",
+   "claim": "Most recover fully if treated quickly, though recovery can take months to a year.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Is Botox related to botulism?",
+   "claim": "Botox uses a purified, heavily diluted toxin from the same bacterium and is given in a medical setting.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Which foods are linked to botulism?",
+   "claim": "Low-acid preserved vegetables, fish and meat products, especially home-preserved.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is a botulism vaccine available?",
+   "claim": "One exists but is rarely used.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India or South Asia specific information",
+  "Incidence figures beyond being rare are not given",
+  "Specific recovery timelines for infants are not given"
+ ],
+ "aliases": [
+  "foodborne botulism",
+  "infant botulism",
+  "wound botulism"
+ ],
+ "stats": {
+  "claims": 94,
+  "multi_source": 30
+ }
+}

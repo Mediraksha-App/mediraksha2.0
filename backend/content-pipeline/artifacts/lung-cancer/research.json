@@ -1,0 +1,684 @@
+{
+ "slug": "lung-cancer",
+ "name": "Lung cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-09T16:58:30.690Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Lung cancer",
+   "url": "https://www.nhs.uk/conditions/lung-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13046,
+   "content_hash": "6015b24eff2addc8",
+   "published": "2026-08-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Lung cancer",
+   "url": "https://medlineplus.gov/lungcancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13116,
+   "content_hash": "964cab4847b8a266",
+   "published": "2025-05-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Lung cancer",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/lung-cancer",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11342,
+   "content_hash": "46ed984dd6394619",
+   "published": "2026-04-16",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Lung cancer is cancer that forms in one or both lungs, usually in the cells lining the air passages.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is the leading cause of cancer death.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on how big the cancer is, whether it has spread and the person's general health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is often found at an advanced stage, when treatment options are limited.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Screening can pick up lung cancer early, which may make it easier to treat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Lung cancer occurs when abnormal cells grow out of control in the lungs.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The two main types are small cell lung cancer and non-small cell lung cancer.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Non-small cell lung cancer is the more common type.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The two types grow differently and are treated differently.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small cell lung cancer is less common but typically more aggressive.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is not always known, but lifestyle, genetic changes and environmental factors can all play a part.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking is the main cause and the most important risk factor.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking tobacco is the main risk factor, including cigarettes, cigars and pipes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing in other people's smoke over a long time raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term lung diseases such as COPD raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A close relative with lung cancer raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Working with asbestos raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other workplace exposures to certain chemicals and dusts raise the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term exposure to air pollution raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing in radon, a natural gas that can build up in buildings, raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The more years a person smokes and the more cigarettes each day, the higher the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who quit smoking have a lower risk than if they kept smoking, but still a higher risk than people who never smoked.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Earlier radiation treatment to the chest raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "HIV infection is linked to a higher risk, but it is unclear whether this is from HIV or from higher smoking rates.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic susceptibility is listed as a risk factor.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A cough that does not go away is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shortness of breath or trouble breathing is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coughing up blood is a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest pain or discomfort is a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest infections that keep coming back or do not get better can be a symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Losing weight without trying is a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of appetite is a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very tired is a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling of the face or neck can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Trouble swallowing can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hoarse voice can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wheezing can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fingertips that look wider than usual or curve downwards (clubbing) can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early lung cancer may cause no symptoms or only mild ones that are mistaken for common breathing problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lung cancer is sometimes found by chance on a chest x-ray done for another reason.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many of these symptoms are common and can be caused by other conditions.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Struggling to breathe, such as choking or gasping and being unable to speak, needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain in the chest or upper back needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coughing up blood, or seeing blood on a tissue after coughing, needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms, general health and family history, and does a physical examination.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A chest x-ray may be done.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT scan is one of the main tests.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bronchoscopy, which uses a thin camera tube passed into the lungs, is used to look inside the lungs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy takes a tissue sample for testing.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Further tests show the type of cancer and how far it has spread, which is called staging.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic or molecular testing of the cancer can help guide treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An urgent referral for tests does not definitely mean a person has cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of cancer, how far it has spread and the person's overall health.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery, chemotherapy, radiotherapy and targeted medicines are main options, and immunotherapy is also used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A combination of treatments is often used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery may remove part or all of a lung.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemotherapy or radiotherapy may be used when surgery is not possible, or after surgery to stop the cancer coming back.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chemotherapy before surgery can shrink the tumour.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is the main treatment for early-stage lung cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In advanced lung cancer the aim is to slow the cancer, ease symptoms and help the person live longer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "For most people with lung cancer, current treatments do not cure the cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Supportive and palliative care help with symptoms, pain and quality of life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other treatments for some types include laser therapy, photodynamic therapy, freezing treatment and a stent to open a blocked airway.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clinical trials may offer access to new treatments.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not smoking, or quitting smoking, is the best way to prevent lung cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding other people's smoke helps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lowering exposure to hazardous substances at work helps.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lowering exposure to radon helps, and home radon tests are available.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reducing exposure to air pollution helps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying active and eating a healthy diet are suggested to lower the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Screening of high-risk people, especially current or former heavy smokers, can reduce deaths when done with good quality follow-up care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Lung cancer can spread to other parts of the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A specialist team, including a clinical nurse specialist as main contact, supports the person through diagnosis and treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The team helps manage side effects of treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A symptom control or palliative care team can help with symptoms and support for the person and loved ones.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about a cough that has lasted more than a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor about any other symptom of lung cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having these symptoms does not definitely mean lung cancer, but they should be checked.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the main cause of lung cancer?",
+   "claim": "Smoking is the main risk factor, and other people's smoke, asbestos, radon and air pollution also raise the risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the symptoms?",
+   "claim": "A cough that does not go away, shortness of breath, chest pain and coughing up blood are common symptoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can lung cancer be prevented?",
+   "claim": "Not smoking and avoiding other risk factors is the best way to prevent it.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is lung cancer diagnosed?",
+   "claim": "Doctors use scans, bronchoscopy and a biopsy, and may test the cancer for gene changes.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Outlook and curability",
+   "detail": "One page says that for most people current treatments do not cure lung cancer, while another limits the not-curable statement to advanced lung cancer and a third says surgery is the main treatment for early-stage disease.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page names India or South Asia.",
+  "Survival figures for individual patients are not given.",
+  "Long-term life after treatment is only briefly covered.",
+  "Screening details for people in India are not covered."
+ ],
+ "aliases": [
+  "Bronchogenic carcinoma"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 46
+ }
+}

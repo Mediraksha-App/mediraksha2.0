@@ -1,0 +1,44 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"The immune system normally fights germs\" is a general fact not in the notes.",
+   "fix": "Remove or leave as a plain gloss only."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Common ones include\" is used for items the notes say only \"can occur\" (for example Raynaud's, chest pain).",
+   "fix": "Use \"Symptoms can include\"."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"A higher chance of coronary artery disease and atherosclerosis\" is firmer than the notes (\"may be more likely\").",
+   "fix": "Say \"may be more likely\"."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "FAQ lists \"immune system problems\" as a possible trigger; the notes say these are only being studied.",
+   "fix": "Drop it from the trigger list or say \"being studied\"."
+  },
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"Over time\" and \"in many places at once\" are not in the notes.",
+   "fix": "Use \"throughout the body\" and drop \"over time\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article is faithful to the notes, handles the missing emergency signs and gaps honestly, and has only minor wording issues.",
+ "reviewed_at": "2026-12-09T18:00:19.706Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

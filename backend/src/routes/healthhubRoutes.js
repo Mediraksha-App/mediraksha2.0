@@ -40,6 +40,10 @@ const askLimiter = rateLimit({
 
 const editorGuard = [authVerify, blockDoctor, requireRole(ROLES.OPERATIONS_TEAM)];
 const approverGuard = [authVerify, blockDoctor, requireRole(ROLES.SUPER_ADMIN)];
+const privateNoStore = (_req, res, next) => {
+  res.set('Cache-Control', 'private, no-store');
+  next();
+};
 
 // ── Public discovery (published content only) ────────────────────────────────
 router.get('/categories', h.getCategories);
@@ -71,6 +75,8 @@ router.post('/ask', ...patientOnly, askLimiter, h.ask);
 // ── Editorial administration ─────────────────────────────────────────────────
 router.get('/admin/me', authVerify, blockDoctor, h.adminMe);
 router.get('/admin/review-queue', ...editorGuard, h.adminReviewQueue);
+router.get('/admin/pipeline-drafts', privateNoStore, ...editorGuard, h.adminPipelineDrafts);
+router.get('/admin/pipeline-drafts/:slug', privateNoStore, ...editorGuard, h.adminPipelineDraftPreview);
 router.get('/admin/conditions', ...editorGuard, h.adminList);
 router.post('/admin/conditions', ...editorGuard, h.adminCreate);
 router.get('/admin/conditions/:id', ...editorGuard, h.adminGet);

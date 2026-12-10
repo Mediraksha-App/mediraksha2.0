@@ -1,0 +1,660 @@
+{
+ "slug": "psoriasis",
+ "name": "Psoriasis",
+ "category": "skin",
+ "researched_at": "2026-12-04T17:54:47.241Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Psoriasis - NHS",
+   "url": "https://www.nhs.uk/conditions/psoriasis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 9534,
+   "content_hash": "bbc979e91a5f0acc",
+   "published": "2026-03-10",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Psoriasis - MedlinePlus",
+   "url": "https://medlineplus.gov/psoriasis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 5140,
+   "content_hash": "f1440c7de11c4c42",
+   "published": "2019-02-20",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Psoriasis is a common skin condition that produces itchy, sore patches of dry, flaky skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The patches are typically thick and red with silvery scales.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Psoriasis cannot be cured, but treatments can help control the symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The condition can last for many years, even a lifetime.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms come and go, with worse spells called flare-ups and better spells in between.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is not contagious, so it cannot be caught from or spread to other people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can start at any age, but often begins in young adulthood or in the fifties to sixties.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It mostly occurs in adults.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The skin makes new skin cells faster than normal, and this buildup forms the patches.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin cells that grow deep in the skin normally take about a month to reach the surface, but in psoriasis this happens in only days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A problem with the immune system is thought to be behind the faster cell growth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is not known exactly why or how the extra skin cell production begins.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Recognised forms mentioned include plaque psoriasis, guttate psoriasis and generalized pustular psoriasis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scalp psoriasis and nail psoriasis are described as psoriasis in particular body sites.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Psoriasis can also appear in body folds such as the groin, genitals and under the breasts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A more serious form shows as pus-filled bumps that join together, and can affect the feet or the tips of fingers and toes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The underlying cause is an immune system problem that speeds up skin cell production.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The exact reason the immune system behaves this way is not known.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Psoriasis sometimes runs in families.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a family member with psoriasis makes a person more likely to have it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress can trigger a flare-up or make symptoms worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infections, including strep and HIV, can trigger or worsen symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking alcohol and smoking can make psoriasis worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Living with obesity is listed as a trigger.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnancy can sometimes bring on or worsen symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Certain medicines can set off or worsen psoriasis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cuts, scratches or grazes on the skin can trigger a flare-up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sunlight is listed as a possible trigger.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dry skin can make symptoms worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is dry, itchy, sore, flaky patches of skin covered in silvery-white scales.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patches are usually small, around a couple of centimetres, and oval or irregular in shape.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "On white skin patches look pink or red with silvery-white scales, and may turn waxy yellow or orange-brown.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "On brown or black skin patches look grey and can leave dark marks after they clear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people have only a few patches, but some have them across large parts of the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have many smaller scaly patches.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Small brown and yellow spots may appear on the palms and soles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Common sites are the scalp and behind the ears, chest, tummy, back, bottom, forearms, elbows, lower legs and knees.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patches can also appear on the face, palms and feet.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fingernails can develop dents and pits on the surface.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Skin that quickly turns red with white, pus-filled bumps that join together needs emergency care; redness may be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Patches on the feet that turn yellow-brown and fill with pus need emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Red, scaly, pus-filled bumps on the tips of fingers and toes need emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These signs may point to a more serious condition or infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A fast heartbeat, high temperature, or feeling hot, cold or shivery may come with these signs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In an emergency, call your local emergency number (112 in India) rather than driving yourself, and bring your medicines.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Psoriasis can be hard to diagnose because it can look like other skin diseases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may need to examine a small skin sample under a microscope to confirm it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scalp psoriasis can be confused with seborrheic dermatitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The choice of treatment depends on the type of psoriasis, how severe it is and where it is on the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Main skin treatments include vitamin D creams, lotions, ointments and gels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Moisturisers (emollients) are used on the skin and for washing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Steroid creams, lotions or gels are another main treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other skin or scalp treatments, such as coal tar, may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "More severe psoriasis may need light therapy or medicines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatments listed include creams, medicines and light therapy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A combination of different treatments may be needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A GP can prescribe some treatments, or may refer a person to a skin specialist (dermatologist).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some medicines used for psoriasis can be harmful in pregnancy, so treatment may need to change if planning a baby or pregnant.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Emollient-soaked clothing and bedding burn more easily, so avoid smoking or naked flames when using emollients.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not share emollients, and use a spoon, spatula or pump instead of putting fingers into the pot.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding known triggers can help reduce flare-ups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eating a healthy, balanced diet and getting regular exercise are suggested.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing stress where possible, limiting alcohol and trying to stop smoking are suggested.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "People with psoriasis have a higher chance of developing other health problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people develop psoriatic arthritis, an inflammatory joint condition, often as they get older.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Metabolic syndrome can occur and may lead to diabetes, cardiovascular disease and deep vein thrombosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inflammatory bowel disease, such as Crohn's disease, is a possible complication.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular check-ups and advice help manage these risks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Living with psoriasis can affect mental health.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Psoriasis can be difficult to live with, and affecting mental health is common.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support is available from a GP, local or online support groups and national charities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People whose mental health is affected may be referred to a mental health specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms come and go, so there are usually good and bad periods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can be a lifelong condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healthy lifestyle habits and avoiding triggers are part of day-to-day management.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnancy may need extra planning because symptoms can worsen and some treatments may not be suitable.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms that might be psoriasis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if treatment is not working or is causing side effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have repeated joint pain, stiffness and swelling, which may suggest psoriatic arthritis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor about any new symptoms or concerns.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor or pharmacist if pregnant or trying to get pregnant.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is psoriasis contagious?",
+   "claim": "No, psoriasis cannot be caught from or spread to other people.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can psoriasis be cured?",
+   "claim": "It cannot be cured, but treatments can help manage symptoms.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What causes psoriasis?",
+   "claim": "An immune system problem makes skin cells grow too fast; the exact reason is unknown.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does psoriasis run in families?",
+   "claim": "Yes, it sometimes runs in families and having a relative with it raises your chance.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What triggers a psoriasis flare-up?",
+   "claim": "Triggers include stress, infections, alcohol, smoking, obesity, certain medicines, skin injuries, sunlight and dry skin.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can psoriasis affect the joints?",
+   "claim": "Some people with psoriasis develop psoriatic arthritis.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is psoriasis treated?",
+   "claim": "Treatment includes vitamin D products, emollients, steroid products, coal tar, light therapy and medicines depending on severity.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does psoriasis affect mental health?",
+   "claim": "It is common for psoriasis to affect mental health and support is available.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is psoriasis safe to treat during pregnancy?",
+   "claim": "Some medicines can be harmful in pregnancy, so treatment may need to change.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Which parts of the body does psoriasis affect?",
+   "claim": "It is mostly found on the scalp, elbows, knees, back and limbs but can occur anywhere including nails and skin folds.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Prevalence or numbers of people affected, including in India",
+  "Detailed description of each psoriasis type",
+  "Specific medicines and how they work",
+  "Emergency guidance specific to India beyond the local emergency number",
+  "Long-term outlook beyond it being long-lasting",
+  "Diet-specific advice"
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 81,
+  "multi_source": 16
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "'Some people regard stretch marks as a type of scar' and 'Not everyone counts stretch marks as scars' state the same scope point twice. The opinion-style framing is close to 'one view' wording, although it is terminology rather than a clinical claim.",
+   "fix": "Keep one plain line, for example 'Stretch marks are sometimes counted as a type of scar.'"
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "The keloid versus hypertrophic conflict, where the distinction can be confusing and keloids can keep growing, is not mentioned. This is low-risk.",
+   "fix": "Optional: add that the two can be hard to tell apart and that a doctor can advise."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NHS page is past its review date. Its content is used conservatively."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The earlier majors are fixed: steroid cream and the Wikipedia-only weak-evidence treatment claims are gone from the body and the FAQ, and the invented 'most experts' keloid consensus is removed. Every treatment, sun-protection and urgent-appointment point now rests on authoritative notes.",
+ "reviewed_at": "2026-12-10T08:05:39.611Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

@@ -1,0 +1,527 @@
+{
+ "slug": "irritable-bowel-syndrome",
+ "name": "Irritable bowel syndrome (IBS)",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:51:22.009Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Irritable bowel syndrome (IBS)",
+   "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13230,
+   "content_hash": "185783829b04fb71",
+   "published": "2025-03-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Irritable bowel syndrome",
+   "url": "https://medlineplus.gov/irritablebowelsyndrome.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7675,
+   "content_hash": "d195e947c6d83d97",
+   "published": "2025-11-18",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Irritable bowel syndrome (IBS) is a common problem of the digestive system.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "IBS is usually a lifelong condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "IBS can cause a lot of discomfort, but it does not damage the intestines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "IBS can be very frustrating and can strongly affect everyday life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "IBS affects about twice as many women as men and is seen most often in people younger than middle age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diet changes and medicines can often help control the symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "IBS affects the large intestine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms tend to come and go over time and can last for days, weeks or months at a time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The exact cause of IBS is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some people with IBS mainly have constipation, some mainly have diarrhoea, and others swing between the two.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "IBS has been linked to food moving through the gut too quickly or too slowly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "IBS has also been linked to a past gut infection (gastroenteritis), an oversensitive gut, stress and a family history of IBS.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a family history of IBS is linked to IBS.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Women are affected more often than men.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Past gastroenteritis and stress are listed among the things linked to IBS.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Stomach pain or cramps are a main symptom, usually worse after eating and better after opening the bowels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bloating, where the tummy feels full and swollen, is a main symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diarrhoea, sometimes with a sudden need to go, is a main symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Constipation, with straining and a feeling of not emptying the bowels fully, is a main symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There can be better days and worse days, called flare-ups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Flare-ups can happen for no obvious reason.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Triggers can include alcohol, caffeine, spicy or fatty food, stress and anxiety, and regular antibiotic use.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other possible symptoms are wind, mucus in the stool, tiredness, feeling sick, backache and pelvic pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "IBS can also cause urinary problems such as needing to pass urine often or urgently.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people cannot always control when they open their bowels.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Losing a lot of weight for no reason calls for an urgent doctor visit, because it could be a sign of something more serious.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bleeding from the bottom or bloody diarrhoea calls for an urgent doctor visit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A hard lump or swelling in the tummy calls for an urgent doctor visit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shortness of breath, noticeable heartbeats and unusually pale skin together call for an urgent doctor visit.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no specific test for IBS.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests may be done to rule out other causes of the symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor asks about the symptoms, whether they come and go, how often and when they happen, and how long they have lasted.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The doctor may feel the tummy to check for lumps or swelling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blood test may check for problems such as coeliac disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A stool sample may be tested for infections and inflammatory bowel disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Further hospital tests are not usually needed unless the doctor is unsure what the problem is.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some doctors may also use X-rays, sigmoidoscopy or colonoscopy to exclude other diseases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Writing down symptom details before the appointment can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "No single diet or medicine works for everyone with IBS.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people diagnosed with IBS can control symptoms with diet, stress management, probiotics and medicine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on medicines for cramps and bloating, such as an antispasmodic or peppermint oil.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on medicines for diarrhoea or for constipation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If pharmacy medicines do not help, a doctor may prescribe a stronger medicine, such as certain antidepressants that can also ease IBS symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Those antidepressants can take a few weeks to work and can cause side effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A dietitian may suggest a low FODMAP diet, which avoids foods the gut does not break down easily.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A talking therapy such as cognitive behavioural therapy may help if stress or anxiety triggers symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may refer people with severe symptoms to a specialist if other medicines have not helped.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keeping a food and symptom diary helps people avoid the things that trigger their IBS.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "If diarrhoea keeps happening, drinking plenty of water helps avoid dehydration.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Eating a healthy, balanced diet is advised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping a diary of food and symptoms helps spot triggers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking enough fluid, preferably water or non-caffeinated drinks, is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Finding ways to relax and getting plenty of exercise are advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skipping or delaying meals, eating too quickly, and eating lots of fatty, spicy or processed food can make symptoms worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Too much caffeine, alcohol or fizzy drink should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For bloating, regular oats and linseeds may help, while hard-to-digest foods such as cabbage, beans and onions are best avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The sweetener sorbitol can worsen bloating and diarrhoea and is best avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For diarrhoea, cutting down on high-fibre foods such as wholegrains, nuts and seeds may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For constipation, soluble fibre such as oats, pulses, carrots and linseeds may help, along with plenty of water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stress management and relaxation can help control IBS symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have IBS and the symptoms have lasted several weeks, so other problems can be ruled out.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if diet changes and pharmacy medicines are not helping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have to avoid many different foods to control symptoms, as a dietitian referral may be possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may run tests to be sure you do not have other diseases.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is irritable bowel syndrome?",
+   "claim": "IBS is a common long-term condition of the digestive system that can cause cramps, bloating, diarrhoea and constipation.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes IBS?",
+   "claim": "The exact cause is not known, but it has been linked to gut movement, past gut infection, an oversensitive gut, stress and family history.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is IBS diagnosed?",
+   "claim": "There is no specific test, so doctors ask about symptoms and may run tests to rule out other conditions.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does IBS damage the bowel?",
+   "claim": "IBS can cause a lot of discomfort but does not harm the intestines.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can diet help IBS?",
+   "claim": "Diet changes can often help, but no single diet suits everyone.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When should I see a doctor about IBS?",
+   "claim": "See a doctor if symptoms last several weeks or if diet changes and pharmacy medicines do not help.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes how long IBS flare-ups usually last in a given person beyond days, weeks or months.",
+  "No page gives a way to prevent IBS from developing.",
+  "No page lists complications of IBS other than dehydration with ongoing diarrhoea.",
+  "No page mentions India or South Asia.",
+  "No page explains the outlook for children with IBS in any detail.",
+  "The supplied NHS pages include navigation and boilerplate text that was ignored."
+ ],
+ "aliases": [
+  "IBS",
+  "irritable colon"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 12
+ }
+}

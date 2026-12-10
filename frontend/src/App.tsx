@@ -28,6 +28,8 @@ import HealthHubCondition from "./service/healthhub/HealthHubCondition"
 import HealthHubSaved from "./service/healthhub/HealthHubSaved"
 import HealthHubAsk from "./service/healthhub/HealthHubAsk"
 import AdminQueue from "./service/healthhub/admin/AdminQueue"
+import AdminPipelineDrafts from "./service/healthhub/admin/AdminPipelineDrafts"
+import AdminPipelineDraftPreview from "./service/healthhub/admin/AdminPipelineDraftPreview"
 import AdminArticles from "./service/healthhub/admin/AdminArticles"
 import AdminEditor from "./service/healthhub/admin/AdminEditor"
 import AdminSources from "./service/healthhub/admin/AdminSources"
@@ -80,6 +82,8 @@ function App() {
           <Route path="/healthhub/saved" element={<HealthHubSaved />} />
           <Route path="/healthhub/ask" element={<HealthHubAsk />} />
           <Route path="/healthhub/admin" element={<AdminQueue />} />
+          <Route path="/healthhub/admin/pipeline-drafts" element={<AdminPipelineDrafts />} />
+          <Route path="/healthhub/admin/pipeline-drafts/:slug" element={<AdminPipelineDraftPreview />} />
           <Route path="/healthhub/admin/articles" element={<AdminArticles />} />
           <Route path="/healthhub/admin/articles/:id" element={<AdminEditor />} />
           <Route path="/healthhub/admin/sources" element={<AdminSources />} />

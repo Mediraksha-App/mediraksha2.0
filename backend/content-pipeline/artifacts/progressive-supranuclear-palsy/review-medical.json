@@ -1,0 +1,36 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "emergency",
+   "problem": "\"cannot breathe properly\" as an example of when to call emergency services is a sensible inference from the notes' choking and pneumonia dangers, but is not itself listed in the notes.",
+   "fix": "Optional: keep as a general safety statement, or limit it to choking and serious fall injuries."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "The article says the sources \"do not explain how these two statements fit together\" about gene mutation versus genetic faults not being inherited; this is accurate to the notes but reads as a comment on the sources.",
+   "fix": "Optionally rephrase to say that the sources describe gene changes as a rare cause, with a very low risk to relatives, and that exactly how they relate is not explained."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The mention of levodopa and Parkinson's disease medicines appears without any dose or instruction, which is acceptable; no change needed beyond making sure it stays framed as something doctors decide.",
+   "fix": "No change required."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The notes list no formal emergency signs; the article says so and names choking, pneumonia and serious fall injuries as the main dangers, with the 112 wording."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The notes list no formal emergency signs; the article says so and names choking, pneumonia and serious fall injuries as the main dangers, with the 112 wording."
+ ],
+ "summary": "The article reflects the notes closely, including the conflict over treatment wording and the gaps, with no doses, cure promises or unsupported numbers, so it passes with only minor wording points.",
+ "reviewed_at": "2026-12-06T05:00:58.191Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

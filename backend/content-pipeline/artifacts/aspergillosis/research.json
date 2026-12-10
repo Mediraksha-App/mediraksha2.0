@@ -1,0 +1,577 @@
+{
+ "slug": "aspergillosis",
+ "name": "Aspergillosis",
+ "category": "infectious",
+ "researched_at": "2026-12-05T09:00:19.766Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Aspergillosis",
+   "url": "https://medlineplus.gov/aspergillosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 5189,
+   "content_hash": "6a7dd0c15f78b77c",
+   "published": "2024-10-12",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Aspergillosis",
+   "url": "https://www.nhs.uk/conditions/aspergillosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 4549,
+   "content_hash": "bcf5da6677481e13",
+   "published": "2024-04-19",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Aspergillosis is a disease caused by a fungus or mould called Aspergillus.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are several different types of aspergillosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most types affect the lungs and cause breathing difficulties.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The fungus is very common indoors and outdoors.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people breathe in the spores daily without being affected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The disease usually occurs in people with lung diseases or weakened immune systems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is rare in healthy people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It cannot be caught from another person or from animals.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Aspergillosis is usually caused by breathing in tiny bits of mould.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The mould is found in soil, compost, rotting leaves, plants, trees, crops, dust, bedding, damp buildings and air conditioning systems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Invasive aspergillosis damages body tissues and usually affects the lungs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Invasive disease can sometimes infect other organs and spread through the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Allergic forms are an allergy to the mould.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Allergic bronchopulmonary aspergillosis (ABPA) is one kind.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "ABPA is an allergy to Aspergillus mould.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Invasive aspergillosis is another kind, which damages tissues.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic pulmonary aspergillosis (CPA) is a long-term lung infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An aspergilloma is a ball of mould in the lungs, often linked to CPA.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Invasive pulmonary aspergillosis (IPA) is a life-threatening infection in people with weakened immune systems.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Breathing in Aspergillus spores causes the disease in susceptible people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with lung conditions such as asthma, cystic fibrosis or COPD are at risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "ABPA is most common in people with asthma or cystic fibrosis, though it can affect healthy people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A weakened immune system raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having had an organ transplant raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking high doses of steroids raises the risk of invasive disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Receiving chemotherapy for some cancers raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Past tuberculosis raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having had severe flu or COVID-19 that needed artificial ventilation raises the risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "ABPA symptoms include wheezing and coughing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cough may bring up blood or lumps of mucus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wheezing can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A high temperature can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unintentional weight loss can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling tired can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms of an existing lung condition may get worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Coughing up blood needs urgent medical attention.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "It can be difficult to diagnose and may take time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor first checks that symptoms are not caused by something else such as a chest infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests include chest X-ray and CT scan of the lungs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tissue samples can be examined for signs of the fungus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests or tests on a mucus sample may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Allergy tests may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A bronchoscopy, using a thin flexible tube with a camera, can look inside the lungs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fungal culture test is listed as a diagnostic test.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type and usually aims to control symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antifungal drugs are used to treat aspergillosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with ABPA may also take steroids.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chronic pulmonary aspergillosis needs long-term, possibly lifelong, antifungal treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An aspergilloma causing symptoms can be removed by surgery, often after antifungal treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Invasive pulmonary aspergillosis is treated with antifungal medicine given into a vein in hospital.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "It is almost impossible to avoid Aspergillus mould completely.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with lung conditions or weak immunity can lower their chances of infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid places where the mould is common, such as compost heaps and piles of dead leaves.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Open windows several times a day to air rooms, especially when cooking or showering.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wear a face mask in dusty places or when gardening.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Consider a dehumidifier and an air purifier with a HEPA filter at home.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep the house warmed in cold weather.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dry laundry outside or in a tumble dryer rather than in bedrooms or living areas.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not open windows if there is construction work or digging outside.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "If untreated or poorly controlled, aspergillosis could damage the lungs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Invasive aspergillosis can spread to other organs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Invasive pulmonary aspergillosis can be life-threatening.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Some forms need long-term, possibly lifelong, treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patient and carer support is available for aspergillosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reducing exposure to mould at home helps those at risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have a cough lasting more than 3 weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a lung condition is getting worse or harder to control with usual treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a weakened immune system and symptoms of aspergillosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek urgent help if you cough up blood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is aspergillosis?",
+   "claim": "A disease caused by the Aspergillus mould, mostly affecting the lungs.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is aspergillosis contagious?",
+   "claim": "No, it cannot be caught from other people or animals.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is at risk?",
+   "claim": "People with lung conditions or weakened immune systems, and those with past TB or severe respiratory illness needing ventilation.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How do people get aspergillosis?",
+   "claim": "By breathing in tiny bits of mould found in soil, compost, dust and damp buildings.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it treated?",
+   "claim": "With antifungal drugs, plus steroids for ABPA; surgery may be needed for an aspergilloma.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can aspergillosis be prevented?",
+   "claim": "It cannot be fully avoided, but at-risk people can lower exposure to mould.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What is ABPA?",
+   "claim": "Allergic bronchopulmonary aspergillosis, an allergy to the mould, causing wheezing and coughing.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the symptoms?",
+   "claim": "Cough, shortness of breath, wheezing, fever, weight loss and tiredness.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "Detailed prevention for the general population",
+  "Long-term outlook by type",
+  "Statistics on how common it is"
+ ],
+ "aliases": [
+  "Aspergillus infection",
+  "ABPA",
+  "aspergilloma"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 12
+ }
+}

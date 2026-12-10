@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"This is one reason why regular health checks matter for people with acromegaly\" adds a causal link the notes do not draw; the notes only say regular checks look for related conditions.",
+   "fix": "Drop the sentence or say plainly that regular checks look for related conditions such as bowel polyps."
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "\"Children and teenagers grow unusually tall\" slightly rephrases the notes' 'abnormal growth in height'.",
+   "fix": "Optionally use 'abnormal growth in height' to match the notes."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, symptoms, causes, treatments and complications match the notes with no invented emergency signs, doses or risk splits; only minor wording points remain.",
+ "reviewed_at": "2026-12-10T07:11:36.533Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

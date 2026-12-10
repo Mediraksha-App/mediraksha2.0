@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"These steps may help with some cases only.\" is an added caveat the notes do not make in those words.",
+   "fix": "Remove it, or fold it into the earlier line that lifestyle changes may help prevent some prostate cancers."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"In the United States, African Americans...\" adds a country label the notes do not give for that claim.",
+   "fix": "Drop \"In the United States\" or say the group is named by one source only."
+  },
+  {
+   "severity": "minor",
+   "section": "monitoring",
+   "problem": "\"The two terms are used differently in different places\" generalises a conflict between two pages.",
+   "fix": "Say that sources describe watchful waiting differently."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article follows the notes closely, states the lack of emergency signs honestly, gives no doses, and has only minor wording points.",
+ "reviewed_at": "2026-12-09T17:08:26.319Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

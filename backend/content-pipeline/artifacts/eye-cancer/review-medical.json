@@ -1,0 +1,22 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Eye melanoma is graded as small, medium or large\" - the notes say it is described by size; \"graded\" may read as a formal grading system.",
+   "fix": "Say eye melanoma is described as small, medium or large."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Several details (including 'most cases found in people in their fifties' and the sun/sunbed risk) rest on S2, whose review date has passed; acceptable as hedged."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Earlier issues are fixed: the FAQ now says only that retinoblastoma mostly affects very young children, exenteration and watchful waiting match the notes, and sun and sunbed exposure now appear only as possible risk factors, not prevention. Claims and the urgent signs for children match the notes.",
+ "reviewed_at": "2026-12-10T07:19:37.200Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"two kinds of blood test are needed\" and the FAQ \"Blood tests show ... whether the infection is active\": the notes call only the exposure test a blood test; the second is a test for the virus's genetic material.",
+   "fix": "Say \"a blood test showing exposure and a test for the virus's genetic material to show active infection\"."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "FAQ \"Why is hepatitis D serious?\" generalises: the notes say faster scarring compared with hepatitis B alone and faster progression to liver cancer and liver-related death, not a raised risk in general.",
+   "fix": "Say it speeds up liver scarring compared with hepatitis B alone and leads more quickly to liver cancer and liver-related death."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"No specific day-to-day self-care advice is described for long-term hepatitis D.\" reads as reader-facing meta wording.",
+   "fix": "Rephrase, e.g. \"There is no specific day-to-day self-care advice for long-term hepatitis D here; ask your doctor about follow-up\" or simply \"Ask your doctor about follow-up and self-care.\""
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Accurate article that separates hepatitis D facts from general hepatitis facts and states gaps honestly; only minor precision fixes.",
+ "reviewed_at": "2026-12-10T06:04:46.602Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,20 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Doctors use blood tests, scans and often a biopsy\" adds a frequency (\"often\") the notes do not give; they say a biopsy helps confirm GPA.",
+   "fix": "\"Doctors use blood tests, scans and a biopsy to help confirm the diagnosis...\""
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The previous major is fixed: no \"Some experts say\" or other source wording remains, the cause gap and general-vasculitis scope are stated plainly, no emergency signs are invented, and all claims match the notes.",
+ "reviewed_at": "2026-12-10T07:40:27.875Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

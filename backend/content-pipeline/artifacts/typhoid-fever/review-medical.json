@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"A more exact timing is not given here.\" is reader-facing meta wording.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"How often complications happen is not known here.\" is reader-facing meta wording.",
+   "fix": "Remove or rephrase without referring to this article."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "The India answer says \"No detail on typhoid inside India is given here\" and states \"many\" UK cases, whereas the notes say most UK cases had recently travelled to India, Pakistan and Bangladesh. It also does not say typhoid is found in India.",
+   "fix": "Remove the India question or restate only what the notes say, without meta wording."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"It is found across regions of Asia and Africa\" is slightly broader than the notes, which say typhoid is found in parts of Asia, Africa, and Central and South America.",
+   "fix": "Say \"parts of\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, emergency signs and safety wording match the notes; only minor meta-wording and small precision issues remain.",
+ "reviewed_at": "2026-12-09T17:08:20.051Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

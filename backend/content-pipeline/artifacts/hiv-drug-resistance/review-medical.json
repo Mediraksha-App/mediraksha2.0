@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Drug-resistant HIV does not have its own special symptoms\" turns a gap (no page describes specific symptoms) into a firm medical claim.",
+   "fix": "Say 'No specific symptoms of drug-resistant HIV are described; signs point to treatment not working well'."
+  },
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"Missed doses give the virus room to change and become resistant\" and \"HIV medicines work by keeping the virus suppressed\" add mechanism wording; the notes say only that missed doses can allow resistance and that suppression makes resistance less likely.",
+   "fix": "Say 'Missing doses can allow resistance to develop' and 'Keeping the virus suppressed by treatment makes resistance less likely'."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Lenacapavir 'is not expected to cause resistance to the treatments currently recommended' loses the notes' meaning of cross-resistance.",
+   "fix": "Say it is not expected to cause cross-resistance to currently recommended treatments, meaning resistance to it should not affect those treatments."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Not completing the full course of treatment' is listed as a cause of resistance; the notes link it to treatment failure, and only indirectly to resistance (support to complete treatment helps prevent resistance).",
+   "fix": "Keep the link to treatment failure explicit, as the bullet already partly does, or move it beside the support/education point."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, the switching conflict, testing and when-to-seek-care points match the notes with no doses, numbers or invented emergency signs; only minor wording points remain.",
+ "reviewed_at": "2026-12-10T06:37:30.615Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

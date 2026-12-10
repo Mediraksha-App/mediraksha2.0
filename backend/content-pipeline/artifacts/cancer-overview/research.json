@@ -1,0 +1,925 @@
+{
+ "slug": "cancer-overview",
+ "name": "Cancer (overview)",
+ "category": "cancer",
+ "researched_at": "2026-12-10T05:41:55.318Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cancer",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/cancer",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 17974,
+   "content_hash": "68f836c37aae60fb",
+   "published": "2026-07-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Cancer",
+   "url": "https://www.nhs.uk/conditions/cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 9056,
+   "content_hash": "f5efbb938cd59422",
+   "published": "2025-05-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Cancer",
+   "url": "https://medlineplus.gov/cancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 15891,
+   "content_hash": "395ceda7e6b7cdaa",
+   "published": "2025-03-19",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Cancer is not one disease but a large group of diseases that can affect almost any part of the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other terms for cancer include malignant tumours and neoplasms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer happens when cells grow in an uncontrolled way.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer is a leading cause of death worldwide, with nearly 10 million deaths in 2024, close to one in six deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The most common cancers by new cases in 2024 were lung, breast, colon and rectum, prostate, non-melanoma skin and stomach cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The leading causes of cancer death in 2024 were lung, colon and rectum, liver, breast and stomach cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer is a leading cause of death in children and adolescents, with about 400 000 cases a year in people aged 0 to 19.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The most common cancers differ between countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many cancers can be cured if found early and treated well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer often does not cause pain, so people should not wait for pain before seeing a provider.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Normally the body makes new cells when needed and old cells die, but in cancer this process goes wrong.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In cancer, new cells grow when not needed and old cells fail to die, and these extra cells can form a mass called a tumour.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tumours can be benign, which is not cancer, or malignant, which is cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer cells grow beyond their usual boundaries and can invade nearby tissue.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer cells can break away and spread to other organs, a process called metastasis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Widespread metastases are the main cause of death from cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer is a genetic disease, meaning changes in genes cause it, although only some cancers come from genes inherited from parents.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer develops through a multi-stage process, usually from a pre-cancerous lesion to a malignant tumour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The body usually removes damaged cells before they become cancerous, but this ability goes down with age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are more than 200 different types of cancer according to one source, and more than 100 according to another.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most cancers are named for where they start, such as lung or breast cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancers may also be described by cell type; carcinoma is the most common type and forms from cells covering body surfaces.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sarcoma starts in bone and soft tissue.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancers can affect organs, blood, bone marrow and the immune system, for example leukaemia, lymphoma and myeloma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Secondary cancer, also called metastasis, is cancer that has spread from where it started.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Non-melanoma skin cancer is more common and usually less serious than melanoma.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Cancer arises when normal cells change into tumour cells, through the interaction of a person's genes and external agents.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Physical carcinogens include ultraviolet and ionising radiation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemical carcinogens include asbestos, components of tobacco smoke, alcohol, aflatoxin in food and arsenic in drinking water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Biological carcinogens include infections by certain viruses, bacteria or parasites.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is not always clear what causes a particular cancer, and anyone can get cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is usually not possible to know exactly why cancer develops in some people but not others.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Getting older is a risk factor, and cancer incidence rises sharply with age, likely because of accumulated exposures and weaker cell repair.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of certain cancers raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inheriting certain genes affects risk, including inherited conditions such as Lynch syndrome.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tobacco use is a major risk factor.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol, unhealthy diet, low fruit and vegetable intake, physical inactivity and overweight or obesity raise risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Too much sun exposure raises the risk of skin cancer.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Air pollution is an important risk factor, especially for lung cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nearly a quarter of cancer deaths are due to tobacco, alcohol, high body mass index, low fruit and vegetable intake and lack of physical activity.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infections such as HPV, hepatitis B and C, Helicobacter pylori and Epstein-Barr virus raise cancer risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "About 10% of cancers diagnosed worldwide in 2022 were linked to cancer-causing infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer-causing infections are responsible for about 30% of cancers in low- and lower-middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HIV infection raises the risk of cervical cancer about six-fold and raises the risk of some other cancers such as Kaposi sarcoma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe acid reflux is listed as a condition that can raise cancer risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to asbestos or air pollution at work or home raises risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Each type of cancer has its own symptoms, and symptoms depend on the type and stage.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "General symptoms that could signal cancer include a new lump or swelling.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy sweating, especially at night, or a long-lasting or recurring high temperature can be signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling unusually tired, or unusual pain, can be signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unusual bruising or bleeding, such as blood in urine, stool or vomit, can be signs.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight loss without trying or reduced appetite can be signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changes in urination, such as needing to go more often or urgently or pain when passing urine, can be signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin signs include a new mole or a change in a mole, a rash or sore that does not heal, and yellowing of skin or eyes (jaundice).",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Digestive signs include frequent or worsening heartburn or indigestion, frequent bloating, and lasting changes in bowel habits.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mouth and throat signs include trouble swallowing, a hoarse voice that does not improve, and mouth sores or white or red patches.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lung signs include a cough or breathlessness that does not improve or gets worse, and coughing up blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genital signs include unusual vaginal discharge or bleeding, difficulty getting an erection, and blood in semen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A lump in the breast is a possible symptom.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most of these symptoms are common and often have other causes, so having one does not mean cancer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "The pages do not give a list of emergency signs for cancer in general.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coughing up blood, vomiting blood, or bleeding from the bottom needs medical review.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no single test that diagnoses cancer, and tests depend on symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A provider asks about medical and family history and does a physical exam.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Screening tests such as a mammogram, colonoscopy or Pap test may be used.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests or imaging tests may be ordered.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy, which removes and examines tissue, cells or fluid, is used to confirm cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A correct diagnosis is essential because every cancer type needs a specific treatment plan.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If a doctor suspects cancer there may be an urgent referral for tests or to a hospital specialist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early diagnosis involves awareness of symptoms, access to clinical evaluation and timely referral to treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Screening aims to find a specific cancer or pre-cancer in people without symptoms, and abnormal results need further tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Screening works for some but not all cancer types and needs special equipment and staff.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Screening is chosen by age and risk factors to avoid too many false positives.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An HPV test is the preferred method for cervical cancer screening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mammography screening is recommended for women aged 50 to 69 in settings with strong health systems.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of cancer and how advanced it is.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common treatments are surgery, radiotherapy, and chemotherapy or other systemic therapy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other treatments include hormone therapy, immunotherapy, targeted biological therapy and stem cell transplantation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A team of specialists works with the person to plan treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment choice considers both the cancer and the person being treated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Completing the treatment plan in the defined time is important for the expected result.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The main treatment goal is generally to cure or greatly prolong life, with quality of life also important.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some cancers, such as breast, cervical, oral and colorectal cancer, have high cure chances when found early and treated well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Testicular seminoma and some childhood leukaemias and lymphomas also have high cure rates with appropriate treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment availability varies widely between countries of different income levels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Palliative care relieves symptoms and suffering and improves quality of life rather than curing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Palliative care can relieve physical, psychosocial and spiritual problems in more than 90% of people with advanced cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Moderate to severe cancer pain is suffered by over 80% of people with cancer in the terminal phase, and improved access to oral morphine is strongly recommended.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "About 38% of cancers can currently be prevented by avoiding risk factors and using existing prevention strategies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You cannot always prevent cancer, but some steps can reduce the risk of some types.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not using tobacco reduces risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight and eating a healthy diet with fruit and vegetables reduces risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular physical activity reduces risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding or cutting down alcohol reduces risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "HPV and hepatitis B vaccination reduces risk for groups where it is recommended.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding ultraviolet exposure from sun or tanning devices and using sun protection reduces risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Safe use of radiation in health care and limiting workplace exposure to ionising radiation reduce risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing outdoor and indoor air pollution, including radon, reduces risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking up cancer screening when invited, such as cervical, breast or bowel screening, is advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speaking with a doctor about genetic testing is advised if cancer runs in the family or a relative has a cancer-linked faulty gene.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Cancer can spread to other organs, and widespread spread is the main cause of death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer can come back after treatment, which is a topic covered in linked resources.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer treatment can bring side effects such as infection risk and early menopause, as handouts on these topics are listed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment may stop working in some cases.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Quality of life can be improved by support for physical, psychosocial and spiritual well-being.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Palliative care helps people live more comfortably, including at home or in the community.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer charities and support groups offer information and support.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Resources are available on adjusting to cancer, emotions, stress, and caring for someone with cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many cancers have a high chance of cure if found early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer survivorship is described as a topic with its own statistics and care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about any symptom that is not normal for you or that you are worried could be cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a provider if symptoms do not improve within a few weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If symptoms are caused by cancer, finding it early may make it easier to treat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not wait for pain, because cancer often does not cause pain.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is cancer?",
+   "claim": "A group of diseases in which abnormal cells grow uncontrollably and can spread to other parts of the body.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the most common cancers?",
+   "claim": "Lung, breast, colon and rectum, and prostate cancers lead, with non-melanoma skin and stomach cancers also common.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What increases cancer risk?",
+   "claim": "Age, family history, tobacco, alcohol, poor diet, inactivity, obesity, sun exposure, some infections and pollution.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can cancer be prevented?",
+   "claim": "Not always, but about 38% of cancers could currently be prevented by avoiding risk factors.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can cancer be cured?",
+   "claim": "Many cancers can be cured if found early and treated well, though outcomes vary by type and stage.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is cancer diagnosed?",
+   "claim": "There is no single test; doctors use history, examination, scans, blood tests and usually a biopsy.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the difference between a benign and malignant tumour?",
+   "claim": "Benign tumours are not cancer; malignant ones are and can invade and spread.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "What is metastasis?",
+   "claim": "Spread of cancer from one part of the body to another.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is screening?",
+   "claim": "Testing people without symptoms to find a cancer or pre-cancer early.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What treatments are used?",
+   "claim": "Surgery, radiotherapy, chemotherapy and other systemic therapies, depending on type and stage.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Number of cancer types",
+   "detail": "S2 says there are more than 200 types of cancer, while S3 says more than 100.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Share of cancers linked to infection",
+   "detail": "S1 gives about 10% globally for 2022 and about 30% in low- and lower-middle-income countries, which are different populations rather than a direct disagreement.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "gaps": [
+  "India or South Asia specific cancer information",
+  "Individual cancer types are not covered in detail",
+  "Survival rates and prognosis figures for specific cancers",
+  "Detailed screening schedules for India",
+  "Complementary therapies evidence",
+  "Cost and access in India"
+ ],
+ "aliases": [
+  "malignancy",
+  "malignant tumours",
+  "neoplasms",
+  "carcinoma",
+  "tumor"
+ ],
+ "stats": {
+  "claims": 114,
+  "multi_source": 31
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"Health agencies give slightly different dates ... but both place it in that period\" slightly smooths the noted conflict (CDC dates discovery to the following year).",
+   "fix": "Say plainly that the agencies give different years for first identification."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Cases have spread in hospitals and clinics\" - notes say health-care settings, not clinics specifically.",
+   "fix": "Use \"health-care settings\"."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"are not described here\" is meta wording; FAQ says \"Many survivors\" where notes say \"most\".",
+   "fix": "Reword the gap plainly and use \"most\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article follows the notes closely with clear emergency guidance; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T17:30:27.914Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,522 @@
+{
+ "slug": "osteoporosis",
+ "name": "Osteoporosis",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-09T17:51:30.904Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Osteoporosis",
+   "url": "https://www.nhs.uk/conditions/osteoporosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5808,
+   "content_hash": "5fbdd588108459bb",
+   "published": "2026-10-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Osteoporosis",
+   "url": "https://medlineplus.gov/osteoporosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11593,
+   "content_hash": "fd6143dc66eaeb7b",
+   "published": "2025-09-30",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Osteoporosis is a condition in which the bones become weak and are more likely to break.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a long-term condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is most common in older adults and in women after the menopause, but anyone can develop it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It develops slowly over several years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually causes no symptoms, so it is called a silent disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people do not know they have it until a bone breaks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breaks are most common in the hip, the spine bones and the wrist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment aims to slow or stop bone loss and lower the risk of broken bones.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Bones are living tissue, and the body keeps them strong by breaking down old bone and replacing it with new bone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Osteoporosis develops when more bone is broken down than is replaced.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "This leads to loss of bone mass and changes in the structure and strength of the bone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small breaks in the spine bones can cause back pain, a curved spine and loss of height.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Bone loss can happen as people get older.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low levels of certain hormones can raise the chance of osteoporosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term use of steroid medicines can contribute.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some other health conditions can contribute to bone loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Risk goes up with age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women are at higher risk, especially after the menopause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having a parent with osteoporosis raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ethnic background affects risk; white and Asian women are at highest risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being underweight, slim or thin-boned raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not getting enough calcium or vitamin D raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A diet low in protein can raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not getting much exercise, or long periods of bedrest, raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Conditions such as rheumatoid arthritis raise risk; diabetes, hormone, digestive and eating disorders and some cancers are also named.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines linked to risk include steroids, acid-reducing medicines and some epilepsy medicines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Osteoporosis can exist without any symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Often the first sign is breaking a bone after a minor fall or injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other symptoms can include back pain, a curved spine or hunched posture, and getting shorter.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe pain after a fall or injury needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A recent fall or injury where the pain is not getting better needs an urgent doctor appointment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor assesses your risk, asks about symptoms and may examine you.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A bone density scan checks how strong the bones are.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A short questionnaire can estimate the risk of breaking a bone in the coming years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The exam may check height loss, posture, balance, walking and muscle strength.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A US task force recommends screening women aged sixty-five and over, and younger postmenopausal women with extra risk factors.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is not yet clear whether regular screening helps men.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Some medicines slow or stop damage to bone, and others help build new bone.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The best treatment depends on bone scan results, age and sex, and is chosen together with the doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A healthy diet with enough calcium, vitamin D and protein is advised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe calcium or vitamin D supplements.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular weight-bearing, strengthening and balance exercise is advised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Quitting smoking and limiting alcohol are advised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Preventing falls helps lower the chance of breaks, for example with grippy shoes and a nonslip bath mat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Movements that twist the spine or bend forward from the waist may risk a fracture and are best avoided.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Take care when moving and lifting things to reduce strain on the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone replacement therapy can be taken if offered for menopause symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Eating a healthy diet rich in calcium and vitamin D helps keep bones strong.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular physical activity, limiting alcohol and not smoking also help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vitamin D can come from sunlight, and a doctor may prescribe a supplement.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The main problem is a higher risk of broken bones, even from a minor fall.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Recovery from a broken bone can take longer as you get older.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spine fractures can cause back pain and a hunched posture.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "With steps to protect the bones, most people can carry on with most normal activities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Osteoporosis can be hard to live with both physically and emotionally.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups and national charities can offer help and information.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help if you think you might have osteoporosis or a broken bone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if back pain does not improve after a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if your spine becomes curved or your posture becomes hunched.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried you may be at risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does osteoporosis cause symptoms?",
+   "claim": "Usually not; many people find out only after a bone breaks.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Older adults and women after the menopause are most at risk, though anyone can develop it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is osteoporosis diagnosed?",
+   "claim": "A doctor assesses risk and symptoms and may arrange a bone density scan.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can exercise help?",
+   "claim": "Weight-bearing, strengthening and balance exercises are advised.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which medicines are used?",
+   "claim": "Some medicines slow bone damage and others help build new bone.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No recognised types of osteoporosis are described.",
+  "Survival, long-term outlook and how common it is are not given.",
+  "No India or South Asia context is named.",
+  "Details of medicine side effects and treatment length are not given.",
+  "Whether screening helps men is unclear according to one page."
+ ],
+ "aliases": [
+  "silent disease"
+ ],
+ "stats": {
+  "claims": 62,
+  "multi_source": 28
+ }
+}

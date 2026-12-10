@@ -1,0 +1,691 @@
+{
+ "slug": "hepatitis-b",
+ "name": "Hepatitis B",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:50:05.616Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hepatitis B - NHS",
+   "url": "https://www.nhs.uk/conditions/hepatitis-b/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5562,
+   "content_hash": "d5e5056eae5093c0",
+   "published": "2025-11-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hepatitis B - MedlinePlus",
+   "url": "https://medlineplus.gov/hepatitisb.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10001,
+   "content_hash": "ec58effe057444bd",
+   "published": "2023-10-25",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Hepatitis B",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 17199,
+   "content_hash": "17b0594b6e6791b6",
+   "published": "2026-07-28",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hepatitis B is a liver infection caused by the hepatitis B virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The infection can be short-term (acute) or long-term (chronic).",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most adults with an acute infection get better by themselves.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chronic infection can lead to cirrhosis and liver cancer, and it puts people at high risk of death.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "WHO estimates that about 240 million people lived with chronic hepatitis B in 2024, and new infections still occur every year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hepatitis B caused an estimated one point one million deaths in 2024, mostly from cirrhosis and liver cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The burden is highest in the Western Pacific and African regions, followed by South-East Asia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Only about one in four people living with hepatitis B knew their status in 2024.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Only a small share of people with chronic infection were on antiviral treatment in 2024.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The infection is uncommon in places with strong vaccination, and more common in parts of Africa and Asia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Hepatitis means swelling and injury of the liver, which can reduce how well it works.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The virus spreads through contact with blood and other body fluids from an infected person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term infection can quietly harm the liver over many years.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus can become active again later in life in someone who had it before.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Acute hepatitis B is short and can be severe.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic hepatitis B is long-term infection lasting more than six months.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hepatitis B is one type of viral hepatitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Mother-to-baby spread around birth is a main route, especially in areas where the infection is common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Spread in early childhood through contact with open cuts and sores is common in highly affected areas.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sex without a condom or dam can pass the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sharing needles or drug equipment can pass the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Needle-stick injuries can pass the virus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tattoos, piercings, and medical or dental work with unsterilised equipment can pass the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unsafe blood transfusion is a possible route where blood is not screened.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sharing razors, toothbrushes or nail clippers with an infected person can spread it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unsafe injections or reuse of contaminated needles in health care settings can spread it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies born to mothers with hepatitis B are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who inject drugs are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexual partners of infected people, people with several partners, and men who have sex with men are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Household contacts of someone with the virus are at higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Health care and public-safety workers exposed to blood are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People on dialysis, and people with HIV, hepatitis C, diabetes, or liver or kidney disease are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Living in or often travelling to places where hepatitis B is common raises risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Higher-risk regions include sub-Saharan Africa, Asia and the Pacific islands, the Middle East, parts of South America and parts of central and eastern Europe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection in infancy or early childhood much more often becomes chronic than infection in adults.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies, children and people with weak immunity are more likely to develop chronic infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people have no symptoms or only mild ones.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults and older children are more likely to have symptoms than young children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tiredness, fever, nausea and vomiting, and upper belly pain can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yellow skin and eyes (jaundice) can occur and may be harder to see on dark skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dark urine and pale or clay-coloured stool can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Joint pain, loss of appetite and diarrhoea can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An itchy raised rash can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with chronic infection may have no symptoms until complications appear, possibly decades later.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Acute hepatitis B can rarely cause liver failure, which can be fatal.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Hepatitis B cannot be told apart from other viral hepatitis by symptoms, so blood tests are essential.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests can show whether infection is new or long-term and how the liver is working.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ultrasound and other scans can check for scarring of the liver.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Screening matters because many people with chronic infection feel well.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Testing is advised for pregnant women, blood donors, health workers, partners and family of infected people, and other higher-risk groups.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "All donated blood should be tested.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Acute hepatitis B usually clears without specific treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care for acute infection focuses on easing symptoms, resting and drinking enough fluids.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic hepatitis B is treated with antiviral medicines when tests show liver damage is likely.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with chronic infection do not need treatment right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antivirals can slow cirrhosis, reduce liver cancer and improve long-term survival.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people who start antiviral treatment must keep taking it for life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic hepatitis B has no known cure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with chronic infection need regular check-ups with a liver specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a possible exposure, a vaccine and sometimes hepatitis B immune globulin should be given as soon as possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Liver transplant is sometimes used for cirrhosis or liver cancer in advanced settings.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent hepatitis B.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies should get the first vaccine soon after birth, and the full series gives lasting protection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults at higher risk, such as health workers, should also be vaccinated.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mothers with hepatitis B can pass it to babies, which is prevented by antiviral medicine plus vaccine soon after birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Using condoms or dams lowers sexual spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not share needles, razors, toothbrushes or nail clippers.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use sterile tools for tattoos and piercings.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wear gloves when touching someone else's blood or open sores, and wash hands after contact with blood.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Chronic hepatitis B can cause cirrhosis, liver cancer and liver failure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute hepatitis B can cause liver failure in rare cases.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most adults recover without lasting problems after a short infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Liver cancer in poorer settings often shows up late, and people may die within months of diagnosis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Rest, fluids and loose clothing may ease symptoms such as itching.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid alcohol if you have hepatitis B.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Take prescribed medicine and attend regular check-ups to protect the liver.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Protect others by avoiding unprotected sex and not sharing razors, toothbrushes or needles.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ask a doctor before using painkillers.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you may have hepatitis B or are at high risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you may have been exposed to the virus, see a health care provider right away, ideally within the first day.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How is hepatitis B spread?",
+   "claim": "It spreads through blood and body fluids, including from mother to baby at birth, unsafe needles and sex without protection.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can hepatitis B be prevented?",
+   "claim": "Yes, a vaccine is the best protection, along with safer sex and not sharing needles or personal items.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does hepatitis B always cause symptoms?",
+   "claim": "No, most people have none or only mild symptoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can hepatitis B be cured?",
+   "claim": "Acute infection usually clears on its own, but chronic infection has no known cure and is managed with antivirals.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Why does hepatitis B become chronic in some people?",
+   "claim": "Infection in infancy or early childhood becomes chronic far more often than infection in adults.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who should be tested for hepatitis B?",
+   "claim": "Pregnant women, health workers, blood donors, family and partners of infected people, and other higher-risk groups.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes hepatitis B in India specifically.",
+  "The pages do not give a clear time window for how long infection stays contagious.",
+  "No page covers hepatitis B during pregnancy treatment choices in detail.",
+  "No page says how much alcohol is safe, only that people with hepatitis B should avoid it."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 80,
+  "multi_source": 45
+ }
+}

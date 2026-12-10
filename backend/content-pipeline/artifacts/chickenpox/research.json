@@ -1,0 +1,570 @@
+{
+ "slug": "chickenpox",
+ "name": "Chickenpox",
+ "category": "infectious",
+ "researched_at": "2026-12-09T17:45:31.282Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Chickenpox",
+   "url": "https://www.nhs.uk/conditions/chickenpox/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14184,
+   "content_hash": "11dfc243e412eb4d",
+   "published": "2025-01-31",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Chickenpox",
+   "url": "https://medlineplus.gov/chickenpox.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5966,
+   "content_hash": "bf2668320e2d2774",
+   "published": "2025-12-18",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Chickenpox is a common infection that spreads very easily and mostly affects children.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is caused by the varicella-zoster virus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most cases are in children under 15, but older children and adults can also get it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is usually mild and gets better on its own, but it can be serious for some people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Illness usually lasts 1 to 2 weeks, or about 5 to 10 days.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The virus spreads from person to person very easily.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After infection, the virus usually stays in the body and can later cause shingles in adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person who has had chickenpox probably will not get it again.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash goes through three stages: small spots, fluid-filled blisters, then scabs, and new spots can appear while others are already blistering or scabbing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Chickenpox is also called varicella.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shingles is a related condition caused by the same virus staying in the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Chickenpox is caused by infection with the varicella-zoster virus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "You can catch it by being in the same room as someone with it or touching things with blister fluid on them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person who has not had chickenpox can catch it from someone with shingles, but cannot catch shingles from someone with chickenpox.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spots start to appear about 1 to 3 weeks after catching the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person can spread chickenpox from 2 days before the spots appear until all have formed scabs, usually about 5 days after the spots started.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Adults, babies, teenagers, pregnant women and people with weak immune systems tend to get sicker from chickenpox.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Newborn babies, pregnant women and people with a weakened immune system are at particular risk, so people with chickenpox should stay away from them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not having had chickenpox or the vaccine leaves a person able to catch it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is an itchy, spotty rash that can appear anywhere on the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash usually shows first on the face, chest and back and then spreads.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spots can also appear inside the mouth and around the genitals, where they can be painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spot colour can be red, pink, darker or the same as the skin, and may be harder to see on brown and black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spots fill with fluid and become very itchy blisters that may burst, then form scabs that can be flaky or leak fluid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other symptoms include fever, headache, tiredness, aches and pains and loss of appetite.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling unwell can occur before or after the rash appears.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Skin around the blisters that becomes red, hot or painful can signal infection and needs prompt medical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Redness may be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child with chickenpox who shows signs of dehydration, such as fewer wet nappies, needs prompt medical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being more short of breath than usual with chickenpox needs prompt medical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A newborn who may have chickenpox or has been near someone with it needs prompt medical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone pregnant or with a weakened immune system who has been near someone with chickenpox needs prompt medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A person who is not sure the rash is chickenpox should see a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibody blood tests and tests for chickenpox and shingles exist and are linked from MedlinePlus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many other rashes in children can look similar, so the NHS page points people to a rash-comparison guide.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people can treat chickenpox at home without seeing a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluids is advised, and ice lollies can help a child who is not drinking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paracetamol (acetaminophen) can ease pain, discomfort and fever.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cooling creams or gels, calamine lotion and oatmeal baths can help with itching.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on antihistamine medicine for itching.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bathe in cool water, pat the skin dry without rubbing, and wear loose clothes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trim a child's fingernails and cover their hands with socks at night to limit scratching, because scratching can cause scarring.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not use ibuprofen unless a doctor says to, because it may cause serious skin infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not give aspirin to children under 16, and aspirin should not be used for chickenpox because it can cause Reye syndrome.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People at higher risk of complications may need antiviral medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people can take a medicine to prevent complications, but it must be started very soon after the spots appear.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A chickenpox vaccine can prevent most cases or make the illness less severe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children in the UK are offered a combined vaccine (MMRV) that includes chickenpox protection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults may be offered the vaccine if they could spread the virus to someone with a weakened immune system, such as someone living with a person having chemotherapy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staying off school, nursery or work until all spots have scabbed over (usually about 5 days after the spots first appeared) limits spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid contact with newborn babies, pregnant women and people with weak immune systems while infectious.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Chickenpox can sometimes cause serious problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin around blisters can become infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reye syndrome can occur if aspirin is used during chickenpox.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scratching the spots can cause scarring.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The virus can later reactivate as shingles in adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chickenpox can be dangerous for newborn babies, pregnant women and people with weakened immunity.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover at home in 1 to 2 weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rest from school, nursery or work is needed until the spots have formed scabs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptom relief such as fluids, cool baths, loose clothing and itch relief helps comfort during recovery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person with chickenpox who is breastfeeding should contact a doctor, phoning ahead first.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if unsure whether it is chickenpox, and phone ahead to say chickenpox is suspected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if breastfeeding with chickenpox symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get prompt help if symptoms worsen, including red, hot or painful skin around blisters.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get prompt help for dehydration signs in a child, breathlessness, a newborn exposed to or with chickenpox, or exposure when pregnant or immunocompromised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek advice for any other symptoms that cause worry.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does chickenpox last?",
+   "claim": "Usually 1 to 2 weeks, with most cases mild and lasting about 5 to 10 days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When can my child go back to school?",
+   "claim": "Once all the spots have formed scabs, usually about 5 days after they first appeared.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is chickenpox spread?",
+   "claim": "By being in the same room as someone with it or touching things with blister fluid; infectious from 2 days before the rash until it has scabbed.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What can I do for the itch?",
+   "claim": "Cool baths, cooling gels or calamine lotion, loose clothes, and short nails help; a pharmacist can advise on antihistamines.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I give aspirin or ibuprofen?",
+   "claim": "No. Aspirin can cause Reye syndrome, and ibuprofen may cause serious skin infections unless a doctor says otherwise.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I get chickenpox twice?",
+   "claim": "Probably not, but the virus stays in the body and can cause shingles later in adults.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is at risk of serious chickenpox?",
+   "claim": "Adults, babies, teenagers, pregnant women and people with weak immune systems.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Does the vaccine prevent chickenpox?",
+   "claim": "It prevents most cases or makes the illness less severe.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I catch shingles from someone with chickenpox?",
+   "claim": "No, but someone with shingles can give chickenpox to a person who has never had it.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Illness duration",
+   "detail": "The NHS page says chickenpox usually gets better in 1 to 2 weeks, while MedlinePlus says it lasts 5 to 10 days; the figures are broadly consistent but not identical.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "How common chickenpox is in India or South Asia",
+  "Detailed chickenpox vaccine schedules outside the UK",
+  "Antiviral medicine details",
+  "Diagnosis in detail",
+  "Chickenpox in pregnancy and newborns beyond the warnings",
+  "Long-term outlook after recovery"
+ ],
+ "aliases": [
+  "varicella"
+ ],
+ "stats": {
+  "claims": 66,
+  "multi_source": 15
+ }
+}

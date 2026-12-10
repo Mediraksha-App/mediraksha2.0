@@ -1,0 +1,36 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Reader-facing source wording such as \"One description says\", \"Two descriptions say\", \"Another says\" and \"Some older material\" refers to the sources.",
+   "fix": "State the disagreement plainly, e.g. \"No medicines are approved for the metabolic kind, although a liver specialist may use pioglitazone or vitamin E for people with liver damage.\""
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"It is unclear whether medicines have a role\" is softer than the notes, which say none are approved and more study is needed.",
+   "fix": "Say no medicines are currently approved and more studies are needed."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"an ache high on the right side\" differs from the notes' \"discomfort\" in the upper right side.",
+   "fix": "Use \"discomfort in the upper right side of the belly\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "No emergency signs are in the notes; the article says so and gives the 112 line."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: No emergency signs are in the notes; the article says so and gives the 112 line."
+ ],
+ "summary": "Facts, conflicts and gaps match the notes with no doses or cure claims; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T17:40:06.318Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

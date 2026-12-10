@@ -1,0 +1,820 @@
+{
+ "slug": "stroke",
+ "name": "Stroke",
+ "category": "neurological",
+ "researched_at": "2026-12-09T16:45:18.277Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Stroke - NHS",
+   "url": "https://www.nhs.uk/conditions/stroke/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12289,
+   "content_hash": "f1d171593ab322f3",
+   "published": "2024-09-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Stroke - MedlinePlus",
+   "url": "https://medlineplus.gov/stroke.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14664,
+   "content_hash": "f5dfa65bd227c97e",
+   "published": "2025-07-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Stroke",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/stroke",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14343,
+   "content_hash": "3a60bed7be6a6879",
+   "published": "2025-12-19",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Transient Ischemic Attack",
+   "url": "https://medlineplus.gov/transientischemicattack.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5647,
+   "content_hash": "fddf31e0fa181325",
+   "published": "2025-11-19",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A stroke happens when blood stops flowing to part of the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a medical emergency that can be fatal and needs treatment right away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain cells start to die within minutes without blood supply.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stroke can cause lasting brain damage, long-term disability or death.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect speech and movement, and recovery may take a long time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stroke was the third leading cause of death and disability worldwide in two thousand twenty-one.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The World Health Organization estimates about one in four adults will have a stroke in their lifetime.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The brain needs oxygen and nutrients from blood, and a blockage or bleed cuts this supply.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart conditions such as atrial fibrillation can produce clots that travel to the brain and cause stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking damages blood vessels and raises blood pressure.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Ischaemic stroke is caused by a blood clot blocking a blood vessel in the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ischaemic stroke is the most common type, and one source says about four in five strokes are of this type.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Haemorrhagic stroke happens when a blood vessel in the brain bursts and bleeds.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A transient ischaemic attack, or mini-stroke, causes stroke-like symptoms that pass because the blockage is brief.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A mini-stroke does not usually cause lasting brain damage but is a strong warning of a future stroke.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A mini-stroke should be treated as urgent because a full stroke may follow without medical care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A clot blocking a brain vessel causes ischaemic stroke.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding can come from high blood pressure, a weakened artery bulge called an aneurysm, or a tangle of faulty vessels called an arteriovenous malformation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blocked carotid artery in the neck can also be involved in stroke.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "High blood pressure is the leading risk factor for stroke.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes raises stroke risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Atrial fibrillation and other heart conditions raise stroke risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol raises stroke risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking and tobacco use raise stroke risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy alcohol use and illegal drug use are linked to higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being overweight, not being active and an unhealthy diet add to the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Risk goes up with age, but a stroke can happen at any age.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A previous stroke or mini-stroke makes another stroke more likely.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A family history of stroke raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease and air pollution are named as risk factors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Black or South Asian background and sickle cell disease are listed as raising risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Migraine, the combined contraceptive pill, pre-eclampsia in pregnancy and having just given birth are also listed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who are African American or Hispanic are said to have a higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most of the global stroke burden is linked to ten risk factors that can be changed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with high blood pressure have roughly three times the stroke risk of those without it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Stroke symptoms usually come on suddenly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Face drooping on one side, or difficulty smiling, is a key sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness or numbness in one arm, where the arm drifts down when raised, is a key sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Slurred or strange speech, or trouble understanding, is a key sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The word FAST is a memory aid for face, arms, speech and time to call for help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden dizziness, loss of balance or trouble walking can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden blurred vision or loss of sight in one or both eyes can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion, memory loss, or trouble finding words can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sudden severe headache with no known cause can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nausea or vomiting can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A mini-stroke produces similar symptoms that settle, mostly within an hour but sometimes up to a day.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Anyone who may be having a stroke needs emergency help right away, using the local emergency number.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms that pass quickly still need urgent medical help, because they may be a mini-stroke.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person with suspected stroke signs should not drive themselves to hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Every minute counts during a stroke.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors use brain scans, either CT or MRI, to confirm a stroke and show its type.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart tests such as an electrocardiogram are done to look for heart problems or clots that may have caused it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests and a physical exam checking alertness, balance, strength and speech are also done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Imaging should be done as soon as possible when stroke is suspected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person who cannot speak may rely on a companion to describe their symptoms to doctors.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of stroke and the stage of care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "For ischaemic stroke, a clot-dissolving medicine can be given, but only within a limited window after symptoms begin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery or a procedure to remove a clot, called thrombectomy, may be used depending on severity.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines that stop platelets sticking or thin the blood may be used if the clot-dissolving medicine is not possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For haemorrhagic stroke, care focuses on finding and stopping the bleeding and controlling blood pressure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed for an aneurysm or a tangle of faulty vessels.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care in a specialist stroke unit with rehabilitation improves outcomes and lowers deaths.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term medicines may include blood thinners, blood pressure medicines and cholesterol-lowering statins.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Controlling blood pressure is key to preventing stroke.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stopping smoking and avoiding second-hand smoke lower the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A balanced, heart-healthy diet lower in salt, fat and sugar and higher in fruit and vegetables helps.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular physical activity and a healthy weight help.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking less alcohol lowers the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Managing diabetes, cholesterol and heart rhythm problems also lowers risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Managing stress is listed as part of a heart-healthy approach.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cleaner indoor and outdoor air is also named as a way to reduce risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who have had a stroke or mini-stroke are more at risk, but these steps and medicines can lower the chance of another.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Taking medicines for existing conditions such as high blood pressure or diabetes is important.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Early complications include brain swelling, speech problems, trouble swallowing and chest infection from food or drink going the wrong way.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures, depression, pressure sores, stiff limbs, shoulder pain and blood clots in the legs can occur in the first weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Longer-term effects include movement and walking problems, ongoing pain and stiffness, and memory or thinking difficulties.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety, epilepsy, bladder control problems and loss of independence can continue for months or years.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery differs a lot between people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people recover in days or weeks with little effect, while others need months or years and may need life changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changes can include adapting the home or stopping work for a time or for good.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rehabilitation should begin as soon as the person is medically stable, ideally within days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rehab uses a team approach with physiotherapy, occupational therapy, speech and language therapy, and psychological support.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rehabilitation helps people regain skills and independence, though exercises can be hard.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rehabilitation can be done in person or online from home.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A progress review is expected around six months after the stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stroke can affect mental health, and free talking therapies and charity support groups can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Carers play a big part in recovery and need support themselves.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek emergency help straight away for any stroke sign, even if it fades.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Talk to a doctor if there are problems taking medicines for conditions such as high blood pressure or diabetes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "People from a South Asian background are listed as having a higher stroke risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What does FAST stand for?",
+   "claim": "It stands for face, arms, speech and time to call for emergency help.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the difference between a stroke and a mini-stroke?",
+   "claim": "A mini-stroke has similar symptoms but they pass quickly and usually leave no lasting damage; it is still an urgent warning.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What are the main types of stroke?",
+   "claim": "Ischaemic stroke from a blocked vessel is the most common; haemorrhagic stroke comes from a burst vessel.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can a stroke be prevented?",
+   "claim": "Controlling blood pressure, not smoking, healthy eating, activity and managing other conditions lower the risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does recovery take?",
+   "claim": "It varies from days or weeks to months or years, depending on how much the stroke affected the person.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Why is speed important?",
+   "claim": "Brain cells die within minutes, and clot-dissolving treatment only works within a limited time.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long mini-stroke symptoms last",
+   "detail": "One page says a mini-stroke lasts under a day, another says usually a few minutes, and another says most symptoms go within an hour but can last up to a day.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "How common ischaemic stroke is",
+   "detail": "One page says ischaemic stroke is the most common type without a figure, while another gives about four in five.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Whether a mini-stroke causes damage",
+   "detail": "One page says brain cell damage is not permanent, another says it does not usually cause long-term damage, and another calls it a stroke that lasts only minutes.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "The pages do not explain how common stroke is in India.",
+  "No page lists specific rehabilitation outcomes or recovery rates.",
+  "The exact time window for clot-dissolving treatment differs in wording between pages and is left out as a schedule.",
+  "Risk by sex and age group is not described in detail.",
+  "Different pages name different local emergency numbers; only a local emergency number is recorded."
+ ],
+ "aliases": [
+  "brain attack",
+  "cerebrovascular accident",
+  "CVA",
+  "mini-stroke",
+  "TIA"
+ ],
+ "stats": {
+  "claims": 90,
+  "multi_source": 53
+ }
+}

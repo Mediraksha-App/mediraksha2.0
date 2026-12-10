@@ -1,0 +1,637 @@
+{
+ "slug": "bowel-cancer",
+ "name": "Bowel cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-09T16:53:54.736Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bowel cancer",
+   "url": "https://www.nhs.uk/conditions/bowel-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14244,
+   "content_hash": "8fadb71ec1825e83",
+   "published": "2026-09-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Colorectal cancer",
+   "url": "https://medlineplus.gov/colorectalcancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14491,
+   "content_hash": "b8d4cfedbb1f12d3",
+   "published": "2024-03-05",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Colorectal cancer",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12089,
+   "content_hash": "82f629c6b5cf3f19",
+   "published": "2026-02-13",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bowel (colorectal) cancer is cancer found anywhere in the large bowel, which includes the colon and rectum.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The large bowel is part of the digestive system; the colon absorbs water and turns waste into stool, and the rectum stores stool.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer that starts in the colon is called colon cancer and cancer starting in the rectum is called rectal cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Colorectal cancer is the third most common cancer worldwide, about 10 percent of all cancer cases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is the second leading cause of cancer deaths worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In 2022 there were about 1.9 million new cases and more than 900,000 deaths worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on the size of the cancer, whether it has spread, and general health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Survival is much higher when cancer is found early.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Incidence and deaths have fallen in several high-income countries, mainly due to earlier detection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Colorectal cancer happens when changes (mutations) occur in a person's genetic material.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These changes often arise during life and the exact cause is often unknown, though some risk-raising changes are inherited.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adenomas are polyps that are not cancer but can turn into cancer over time.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Colon cancer and rectal cancer are treated somewhat differently.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer can be early stage or advanced (metastatic), when it has spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It is not always known what causes bowel cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genetic changes, lifestyle and environmental factors can contribute.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain health conditions can make bowel cancer more likely.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Risk rises with age; most cases occur in people over 50.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some countries report rising cases among younger adults, including those aged 30 to 50.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A personal or close family history of bowel cancer raises risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inherited conditions such as Lynch syndrome and familial adenomatous polyposis (FAP) raise risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflammatory bowel disease, including Crohn's disease and ulcerative colitis, raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A history of bowel polyps raises risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking, being overweight or obese and drinking alcohol raise risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diets high in processed and red meat and low in fruit and vegetables, and physical inactivity, raise risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "One page notes higher risk and higher death rates among black people in the United States.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early bowel cancer often has no symptoms or only mild ones.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changes in bowel habits such as diarrhoea, constipation or softer stools are possible symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Needing to pass stool more or less often than usual, or feeling the bowel is not emptying completely, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Narrower stools can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood in the stool, bright red or very dark, is a possible sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tummy pain, bloating, cramps or a lump in the tummy can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unexplained weight loss and fatigue can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness and breathlessness can signal anaemia from bleeding.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These symptoms are common and can have other causes, so having them does not mean cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Black or dark red stool or bloody diarrhoea needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Non-stop bleeding from the bottom, or a lot of blood or large clots when passing stool, needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital in an emergency; ask someone to take you or call emergency services, and bring your medicines.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms, general health and family history, and may examine the tummy and do a rectal exam.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A stool test (FIT) can check for hidden bleeding from the bowel, and blood tests may be done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Colonoscopy, which looks inside the bowel with a camera, is the main test, and a biopsy may be taken.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sigmoidoscopy is another way to examine the bowel.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CT, MRI and PET scans, ultrasound and genetic or molecular tests may be used to see spread or guide treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An urgent referral does not definitely mean cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with a strong family history may benefit from genetic counselling and tailored screening.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the stage, location, spread, genetic features, age and general health.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Options include surgery, chemotherapy, radiotherapy, targeted therapy and immunotherapy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery removes the cancer and sometimes part or all of the nearby bowel, and may need a temporary or permanent stoma (colostomy or ileostomy).",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chemotherapy can be used before surgery to shrink the cancer, after surgery to lower recurrence, or when surgery is not possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiotherapy is mainly used for rectal cancer or spread disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Active surveillance with regular tests may be an option for some rectal cancers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Colon cancer options also include ablation and freezing (cryosurgery).",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Immunotherapy may help patients whose tumours have certain genetic features.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When cancer cannot be cured, treatment aims to slow growth, ease symptoms and help people live longer, with palliative care support.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A multidisciplinary team and supportive care are important, and follow-up after treatment is essential.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clinical trials may offer access to new treatments.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Bowel cancer cannot always be prevented, but healthy habits lower the chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eat a diet rich in fruit and vegetables and less red and processed meat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stay active, keep a healthy weight, do not smoke and limit alcohol.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular screening can find cancer early and prevent it by removing polyps before they turn cancerous.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most experts recommend starting screening at 45 and continuing until at least 75.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Screening has been shown to reduce both new cases and deaths.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bowel cancer can cause severe illness and premature death, especially when found at an advanced stage.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer can spread to other parts of the body (metastatic disease).",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic bleeding can cause iron deficiency anaemia.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A team of specialists, including a clinical nurse specialist as the main contact, supports people through diagnosis and treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being told you have bowel cancer can feel overwhelming, and support services and charities are available.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular follow-up and surveillance after treatment are important.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Resources on living as a survivor and risk of second cancers are listed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have any symptoms of bowel cancer, and do not be embarrassed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Finding bowel cancer early can make it easier to treat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What are the first signs of bowel cancer?",
+   "claim": "Changes in bowel habits, blood in stool, tummy pain, unexplained weight loss and fatigue, though early disease may cause none.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who should be screened for bowel cancer?",
+   "claim": "Most experts recommend screening from age 45 to at least 75, with higher-risk people discussing options with their provider.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can bowel cancer be prevented?",
+   "claim": "Not always, but healthy habits and screening that removes polyps can lower the chance.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the main test for bowel cancer?",
+   "claim": "Colonoscopy, which can include taking a small sample (biopsy).",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is bowel cancer curable?",
+   "claim": "Treatments are more likely to cure it in the early stages, while advanced disease may not be curable.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Alcohol guidance",
+   "detail": "MedlinePlus lists three or more drinks a day as a risk and advises limiting alcohol to under three per day; NHS and WHO only advise drinking less or limiting alcohol without a daily amount.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Age emphasis",
+   "detail": "NHS and MedlinePlus focus on risk rising with age, while WHO also notes a rising burden among adults aged 30 to 50 in some settings.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information or screening programmes.",
+  "No page gives survival figures by stage.",
+  "The pages do not give specific advice on what to eat during treatment."
+ ],
+ "aliases": [
+  "colorectal cancer",
+  "colon cancer",
+  "rectal cancer",
+  "bowel cancer"
+ ],
+ "stats": {
+  "claims": 71,
+  "multi_source": 37
+ }
+}

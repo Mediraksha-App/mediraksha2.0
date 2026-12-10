@@ -1,0 +1,799 @@
+{
+ "slug": "asthma",
+ "name": "Asthma",
+ "category": "respiratory",
+ "researched_at": "2026-12-06T05:01:44.227Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Asthma - NHS",
+   "url": "https://www.nhs.uk/conditions/asthma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 10278,
+   "content_hash": "0578f08178ff849f",
+   "published": "2025-04-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Asthma - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/asthma",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 13358,
+   "content_hash": "62ff3ebefbb3ee2a",
+   "published": "2026-04-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Asthma - MedlinePlus",
+   "url": "https://medlineplus.gov/asthma.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-06",
+   "chars": 15376,
+   "content_hash": "da6563f6ebca4259",
+   "published": "2024-01-24",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Asthma is a common long-term lung disease that affects the airways and breathing.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Asthma affects people of all ages but often starts in childhood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Asthma is the most common chronic disease among children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asthma cannot currently be cured, but good treatment can keep symptoms under control.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asthma was estimated to affect 363 million people in 2023 and to cause 442,000 deaths.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most asthma deaths occur in low- and lower-middle-income countries, where under-diagnosis and under-treatment are problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Under-treated asthma can cause poor sleep, daytime tiredness and poor concentration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with asthma and their families may miss school or work, with financial effects.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In the most severe cases asthma can lead to death.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Asthma symptoms happen when the airways become swollen and narrower.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflammation and tightening of the muscle around the airways make it harder to breathe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms often come and go and are frequently worse at night and early in the morning.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An asthma attack is when symptoms become much worse than usual and breathing is difficult.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Attacks may come on gradually or suddenly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High nitric oxide in exhaled breath may mean the lungs are inflamed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Allergic asthma is triggered by allergens such as dust mites, mould, pets, pollen and pest waste.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nonallergic asthma is triggered by non-allergen factors such as cold air, some medicines, household chemicals, infections, outdoor air pollution and tobacco smoke.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Occupational asthma is caused by breathing in chemicals or industrial dusts at work.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exercise-induced asthma occurs during physical exercise, especially when the air is dry.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Triggers differ from person to person and can change over time.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of asthma is not fully understood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetics and the environment likely both play a role in who gets asthma.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often difficult to find a single direct cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asthma can be caused by breathing in certain chemicals at work.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early-life events affect developing lungs and can raise the chance of asthma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Triggers include exercise, air pollution, cold air, allergens, smoke and infections.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other triggers include dust, fumes, strong soaps and perfume, and animal fur and feathers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have worse symptoms with colds or weather changes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having allergies such as eczema, hay fever or food allergies raises asthma risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having relatives with asthma or allergies raises risk, especially a parent or sibling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a mother with asthma is noted as a stronger risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being born prematurely or with low birth weight raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to air pollution or cigarette smoke as a child raises risk, including secondhand smoke during pregnancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Childhood breathing illnesses such as bronchiolitis, croup or frequent viral respiratory infections raise risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese raises risk in children and adults.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urbanization is associated with higher asthma prevalence.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "House dust mites, moulds and workplace chemicals, fumes or dust increase risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In children asthma is more common in boys, and in teens and adults it is more common in women.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some ethnic groups in the United States have higher asthma risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Main symptoms are wheezing, coughing, shortness of breath and chest tightness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can be mild or severe and may occur every day or only occasionally.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cough is often worse at night or early morning.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wheezing is a whistling sound when breathing out.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur even at rest.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can be caused by other conditions, so people with symptoms should talk to a healthcare provider.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms are often worse during exercise.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "An asthma attack can be life-threatening.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Call the local emergency number if an attack gets worse, does not improve after using a reliever inhaler, or the person has no inhaler.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital during an attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sitting up straight and staying calm helps during an attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A severe attack that does not respond to quick-relief medicine needs emergency care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe attacks may need hospital treatment including oxygen, a nebuliser or steroids.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A GP or nurse asks questions and listens to the chest.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A simple breathing test and sometimes a blood test may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A peak flow meter may be used at home for a few weeks to check lung function.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Asthma can take time to diagnose because symptoms vary and breathing problems have different causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Asthma medicines may be tried to see whether they help symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Providers use physical exam, medical history and lung function tests including spirometry.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Airway reactivity tests involve inhaling allergens or medicines that may tighten airway muscles.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Peak expiratory flow tests measure how fast air can be blown out.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "FeNO tests measure nitric oxide in the breath.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergy skin or blood tests may be used for people with allergy history.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatment is inhaled medicine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inhalers deliver medicine directly to the lungs and let people lead a normal active life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Three main inhaler types are bronchodilators, steroids and combination inhalers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bronchodilators open air passages and relieve symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid inhalers reduce airway inflammation and lower the risk of severe attacks and death.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some inhalers are used only when symptoms occur, others daily as well as for symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A reliever inhaler should not be given on its own without a preventer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Quick-relief medicines relieve symptoms during an attack and an inhaler should be carried at all times.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Control medicines are taken daily to reduce airway inflammation and prevent narrowing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A spacer makes aerosol inhalers easier to use and helps medicine reach the lungs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A homemade spacer from a plastic bottle can be as effective as a commercial one.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If inhalers are not enough, a stronger inhaler or tablets such as montelukast may be added.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe asthma may be treated with injected biological therapies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bronchial thermoplasty uses heat to shrink airway muscle and may be suggested for some adults with uncontrolled asthma.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A care team provides an asthma action plan describing medicines, monitoring and what to do if symptoms worsen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Check-ups are advised at least once a year, including checking inhaler technique.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Access to inhalers is a problem in many countries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Empty or expired inhalers should be returned to a pharmacy for safe disposal.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding known triggers helps reduce symptoms and attacks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not smoking and avoiding smoke exposure at home or in cars helps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular exercise, with advice if exercise triggers asthma, is recommended.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight is recommended.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccinations such as flu vaccine are advised because viruses can worsen asthma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing tobacco smoke exposure is important for preventing asthma and managing it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Air pollution causes new cases and worsens existing disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check with a pharmacist or doctor before taking medicines such as aspirin, ibuprofen or beta blockers, which can trigger symptoms in some people.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe attacks can need hospital admission.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poorly controlled asthma disrupts sleep and concentration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Asthma can lead to death in the most severe cases.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Asthma is often life-long, although childhood asthma sometimes goes away by the teen or adult years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With correct inhaler use, most people have only a small impact on daily life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have severe asthma that is harder to control.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Education on treatment options, triggers and home management is important.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People should know how to increase treatment when symptoms worsen to avoid a serious attack.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnant women with asthma should tell their doctor or midwife.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups and charities can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Community awareness can reduce myths and stigma about asthma.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a GP if you or your child have asthma symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a GP if treatments are not helping, the inhaler is needed more often, or symptoms disturb sleep or activities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After an asthma attack, see a GP within 2 days even if recovered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with possible asthma symptoms should speak to a health professional.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Frequent attacks may mean treatment needs changing.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can asthma be cured?",
+   "claim": "Asthma cannot currently be cured, but treatment can control symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What triggers asthma?",
+   "claim": "Triggers include allergens, exercise, cold air, smoke, air pollution and infections.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is asthma diagnosed?",
+   "claim": "Providers use history, exam, breathing tests such as spirometry and peak flow, and sometimes allergy tests.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is an asthma action plan?",
+   "claim": "It is a record of medicines, monitoring, triggers and what to do if symptoms worsen.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does asthma go away?",
+   "claim": "Asthma is often life-long, though childhood asthma sometimes goes away.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "Detailed first-aid steps beyond local emergency call",
+  "Long-term outlook statistics"
+ ],
+ "aliases": [
+  "asthma attack",
+  "flare-up"
+ ],
+ "stats": {
+  "claims": 104,
+  "multi_source": 26
+ }
+}

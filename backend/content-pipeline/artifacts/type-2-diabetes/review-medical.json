@@ -1,0 +1,54 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"The exact test numbers used for diagnosis are not given here.\" is meta wording.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"Mental health and emotional support are covered only briefly here.\" is meta wording.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Paragraph describing \"One NHS page\" versus \"MedlinePlus\" and \"India-specific figures are not given\" is source-facing wording.",
+   "fix": "State plainly that the age at which risk rises varies by group and by guidance."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"The wording differs. NHS calls it remission, while MedlinePlus says...\" names sources in reader text.",
+   "fix": "Say plainly that remission is the usual term and that some guidance speaks of reversal."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"a high fever\" is softer than the notes' \"very high temperature\".",
+   "fix": "Use \"a very high temperature\"."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Type 2 is mostly linked to lifestyle and genes\" adds \"mostly\"; notes say several causes including lifestyle and genes.",
+   "fix": "Drop \"mostly\"."
+  }
+ ],
+ "unsupported_claims": [
+  "Type 2 is \"mostly\" linked to lifestyle and genes (notes say several causes including these)."
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Type 2 is \"mostly\" linked to lifestyle and genes (notes say several causes including these)."
+ ],
+ "summary": "Facts, medicine cautions and emergency signs are supported by the notes; remaining issues are minor wording and meta phrasing.",
+ "reviewed_at": "2026-12-09T17:03:54.959Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

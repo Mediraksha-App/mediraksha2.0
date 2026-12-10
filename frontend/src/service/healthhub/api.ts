@@ -64,6 +64,8 @@ export interface ConditionDetail {
   sections: Section[];
   references: Reference[];
   aliases: string[];
+  /** True when a newer, not-yet-reviewed revision is shown in place of the live text. */
+  showing_unreviewed_revision?: boolean;
   /** Language of the text returned ("en" unless a reviewed, current translation exists). */
   language?: string;
   available_languages?: string[];
@@ -102,6 +104,26 @@ export interface AdminFields {
 export interface AdminCondition extends AdminFields {
   id: number; status: string; content_version: number; published_at: string | null; updated_at: string;
   pending_revision: { payload: Partial<AdminFields>; change_summary: string | null; status: string; updated_at: string } | null;
+}
+export interface PipelineDraftPreviewItem {
+  id: number; name: string; slug: string; short_description: string; publication_status: string;
+  review_status: string; content_version: number; updated_at: string; category_name: string;
+  quality_score: number | null; pipeline_run_at: string | null;
+}
+export interface PipelineDraftPreview extends PipelineDraftPreviewItem {
+  draft_status: string;
+  draft_type: "pending_revision" | "draft";
+  pipeline_status: string;
+  quality: unknown;
+  claim_map: unknown;
+  seo_title: string | null;
+  meta_description: string | null;
+  article: {
+    short_description: string;
+    sections: AdminSection[];
+    aliases: string[];
+    references: AdminReference[];
+  };
 }
 export interface Source {
   id: number; name: string; website_url: string; source_type: string; api_available: boolean; api_notes: string | null;
@@ -174,6 +196,11 @@ export const hh = {
   clearRecent: () => api.delete("/healthhub/recently-viewed"),
   adminMe: () => api.get<{ data: AdminMe }>("/healthhub/admin/me").then((r) => r.data.data),
   adminQueue: () => api.get<{ data: ReviewQueue }>("/healthhub/admin/review-queue").then((r) => r.data.data),
+  adminPipelineDrafts: (p: { q?: string; page?: number; limit?: number } = {}) =>
+    api.get<{ data: PipelineDraftPreviewItem[]; pagination: Pagination }>("/healthhub/admin/pipeline-drafts", { params: clean({ limit: 20, ...p }) })
+      .then((r) => ({ items: r.data.data, pagination: r.data.pagination })),
+  adminPipelineDraftPreview: (slug: string) =>
+    api.get<{ data: PipelineDraftPreview }>(`/healthhub/admin/pipeline-drafts/${encodeURIComponent(slug)}`).then((r) => r.data.data),
   adminList: (p: { status?: string; q?: string; page?: number; limit?: number; ids?: number[] }) =>
     api.get<{ data: AdminListItem[]; pagination: Pagination }>("/healthhub/admin/conditions", { params: clean({ ...p, ids: p.ids?.join(",") }) })
       .then((r) => ({ items: r.data.data, pagination: r.data.pagination })),

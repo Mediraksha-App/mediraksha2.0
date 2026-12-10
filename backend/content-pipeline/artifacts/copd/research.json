@@ -1,0 +1,918 @@
+{
+ "slug": "copd",
+ "name": "Chronic Obstructive Pulmonary Disease (COPD)",
+ "category": "respiratory",
+ "researched_at": "2026-12-09T16:53:55.214Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "COPD - NHS",
+   "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7270,
+   "content_hash": "25c1c8f3d313c9cf",
+   "published": "2026-11-02",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "COPD - MedlinePlus",
+   "url": "https://medlineplus.gov/copd.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14528,
+   "content_hash": "6ceac4b481e49b3b",
+   "published": "2026-09-18",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Chronic Bronchitis",
+   "url": "https://medlineplus.gov/chronicbronchitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9937,
+   "content_hash": "b17489f2bf98db0b",
+   "published": "2024-01-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Emphysema",
+   "url": "https://medlineplus.gov/emphysema.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10538,
+   "content_hash": "57b8f143e9e0cbd7",
+   "published": "2024-01-25",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "COPD is a lung condition that causes coughing and shortness of breath.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "COPD is a group of lung diseases that make breathing hard and get worse over time.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no cure for COPD, but treatments can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatments can ease symptoms, slow the disease, and help people stay active.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatments also exist to prevent or manage complications of COPD.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Healthy airways and air sacs are stretchy, so air flows in and the sacs inflate, then deflate as air goes out.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In COPD less air moves in and out because airways and air sacs lose their stretchiness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In COPD the walls between many air sacs are destroyed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In COPD the airway walls become thick and inflamed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In COPD the airways make extra mucus and can become clogged.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In emphysema the damaged air sacs become floppy and lose their shape, leaving fewer and larger sacs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Emphysema makes it harder for the lungs to take oxygen in and push carbon dioxide out.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In chronic bronchitis the bronchial tubes are inflamed and irritated, which causes mucus to build up.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The mucus and swelling in chronic bronchitis make gas exchange in the lungs harder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "COPD has two main types: emphysema and chronic bronchitis.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Emphysema mainly damages the air sacs and the walls between them.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic bronchitis involves constant irritation and inflammation of the airway lining, which swells and makes mucus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people with COPD have both emphysema and chronic bronchitis, though how severe each is varies from person to person.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "COPD is caused by damage to the airways and lungs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The cause is usually long-term exposure to irritants that damage the lungs and airways.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cigarette smoke is the main cause in the United States.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pipe, cigar and other tobacco smoke can also cause COPD, especially if inhaled.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Secondhand smoke, air pollution, and chemical fumes or dusts from the environment or workplace can contribute.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely, a genetic condition called alpha-1 antitrypsin deficiency plays a role.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking now or in the past raises the chance of COPD and is the main risk factor.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Up to three quarters of people with COPD smoke or used to smoke.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Jobs involving dust, fumes, chemicals or other pollution raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term exposure to secondhand smoke, air pollution, and chemical fumes or dusts raises the risk.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having had a lung condition such as asthma in childhood, or regularly breathing other people's cigarette smoke, can raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people with COPD are at least 40 when symptoms begin.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genetics matter, including alpha-1 antitrypsin deficiency, and smokers with a family history of COPD are more likely to develop it.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with asthma have a higher risk of COPD than people without asthma, but most people with asthma will not develop it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms are breathlessness, including during activities that used to feel easy such as walking uphill.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cough that does not go away and brings up mucus is typical.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Frequent chest infections are a feature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start gradually and get worse over time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In advanced COPD a person may be short of breath all the time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "At first there may be no symptoms or only mild ones.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wheezing, a whistling or squeaky sound when breathing, can occur.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest tightness can occur.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fatigue can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people get frequent respiratory infections such as colds and flu.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In severe cases there can be weight loss, weakness in the lower muscles, and swelling of the ankles, feet and legs.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flare-ups are times when symptoms get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Flare-ups can be triggered by chest infections, smoke, strong smells such as cleaning products, hairspray or perfume, and very hot, cold or windy weather.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High pollen or high humidity can also trigger flare-ups.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe difficulty breathing, such as gasping, choking or being unable to speak in full words, needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trouble catching your breath or talking is a reason for emergency care.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tight or heavy chest needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain spreading to the arms, back, neck or jaw needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lips or skin turning very pale, blue or grey is an emergency sign; on brown or black skin it may be easier to see on the palms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, such as not knowing where you are, is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive yourself; have someone take you or call an ambulance, and bring your medicines.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor will ask about symptoms, medical and family history, smoking, and any exposure to secondhand smoke or lung irritants.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The doctor may ask what job you do.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spirometry is a breathing test that measures how much air you breathe out.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lung function tests may be used.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A chest X-ray is commonly used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A CT scan may be used.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests are used, which may include an arterial blood gas test or an alpha-1 antitrypsin test.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The tests show how well the lungs work and check for other problems.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "People are likely to be offered several different medicines for symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bronchodilator inhalers widen or relax the airways to make breathing easier.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In more severe cases the inhaler may also contain steroids to reduce inflammation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tablets or liquids can thin mucus so it is easier to cough up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If symptoms do not improve, injected medicines called biologics may be offered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Biologics are made from living sources and may reduce inflammation in certain types of COPD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics are used for bacterial lung infections.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people are given antibiotics and steroids to keep at home as a rescue pack for chest infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccines against flu and pneumococcal pneumonia are advised because people with COPD are at higher risk of serious problems from them.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Airway clearance devices are small handheld devices that help keep airways open and clear mucus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Home oxygen therapy may be offered if other treatments do not help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oxygen therapy is for severe disease with low blood oxygen, and may be needed all the time or only at certain times.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A nebuliser delivers medicine as a fine mist and may be used in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no evidence nebulisers work better than inhalers for most people with COPD.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pulmonary rehabilitation is a programme with exercise, disease management training, nutritional counselling and psychological counselling.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pulmonary rehabilitation is usually a 6 to 8 week course teaching how COPD affects the body and how exercise helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery is rarely offered, only when symptoms are very bad or other treatments are not helping.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery usually removes damaged lung tissue so healthier areas work better, and for emphysema can remove large air spaces called bullae.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lung transplant may be an option as a last resort in very severe disease.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Since smoking causes most cases, not smoking is the best way to prevent COPD.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It also helps to avoid secondhand smoke, air pollution, chemical fumes and dusts.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Flare-ups can make symptoms suddenly worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Frequent chest and respiratory infections can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with COPD are at higher risk of serious problems from flu and pneumococcal pneumonia.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe disease can bring weight loss, weak lower muscles and swollen ankles, feet and legs.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Large air spaces called bullae can form when air sacs are destroyed and can interfere with breathing.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "COPD can affect mental health as well as physical health.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Quitting smoking is the single most important step to manage COPD.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular gentle activity such as walking, cycling, yoga or tai chi is encouraged.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Physical activity strengthens the muscles that help breathing, and people should ask their provider how much is right.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping a diary of what sets off flare-ups can help avoid triggers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staying up to date with flu and covid vaccinations is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Following an eating plan that meets nutritional needs is advised.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding secondhand smoke and other lung irritants helps.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People should tell their doctor if living with COPD is affecting their mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support from other people with COPD, in person or online, and from charities can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you get out of breath doing things that never used to take much effort.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have coughed for 3 weeks or more.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you keep getting chest infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent medical advice if you have COPD and are more breathless than usual.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice if you cough up blood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice for pain or swelling in one leg.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice for heart palpitations such as a racing, slow, skipping or fluttering heartbeat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call your provider if symptoms are getting worse or you have signs of infection such as fever.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can COPD be cured?",
+   "claim": "No, there is no cure, but treatments can help with symptoms, slow progression and keep people active.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the main types of COPD?",
+   "claim": "Emphysema and chronic bronchitis, and most people have both.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is the main cause of COPD?",
+   "claim": "Long-term exposure to lung irritants, mainly cigarette smoke.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the most important thing to do if I have COPD?",
+   "claim": "Quit smoking if you smoke.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What triggers a COPD flare-up?",
+   "claim": "Chest infections, smoke, strong smells and weather extremes among other triggers.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is COPD diagnosed?",
+   "claim": "Through history, breathing tests such as spirometry, a chest X-ray, and blood tests.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is pulmonary rehabilitation?",
+   "claim": "A programme of exercise, education and counselling for people with chronic breathing problems.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can COPD be prevented?",
+   "claim": "Mostly by not smoking and avoiding lung irritants.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "When should I get emergency help with COPD?",
+   "claim": "For severe breathing difficulty, a tight chest, pain spreading to arms or jaw, blue or grey lips or skin, or sudden confusion.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India or South Asia specific information",
+  "Life expectancy and long-term outlook",
+  "Detailed staging or severity grading",
+  "Children-specific guidance",
+  "Evidence for complementary remedies",
+  "Diet specifics beyond meeting nutritional needs"
+ ],
+ "aliases": [
+  "chronic obstructive pulmonary disease",
+  "chronic bronchitis (a type)",
+  "emphysema (a type)",
+  "pulmonary emphysema"
+ ],
+ "stats": {
+  "claims": 105,
+  "multi_source": 52
+ }
+}

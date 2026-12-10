@@ -1,0 +1,777 @@
+{
+ "slug": "ear-infection",
+ "name": "Ear infection",
+ "category": "ent",
+ "researched_at": "2026-12-09T18:14:55.443Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ear infections",
+   "url": "https://www.nhs.uk/conditions/ear-infections/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6110,
+   "content_hash": "a92d7a8983d8f383",
+   "published": "2025-01-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Ear infections",
+   "url": "https://medlineplus.gov/earinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7483,
+   "content_hash": "742ecffb7b99d5eb",
+   "published": "2025-12-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Ear infections in children",
+   "url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 16524,
+   "content_hash": "4dc09d022c91b364",
+   "published": "2022-03-16",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Ear infections are very common, especially in children.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ear infections are the most common reason parents take a child to a doctor.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most children have at least one ear infection by their third birthday.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults can get ear infections too, but less often than children.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many ear infections get better on their own.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The medical name for a middle ear infection is otitis media.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In a middle ear infection, fluid builds up behind the eardrum.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The fluid and mucus can block the tubes of the ear and make hearing harder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The eustachian tube links the middle ear to the back of the nose or throat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The eustachian tube supplies fresh air to the middle ear, drains fluid and keeps air pressure steady.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If the eustachian tube is swollen or blocked with mucus after a cold, fluid may not drain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacteria can move into the middle ear after a cold or other upper respiratory infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adenoids can trap bacteria and may pass a long-lasting infection on to the eustachian tubes and middle ear.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Ear infections are described as inner ear, middle ear and outer ear infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Outer ear infection is called otitis externa, or swimmer's ear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Outer ear infection affects the ear canal and can occur in both children and adults.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inner ear infection involves the labyrinth and balance system and can lead to labyrinthitis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acute otitis media is the most common type, with infected, swollen middle ear parts and trapped fluid.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Otitis media with effusion is fluid staying behind the eardrum after an infection has run its course.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic otitis media with effusion is fluid that stays or keeps returning without infection, and it can affect hearing.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Middle ear infections are linked to colds and flu viruses.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "One page says middle ear infection is usually caused by bacteria that begin after a sore throat or cold.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outer ear infection can be caused by eczema, water in the ear, earplugs, or a fungal or bacterial infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inner ear infection can be caused by viral or bacterial infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children get ear infections more often than adults.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children's eustachian tubes are smaller and more level, so fluid drains less easily.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child's immune system is still developing, which makes infections harder to fight.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being around cigarette smoke is linked to more ear infections.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Going to bed with a bottle is named as a risk factor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Using a dummy after a child is six months old is something to avoid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Native American and Hispanic children have more infections than children in other ethnic groups.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being in daycare is a setting where vaccination is strongly recommended.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Ear pain, or earache, is a main symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A raised temperature or fever can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing can be affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluid or discharge may run out of the ear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The ear can feel full or under pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Itching and scaly skin around the ear can occur, particularly with outer ear infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies and young children may rub, tug or pull at the ear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young children may cry more, be fussy or be irritable.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may have trouble sleeping.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may lose balance or seem clumsy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may be off their food.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start quickly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child with fluid behind the eardrum may have no symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Feeling generally unwell, or having a very high temperature, calls for urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swelling around the ear calls for urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "New hearing loss or a change in hearing calls for urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vomiting, dizziness or a severe sore throat with ear symptoms calls for urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby under twelve months with earache in both ears needs urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with diabetes, heart, lung, kidney or nerve conditions, or weakened immunity, should seek urgent advice if they have ear infection symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor or pharmacist looks in the ear with a lighted tool called an otoscope.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A red, bulging eardrum points to an infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some otoscopes blow a small puff of air to check for fluid or blockage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor first asks about the child's recent health, such as a cold or sore throat.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tympanometry can be used when the diagnosis is still unclear.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause and which part of the ear is infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain relievers such as paracetamol or ibuprofen can ease pain and fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children under sixteen should not take aspirin unless a doctor advises it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be used, especially for severe infections or young babies.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors may wait a day or two to see if mild earache settles before using antibiotics.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Using antibiotics only with good reason helps prevent resistant bacteria.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A prescribed antibiotic course should be finished, because stopping early could let the infection return.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eardrops can be antibiotic, antifungal, steroid or painkilling.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eardrops may not work if used incorrectly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may drain a boil in the ear with a needle.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Decongestants and antihistamines are not shown to help ear infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children who keep getting infections may need small tubes placed in the eardrums.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removing the adenoids may be considered if tubes do not prevent infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can treat children aged one to seventeen as a doctor would.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Ear infections cannot always be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping childhood vaccinations up to date helps prevent ear infections.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yearly flu vaccination is advised for children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping children away from smoke lowers their risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands often helps stop colds and flu spreading.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not put babies down to sleep with a bottle.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limiting contact between sick children helps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Using earplugs or a swim hat and keeping water out of the ears helps prevent outer ear infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treating eczema or allergy to hearing aids helps protect the ears.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-lasting fluid in the middle ear can harm hearing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic fluid makes it harder for children to fight new infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Researchers are studying how ear infections affect speech and language development.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotic-resistant bacterial colonies called biofilms are found in most children with chronic ear infections.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most ear infections clear within about three days, though some last up to a week.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children usually feel better within a few days of seeing a doctor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluid may stay in the middle ear for several weeks after the infection clears.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some children get infections many times a year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person with a high temperature should stay at home and avoid others.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not put cotton buds or fingers in the ear, and avoid swimming and water in the ear during an infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wiping away discharge gently with cotton wool is advised.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if earache does not improve after about three days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for any suspected ear infection in a baby under twelve months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if infections keep coming back.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If a child still seems sick after several days, call the doctor, as a different antibiotic might be needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Go back for a follow-up visit to check that the infection has cleared.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do ear infections go away on their own?",
+   "claim": "Many ear infections clear by themselves within a few days.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Why do children get more ear infections than adults?",
+   "claim": "Their ear tubes drain poorly and their immune systems are still developing.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I use cotton buds to clean an infected ear?",
+   "claim": "No, nothing should be put inside the ear.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can ear infections be prevented?",
+   "claim": "Not always, but vaccines and avoiding smoke help.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What pain relief can be used?",
+   "claim": "Common painkillers like paracetamol or ibuprofen can be used, but children should not be given aspirin.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Main cause of middle ear infection",
+   "detail": "One page says middle ear infections are caused by viruses like colds and flu; another says they are usually caused by bacteria.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "How common in children",
+   "detail": "One page says three out of four children have an ear infection by age three; another says five out of six.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Whether antibiotics are the usual treatment",
+   "detail": "One page stresses watching and waiting; another says many doctors prescribe antibiotics.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page names India or South Asia.",
+  "No page lists emergency-number signs for ear infection.",
+  "Adult-specific treatment is covered little."
+ ],
+ "aliases": [
+  "otitis media",
+  "otitis externa",
+  "swimmer's ear",
+  "earache"
+ ],
+ "stats": {
+  "claims": 95,
+  "multi_source": 32
+ }
+}

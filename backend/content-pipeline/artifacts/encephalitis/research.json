@@ -1,0 +1,859 @@
+{
+ "slug": "encephalitis",
+ "name": "Encephalitis",
+ "category": "neurological",
+ "researched_at": "2026-12-05T09:00:21.256Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Encephalitis",
+   "url": "https://medlineplus.gov/encephalitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 9443,
+   "content_hash": "4f0bf4c6b3b758b7",
+   "published": "2024-09-06",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Encephalitis",
+   "url": "https://www.nhs.uk/conditions/encephalitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 17350,
+   "content_hash": "12a33ae3ec870c70",
+   "published": "2023-05-15",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Encephalitis is inflammation, or swelling, of the brain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can happen when an infection or medical condition affecting the brain triggers the immune system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is uncommon but serious and can be life threatening.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It needs urgent treatment in hospital.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In extreme cases it can lead to brain damage, stroke or death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone can be affected, but the very young and very old are most at risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The inflammation can produce a wide range of symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "An infection that spreads to the brain can cause the swelling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In autoimmune forms, the immune system mistakenly attacks healthy brain cells.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many infections linked to encephalitis are common and usually mild, and encephalitis occurs only rarely.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Encephalitis itself does not pass from person to person, although some of the infections behind it can.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inflammation can damage the brain and cause long-term problems.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The two main types are infectious encephalitis and autoimmune encephalitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Viral encephalitis is encephalitis caused by a virus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Post-infectious encephalitis follows a reaction to an earlier infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Autoimmune encephalitis is the term used when a tumour is the trigger or the cause is unknown.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Types named by spreading agent include tick-borne, mosquito-borne (such as Japanese and eastern equine) and animal-borne (such as rabies).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Viruses are the most common cause of infectious encephalitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Herpes simplex virus, which causes cold sores, is named as the most common cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The varicella-zoster virus, behind chickenpox and shingles, can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The Epstein-Barr virus can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Measles, mumps and rubella viruses can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tick-borne viruses such as tick-borne encephalitis virus and Powassan virus can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mosquito-borne viruses such as eastern equine encephalitis, West Nile and La Crosse viruses can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Japanese encephalitis spreads by mosquitoes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rabies, spread by mammals, can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Enteroviruses, which usually cause mild illness, can cause it, with infections mostly in summer and fall.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bacteria, fungi and parasites can cause it but this is uncommon.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cause is not always found.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Autoimmune forms can be triggered by certain cancers, benign tumours or infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An earlier infection elsewhere in the body, usually a few weeks before, can trigger an immune attack on the brain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A vaccination can very rarely trigger it, and the benefits of vaccination far outweigh this risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A weakened immune system, for example from HIV or from certain medicines, raises risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines after an organ transplant, some chemotherapy and specialised autoimmune treatments can weaken immunity.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Young children and older adults are more likely to get it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Living where ticks and mosquitoes carrying these viruses occur raises risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travel to at-risk areas may raise the chance of certain infections linked to encephalitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people have no symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early symptoms are often flu-like, such as fever, fatigue, headache, body aches, and sometimes feeling or being sick.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aching muscles and joints can occur early.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people also have a spotty or blistery rash.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early symptoms do not always appear, and the first sign may be a serious one.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious symptoms can develop over hours or days, and occasionally over weeks or months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe headache and a stiff neck can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vomiting can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seizures or fits can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changes in behaviour or personality, including agitation, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drowsiness can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Muscle weakness and partial paralysis of the arms and legs can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Confusion or disorientation can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty speaking can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hallucinations can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of feeling in parts of the body can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Uncontrollable eye movements and eyesight problems can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of consciousness or coma can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sensitivity to bright light and a rash that does not fade under a pressed glass can appear alongside meningitis-type symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In infants, signs include fever, weakness or drowsiness, poor feeding, vomiting and body stiffness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In infants, unusual irritability or crying and a full or bulging soft spot on the head can occur.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Serious symptoms such as confusion, seizures, personality change, difficulty speaking, weakness, or loss of consciousness are a medical emergency needing an ambulance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In India, call your local emergency number (112) for these signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medical care should be sought right away if you or your child has symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A bulging soft spot, poor feeding, unusual irritability or drowsiness in an infant are warning signs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Many symptoms have several possible causes, so several tests may be needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The provider does a physical exam, takes a history and may do a neurological exam.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Brain CT or MRI scans can show encephalitis or other problems such as stroke, tumour or aneurysm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An EEG records brain electrical activity using small sensors on the scalp.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture takes fluid from around the spinal cord to be checked for infection or immune problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood and cerebrospinal fluid tests may be ordered.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urine or other body fluid tests may check for infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people need hospital treatment, often in an intensive care unit.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment addresses the cause, relieves symptoms and supports body functions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines are used for herpes simplex or chickenpox-related encephalitis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics or antifungal medicines are used for bacterial or fungal causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroids are used when the immune system is the cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Immunoglobulin therapy helps control the immune system.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Plasmapheresis removes harmful substances from the blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery to remove a tumour is used if a tumour triggered it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For some types there is no specific medicine, and rest, nutrition and fluids help the body fight infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Supportive care includes fluids into a vein, painkillers, seizure medicine and medicine to calm agitation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oxygen or a ventilator may be needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicine can reduce pressure inside the skull, and occasionally surgery removing part of the skull is needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hospital stay can last from a few days to months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The earlier treatment starts, the better the chance of success.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need physical, speech and occupational therapy afterwards.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Encephalitis cannot always be prevented, but vaccines prevent some infections that cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Measles, mumps and rubella vaccine, Japanese encephalitis vaccine for travellers, tick-borne encephalitis vaccine and rabies vaccine are named.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Good hygiene such as frequent hand washing helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not share food, drinks, utensils or glasses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid mosquito and tick bites with repellent, covering clothing and treated gear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor to check vaccinations and before travel.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Some people recover fully, but many are left with long-term problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Memory loss is common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Personality and behaviour changes are common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speech and language problems and swallowing problems can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Repeated seizures (epilepsy) can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anxiety, depression and mood swings can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems with attention, planning, balance and coordination can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Persistent tiredness is common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Herpes simplex encephalitis is fatal in about one in five cases even with treatment and leaves persistent problems in about half.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Encephalitis can lead to stroke or death.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery can be long, slow and difficult.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people never fully recover.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rehabilitation may involve a neuropsychologist, occupational therapist, physiotherapist and speech therapist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Before leaving hospital, needs are assessed and an individual care plan is made.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support groups can provide information and help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The condition affects family, friends and carers as well.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek care right away if you or your child has symptoms of encephalitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early diagnosis and treatment greatly improve chances of a good outcome.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is encephalitis?",
+   "claim": "Swelling of the brain, often due to infection or an immune system problem.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes encephalitis?",
+   "claim": "Most often a virus such as herpes simplex, or an immune system attack on the brain.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is encephalitis contagious?",
+   "claim": "Encephalitis itself is not passed from person to person, although some causative infections can be.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the warning signs?",
+   "claim": "Confusion, seizures, personality change, speech difficulty, weakness and loss of consciousness.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "By scans, lumbar puncture, EEG and blood tests.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is encephalitis treated?",
+   "claim": "In hospital, with antivirals, antibiotics, steroids or other medicines depending on cause, plus supportive care.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "Vaccines, hygiene and avoiding mosquito and tick bites prevent some causes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do people fully recover?",
+   "claim": "Some do, but many have lasting problems such as memory loss or seizures.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Young children, older adults, people with weakened immunity and those living in tick or mosquito areas.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which vaccines help?",
+   "claim": "MMR, Japanese encephalitis, tick-borne encephalitis and rabies vaccines prevent some causes.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Autoimmune encephalitis definition",
+   "detail": "One page includes triggers like cancers, tumours and infections under autoimmune encephalitis; the other separates post-infectious encephalitis from autoimmune encephalitis, which it ties to a tumour or unknown cause.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Most common cause",
+   "detail": "One page says viruses in general are the most common cause; the other names herpes simplex as the single most common cause.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "How often symptoms are absent",
+   "detail": "One page says many people have no symptoms; the other describes the condition as uncommon and serious with symptoms that can start mildly and progress.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Neither page gives an overall incidence figure.",
+  "India and South Asia are not specifically covered, apart from a mention of Asia for travel vaccines.",
+  "Detailed rehabilitation outcomes by cause are not covered.",
+  "Recurrence risk is not covered."
+ ],
+ "aliases": [
+  "brain inflammation",
+  "viral encephalitis",
+  "autoimmune encephalitis",
+  "post-infectious encephalitis"
+ ],
+ "stats": {
+  "claims": 108,
+  "multi_source": 25
+ }
+}

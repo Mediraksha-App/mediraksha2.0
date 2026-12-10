@@ -1,0 +1,700 @@
+{
+ "slug": "hypothyroidism",
+ "name": "Hypothyroidism",
+ "category": "endocrine",
+ "researched_at": "2026-12-04T17:54:47.285Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Underactive thyroid (hypothyroidism) - NHS",
+   "url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 5626,
+   "content_hash": "0429926381b91339",
+   "published": "2025-04-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Hypothyroidism - MedlinePlus",
+   "url": "https://medlineplus.gov/hypothyroidism.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 10660,
+   "content_hash": "a3502e12da6927d0",
+   "published": "2026-08-05",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hypothyroidism, or underactive thyroid, means the thyroid gland does not make enough hormone for the body's needs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a common condition and can be managed with treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The thyroid is a small butterfly-shaped gland at the front of the neck.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Thyroid hormones control how the body uses energy and affect nearly every organ.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These hormones influence breathing, heart rate, weight, digestion and mood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "With treatment, people can usually live a normal life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is not usually serious when properly treated.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Without enough thyroid hormone, many body functions slow down.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In Hashimoto's disease the immune system attacks the thyroid so it cannot make enough hormone.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The condition develops slowly, so symptoms often appear gradually and worsen over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Hashimoto's disease is an autoimmune form and the most common cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital hypothyroidism is present from birth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hypothyroidism can follow thyroiditis, which is inflammation of the thyroid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A severe form of untreated hypothyroidism is called myxoedema (myxedema) coma.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "In the UK the main cause is Hashimoto's disease, and MedlinePlus also calls it the most common cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Thyroiditis can cause an underactive thyroid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery to remove part or all of the thyroid can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy or radiation treatment to the thyroid or neck area can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment for an overactive thyroid can lead to an underactive thyroid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Certain medicines can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Too little iodine in the diet can cause it, though this is rare in the UK.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In rare cases a pituitary disease, or too much or too little iodine, can be the cause.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Women are at higher risk, and Hashimoto's disease is most common in women.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hashimoto's disease usually starts between ages 30 and 50, but anyone can develop an underactive thyroid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People older than 60 are at higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of thyroid disease raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Previous thyroid problems such as a goitre raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Past surgery for a thyroid problem raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiation treatment to the thyroid, neck or chest raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being pregnant or having had a baby in the past 6 months raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Turner syndrome is a risk factor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other conditions linked to higher risk include pernicious anaemia, Sjogren's disease, type 1 diabetes, rheumatoid arthritis and lupus.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms can be mild and easy to miss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Extreme tiredness is a common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight gain is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People may feel cold more than usual or have trouble tolerating cold.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Constipation is a common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty concentrating or thinking clearly can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low mood or depression can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dry skin and dry or thinning hair, including hair loss, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A croaky or hoarse voice can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Periods may become irregular or heavy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A puffy face is a possible symptom.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joint and muscle pain can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Decreased sweating and a slowed heart rate can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fertility problems in women are possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A goitre, an enlarged thyroid, may make the neck look swollen and sometimes cause breathing or swallowing trouble.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people do not notice symptoms for months or even years.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Myxoedema coma is a life-threatening emergency needing hospital treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In this condition the body's functions slow down to a dangerous degree.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is very rare and more common in older people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In an emergency, use your local emergency number (112 in India).",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor starts by asking about symptoms and doing a physical exam.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor will ask about family history of thyroid or autoimmune conditions and recent pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The neck may be examined for a swollen thyroid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests check thyroid-stimulating hormone (TSH) and thyroxine (T4).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests may also include T3 and thyroid antibody blood tests.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Imaging such as a thyroid scan, ultrasound or radioactive iodine uptake test may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A specialist referral for more tests may be made.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment is medicine that replaces the thyroid hormone the body cannot make.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The usual medicine is levothyroxine tablets.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment is usually lifelong to stop symptoms returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular blood tests check that the medicine amount is right and the doctor adjusts it if needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The wrong amount of medicine can cause side effects such as nausea, diarrhoea, headaches or sleep problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking the medicine as directed usually keeps the condition under control.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Never stop the medicine without first talking to a healthcare provider.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with Hashimoto's or other autoimmune thyroid disorders may be sensitive to iodine and should ask which foods, supplements and medicines to avoid.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women need more iodine in pregnancy and should discuss their needs with a provider.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone with side effects should talk to a GP or pharmacist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Untreated hypothyroidism or the wrong medicine amount can raise the risk of heart problems, including coronary heart disease and heart failure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can raise the risk of bone problems such as osteoporosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can contribute to high cholesterol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe untreated disease can rarely lead to myxoedema coma.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In pregnancy it can cause high blood pressure, premature birth and miscarriage.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated disease in pregnancy can also cause birth defects and slow the baby's growth and development.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment usually helps prevent pregnancy complications.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people can live a normal life with treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lifelong medicine and regular blood checks are part of long-term management.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests become less frequent once the right amount of medicine is found.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnancy needs extra care and the medicine amount often changes during pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups and charities offer information and peer support.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a GP if you think you may have an underactive thyroid, since symptoms overlap with other conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell your GP if you are pregnant or planning pregnancy and have an underactive thyroid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to your GP or pharmacist about any side effects from treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to a healthcare provider before stopping medicine.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is hypothyroidism?",
+   "claim": "It is a condition where the thyroid does not make enough hormone, slowing many body functions.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the common symptoms of an underactive thyroid?",
+   "claim": "Common symptoms include tiredness, weight gain, feeling cold, constipation, dry skin and low mood.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes hypothyroidism?",
+   "claim": "The most common cause is Hashimoto's disease, an autoimmune condition; other causes include thyroid surgery, radiation and certain medicines.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is hypothyroidism diagnosed?",
+   "claim": "Doctors use symptoms, a physical exam and blood tests such as TSH and T4.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is hypothyroidism treated?",
+   "claim": "It is treated with medicine that replaces the missing thyroid hormone, usually levothyroxine.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do I need treatment for life?",
+   "claim": "Treatment is usually lifelong to keep symptoms from returning.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can I stop my thyroid medicine if I feel better?",
+   "claim": "No, never stop without speaking to your healthcare provider.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can hypothyroidism affect pregnancy?",
+   "claim": "Yes, untreated it raises risks such as miscarriage, premature birth and high blood pressure.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is hypothyroidism dangerous?",
+   "claim": "It is not usually serious with the right treatment, but untreated severe disease can rarely become life-threatening.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is at higher risk of hypothyroidism?",
+   "claim": "Women, people over 60 and those with a family history or certain autoimmune conditions are at higher risk.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Prevalence in India or South Asia",
+  "Prevention measures",
+  "Specific diet or lifestyle advice",
+  "Emergency warning signs of myxoedema coma beyond it being an emergency",
+  "Management in children and newborns beyond naming congenital hypothyroidism",
+  "Subclinical hypothyroidism"
+ ],
+ "aliases": [
+  "underactive thyroid"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 29
+ }
+}

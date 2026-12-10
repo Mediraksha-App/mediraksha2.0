@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"Being an adult\" is listed as a risk factor; the notes only say chronic pancreatitis mainly affects adults.",
+   "fix": "Word it as \"Chronic pancreatitis mainly affects adults\" rather than as a risk factor."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"sepsis, a dangerous reaction to infection\" is a plain-language gloss that the notes do not define.",
+   "fix": "Keep it only if confident it is accurate, or drop the gloss and use the term alone."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Section subheadings repeat (\"Acute pancreatitis\" and \"Chronic pancreatitis\" appear several times) so the headings are not distinguishing.",
+   "fix": "Optional: make headings more specific, for example \"Acute pancreatitis: symptoms\" and \"Acute pancreatitis: causes\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, emergency signs and numbers match the notes, and the emergency signs and 112 line are present, with only minor wording points.",
+ "reviewed_at": "2026-12-09T17:30:28.216Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

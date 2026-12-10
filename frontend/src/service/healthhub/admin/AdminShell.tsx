@@ -8,6 +8,7 @@ import type { AdminMe } from "../api";
 
 const TABS = [
   { to: "/healthhub/admin", label: "Review queue", match: (p: string) => p === "/healthhub/admin" },
+  { to: "/healthhub/admin/pipeline-drafts", label: "Clinical previews", match: (p: string) => p.startsWith("/healthhub/admin/pipeline-drafts") },
   { to: "/healthhub/admin/articles", label: "All articles", match: (p: string) => p.startsWith("/healthhub/admin/articles") },
   { to: "/healthhub/admin/updates", label: "Updates", match: (p: string) => p.startsWith("/healthhub/admin/updates") },
   { to: "/healthhub/admin/discovery", label: "Discovery", match: (p: string) => p.startsWith("/healthhub/admin/discovery") },

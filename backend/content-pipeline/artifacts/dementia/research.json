@@ -1,0 +1,831 @@
+{
+ "slug": "dementia",
+ "name": "Dementia",
+ "category": "neurological",
+ "researched_at": "2026-12-09T17:45:32.128Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Dementia",
+   "url": "https://medlineplus.gov/dementia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13683,
+   "content_hash": "e42146294b1e5bf3",
+   "published": "2025-03-19",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Dementia",
+   "url": "https://www.nhs.uk/conditions/dementia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4866,
+   "content_hash": "706c7370107b441a",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Dementia",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 16175,
+   "content_hash": "29ea4cfdfb4e94ff",
+   "published": "2026-10-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Alzheimer's disease",
+   "url": "https://www.nhs.uk/conditions/alzheimers-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 30000,
+   "content_hash": "203d9ccdbf50bbd8",
+   "published": "2024-07-04",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Dementia is a loss of mental functions, such as memory, language, problem solving and attention, severe enough to disrupt daily life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not a normal part of ageing, even though it is more common after age 65.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is caused by many different diseases and injuries that damage the brain and it gets worse over time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In 2021 an estimated 57 million people worldwide lived with dementia, over 60% of them in low- and middle-income countries.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There are nearly 10 million new cases every year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dementia is currently the fifth leading cause of death worldwide and a major cause of disability and dependence in older people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Around half of its global cost comes from care given by family and friends, who provide on average about 5 hours of care and supervision a day.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women are disproportionately affected, with higher disease burden and mortality, and they provide about 70% of care hours.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lack of awareness leads to stigma and barriers to diagnosis and care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dementia affects carers, families and society as well as the person with the illness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The most common forms are neurodegenerative diseases in which brain cells stop working or die.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In Alzheimer's disease, beta-amyloid protein clumps into plaques between brain cells and tau protein forms tangles inside nerve cells.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Connections between nerve cells are also lost in Alzheimer's disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In Alzheimer's the brain chemical messenger acetylcholine is particularly low and different brain areas shrink over time, with memory areas affected first.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The Alzheimer's process begins many years before symptoms appear.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vascular dementia involves changes to the brain's blood supply, often from stroke or hardening of the arteries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In frontotemporal disorders, frontal lobe changes lead to behaviour symptoms and temporal lobe changes lead to language and emotional problems.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Alzheimer's disease is the most common form, thought to contribute to 60 to 70% of cases.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lewy body dementia involves abnormal protein deposits and brings movement symptoms along with dementia.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Frontotemporal dementia involves degeneration of the frontal and temporal brain areas.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vascular dementia is linked to the brain's blood supply.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mixed dementia is a combination of two or more types, such as Alzheimer's and vascular dementia.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Boundaries between forms are not always clear, and mixed forms often occur together.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other conditions that can cause dementia or similar symptoms include Creutzfeldt-Jakob disease, Huntington's disease, chronic traumatic encephalopathy and HIV-associated dementia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dementia can also develop after stroke, with some infections, from harmful alcohol use, after repeated brain injuries or from nutritional deficiencies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young-onset dementia, with symptoms starting before 65, accounts for up to 9% of cases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early or young-onset Alzheimer's can affect people from around age 40.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact trigger of Alzheimer's disease is not known.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dementia is caused by several diseases that damage the brain over time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Down's syndrome raises Alzheimer's risk because the same genetic changes can lead to amyloid plaque build-up.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a few families Alzheimer's is caused by inheriting a single gene.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Ageing is the biggest risk factor.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alzheimer's likelihood doubles every 5 years after 65.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An estimated 1 in 14 people over 65 and 1 in 6 over 80 are affected by Alzheimer's disease and other dementias.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking raises risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "High blood pressure raises risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes or uncontrolled diabetes raises risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heavy or harmful alcohol use raises risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having close family members with dementia raises risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Obesity, high cholesterol, depression, vision and hearing loss, poor sleep, traumatic brain injury and stroke are linked to risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physical inactivity, social isolation, low education and air pollution increase risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A severe head injury may raise Alzheimer's risk, but more research is needed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poverty and unequal access to employment and health care also influence risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Forgetfulness is often the first symptom.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People may get lost in familiar places, use odd words for familiar things, forget family names or need help with tasks they used to do alone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early signs include losing things, losing track of time, trouble solving problems, following conversations or finding words, and misjudging distances.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mood and behaviour changes, such as anxiety, sadness, anger, personality change, apathy or withdrawal, can appear before memory problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some types cause balance and movement problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In middle-stage Alzheimer's, confusion, wandering, repetitive or impulsive behaviour, delusions, hallucinations, sleep disturbance and speech problems appear.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In later stages, people may not recognise family, and may have trouble eating, swallowing and moving, lose bladder and bowel control, lose speech and become aggressive or restless.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dementia stages range from mild to severe, where the person depends fully on others for care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms vary from person to person and usually worsen over time.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections, stroke, delirium or certain medicines can make symptoms worse.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Someone with Alzheimer's whose symptoms are getting worse rapidly should be seen by a doctor, as treatable causes may be behind it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Risk of the person hurting themselves or others is a situation needing careful professional management.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no single test that can diagnose Alzheimer's disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Providers use a medical history, physical exam, tests of thinking, memory and language, and sometimes blood tests, genetic tests and brain scans.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A mental health evaluation checks whether a mental disorder contributes to symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A GP asks about concerns, checks general health, may order blood tests, reviews medicines and sets memory and thinking tasks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A GP may refer to a specialist such as an old-age psychiatrist, geriatrician or neurologist, often in a memory clinic.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Memory test scores can be influenced by education level and should never be used alone to diagnose dementia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "CT or MRI brain scans may be used to rule out other causes and look for damage.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Confirming a diagnosis may take several appointments over many months.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Memory problems can also come from depression, anxiety, stress, medicines, alcohol or drugs, hormonal problems or nutritional deficiencies.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A timely diagnosis gives the best chance to prepare and plan and to access treatment and support.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure for most dementias, including Alzheimer's and Lewy body dementia.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment aims to maintain mental function longer, manage behaviour symptoms and slow symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cholinesterase inhibitor medicines can temporarily improve some symptoms in early to mid-stage Alzheimer's disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Common side effects of those medicines include nausea, vomiting and loss of appetite, which usually ease after about two weeks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Memantine, which blocks the brain chemical glutamate, is used for moderate or severe Alzheimer's or when other medicines cannot be tolerated.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines for blood pressure and cholesterol can prevent further brain damage in vascular dementia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines can also treat anxiety, depression, sleep problems and muscle stiffness, but some cause strong side effects in people with dementia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Non-drug approaches should be tried first for distressing behaviour; antipsychotic medicines are used only when clearly needed, with caution, closely supervised and for the shortest time.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antidepressants can help severe depression if lifestyle and social changes do not, but should not be the first option.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Non-drug options include rehabilitation, psychoeducation, physical activity, social engagement, cognitive stimulation and carer support.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cognitive stimulation therapy uses group activities to improve memory and problem solving.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cognitive rehabilitation works with a therapist and a relative toward a personal goal, using the parts of the brain that still work.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reminiscence and life story work can improve mood and wellbeing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Occupational therapy, speech therapy, counselling and music or art therapy can all help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "No proven way to prevent dementia has been found, but healthy living may influence some risk factors.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being physically active, not smoking and avoiding harmful alcohol use can reduce risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A healthy balanced diet and healthy weight can reduce risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Managing blood pressure, cholesterol and blood sugar can reduce risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Using hearing aids where needed and cutting air pollution exposure may help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying mentally and socially active may help lower risk, for example through reading, languages, music, volunteering and hobbies.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Brain-training games improve thinking over the short term, but it is not shown whether they prevent dementia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reducing risk also needs supportive policies and systems, not only individual action.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Swallowing problems can lead to inhaling food into the lungs and frequent chest infections.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Difficulty eating and reduced appetite are common later on.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines for dementia and distressing behaviour have serious side effects.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with dementia are often denied basic rights, and physical and chemical restraints are widely used in care settings in many countries.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Alzheimer's is life-limiting, though many people die of another cause, and people can live several years after symptoms start.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with Alzheimer's need palliative care, including support for families.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Staying active, eating healthily, avoiding smoking and alcohol, and attending regular check-ups help manage symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Writing down tasks and appointments, keeping hobbies and spending time with friends and family can help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Planning ahead matters, including naming trusted people, making an advance care plan and carrying ID with emergency contacts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The weeks to months after diagnosis are a good time to think about legal, financial and healthcare matters.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Changes to the home can help someone move around and remember daily tasks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Caring for someone with dementia can affect the carer's health, so carers should ask for help, take breaks and use stress management.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Support groups, charities and research participation are available.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a GP if you are worried about your memory or planning and organising, and encourage others to go and offer to accompany them.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having someone who knows you attend helps describe the changes noticed.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is dementia a normal part of ageing?",
+   "claim": "No; it is more common with age but is a serious disorder, not an inevitable part of getting older.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is the difference between dementia and Alzheimer's disease?",
+   "claim": "Dementia is the broad syndrome, and Alzheimer's is its most common cause, behind about 60 to 70% of cases.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can dementia be cured?",
+   "claim": "There is no cure for most types, but treatment and support can help.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can dementia be prevented?",
+   "claim": "No proven way exists, but healthy habits and managing health conditions may lower risk.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What are the early signs of dementia?",
+   "claim": "Forgetting recent events, losing things, confusion, trouble with words or decisions, and mood changes.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is Alzheimer's diagnosed?",
+   "claim": "No single test exists; doctors use history, memory tests, other tests and sometimes brain scans.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Alzheimer's share of cases",
+   "detail": "WHO says 60 to 70% of dementia cases; MedlinePlus and NHS say only that it is the most common form.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Under-65 share of Alzheimer's",
+   "detail": "NHS Alzheimer's pages give two different proportions of early-onset cases (about 1 in 13 on one page and about 1 in 20 on another); WHO says up to 9% of dementia cases are young-onset.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific dementia information.",
+  "The NHS dementia hub page (S2) supplies only navigation links, not medical content.",
+  "No page covers emergency warning signs in detail.",
+  "Detailed life expectancy figures are not provided."
+ ],
+ "aliases": [
+  "senility"
+ ],
+ "stats": {
+  "claims": 102,
+  "multi_source": 32
+ }
+}

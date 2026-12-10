@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment / faq",
+   "problem": "'Radiotherapy is often named as the main treatment' and the FAQ 'Radiotherapy is often the main treatment' are slightly firmer than the notes. Only one source ranks radiotherapy first, and the other does not rank the options.",
+   "fix": "Say 'one source names radiotherapy as the main treatment' in plain words, for example 'Radiotherapy is sometimes described as the main treatment', and keep the FAQ consistent with that."
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "'Details of the formal stages are not covered here' is meta wording aimed at the reader.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'A clinical nurse specialist is usually your main contact' describes a UK care arrangement that may not apply in India.",
+   "fix": "Reword to a named member of the care team, such as a specialist nurse."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Writing the DES years as 'nineteen forty and nineteen seventy-one' is awkward to read.",
+   "fix": "Say 'a medicine prescribed decades ago, in the mid-twentieth century', or keep the years only if the style rules allow plain years."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "All claims trace to the notes, the HPV, age and treatment conflicts are stated openly, and symptoms and see-a-doctor advice are complete; only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T07:07:25.879Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

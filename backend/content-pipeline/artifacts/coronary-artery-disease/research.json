@@ -1,0 +1,983 @@
+{
+ "slug": "coronary-artery-disease",
+ "name": "Coronary Artery Disease",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-04T17:56:36.835Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Coronary heart disease - NHS",
+   "url": "https://www.nhs.uk/conditions/coronary-heart-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 30000,
+   "content_hash": "09d469f1254d9380",
+   "published": "2024-01-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Cardiovascular diseases - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 15094,
+   "content_hash": "ec443faeaa4cae42",
+   "published": "2025-07-31",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Coronary Artery Disease - MedlinePlus",
+   "url": "https://medlineplus.gov/coronaryarterydisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 11372,
+   "content_hash": "ed0e11f9de78ab7f",
+   "published": "2026-07-31",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Coronary artery disease affects the arteries that carry blood and oxygen to the heart muscle.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is a major cause of death in the UK and worldwide.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is the most common type of heart disease in the United States and a leading cause of death in both men and women.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When the coronary arteries are damaged or diseased, the heart does not get the blood it needs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coronary heart disease is one of the conditions grouped under cardiovascular diseases, which are disorders of the heart and blood vessels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cardiovascular diseases are the leading cause of death worldwide, and heart attacks and strokes account for most of those deaths.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The condition cannot be cured, but treatment can control symptoms and lower the chance of problems such as heart attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The heart is a fist-sized muscle that pumps blood around the body, and it has its own blood supply through the coronary arteries on its surface.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Fatty deposits build up on the inner walls of the coronary arteries, narrowing them and restricting blood flow to the heart muscle.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The build-up process is called atherosclerosis, and the fatty deposits are called atheroma or plaque.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Plaque is a waxy, sticky mix of fat, cholesterol, calcium and other blood materials.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The disease develops slowly over many years as plaque keeps growing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Over time the narrowing can partly or fully block blood and oxygen from reaching the heart.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blood clot forming in a coronary artery cuts off blood supply to the heart muscle and usually leads to a heart attack.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chemicals in cigarette smoke can damage the lining of the coronary arteries, which leads to furring of the arteries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoke makes the heart work faster and raises the chance of blood clots.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High blood sugar can thicken the lining of blood vessels, which may restrict blood flow.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Obstructive disease means a large coronary artery is narrowed by half or more, which greatly reduces blood flow.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nonobstructive disease means a large coronary artery is narrowed by less than half.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coronary microvascular disease affects the heart's tiny blood vessels and is more common in women.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The usual cause is a build-up of fatty deposits in the arteries around the heart.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Atherosclerosis can be driven by lifestyle factors such as smoking and regularly drinking too much alcohol.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blood clot (thrombosis) in a coronary artery can block blood supply and cause a heart attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The effects of unhealthy behaviours show up as raised blood pressure, blood sugar and blood fats, and as overweight or obesity.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Underlying social and economic forces such as urbanisation, population ageing, poverty, stress and inherited factors also contribute to heart and blood vessel disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking is a major risk factor for coronary heart disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High blood pressure strains the heart and raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes or high blood sugar raises risk and can more than double the chance of developing the disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not exercising regularly raises the risk because fatty deposits can build up more easily.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of heart disease raises the risk, especially a parent or sibling affected before age 50.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High lipoprotein(a), a fat-and-protein combination made in the liver, is a known risk factor and its level is inherited.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lipoprotein(a) is not routinely measured, but testing is recommended for people at moderate or high cardiovascular risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A diet high in saturated fat raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The risk rises with age, and men tend to develop the disease earlier than women.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unhealthy diet, harmful alcohol use and air pollution are named as important behavioural and environmental risk factors for heart disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol is linked with atherosclerosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms are chest pain or tightness, shortness of breath, and unusual tiredness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Discomfort can spread to the neck, jaw, shoulders or arms, and some people feel faint or sick.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have no symptoms at all before the disease is diagnosed.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people only find out when they have a heart attack or their heart suddenly stops.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Partly blocked arteries can cause angina, a chest pain that may feel like mild indigestion or a heavy, tight feeling in the centre of the chest.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Angina is often triggered by physical activity or stress, and usually settles with rest or a nitrate medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms often start or worsen with activity or stress, ease with rest, and can get worse over time as plaque builds.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart attack discomfort is similar to angina but stronger and longer lasting, and it is not usually relieved by a nitrate medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A heart attack can feel like indigestion, with heaviness in the chest, stomach ache or heartburn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A silent heart attack with no symptoms can happen and is more common in older people and people with diabetes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Women are more likely than men to have breathlessness, nausea, vomiting, and back or jaw pain during a heart attack.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Chest pain or discomfort that does not go away, or that happens at rest, may signal a heart attack and needs emergency help right away.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart attack warning signs include chest pain spreading to the arms, jaw, neck, back or stomach, with sweating, nausea, breathlessness or light-headedness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart pains lasting longer than 15 minutes may be the start of a heart attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A cold sweat and turning pale are also described as heart attack signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A heart attack can happen at any time, including at rest, and can be fatal if not treated straight away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden weakness of the face, arm or leg on one side, confusion, trouble speaking or seeing, loss of balance, or a severe headache with no known cause point to a stroke and need immediate care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number (112 in India) immediately if you think someone is having a heart attack or stroke.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor starts with a risk assessment covering medical history, family history, lifestyle and blood pressure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests check cholesterol and blood sugar, and fasting beforehand may be requested for the cholesterol test.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Further tests used to confirm the disease include an ECG, echocardiogram, chest X-ray and coronary angiogram.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other tests used for heart problems include exercise stress tests, MRI and CT scans, and a myocardial perfusion scan.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The doctor may use a risk calculator to estimate the chance of a heart attack or stroke over the next ten years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A coronary angiogram, a type of X-ray of the blood vessels, is used to decide whether someone is suitable for angioplasty or bypass surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Detecting heart and blood vessel disease early lets counselling and medicines begin sooner, and risk markers can be measured in primary care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment combines lifestyle changes, medicines and, in some cases, procedures or surgery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The plan depends on which arteries are affected, how much blood flow is blocked and what other health conditions the person has.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes include regular exercise, healthier eating and stopping smoking.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stopping smoking after a heart attack quickly lowers the chance of another to near that of a non-smoker.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines aim to lower blood pressure, widen arteries, prevent clots, reduce cholesterol or control blood sugar.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood-thinning medicines such as aspirin and clopidogrel help prevent clots and lower heart attack risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be taken to prevent a heart attack unless coronary heart disease has been diagnosed or a doctor has advised it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Statins lower LDL cholesterol by slowing its production in the liver, making a heart attack less likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not every statin suits everyone, so a person may need to try more than one.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Beta blockers slow the heartbeat and are often used for angina and high blood pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nitrates relax and widen blood vessels, easing heart pain, and can cause headache, dizziness and flushing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "ACE inhibitors and angiotensin receptor blockers lower blood pressure and ease the heart's workload, and kidney function is checked with regular blood tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "ACE inhibitors can cause a dry cough, and receptor blockers are often used instead because they do not.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Calcium channel blockers relax artery walls to lower blood pressure, and diuretics remove extra water and salt through urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart medicines should not be stopped suddenly without a doctor's advice because symptoms may get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some heart medicines have side effects, so it may take time to find the one that suits a person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Angioplasty uses a small balloon to open a narrowed artery, and a metal mesh stent is usually left in to hold it open.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drug-releasing stents help stop the artery narrowing again.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Angioplasty can be planned for angina or done urgently during a heart attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bypass surgery grafts a blood vessel around a narrowed or blocked section so blood can get around it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A heart transplant may occasionally be needed when the heart is severely damaged or failing and medicines are not working.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cardiac rehabilitation is part of treatment to improve quality of life and help prevent future heart problems.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Procedures or surgery are considered when arteries are narrow or when symptoms cannot be controlled with medicines.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Eating a balanced diet low in saturated fat and high in fibre, with plenty of fruit, vegetables and whole grains, lowers risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limiting salt helps keep blood pressure down.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Foods high in saturated fat such as fatty meat, butter, ghee, cream and cakes raise bad cholesterol and are best limited.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unsaturated fats from oily fish, nuts, seeds, avocados and plant oils are part of a balanced diet.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Too much sugar can raise the chance of diabetes, which greatly raises heart disease risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular physical activity strengthens the heart, lowers cholesterol and helps keep blood pressure healthy.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aerobic activities such as walking, swimming and dancing make the heart work harder and keep it healthy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Giving up smoking and avoiding second-hand smoke helps prevent the disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight and limiting alcohol reduce risk.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Managing stress and getting enough good-quality sleep may help lower risk or slow progress.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Controlling blood cholesterol and blood sugar helps prevent the disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most cardiovascular disease can be prevented by tackling behavioural and environmental risk factors.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healthy-choice policies and cleaner air are described as essential for supporting healthy behaviour at population level.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping the heart healthy also lowers the risk of stroke and dementia.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Reduced blood flow can lead to angina.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A heart attack can permanently damage heart muscle and can be fatal if not treated quickly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart failure can occur when the heart is too weak to pump enough blood, causing fluid in the lungs and breathing difficulty.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart failure can come on suddenly or develop gradually.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Arrhythmia, a problem with heart rate or rhythm, can also result.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The heart can suddenly stop beating (cardiac arrest).",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inactivity can also affect the brain arteries and lead to stroke.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "It is possible to lead a full life after a heart attack, angioplasty or heart surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cardiac rehabilitation helps recovery after a heart attack or heart failure and is tailored to age, fitness and other health issues.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rehab programmes usually run as weekly sessions over several weeks, with group, online or home options.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who attend rehab have a lower risk of another heart attack and of hospital admission, and report better wellbeing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rehab covers suitable physical activity, education on managing the condition and medicines, relaxation and stress management, and support for anxiety and low mood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sexual activity can usually resume once the person feels well enough, and problems may come from the condition, worry or medicine side effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people can return to work after heart surgery, though some may need to avoid heavy physical work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Self care helps people with long-term conditions live longer with less pain, anxiety and fatigue.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups let people with heart conditions and their carers meet others in similar situations.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being open with family and friends about feelings helps, and it is fine to ask for time alone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with heart and blood vessel disease need continued access to appropriate medicines and technology.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you are at risk of heart disease so a risk assessment can be done.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talk with a provider about your personal risk of heart attack or stroke.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek emergency help at once for chest pain that persists or occurs at rest.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get medical advice before stopping heart medicines or starting aspirin on your own.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden stroke symptoms need immediate medical care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "The NHS page notes that ghee, a butter often used in Indian cooking, is a food high in saturated fat that is best limited.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Can coronary artery disease be cured?",
+   "claim": "It cannot be cured, but treatment can manage symptoms and reduce the chance of heart attack.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What is the difference between angina and a heart attack?",
+   "claim": "Angina is temporary chest discomfort that eases with rest or nitrates, while heart attack pain is usually more severe, lasts longer and is not usually relieved by nitrates.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can you have coronary artery disease without symptoms?",
+   "claim": "Yes, some people have no symptoms until a heart attack or sudden cardiac arrest.",
+   "src": [
+    "S1",
+    "S3",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes coronary artery disease?",
+   "claim": "Plaque made of fat, cholesterol and calcium builds up in the coronary arteries and narrows them.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is more likely to develop it?",
+   "claim": "People who smoke, are inactive, overweight, or have high blood pressure, high cholesterol, diabetes or a family history are more likely to develop it.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "Doctors assess risk, check blood pressure and blood tests, then may use ECG, echocardiogram, angiogram and other scans.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "Risk can be lowered by healthy eating, activity, not smoking, healthy weight and controlling cholesterol and blood sugar.",
+   "src": [
+    "S1",
+    "S3",
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I take aspirin to prevent a heart attack?",
+   "claim": "Aspirin should only be taken for prevention if coronary heart disease has been diagnosed or a doctor advises it.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What does a stent do?",
+   "claim": "A stent is a metal mesh tube placed in a narrowed artery to hold it open after balloon angioplasty.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Does cardiac rehabilitation help?",
+   "claim": "People who attend have a lower risk of another heart attack and hospital admission and better quality of life.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is the disease more common in men or women?",
+   "claim": "Men tend to develop it earlier in life than women, and microvascular disease is more common in women.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Duration of heart pain suggesting a heart attack",
+   "detail": "NHS says angina usually passes in under 10 minutes and heart pain beyond 15 minutes may be a heart attack, while MedlinePlus advises emergency help for chest discomfort that does not go away or occurs at rest without giving a time limit.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Statistics on how common coronary artery disease is in India or South Asia",
+  "India-specific guidance or services",
+  "Recommended amounts of exercise or diet limits in a form suitable for India (doses and amounts deliberately not recorded)",
+  "Long-term survival outlook figures"
+ ],
+ "aliases": [
+  "coronary heart disease",
+  "CHD",
+  "CAD",
+  "ischaemic heart disease",
+  "coronary arteriosclerosis",
+  "coronary atherosclerosis"
+ ],
+ "stats": {
+  "claims": 124,
+  "multi_source": 36
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"A pharmacist or doctor can tell you what it is likely to be\" - notes only say a pharmacist can look at the rash.",
+   "fix": "Optional: say a pharmacist can look at the rash and advise whether to see a doctor."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "FAQ says \"Many cases clear with products bought without a prescription\" without limiting to athlete's foot and jock itch as the notes do.",
+   "fix": "Optional: name athlete's foot and jock itch."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article stays within the notes, states that no emergency signs are listed, and has no doses or cure promises; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T18:06:19.487Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

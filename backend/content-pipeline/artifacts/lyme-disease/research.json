@@ -1,0 +1,689 @@
+{
+ "slug": "lyme-disease",
+ "name": "Lyme disease",
+ "category": "infectious",
+ "researched_at": "2026-12-05T09:00:23.486Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Lyme Disease",
+   "url": "https://medlineplus.gov/lymedisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 10112,
+   "content_hash": "2399caeff53ca34f",
+   "published": "2024-06-25",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Lyme disease",
+   "url": "https://www.nhs.uk/conditions/lyme-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 7397,
+   "content_hash": "7abb754dd465cc20",
+   "published": "2025-06-03",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Lyme disease is a bacterial infection passed to people by the bite of an infected tick.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is usually easier to treat when it is found early.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prompt treatment helps people recover quickly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If untreated, the infection can spread to the joints, heart and nervous system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Borreliosis is another name for the illness.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Infected ticks pass the bacteria to a person when they bite.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The tick usually has to stay attached for more than a day before it can pass on the bacterium.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ticks can attach anywhere on the body but are often found in hidden spots such as the groin, armpits and scalp.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ticks do not jump or fly; they cling to skin of people or animals that brush past them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After biting, a tick feeds on blood for a few days and then drops off.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated infection can spread to joints, heart and nervous system, causing later problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most tests look for antibodies the body makes against the infection, and these can take several weeks to appear.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Illness is described in stages: early symptoms such as rash and flu-like signs, and later spread to joints, heart and nerves.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A long-lasting condition after treatment is called post-treatment Lyme disease syndrome.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The disease is caused by bacteria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In the United States the bacterium is usually Borrelia burgdorferi.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is spread by blacklegged (deer) ticks in the United States.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not every tick carries the bacteria that cause Lyme disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Living in or visiting areas where blacklegged ticks live raises risk; named US regions include the Northeast, mid-Atlantic, upper Midwest and Pacific coast.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most tick bites happen in warmer months when ticks are active and people spend time outdoors.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bites can also happen outside those months when temperatures are unusually warm or the winter is mild.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Grassy, brushy and wooded areas are places where ticks live.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ticks are also sometimes found in urban parks and gardens.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tick bites are not always painful, so a tick may go unnoticed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Delayed treatment makes severe later symptoms more likely.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A red rash called erythema migrans is common; most people with Lyme disease get it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash grows larger over several days, may feel warm, and is usually neither painful nor itchy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash can clear in parts and then look like a bull's-eye.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A round or oval rash around the bite is a possible early symptom in some people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash can be flat or slightly raised and looks pink, red or purple on white skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "On brown and black skin the rash is harder to see and may look like a bruise.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early symptoms begin within a few days to a few weeks after the bite.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever, chills, headache and tiredness can occur early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Muscle and joint aches can occur early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swollen lymph nodes can occur early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Later symptoms can include severe headaches and neck stiffness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "More rashes on other parts of the body can appear if untreated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Facial palsy, which is weakness and drooping of facial muscles, can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Arthritis with severe joint pain and swelling, especially in the knees and other large joints, can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain that comes and goes in tendons, muscles, joints and bones can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart palpitations and an irregular heartbeat called Lyme carditis can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dizziness or shortness of breath can occur in episodes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inflammation of the brain and spinal cord can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nerve pain, shooting pains, numbness or tingling in hands or feet can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart problems and trouble with memory or concentration can appear months or years later.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Neither page lists a specific emergency sign, but severe headache with neck stiffness, heart rhythm problems, dizziness or breathlessness are described as possible later symptoms needing medical attention.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health provider weighs symptoms, the chance of exposure to infected ticks, the chance of other illnesses with similar symptoms, and lab results.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early testing may miss the infection because antibodies take weeks to develop, so repeat testing may be needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lyme disease can be hard to diagnose because other conditions share its symptoms and there is not always an obvious rash.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Two types of blood test can help confirm or rule out the disease but may be unreliable in early stages.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor will ask about symptoms, any rash and known recent tick bites.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Telling the doctor about recent time in forests or grassy areas is useful.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some websites sell tests and treatments not backed by scientific evidence, so a doctor should be consulted first.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Lyme disease is treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The earlier treatment starts, the better the chance of quick, full recovery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The antibiotic chosen depends on the symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The antibiotic course should be finished even if the person feels better.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with severe symptoms may be referred to a hospital specialist for antibiotics given into a vein.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people get better after antibiotics, though it can take months for some.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Persistent symptoms after treatment may lead to specialist referral and more blood tests.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoid areas where ticks live, such as grassy, brushy or wooded places.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "When hiking, walk in the middle of the trail to avoid brush and grass.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use insect repellent; the US page names regulator-registered products with ingredients such as DEET, picaridin, IR3535, oil of lemon eucalyptus or para-menthane-diol, and says to follow label instructions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Repellent containing DEET is described as best.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clothing and gear can be treated with a permethrin repellent.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear light-coloured clothing so ticks are easy to see.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cover skin with long sleeves and long trousers, tucking the shirt into trousers and trousers into socks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check yourself, children and pets daily for ticks after being outdoors.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Showering and washing and drying clothes at high temperature after being outside is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Remove a tick quickly using fine-tipped tweezers or a tick-removal tool, gripping close to the skin and pulling slowly upwards without squeezing it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After removal, dispose of the tick and clean the bite with antiseptic or soap and water.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a tick is removed, the chance of becoming ill is low and nothing more is needed unless a rash or illness appears.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated infection can spread to joints, heart and nervous system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have pain, fatigue or difficulty thinking lasting beyond six months after treatment, called post-treatment Lyme disease syndrome.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A few treated people have tiredness, aches and low energy that can last for years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lingering symptoms are often compared to fibromyalgia and chronic fatigue syndrome.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joint pain and swelling, nerve problems, heart problems and memory or concentration trouble can arise months or years later.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people improve with time, though it can take several months to feel better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Researchers do not know why some people develop lasting symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no proven treatment for lasting symptoms and long-term antibiotics have not been shown to help, but symptoms can be managed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no agreed treatment for long-lasting symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors may offer support such as a care needs assessment or a note asking school or employer for a gradual return to activities.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek an urgent appointment if you were bitten by a tick, or visited a tick-risk area in the past three months, and feel unwell with flu-like symptoms or have a round or oval rash.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If symptoms return or do not improve after antibiotics, speak to a doctor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you still feel unwell after treatment, contact your health provider about managing symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is Lyme disease?",
+   "claim": "A bacterial infection spread by the bite of an infected tick.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long must a tick be attached to spread Lyme disease?",
+   "claim": "Usually more than 24 hours.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What does the Lyme rash look like?",
+   "claim": "A growing red, oval or round rash that is usually not painful or itchy and may look like a bull's-eye; on dark skin it may look like a bruise.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is Lyme disease treated?",
+   "claim": "With antibiotics, started as early as possible.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can early blood tests miss Lyme disease?",
+   "claim": "Yes, because antibodies take weeks to develop, so retesting may be needed.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How do I remove a tick?",
+   "claim": "Use fine-tipped tweezers or a removal tool, grip close to the skin, pull slowly upwards without squeezing, then clean the bite.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can Lyme disease be prevented?",
+   "claim": "Risk can be lowered by avoiding tick habitats, using repellent, covering skin, checking for ticks and removing them quickly.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why do some people still feel unwell after treatment?",
+   "claim": "The cause is not known; this is called post-treatment Lyme disease syndrome and has no proven treatment.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Timing of early symptoms",
+   "detail": "One page says early symptoms start 3 to 30 days after the bite; the other says the rash usually appears within 1 to 4 weeks but can appear up to 3 months after.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Duration of lasting symptoms",
+   "detail": "One page describes symptoms lasting more than 6 months after treatment; the other says some people have symptoms lasting for years.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Neither page lists a clear emergency warning sign checklist.",
+  "India or South Asia information is not covered.",
+  "Tick-borne risk outside the US and UK is not covered.",
+  "Whether a vaccine is available is not covered."
+ ],
+ "aliases": [
+  "borreliosis"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 18
+ }
+}

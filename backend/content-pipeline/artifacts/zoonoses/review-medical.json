@@ -1,0 +1,42 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The lines 'Ask a doctor about testing and treatment if you are unwell after contact with animals' and 'Ask a doctor about treatment if you become unwell after contact with animals' are repeated several times across the diagnosis, treatment and when-to-seek-care parts.",
+   "fix": "Keep one instance of this advice and remove the duplicates."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The gap that no information covers treatment of individual zoonotic infections is not stated plainly; the section moves straight to drug resistance.",
+   "fix": "Add a plain line that treatment depends on the specific infection and is not covered here, then keep the advice to ask a doctor."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Take extra care if someone at home is pregnant, older, very young or has a weak immune system' turns a statement about higher risk of severe illness into household advice not given in the notes.",
+   "fix": "Keep it as a risk statement: these groups may be at higher risk of severe illness."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "'Symptoms are given only for single diseases, such as bird flu' reads as a comment about sources rather than reader-facing information.",
+   "fix": "Rephrase, e.g. 'Symptoms depend on the specific disease, such as bird flu.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The notes give no advice on what to do after an animal bite; the article correctly does not invent any, but a reviewing clinician may wish to add sourced bite/rabies guidance in future."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The notes give no advice on what to do after an animal bite; the article correctly does not invent any, but a reviewing clinician may wish to add sourced bite/rabies guidance in future."
+ ],
+ "summary": "The article closely follows the notes with no unsupported medical claims; only minor repetition and wording fixes are suggested.",
+ "reviewed_at": "2026-12-10T06:13:07.328Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

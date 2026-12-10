@@ -1,0 +1,620 @@
+{
+ "slug": "leptospirosis",
+ "name": "Leptospirosis",
+ "category": "infectious",
+ "researched_at": "2026-12-10T07:03:02.691Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Leptospirosis (Weil's disease)",
+   "url": "https://www.nhs.uk/conditions/leptospirosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 3585,
+   "content_hash": "571024fec02e2a51",
+   "published": "2023-06-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Leptospirosis (CDC)",
+   "url": "https://www.cdc.gov/leptospirosis/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 9937,
+   "content_hash": "56376983a9edc4d9",
+   "published": "2026-02-10",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Leptospirosis is an infection caused by bacteria that people can pick up from animals, soil or water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Leptospirosis is also called Weil's disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The disease affects people as well as many kinds of animals.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Leptospirosis occurs around the world.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people get a mild illness or none, but some people become seriously ill.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The illness may happen in two phases, starting with a fever-like phase.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person may seem to recover for a while and then fall ill again.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people go on to a more severe second phase affecting the kidneys, liver or brain lining.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The bacteria can survive in contaminated water or soil for weeks to months.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The bacteria are spread in the urine of infected animals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People can be infected when water or soil containing infected urine comes into contact with them, for example through the mouth, eyes or a cut.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Touching the blood, flesh or other body fluids of an infected animal can spread the infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating food or drinking water contaminated by infected animal urine can cause infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Animals that can carry the bacteria include rats, mice, cows, pigs and dogs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other carriers include horses, sheep, goats, cats, marine mammals and wild animals.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some infected animals show no signs of illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infected animals may keep releasing the bacteria in their urine for months or years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spread from one person to another is rare.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Catching leptospirosis from pets or from bites is very rare.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Water activities such as swimming, kayaking or fishing in rivers, lakes or creeks raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Working with animals or animal parts raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Risk often rises after hurricanes, floods or heavy rain, when animal urine washes into water.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hiking, hunting, gardening and outdoor cleaning work can increase risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Higher-risk jobs include vet work, dairy farming, butchering, slaughterhouse work and sewage or sanitation work.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Water sports while abroad in tropical areas carry a higher chance of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People experiencing homelessness or living in shelters with rodent contact may have a higher risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Some people with leptospirosis have no symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people have only mild flu-like symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A high temperature or fever is a common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Body or muscle aches can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stomach pain can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling sick or vomiting can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Redness in the whites of the eyes can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Yellowing of the skin and whites of the eyes, called jaundice, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chills or feeling hot, cold and shivery can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tiredness can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of appetite can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Yellowing of the skin may be harder to see on black or brown skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many symptoms can be mistaken for other illnesses.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Yellow skin or yellow whites of the eyes need urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being unable to pee needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swollen ankles, feet or hands need urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest pain or shortness of breath needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rash after possible exposure needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A healthcare provider can run tests to check for leptospirosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Leptospirosis is treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics should be started as early as possible once leptospirosis is suspected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early antibiotic treatment may help prevent severe illness and shorten the illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with severe illness may need more intensive care, such as hospital treatment or antibiotics given into a vein.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is important to finish the whole course of antibiotics even after feeling better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paracetamol or ibuprofen can ease aches, pains and fever.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many cases can be treated by a family doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wash your hands with soap and water after handling animals or animal products.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cover cuts and scratches with waterproof dressings.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wear protective clothing and footwear if you may be exposed through work or near contaminated water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid touching or wading in water or soil that may contain animal urine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid contact with animals that may be infected, including handling dead animals with bare hands.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vaccinating animals such as dogs against leptospirosis helps lower the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no leptospirosis vaccine for people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drink water from rivers, canals or lakes unless it has been boiled or treated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shower as soon as possible after being in water that may be infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clean any wounds as soon as possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Before water activities, check whether leptospirosis is known in that area.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "At work, use gloves, eye protection and suitable footwear, and clean and disinfect surfaces and equipment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Controlling rodents around work areas and isolating sick animals helps reduce risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment, leptospirosis can cause kidney damage or kidney failure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without treatment, it can cause liver failure and breathing problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can cause meningitis, an inflammation of the lining around the brain and spinal cord.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Leptospirosis can be fatal.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The illness usually lasts from a few days to a few weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without treatment, recovery may take several months.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor promptly if you think you might have leptospirosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you may have been exposed and develop fever, headache, sickness, diarrhoea, aches, red eyes or loss of appetite.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if you develop jaundice, a rash, cannot pee, have swelling, chest pain or breathlessness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If your animals may have leptospirosis, see a healthcare provider.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How do people catch leptospirosis?",
+   "claim": "Mostly through contact with water or soil carrying urine from infected animals, or by touching infected animal body fluids.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can leptospirosis spread between people?",
+   "claim": "Spread from one person to another is rare.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is leptospirosis treated?",
+   "claim": "It is treated with antibiotics, ideally started early.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is there a vaccine for people?",
+   "claim": "One page states there is no vaccine for people, though animals such as dogs can be vaccinated.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How common symptom-free infection is",
+   "detail": "S1 says most infected people have no symptoms or only mild flu-like ones, while S2 says only that some people have no symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes how leptospirosis is diagnosed beyond a healthcare provider running tests.",
+  "No page names specific types or forms of leptospirosis.",
+  "No page gives long-term outlook or living-with advice beyond recovery time.",
+  "No page mentions India or South Asia, so there is no India-specific context.",
+  "Navigation, reference lists and contact boilerplate on both pages were ignored."
+ ],
+ "aliases": [
+  "Weil's disease"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 30
+ }
+}

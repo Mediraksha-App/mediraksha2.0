@@ -1,0 +1,42 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"Having a relative with cancer, when that cancer is caused by an inherited condition\" reverses the note, which says relatives of a child with cancer may have a higher cancer risk if the cancer is due to an inherited condition. The hedge \"may\" is also lost.",
+   "fix": "Move it out of the child's risk list and state it as written: relatives of a child whose cancer is due to an inherited condition may have a higher cancer risk."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Most childhood cancers are thought to be curable with low-cost generic medicines combined with surgery and radiotherapy\" is hedged and supported by a single page (S1). On its own it could read as a promise, though nearby text says survival depends on access to care and that not every child can be cured.",
+   "fix": "Keep the hedge and tie it to access, e.g. \"...where children can get this care\"."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"These symptoms can have many causes\" is not a claim in the notes.",
+   "fix": "Remove it and keep \"A doctor can help find out what is behind them\", or use only the see-a-doctor wording."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Around one in ten is linked to an inherited genetic tendency\" is vaguer than the note, which refers to one in ten children with cancer.",
+   "fix": "Say \"Around one in ten children with cancer has an inherited genetic tendency.\""
+  }
+ ],
+ "unsupported_claims": [
+  "These symptoms can have many causes."
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): These symptoms can have many causes."
+ ],
+ "summary": "Both conflicts, on environmental causes and on prevention, are stated faithfully. The one-in-ten figure is backed by S1 and S3, and the generic-medicines line is hedged. Only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T07:36:17.861Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,50 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types/gaps",
+   "problem": "\"Types based on pumping strength are not explained here.\" is reader-facing meta wording.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"The information available does not sort them into ones you can change and ones you cannot\" and \"How it affects people in India is not described\" are meta wording.",
+   "fix": "Remove both; keep one plain risk list."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"How long people typically live with it is not given.\" is meta wording.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"These matter because symptoms can worsen suddenly. Watching them closely helps.\" links complications to a reason the notes give only under living with heart failure.",
+   "fix": "Move to living with section or reword."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Frothy pink phlegm is listed under the emergency-number line, but the notes call it urgent medical attention rather than emergency help.",
+   "fix": "Move it to the urgent advice list."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"How common it is in India or South Asia is not described.\" is meta wording.",
+   "fix": "Reword plainly or drop the question."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, emergency signs and medicine wording match the notes; only minor meta wording and one emergency-versus-urgent placement need tidying.",
+ "reviewed_at": "2026-12-09T17:03:52.395Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

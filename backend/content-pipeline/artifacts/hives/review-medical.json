@@ -1,0 +1,44 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "The six-week acute/chronic cut-off is stated plainly although only one page defines it. As a classification fact it is low-risk background, so it is acceptable. The earlier unsupported 'not all experts use this cut-off' line has been removed.",
+   "fix": "Optional: keep as is, or soften to 'Hives that clear within about six weeks are usually called acute'."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'antihistamines may not suit everyone' generalises the note, which ties unsuitability to people with a long-term condition and young children.",
+   "fix": "Say 'antihistamines may not be suitable if you have a long-term condition'."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Hives often return after clearing, so learning your own triggers may be useful' repeats the earlier return line and links two notes into a new piece of advice.",
+   "fix": "Drop the sentence or keep only the prevention line already given."
+  },
+  {
+   "severity": "minor",
+   "section": "emergency",
+   "problem": "'with darker skin, check the palms and soles' turns the note's 'may show more on the palms or soles' into an instruction.",
+   "fix": "Say 'on darker skin the change may show more on the palms or soles'."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'poorer mood' narrows the note's 'poorer emotional well-being'.",
+   "fix": "Use 'poorer emotional well-being'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Both earlier majors are fixed: the causes conflict is now stated plainly without expert attribution or the 'about half' figure, and the cut-off disclaimer is gone. The urgent signs and seek-care points match the notes, and only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T08:05:39.228Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

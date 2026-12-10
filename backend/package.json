@@ -15,7 +15,8 @@
     "healthhub:automate": "node -e \"import('dotenv/config').then(()=>import('./src/services/healthhub/healthhubAutomation.js')).then(async m=>{const r=await m.runAutomation({force:true});console.log(JSON.stringify(r.automation,(k,v)=>k==='results'&&Array.isArray(v)&&v.length>20?v.length+' items':v,2));process.exit(0)}).catch(e=>{console.error(e.message);process.exit(1)})\"",
     "healthhub:monitor": "node -e \"import('dotenv/config').then(()=>import('./src/services/healthhub/healthhubMonitorService.js')).then(async m=>{const r=await m.runMonitor();const{results,...s}=r;console.log(JSON.stringify(s,null,2));for(const x of results.filter(x=>x.status==='changed'||x.status==='error'))console.log(x.status,x.url,x.error||'');process.exit(0)}).catch(e=>{console.error(e.message);process.exit(1)})\"",
     "healthhub:export": "node -e \"import('dotenv/config').then(()=>import('./src/services/healthhub/healthhubContentSync.js')).then(async m=>{console.log(await m.exportContent(),'articles written to src/db/healthhub-content.json');process.exit(0)}).catch(e=>{console.error(e.message);process.exit(1)})\"",
-    "healthhub:setup": "node -e \"import('./src/services/healthhub/healthhubSetup.js').then(async m=>{await m.applyHealthHubSchema();await m.seedHealthHub();await m.seedMoreConditions();await m.seedIndiaReferences();await m.importContent();await m.backfillVersions();process.exit(0)}).catch(e=>{console.error(e);process.exit(1)})\""
+    "healthhub:setup": "node -e \"import('./src/services/healthhub/healthhubSetup.js').then(async m=>{await m.applyHealthHubSchema();await m.seedHealthHub();await m.seedMoreConditions();await m.seedIndiaReferences();await m.importContent();await m.backfillVersions();process.exit(0)}).catch(e=>{console.error(e);process.exit(1)})\"",
+    "healthhub:pipeline": "node src/services/healthhub/pipeline/cli.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",

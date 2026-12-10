@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"Because of this, signs of the disease can take many years to show\" links slow growth to the long delay causally; the notes state these as separate facts.",
+   "fix": "Drop 'Because of this' or present them as two facts."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Can I catch leprosy by touching someone? No.\" is broader than the notes, which list handshakes, hugs and shared meals and still require long close contact for spread.",
+   "fix": "Answer 'Not through everyday contact such as...'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, conflicts on types, testing and treatment length are stated plainly, and the advice to see a doctor early about a numb skin patch is supported by the notes on early diagnosis preventing disability and on patches losing feeling; only minor wording issues.",
+ "reviewed_at": "2026-12-10T07:11:44.272Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,615 @@
+{
+ "slug": "acanthosis-nigricans",
+ "name": "Acanthosis nigricans",
+ "category": "skin",
+ "researched_at": "2026-12-10T07:57:18.036Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Acanthosis nigricans",
+   "url": "https://www.nhs.uk/conditions/acanthosis-nigricans/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4169,
+   "content_hash": "3b191a1d00e9a0d0",
+   "published": "2024-07-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Skin Pigmentation Disorders",
+   "url": "https://medlineplus.gov/skinpigmentationdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 7358,
+   "content_hash": "7740d4efd3446acd",
+   "published": "2025-09-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Acanthosis nigricans (Primary Care Dermatology Society)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/acanthosis-nigricans",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 13367,
+   "content_hash": "6668db37f130410f",
+   "published": "2025-03-20",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Acanthosis nigricans (Wikipedia, CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/wiki/Acanthosis_nigricans",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 30000,
+   "content_hash": "9ac123c3bbc27fab",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Acanthosis nigricans causes patches of skin that are darker and thicker than normal.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches have a soft, velvety feel.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches most often appear in body folds such as the armpits, neck and groin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In most people the condition itself is harmless.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often a sign of another health problem rather than a skin disease on its own.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely, it is linked to a cancer, most often of the stomach.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "High insulin levels, as seen in insulin resistance, push skin cells to grow and thicken, which forms the patches.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sweat, rubbing and covered skin may make patches more marked in skin folds.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Most cases are a harmless form linked to weight, hormones, genes or medicines, while a rare form is linked to cancer.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An inherited form tends to start in childhood.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The cancer-linked form tends to come on more suddenly than other forms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "One form mainly affects the backs of the hands and feet, the elbows and the knees.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The hand and foot form is much more common in people with skin of colour.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In many people the condition first appears in adulthood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cancer-linked form tends to appear in middle-aged and older people.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Obesity is the most common cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Conditions that affect hormone levels, such as Cushing's syndrome or the ovarian syndrome often called PCOS, can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines, including steroids and some hormone treatments, can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely, a faulty gene passed down in families causes it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Insulin resistance is a common underlying cause.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Type 2 diabetes is linked with it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An underactive thyroid can be linked with it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes it appears in healthy people with no other condition.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines are an uncommon cause.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is more common in people with black or brown skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In children it often goes along with being overweight.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In children, it is a marker of insulin resistance and a higher risk of heart and metabolic problems.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The neck is the site most often affected in children.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main sign is darker, thicker patches of skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches often develop gradually without other symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Patches can appear on other parts of the body, not only skin folds.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small skin tags may grow on the patches.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may sometimes be itchy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Patches can affect the elbows and knees.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches are dry.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Patches usually appear evenly on both sides of the body.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Patches start as darker skin and then thicken, with many small raised bumps in them.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "On the face, it can show as a band across the forehead or darker skin around the eyes or mouth.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Patches that appear suddenly, spread quickly or involve the mouth, palms or soles can point to the rare cancer-linked form.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Itching is common in the cancer-linked form.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with signs of the cancer-linked form need urgent specialist assessment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor can usually diagnose it by looking at the skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests may be needed to find the underlying cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Checking for diabetes is an important part of the assessment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Checks for raised male hormone levels may be considered, particularly in women.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A small skin sample (biopsy) is only occasionally needed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment focuses on finding and treating the underlying cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches often fade or improve once the cause is treated.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing weight may be advised for people who are overweight.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicine to bring down high insulin levels may be used, depending on the cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If a medicine is causing it, a doctor may stop or change that medicine.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no specific treatment that reliably clears the patches themselves.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin creams such as retinoids may help in some cases.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laser treatment can be used for some patches.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diet changes may be used to help correct high insulin levels.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine to balance hormones may be recommended, depending on the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A skin specialist may suggest treatments to improve how the patches look.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [],
+  "living_with": [
+   {
+    "claim": "Patches linked to weight can lessen or even clear completely with weight loss.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Patches fade gradually rather than straight away once the cause is treated.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you notice new dark patches on your skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor about any skin change you are unsure about.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Even though it is usually harmless, it is best to have the patches checked by a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is acanthosis nigricans dangerous?",
+   "claim": "It is usually harmless, but it can be a sign of another condition and rarely of cancer.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What causes acanthosis nigricans?",
+   "claim": "Obesity and insulin resistance are the most common causes; hormone conditions and some medicines can also cause it.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will the dark patches go away?",
+   "claim": "The patches often fade once the underlying cause is treated.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "A doctor can usually tell by looking, and tests may be done to find the cause.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Most common cause framing",
+   "detail": "The NHS names obesity as the most common cause, while PCDS and Wikipedia name insulin resistance (usually due to obesity) as the main driver; they agree in substance.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Name of the ovarian hormone condition",
+   "detail": "The NHS and Wikipedia call it polyendocrine metabolic ovarian syndrome (PMOS), while PCDS uses the older name polycystic ovary syndrome (PCOS).",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Medicines as a cause",
+   "detail": "The NHS lists medicines among causes without comment on frequency, while PCDS says medicines are an uncommon cause.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Cancer link wording",
+   "detail": "The NHS says it is rarely a sign of something serious such as cancer; PCDS and Wikipedia describe a distinct malignant form, and Wikipedia adds that it may appear before, with or after the cancer is found.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "S2 (MedlinePlus skin pigmentation disorders) is a general pigmentation page that does not describe acanthosis nigricans beyond a link; no claims were tagged to it.",
+  "No page gives prevention advice.",
+  "No page describes complications beyond the cancer association; the rare cancer-linked form is recorded under urgent_signs.",
+  "No page names emergency signs; the closest is the PCDS advice that suspected cancer-linked cases need urgent referral.",
+  "PCDS is written for primary-care clinicians; prescribing detail (named medicines such as metformin, calcipotriol) and biopsy findings were kept out or simplified to patient level.",
+  "Wikipedia-only material was excluded where it concerned treatment, safety or testing (thyroid and androgen tests, endoscopy, GLP-1 and metformin evidence, chemical peels, the statement that the acral form is not linked to internal disease), along with prevalence figures, history and the vitamin D association.",
+  "No page mentions India or South Asia (Wikipedia mentions 'some Asian ancestries' only)."
+ ],
+ "aliases": [
+  "AN"
+ ],
+ "stats": {
+  "claims": 62,
+  "multi_source": 42
+ }
+}

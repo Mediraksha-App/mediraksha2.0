@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Do not stop any medicine on your own. Ask your doctor first.\" is not in the notes.",
+   "fix": "Remove it or keep only as general see-a-doctor wording."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Pain in the side or back has many possible causes\" is not in the notes.",
+   "fix": "Replace with the plain self-diagnosis warning only."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Notes say anyone with symptomatic stones should get urgent medical help; article says \"see a doctor ... especially if causing symptoms\".",
+   "fix": "Match the urgency of the notes."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Supported by the notes with correct urgent signs and no invented emergencies; minor unsupported cautions can be trimmed.",
+ "reviewed_at": "2026-12-09T17:11:25.581Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

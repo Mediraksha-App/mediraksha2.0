@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"One view is to hold off solid food during rehydration, while another is to keep giving nourishing food.\" This is not source wording; it states the recorded NICE/WHO conflict plainly and ends with advice to ask a doctor. Acceptable.",
+   "fix": "Optional: match the body wording (\"One approach is...\") for consistency."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Urine tests can help confirm dehydration\" is slightly firmer than the note, which says urine tests can check for dehydration and its cause (S1).",
+   "fix": "\"Urine tests can check for dehydration and look for what caused it.\""
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"a thin tube passed through the nose\" adds \"thin\", which the note does not state.",
+   "fix": "\"a tube passed through the nose\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The previous major is fixed: the home-care reassurance now reads \"Most young children with a stomach bug can be cared for safely at home\", which matches the scope of the guideline it rests on; all other claims, conflicts and urgent signs match the notes, so only minor wording points remain.",
+ "reviewed_at": "2026-12-10T07:40:27.557Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}
