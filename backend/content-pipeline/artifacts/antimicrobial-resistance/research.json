@@ -1,0 +1,508 @@
+{
+ "slug": "antimicrobial-resistance",
+ "name": "Antimicrobial resistance",
+ "category": "infectious",
+ "researched_at": "2026-12-10T05:53:31.801Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Antimicrobial resistance",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 16245,
+   "content_hash": "8b17933e07d9bfed",
+   "published": "2026-07-16",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Antibiotic Resistance",
+   "url": "https://medlineplus.gov/antibioticresistance.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 8396,
+   "content_hash": "977776fe269c0eec",
+   "published": "2024-09-27",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Antimicrobial resistance happens when bacteria, viruses, fungi or parasites no longer respond to the medicines meant to treat them.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antimicrobials include antibiotics, antivirals, antifungals and antiparasitic medicines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotic resistance is one kind of antimicrobial resistance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics are medicines used to treat bacterial infections in people and animals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resistant infections can be hard, and sometimes impossible, to treat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resistant infections can be deadly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antimicrobial resistance is a major global health threat linked to millions of deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It affects every country, whatever its income, and spreads across borders.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is the germs that become resistant, not the person's body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Very few new medicines are being developed to replace those that no longer work.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Bacteria can develop defences against antibiotics through changes in their genes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resistant bacteria are not killed by the antibiotic, so they survive, grow and spread.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resistance is a natural process that happens over time, so some resistance will always exist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Every course of antibiotics carries a risk that bacteria will become resistant.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics work by killing bacteria or stopping them from growing and multiplying.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Examples of resistant bacterial infections include MRSA and drug-resistant tuberculosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Multidrug-resistant tuberculosis does not respond to the two most effective first-line TB medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistant gram-negative bacteria such as E. coli and K. pneumoniae are leading causes of resistant bloodstream infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance in gonorrhoea is rising and threatens first-choice treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fungal infections are becoming harder to treat, including a multidrug-resistant fungus called Candidozyma auris.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance also occurs in viruses such as HIV and influenza.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drug-resistant parasites threaten malaria control and treatment of some neglected tropical diseases.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Misuse and overuse of antimicrobials are the main drivers of resistance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking antibiotics when they are not needed, or taking the wrong type, drives resistance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor access to clean water, sanitation and hygiene contributes to resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weak infection prevention in homes, health facilities and farms helps resistance spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limited access to vaccines, tests and the right medicines adds to the problem.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with weakened immune systems, for example from HIV or immune-suppressing medicines, are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Very young babies, especially those born early, and older adults are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People receiving medical care such as surgery or hospital stays are at higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking antibiotics for a long time raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People in low-resource settings are especially affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People having cancer treatment or organ transplants are more affected by serious fungal infections.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A resistant infection may keep going because the germs are not killed by the usual medicine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resistant infections raise the risk of severe illness and disability.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fungal infections affected by resistance range from thrush of the mouth or genitals and ringworm to severe lung infections.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Resistant bloodstream infections are among the most severe and often lead to sepsis, organ failure and death.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Resistance often means more diagnostic testing is needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance is more common and worsening where health systems cannot properly diagnose or treat bacterial infections.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Resistant infections may need long hospital stays and a long recovery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment for resistant infections may be expensive and can have severe side effects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resistance increases reliance on second-line antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Multidrug-resistant TB can still be treated and cured with other medicines, though they tend to be costlier and harsher.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance narrows the treatment options available to patients.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Only take antibiotics when they are truly needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics do not work on viral infections such as colds and flu.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not every bacterial infection needs antibiotics, for example some sinus and ear infections.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not press a health care provider for antibiotics they do not think you need.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Follow directions carefully when taking antibiotics.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not share antibiotics, keep them for later or use another person's prescription.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Washing hands often and covering coughs and sneezes help prevent infections from spreading.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Better infection prevention, clean water and sanitation reduce the need for antimicrobials.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A One Health approach links human, animal and plant health in tackling resistance.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Resistance raises the risk of complications from medical procedures such as surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HIV drug resistance can lead to more HIV infections and deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance increases health care costs, mainly through longer hospital stays and more intensive care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance harms animals and crops, reducing farm output and threatening food security.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People with a resistant infection may need follow-up visits with health care providers.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Follow a health care provider's advice on whether an antibiotic is needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact a health care provider if you have questions about your health.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "Antibiotic resistance is estimated to be highest in the WHO South-East Asia and Eastern Mediterranean regions.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Does antibiotic resistance mean my body is resistant?",
+   "claim": "No, it is the bacteria that change and resist the medicine.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Will antibiotics help a cold or flu?",
+   "claim": "No, antibiotics do not work on viral infections.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is most at risk of resistant infections?",
+   "claim": "People with weak immune systems, those in hospital or having surgery, very young babies and older adults.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes resistance to spread?",
+   "claim": "Misuse and overuse of antibiotics, poor hygiene and sanitation, and weak infection control.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I help prevent it?",
+   "claim": "Use antibiotics only when needed, follow directions, never share them and keep good hygiene.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes symptoms specific to resistant infections beyond the underlying infection failing to respond to treatment",
+  "How resistance is tested for in an individual (for example sensitivity testing) is not explained in page text; S2 only lists a link",
+  "No page gives clear advice on when to see a doctor or warning signs for an individual patient",
+  "No page mentions India specifically; S1 refers only to the WHO South-East Asia region"
+ ],
+ "aliases": [
+  "AMR",
+  "antibiotic resistance",
+  "drug resistance"
+ ],
+ "stats": {
+  "claims": 61,
+  "multi_source": 19
+ }
+}

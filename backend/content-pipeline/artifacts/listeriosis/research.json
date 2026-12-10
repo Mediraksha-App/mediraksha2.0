@@ -1,0 +1,687 @@
+{
+ "slug": "listeriosis",
+ "name": "Listeriosis",
+ "category": "infectious",
+ "researched_at": "2026-12-10T05:52:53.228Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Listeriosis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/listeriosis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 13738,
+   "content_hash": "ae1a9683938af005",
+   "published": "20 February 2018",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Listeriosis",
+   "url": "https://www.nhs.uk/conditions/listeriosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5765,
+   "content_hash": "174ea8186b28255d",
+   "published": "10 November 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Listeria Infections",
+   "url": "https://medlineplus.gov/listeriainfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4544,
+   "content_hash": "cb17c4cf2b9ac472",
+   "published": "December 1, 2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Listeriosis is an infection caused by bacteria called Listeria monocytogenes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Listeriosis is mainly a foodborne illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Listeriosis is a rare infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "For most people the illness is mild, but it can make some people seriously ill.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Although cases are few, the high death rate in severe infection makes it an important public health problem.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Listeriosis can be prevented and treated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Outbreaks happen in all countries.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Listeria bacteria live naturally in soil and water.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unlike many other germs, Listeria can survive and grow at fridge temperatures.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacteria resist common preserving methods such as salt, smoke and acid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ready-to-eat foods can be contaminated during processing, and the bacteria can multiply during storage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vegetables can be contaminated through soil or manure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cooking and pasteurisation kill Listeria in food.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There is a mild non-invasive form, which mainly affects otherwise healthy people and causes a stomach illness with fever.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is a severe invasive form that mainly affects high-risk groups and has a high death rate.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Most infections come from eating contaminated food.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chilled ready-to-eat foods are a common source.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold cooked or cured meats, deli meats, sausages and pâté have been linked to infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoked fish such as smoked salmon has been linked to infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Soft cheeses have been linked to infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unpasteurised milk and products made from it can carry Listeria.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Prepared salads, sandwiches and pre-cut or fresh fruit and vegetables have been linked to infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pregnant woman can pass the infection to her unborn baby.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Less often, infection spreads from an infected person through food they handled without washing their hands.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Close contact with farm animals giving birth, especially sheep and cows, can spread infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Pregnant women face a much higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unborn and newborn babies are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older people are at higher risk, and the risk rises with age.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with weakened immune systems are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Conditions such as cancer, HIV and kidney disease weaken immunity and raise risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatments that weaken the immune system, such as chemotherapy, steroids or transplant care, raise risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes and liver disease are also named as risk factors.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people have no symptoms or only mild symptoms for a few days.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever or high temperature is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle aches and pains can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chills can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nausea, vomiting or upset stomach can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant women may have stomach ache or notice their baby moving less.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies with listeriosis may be irritable and feed less.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms of the severe form can appear anywhere from a few days to several weeks after eating contaminated food.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A severe headache with a stiff neck needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Discomfort looking at bright lights needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fit or seizure needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, or being very sleepy or hard to wake, needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when a glass is pressed on it needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These signs could point to meningitis caused by listeriosis, which needs hospital treatment straight away.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis is based on symptoms and finding the bacteria in samples such as blood or spinal fluid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Laboratory methods such as PCR can detect the bacteria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In pregnancy, blood and placenta tests are the most reliable way to confirm infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The long incubation period makes it hard to find which food caused the infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics are used to treat listeriosis, especially severe illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Listeriosis can be treated if it is diagnosed early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people with mild illness can rest at home and drink plenty of fluids.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prompt antibiotics during pregnancy can stop the infection spreading to the baby.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoid unpasteurised milk and dairy products made from it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat ready-to-eat foods and leftovers until steaming hot right through.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eat ready-to-eat and precooked foods soon, within their use-by date.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Follow the storage instructions and shelf-life shown on food labels.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep raw and cooked or ready-to-eat foods apart.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep chilled foods cold and make sure the fridge works properly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash hands regularly with soap and water and keep the kitchen clean.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cook food thoroughly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash fresh fruit and vegetables.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High-risk people should avoid smoked or cured fish unless cooked until steaming hot.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High-risk people should avoid deli meats and pâté.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnant women should avoid some soft cheeses unless cooked, all types of pâté and undercooked food.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnant women should avoid close contact with farm animals that are giving birth or recently gave birth.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Listeriosis in pregnancy can cause miscarriage or stillbirth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe infection can cause meningitis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe infection can cause sepsis, a blood infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Newborns infected may have low birth weight.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "For most people, listeriosis is mild and gets better in a few days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having eaten a higher-risk food does not need action unless symptoms appear.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get an urgent doctor's appointment if you are pregnant and think you have listeriosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you have a weakened immune system or take immune-weakening treatment and think you have listeriosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you think your baby has listeriosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can Listeria grow in the fridge?",
+   "claim": "Yes. Unlike many germs, Listeria can survive and grow at fridge temperatures.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Pregnant women, unborn and newborn babies, older people and people with weak immune systems are most at risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Which foods carry the highest risk?",
+   "claim": "Chilled ready-to-eat foods such as deli meats, pâté, smoked fish, soft cheeses and unpasteurised dairy carry the highest risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is listeriosis dangerous in pregnancy?",
+   "claim": "Yes. It can cause miscarriage or stillbirth and can infect the baby.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is listeriosis treated?",
+   "claim": "Antibiotics are used, especially for severe illness or high-risk people, while mild illness often settles with rest and fluids.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Need for antibiotics",
+   "detail": "S3 says treatment is with antibiotics without qualification, while S2 says most people get better at home with rest and fluids and only higher-risk people may need antibiotics; S1 says antibiotics are used for severe symptoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "How serious listeriosis is",
+   "detail": "S1 describes foodborne listeriosis as one of the most serious foodborne diseases with a high death rate, while S2 says it is not usually serious for most people and usually clears on its own; S1 does separate a mild form in healthy people.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India or South Asia.",
+  "No page names specific antibiotics (not recorded in any case).",
+  "No page describes long-term outlook after recovery from severe listeriosis.",
+  "No page describes tests a person can expect outside pregnancy in plain terms beyond sample testing.",
+  "S3 is largely a links page and adds only a short summary."
+ ],
+ "aliases": [
+  "Listeria infection",
+  "Listeria monocytogenes infection",
+  "febrile listerial gastroenteritis (non-invasive form)"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 43
+ }
+}

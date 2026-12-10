@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"this is how overdose deaths happen\" is firmer than notes (slow breathing can lead to overdose deaths).",
+   "fix": "Say \"this can lead to overdose deaths\"."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"long-term maintenance treatment\" - notes say maintenance treatment; FAQ says \"sedatives\" where notes say substances that suppress breathing such as benzodiazepines.",
+   "fix": "Match the notes wording."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"not described here\" is meta wording.",
+   "fix": "State the gap plainly without \"here\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Overdose signs and naloxone content are supported and no doses or start/stop advice appear; only minor wording points.",
+ "reviewed_at": "2026-12-09T17:30:28.058Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

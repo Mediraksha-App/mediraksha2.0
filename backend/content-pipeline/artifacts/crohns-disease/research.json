@@ -1,0 +1,647 @@
+{
+ "slug": "crohns-disease",
+ "name": "Crohn's disease",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:45:31.993Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Crohn's disease",
+   "url": "https://www.nhs.uk/conditions/crohns-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10480,
+   "content_hash": "04c6af3316ff61f0",
+   "published": "2025-04-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Crohn's disease",
+   "url": "https://medlineplus.gov/crohnsdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13503,
+   "content_hash": "3dbeb85ba158c892",
+   "published": "2023-10-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "IBD, see Inflammatory bowel disease (IBD)",
+   "url": "https://www.nhs.uk/conditions/inflammatory-bowel-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4281,
+   "content_hash": "37c7117023b27a7e",
+   "published": "2026-09-11",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Crohn's disease is a long-term condition in which part of the gut becomes inflamed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can affect any part of the digestive tract from the mouth to the anus, but usually affects the small intestine and the start of the large intestine.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crohn's disease is one of the inflammatory bowel diseases (IBD); ulcerative colitis and microscopic colitis are the others.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is currently no cure, but treatments can help prevent or manage symptoms and keep people in remission for long periods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a lifelong condition that affects everyone differently.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "IBD is different from irritable bowel syndrome (IBS), even though some symptoms are similar.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Symptoms are caused by the immune system attacking part of the gut, causing inflammation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Why this happens is not fully understood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Over time, inflammation and damage to the gut can lead to fistulas, strictures and other complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms depend on which part of the gut is affected and how severe the inflammation is.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The three main types of IBD are Crohn's disease, ulcerative colitis and microscopic colitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crohn's can cause ulcers and inflammation anywhere from the mouth to the bottom, while ulcerative colitis affects the rectum and colon, and microscopic colitis affects the colon.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crohn's disease can affect the mouth, stomach, bowel or anus.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is unknown; an autoimmune reaction is thought to be one cause.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genes inherited from parents are thought to play a part, and the disease can run in families.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress and eating certain foods do not cause the disease but can make symptoms worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a family member with Crohn's, such as a parent, child or sibling, raises risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking raises risk and may double it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A recent stomach bug or having had the appendix removed in recent years is listed as raising risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Certain medicines, including antibiotics, birth-control pills and NSAID painkillers, may slightly increase the chance of developing Crohn's.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A high-fat diet may slightly increase risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms most commonly start in teenagers and younger adults, but can start at any age.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms are diarrhoea, abdominal cramping and pain, and weight loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood or mucus in stools, constipation, pain around the anus, tiredness, feeling generally unwell and loss of appetite can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children may not grow as expected or may have delayed puberty.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other symptoms include fever, nausea, anaemia, eye redness or pain, joint pain, skin rashes or tender red bumps under the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms range from mild to severe and usually come and go as flare-ups and remissions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A flare-up can last from a few days to several months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can resemble IBS, ulcerative colitis, diverticular disease and coeliac disease, so do not try to diagnose yourself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fizzy drinks and high-fibre foods may worsen symptoms for some people.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Black or dark red stools or bloody diarrhoea need urgent medical advice the same day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe tummy pain, non-stop bleeding from the bottom, a lot of blood or large clots in stools, or vomiting blood or material that looks like coffee grounds or soil needs emergency care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital in an emergency; ask someone else to drive or call emergency services, and bring your medicines.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Life-threatening bleeding and intestinal blockage are reasons surgery may be needed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no single test for Crohn's disease, and diagnosis often takes time because symptoms vary and resemble other conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor takes a medical and family history, does a physical exam, and may arrange blood and stool tests.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hospital tests include colonoscopy, endoscopy or gastroscopy, biopsy of the gut, and scans such as MRI, CT or ultrasound.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Upper GI series with barium X-rays may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis is confirmed by a hospital specialist (gastroenterologist), who also starts treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "No single treatment works for everyone, and people usually need different treatments over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Care is led by a team including a gastroenterologist, with regular check-ups and tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines to reduce gut inflammation include steroids, mesalazine and sulfasalazine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Immunosuppressants such as azathioprine or mercaptopurine reduce immune system activity.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Biological therapies such as adalimumab or infliximab target the immune system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Painkillers, laxatives and anti-diarrhoea medicines can help symptoms, and antibiotics may be needed if there is an infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A special liquid diet (enteral nutrition) may be offered instead of medicines, for example for children or people who cannot take steroids.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bowel rest, drinking only certain liquids or no food, with nutrition by drink, feeding tube or drip, may be needed for a few days up to several weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery may be offered if symptoms affect only certain parts of the gut or are severe and medicines are not working, and options include removing the damaged section or forming a stoma.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery can reduce symptoms but they may return in another part of the gut.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nutritional supplements and vitamins may be needed if you are not absorbing enough nutrients.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no known way to prevent Crohn's disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not smoking reduces the chance of flare-ups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding NSAIDs such as ibuprofen unless a doctor recommends them is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccinations such as flu and pneumococcal vaccines are advised for people on immune-affecting medicines, though live vaccines may not be suitable, so check first.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Complications are common and can be serious, but proper treatment reduces the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fistulas, abnormal connections between the bowel and the bladder, skin, vagina or other parts, can develop.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anal fissures (tears or sores near the anus), abscesses and ulcers can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strictures, which are narrowed parts of the gut, can cause blockage; a perforated bowel is also possible.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is a risk of bowel cancer, and people at high risk may be offered regular colonoscopies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Malnutrition and vitamin deficiencies can occur, and problems may affect joints, bones, skin, eyes, kidneys and liver.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Crohn's disease can make it harder to absorb nutrients, so a healthy, balanced diet matters and the healthcare team can advise.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no clear evidence that a special diet or particular foods help Crohn's, though some people find certain foods affect diarrhoea, bloating or constipation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors may recommend dietary changes such as smaller, more frequent meals, avoiding fizzy drinks and high-fibre foods like nuts and popcorn, more fluids, and a food diary.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not make big diet changes without advice from your healthcare team.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping a symptom diary of food, medicine changes and stress may help spot triggers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You can usually have a healthy pregnancy, but speak to a specialist when planning a baby or if pregnant, because some medicines may need changing and some can affect male fertility.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poorly controlled symptoms can make pregnancy harder or cause problems in pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Living with Crohn's can be hard physically and emotionally, and support groups, charities and social care support may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A radar key can unlock accessible public toilets.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you could have Crohn's disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have Crohn's and symptoms get worse or treatments are not helping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for diarrhoea lasting more than 7 days, tummy pain or bloating that keeps coming back, blood or mucus in stools, or unintentional weight loss.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diarrhoea lasting longer than 4 weeks is listed as a main IBD symptom.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for black or dark red stools or bloody diarrhoea, and call your local emergency number (112 in India) for severe pain, heavy bleeding or vomiting blood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is Crohn's disease?",
+   "claim": "A long-term condition in which part of the digestive tract becomes inflamed because of an immune system problem.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can Crohn's disease be cured?",
+   "claim": "No, but treatments can control symptoms and keep people in remission for long periods.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the main symptoms of Crohn's?",
+   "claim": "Diarrhoea, abdominal pain and weight loss, often coming and going in flare-ups.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is Crohn's disease diagnosed?",
+   "claim": "There is no single test; it uses blood and stool tests, colonoscopy or endoscopy, biopsies and scans.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the difference between Crohn's and ulcerative colitis?",
+   "claim": "Crohn's can affect any part of the digestive system, while ulcerative colitis affects the rectum and colon.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Does diet cause Crohn's disease?",
+   "claim": "No, though certain foods and stress can make symptoms worse for some people.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Does smoking affect Crohn's?",
+   "claim": "Yes, it raises risk and can increase the chance of flare-ups.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Role of diet in managing Crohn's",
+   "detail": "NHS says there is no clear evidence that a special diet or particular foods help, while MedlinePlus says changing diet can help reduce symptoms and some people may be put on special diets.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "NSAID painkillers",
+   "detail": "NHS advises not taking NSAIDs unless a doctor recommends them, while MedlinePlus lists NSAIDs among medicines that can help with symptoms and says they may slightly raise the chance of developing Crohn's.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Medicine doses and schedules (not recorded)",
+  "India or South Asia specific information",
+  "How common Crohn's disease is",
+  "Long-term outlook and life expectancy",
+  "Mental health impact in detail"
+ ],
+ "aliases": [
+  "Crohn disease",
+  "regional enteritis",
+  "regional ileitis",
+  "inflammatory bowel disease (IBD)"
+ ],
+ "stats": {
+  "claims": 74,
+  "multi_source": 28
+ }
+}

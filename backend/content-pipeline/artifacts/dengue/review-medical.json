@@ -1,0 +1,42 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis/treatment",
+   "problem": "Reader-facing 'The notes do not describe test results in more detail' and 'The notes do not explain hospital treatment in detail'.",
+   "fix": "Remove the references to 'the notes'; state the gap plainly or omit."
+  },
+  {
+   "severity": "minor",
+   "section": "emergency",
+   "problem": "'so do not wait for it to return' is advice the notes do not state directly (they say warning signs usually start after the fever goes away).",
+   "fix": "Say 'warning signs can appear after the fever has gone'."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "'Prevention lowers the chance of dengue but cannot remove it fully' is a general statement not in the notes.",
+   "fix": "Remove or soften to what the notes support."
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "Severe versus ordinary dengue and the four related viruses are stated twice.",
+   "fix": "Remove the duplicated passage."
+  }
+ ],
+ "unsupported_claims": [
+  "Prevention cannot remove dengue risk fully (not stated in notes)."
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Prevention cannot remove dengue risk fully (not stated in notes)."
+ ],
+ "summary": "Article is faithful to the notes, shows the vaccine, recovery-time and person-to-person conflicts honestly, gives clear warning signs, and has no doses or cure claims; only minor wording issues.",
+ "reviewed_at": "2026-12-09T16:49:58.788Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

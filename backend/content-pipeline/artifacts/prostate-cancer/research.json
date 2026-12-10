@@ -1,0 +1,666 @@
+{
+ "slug": "prostate-cancer",
+ "name": "Prostate cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-09T16:58:31.081Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Prostate cancer",
+   "url": "https://www.nhs.uk/conditions/prostate-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 18332,
+   "content_hash": "a4662e52a689679b",
+   "published": "2025-07-31",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Prostate cancer",
+   "url": "https://medlineplus.gov/prostatecancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13269,
+   "content_hash": "047f56de333e3647",
+   "published": "2024-03-28",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Prostate cancer starts in the prostate, a small gland just below the bladder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The prostate makes fluid that becomes part of semen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone who has a prostate can get prostate cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is one of the more common types of cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It usually affects men older than fifty.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The cancer often grows slowly and may never cause problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If it does not spread beyond the prostate, it may not cause serious problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes the cancer grows fast and spreads to other parts of the body, and this form is serious.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on how fast it grows and whether it has spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can be treated successfully when found early, and it does not always need treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The cancer begins in cells of the prostate that change and grow out of control.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It usually starts on the outer part of the gland, so it does not press on the urine tube early on.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms tend to appear only once the cancer has grown or spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The hormone testosterone makes prostate cancer grow.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Doctors describe the cancer as localised when it has not spread, and as advanced when it has.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stages, types and grades are used to describe prostate cancer, but the pages give no detail on them.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Researchers do not know for sure what causes prostate cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It happens when changes occur in the genetic material of cells.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some genetic changes are inherited, and others happen during a person's life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The reason for many of these genetic changes is often unknown.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is sometimes caused by the same inherited gene fault, called BRCA2, that links to other cancers in a family.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The chance of getting prostate cancer rises with age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is rare in people under fifty.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of prostate cancer raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A parent, brother, sister or child with prostate cancer raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A close relative with pancreatic, breast or ovarian cancer, especially at a young age, may raise risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Men from a black African or African Caribbean background have a higher chance of getting it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "African Americans are more likely to get it, to get it younger, to have more serious disease and to die from it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A faulty BRCA2 gene raises the risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Prostate cancer often causes no symptoms at first.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urine problems can include a weak flow, trouble starting, straining and stop-start peeing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Needing to pass urine urgently or often, including at night, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling that the bladder is not empty after peeing can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood in the urine or semen can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty getting or keeping an erection can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain in the lower back, hips or pelvis can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painful ejaculation and pain or burning when passing urine can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Back pain and weight loss without trying may be signs of advanced disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These symptoms are often caused by an enlarged prostate, a common non-cancer problem, so they do not always mean cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People may get used to some symptoms, but a change or worsening should be checked.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms, general health and family history of certain cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A PSA blood test can show whether there is a problem with the prostate.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A PSA test cannot say whether a person has prostate cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A higher than normal PSA can have other causes, such as an enlarged prostate or prostate infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person can ask a doctor about a PSA test even without symptoms, and the doctor weighs benefits and risks with them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A digital rectal exam lets the doctor feel the prostate for lumps or anything unusual.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Imaging with MRI or ultrasound can give a clearer picture of the prostate.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy takes a small tissue sample with a needle and checks it for cancer cells.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy is the only way to diagnose prostate cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If cancer is confirmed, more scans such as CT, MRI, PET or bone scans may help plan treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Results of tests can take a few weeks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment choice depends on age, general health and how serious the cancer is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prostate cancer does not always need treatment, and small cancers without symptoms may only be monitored.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Watchful waiting means little or no testing, with treatment of symptoms only if they appear.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Active surveillance means regular tests and scans, with treatment aimed at cure if the cancer starts to grow.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery to remove the prostate may be an option if the cancer has not spread outside the gland.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can lead to leaking urine, erection problems and orgasm problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Removing the prostate means a person cannot father children through sex.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Radiotherapy uses high-energy radiation to kill cancer cells.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy can treat cancer that has not spread far, or ease symptoms and slow advanced cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone therapy stops the body making testosterone or blocks its effects, and may involve medicine or surgery on the testicles.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone therapy alone does not cure the cancer, but it can slow it and help symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone therapy given with radiotherapy aims to cure early cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemotherapy is a common treatment for advanced cancer and may be combined with hormone therapy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Targeted therapy and immunotherapy are other options.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Focused ultrasound and freezing treatments exist but may not be available everywhere, and are usually for cancer that has not spread past the prostate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatments can have serious and long-lasting side effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Advanced cancer can be very hard to treat and may not be curable, but treatment can ease symptoms and may help people live longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A palliative care team can help manage symptoms and comfort if someone chooses to stop treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Healthy lifestyle changes may help prevent some prostate cancers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These changes include keeping a healthy weight, quitting smoking, being active and eating healthy foods.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Cancer that spreads to other parts of the body is serious.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced cancer may not be curable.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A specialist team, including a clinical nurse specialist, supports people through diagnosis and treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People have regular check-ups, tests and scans during and after treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People can contact their care team with concerns without waiting for the next check-up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hearing the diagnosis can feel overwhelming, and support services and cancer charities exist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bowel, urinary and sexual changes after treatment are listed as topics for further reading.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have trouble peeing or other symptoms of prostate cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried about your risk, even without symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Men over forty with a faulty BRCA2 gene on genetic testing should see a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People at high risk, or with a screening test that suggests cancer, should discuss it with a doctor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get checked if symptoms change, get worse or do not feel normal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may arrange an urgent referral to a specialist if cancer could be the cause, which does not definitely mean cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does prostate cancer always cause symptoms?",
+   "claim": "No, it often causes no symptoms at first.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "claim": "No, it does not always need treatment; small slow cancers may only be monitored.",
+   "question": "Does prostate cancer always need treatment?",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can a PSA test diagnose prostate cancer?",
+   "claim": "No, it can only show a problem with the prostate, and a biopsy is needed to diagnose cancer.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can prostate cancer be cured?",
+   "claim": "It can often be treated successfully if found early, but advanced cancer may not be curable.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Who is more likely to get prostate cancer?",
+   "claim": "Older men, those with a family history, and men of black African or African Caribbean background.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Meaning of watchful waiting",
+   "detail": "One page describes watchful waiting as regular check-ups and blood tests with a doctor, while the other describes it as little or no testing.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Who carries higher risk by ethnic background",
+   "detail": "One page names men of black African or African Caribbean background, the other names African Americans.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs for prostate cancer.",
+  "No India-specific information is given.",
+  "Screening advice is not set out in detail.",
+  "Survival rates and long-term outlook are not given.",
+  "Stages, grades and types are not explained in the pages.",
+  "Medicine doses and schedules are not recorded."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 84,
+  "multi_source": 25
+ }
+}

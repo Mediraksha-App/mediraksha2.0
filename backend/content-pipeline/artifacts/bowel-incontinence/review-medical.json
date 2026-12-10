@@ -1,0 +1,44 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Causes listed in the notes include:\" - the reader-facing article refers to internal research notes.",
+   "fix": "Reword to \"Causes include:\" or \"Causes named by health services include:\"."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention/outlook",
+   "problem": "\"The long-term outlook is not described in the notes.\" and \"No specific way to prevent bowel incontinence is described.\" expose internal notes; the first is not useful to a reader.",
+   "fix": "Say \"Long-term outlook varies and should be discussed with a doctor\" (or drop it), and \"Health services do not describe a specific way to prevent it\"."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"A sudden urge to go\" - the notes say only \"an urge to go but not enough time to reach the toilet\"; \"sudden\" is not in the notes.",
+   "fix": "Use \"An urge to go, with too little time to reach the toilet\"."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Headings \"Risk factors you cannot change\" / \"you can change\" are not in the notes. Placing \"Conditions that affect digestion or awareness of bowel urges\" under \"cannot change\" is misleading, since some digestive conditions can be treated, and presenting child stool-holding as a 'changeable' factor is an unsupported framing.",
+   "fix": "Use neutral headings (e.g. \"Who is more likely to be affected\") or move/qualify the conditions item; keep child stool-holding as a listed risk without the 'you can change' framing."
+  }
+ ],
+ "unsupported_claims": [
+  "\"sudden\" urge",
+  "Classification of risk factors as changeable / not changeable"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): \"sudden\" urge",
+  "Remove or soften (not in the notes): Classification of risk factors as changeable / not changeable"
+ ],
+ "summary": "Content is well supported by the notes with correct urgent signs and no doses or cure promises; only minor wording and framing issues remain.",
+ "reviewed_at": "2026-12-06T05:00:53.615Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

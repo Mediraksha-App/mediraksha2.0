@@ -1,0 +1,620 @@
+{
+ "slug": "hiv-drug-resistance",
+ "name": "HIV drug resistance",
+ "category": "infectious",
+ "researched_at": "2026-12-10T06:33:14.746Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "HIV drug resistance",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-drug-resistance",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 18541,
+   "content_hash": "78c34097ad716839",
+   "published": "27 July 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Monitoring HIV Drug Resistance (CDC)",
+   "url": "https://www.cdc.gov/global-hiv-tb/php/resources/hiv-drug-resistance-cadre-fact-sheet.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 8336,
+   "content_hash": "2434e1f61df905e3",
+   "published": "2026-07-08",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Treating HIV (CDC)",
+   "url": "https://www.cdc.gov/hiv/treatment/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 11646,
+   "content_hash": "4eb97ac8044f4d09",
+   "published": "2024-04-12",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "HIV drug resistance happens when changes in the virus make HIV medicines less able to stop it multiplying.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drug resistance can make HIV treatment less effective and limit the treatment options left.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drug-resistant HIV can be passed on to other people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The global expansion of HIV treatment over the past decade has been a major public health achievement.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wider use of HIV medicines has been accompanied by the emergence of drug resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HIV drug resistance is a serious and growing public health threat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Every antiretroviral drug, including newer types, can become partly or fully ineffective because of resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HIV drug resistance can raise the risk of severe illness and death and increase health-care costs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Preventing HIV drug resistance is part of the wider global response to antimicrobial resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Because of travel, drug-resistant HIV arising in one place can threaten health elsewhere.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Keeping the virus suppressed by treatment makes drug resistance less likely to develop.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance is mostly found in people whose virus is not suppressed while on treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Missing doses of HIV medicine can allow resistance to develop.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If HIV treatment is missed, even occasionally, the virus can multiply quickly in the body.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines used for HIV prevention and for treatment overlap, so resistance to one can reduce options for the other.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Acquired resistance is resistance that develops in people while they are receiving treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pretreatment resistance is found in some people before they start treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pretreatment resistance may be passed on at the time of infection or come from earlier treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance can also occur in people who become infected with HIV while taking preventive medicine.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Treatment failure is often linked to people not completing their full treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resistance to dolutegravir appears more common in people with a lot of previous HIV treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Among people who get HIV despite taking preventive medicine, drug resistance is common.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance is much more likely if preventive medicine is started during an HIV infection that has not yet been diagnosed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who acquire HIV while using long-acting cabotegravir prevention may carry virus resistant to dolutegravir.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A high viral load in a mother during pregnancy or breastfeeding can lead to resistant virus being passed to the baby.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Pre-existing resistance to rilpivirine raises the risk that long-acting cabotegravir with rilpivirine will not control the virus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lenacapavir, a long-acting preventive medicine, is not expected to cause cross-resistance to current recommended treatments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most known lenacapavir resistance changes make the virus replicate less well, limiting their spread.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A high viral load may be a sign that HIV medicine is not working well.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drug resistance is mostly seen in people whose viral load is not brought under control by treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A high viral load may also mean the immune system is struggling to fight the virus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "HIV lowers the number of CD4 cells, which makes it harder for the body to fight infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When HIV multiplies unchecked it can weaken the immune system, and the person may become sick.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A viral load blood test measures how much HIV is in the blood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A high viral load may mean HIV medicine is not working well.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors use blood tests such as viral load and CD4 count to decide whether treatment should change.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viral load is checked regularly and also when HIV medicine is started or changed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wider access to and use of viral load testing helps stop drug resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drug resistance can be found by genetic testing of virus in blood samples collected for viral load tests.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Testing for resistance before treatment may be needed in some places before using certain long-acting treatments.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Dolutegravir-based regimens make up most current recommended HIV treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people taking HIV treatment can get the virus under control.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dolutegravir-based treatment remains highly effective even though some resistance is emerging.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If treatment is not working, the treatment regimen may be changed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Making the best HIV medicines available is one of the steps to stop drug resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping people in care helps treatment succeed and limits resistance.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "HIV treatment can be given as pills or as long-acting injections.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pills are recommended for people just starting HIV treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-acting injections may suit adults whose virus is already undetectable and who have no history of treatment failure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may add medicines or change the treatment plan if side effects make someone unwell.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Taking HIV medicine exactly as prescribed helps prevent drug resistance.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Support and education to help people complete treatment are important in preventing resistance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping the viral load suppressed helps prevent HIV passing to others.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping viral load low during pregnancy helps prevent passing HIV to the baby.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pre-exposure prophylaxis, medicine taken to lower the chance of getting HIV, is recommended as an extra prevention choice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HIV infection is uncommon in people taking pre-exposure prophylaxis, and extremely rare with long-acting options used as prescribed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A vaginal ring containing dapivirine did not clearly increase resistance compared with a placebo ring.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Routine surveillance of drug resistance in different groups helps countries choose the best treatments.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "One surveillance approach uses laboratories that already carry out viral load testing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strengthening laboratory systems is a key part of monitoring and responding to HIV drug resistance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Monitoring resistance trends acts as an early warning system for more dangerous strains.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "WHO's action framework combines efforts against drug resistance in HIV, hepatitis B and C and sexually transmitted infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "More data from countries in all regions are needed to understand who develops resistance to dolutegravir.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Resistance can leave fewer medicines that work against a person's HIV.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A modelling study projected a sharp rise in dolutegravir resistance among people whose treatment fails if no action is taken.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A case of dolutegravir resistance has been reported in an untreated infant whose mother was on dolutegravir treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not taking HIV treatment can weaken the immune system and lead to illness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "There is no cure for HIV, but treatment can greatly reduce the amount of virus in the body.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Everyone with HIV should start treatment as soon as possible after diagnosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine should be taken exactly as the health care provider instructs, including timing and food advice.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping medical appointments, with reminders or help from family, supports successful treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changing treatment is not unusual, because the same medicine does not affect everyone the same way.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mental health, substance use and life changes can make it harder to stick to treatment, and referral for support can help.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Talk to your health care provider if your treatment does not seem to be working or you find it hard to take.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talk to your health care provider if side effects such as nausea or diarrhoea are making treatment difficult.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact your health care provider if you miss doses or miss an appointment for an injection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes HIV drug resistance?",
+   "claim": "Changes in the virus reduce how well medicines work, often when doses are missed or the virus is not suppressed.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can drug-resistant HIV spread to others?",
+   "claim": "Yes, drug-resistant strains can be passed on.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can I lower my risk of drug resistance?",
+   "claim": "Take HIV medicine exactly as prescribed and keep appointments so the virus stays suppressed.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is dolutegravir still effective?",
+   "claim": "Yes, dolutegravir-based treatment remains highly effective despite some emerging resistance.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Switching treatment after failure",
+   "detail": "S1 advises switching regimens rapidly after confirmed treatment failure, while S2 says most people failing dolutegravir treatment do not have dolutegravir resistance, suggesting a change in treatment would not help them; the pages differ in emphasis.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes physical symptoms specific to drug-resistant HIV; the symptoms area lists signs that treatment is not working, mainly a high or uncontrolled viral load and general effects of unchecked HIV.",
+  "No page lists emergency signs.",
+  "No page gives India or South Asia data.",
+  "Individual resistance testing in routine care is not described in detail."
+ ],
+ "aliases": [
+  "HIV DR"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 20
+ }
+}

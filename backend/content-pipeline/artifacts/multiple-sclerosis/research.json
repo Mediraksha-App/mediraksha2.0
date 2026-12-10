@@ -1,0 +1,728 @@
+{
+ "slug": "multiple-sclerosis",
+ "name": "Multiple sclerosis",
+ "category": "neurological",
+ "researched_at": "2026-12-09T17:51:23.770Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Multiple sclerosis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/multiple-sclerosis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12375,
+   "content_hash": "f8a074aa9cf69c46",
+   "published": "2023-08-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Multiple sclerosis",
+   "url": "https://www.nhs.uk/conditions/multiple-sclerosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7943,
+   "content_hash": "77598146e6b129b7",
+   "published": "2024-08-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Multiple Sclerosis",
+   "url": "https://medlineplus.gov/multiplesclerosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11090,
+   "content_hash": "401349599264278b",
+   "published": "2026-09-17",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Multiple sclerosis is a condition that affects the brain and spinal cord.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The immune system attacks the brain and spinal cord in this condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms differ from one person to the next.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure at present, but treatment can help manage the condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more common in young adults and in women.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Worldwide, well over a million people are estimated to live with it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The impact on daily life varies, and some people can carry on with work and usual activities.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The immune system attacks myelin, the protective coating around nerve cells.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damage to myelin slows or blocks messages between the brain and the body.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The damage leaves scarred patches called plaques or sclerosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Which symptoms appear depends on where in the nervous system the damage is.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Relapsing-remitting is the most common type, with attacks of symptoms followed by recovery or quiet periods.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary progressive can follow relapsing-remitting, with symptoms slowly worsening and fewer or no relapses.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Primary progressive means symptoms slowly worsen from the start with no clear relapses or recovery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Primary progressive is less common than the other main types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clinically isolated syndrome is a first episode of symptoms that may be an early sign of the condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not everyone who has clinically isolated syndrome goes on to develop the condition.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiologically isolated syndrome means scan changes that look like it appear in a person with no symptoms, and only some go on to develop symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A neurologist may need to follow symptoms and test results for some time to work out which type someone has.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is thought to be an autoimmune process in which the immune system attacks healthy tissue.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not known what triggers the immune attack on myelin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genetic and environmental factors are thought to play a role.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a close relative with the condition raises the chance of developing it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women are more likely to be affected than men.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It most often starts in young to middle-aged adults.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking is linked to a higher chance of developing it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A past infection with Epstein-Barr virus is linked to a higher chance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Little sun exposure or low vitamin D may raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more common in places farther from the equator.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having certain genes may raise risk, but not everyone with those genes gets the disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Vision problems such as blurred or double vision or eye pain are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling very tired is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Numbness, tingling or weakness can occur, especially in the arms and legs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trouble with walking, balance or coordination is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle stiffness, spasms or cramps can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bladder problems, such as needing to pass urine more often or losing control, can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Problems with thinking, memory or concentration can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexual problems can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Depression or mood changes can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dizziness or vertigo can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can come and go or can get worse over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heat or other infections, such as urinary or chest infections, can make symptoms worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many symptoms are common and can have other causes, so having them does not definitely mean someone has this condition.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden weakness or numbness in one arm, sudden loss or blurring of vision, or sudden problems with balance and coordination could be signs of a stroke and need urgent medical attention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person with these sudden signs should not drive themselves to hospital and should bring their medicines.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no single test that confirms the condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An MRI scan can show damage in the brain and spinal cord.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture, which samples spinal fluid, may be used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors check movement, coordination, vision, balance and reflexes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done to rule out other conditions.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests that measure how fast signals from the eyes or ears reach the brain can support the diagnosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors reach the diagnosis by ruling out other causes, and early on it is not always easy to diagnose.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor who suspects it will usually refer the person to a neurologist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The diagnostic process can feel unsettling and frightening.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Disease-modifying therapies aim to slow the condition and reduce relapses.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These therapies are started as early as possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Steroid medicines are sometimes used for a short time to treat relapses.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other medicines can ease symptoms such as stiffness, spasms, pain, fatigue, low mood and bladder or sexual problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptom medicines do not change the course of the disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Physical and occupational therapy help with movement, strength and daily activities.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rehabilitation specialists can help improve function and reduce stiffness and spasms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment differs for each person depending on the type of the condition and the symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Care may involve an MS nurse, neurologist, physiotherapist and occupational therapist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cognitive behavioural therapy can help with anxiety, depression and fatigue.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mobility equipment and home adaptations can help with daily activities.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Biological medicines may be offered if disease-modifying therapies have not worked.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment options have improved a great deal in the past twenty years.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Symptoms can affect mobility, so some people need mobility aids, shorter working hours or more help at home.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Life expectancy on average is a few years shorter than in the general population, though most people live into old age.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The condition is different for everyone and no one can predict how much it will affect them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People diagnosed today can expect better quality of life than was possible before, because treatments are improving.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular exercise and healthy sleep patterns can help manage fatigue.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding medicines that worsen fatigue can also help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing stress, staying connected with supportive people, eating healthy food and staying active as comfortably as possible can help with coping.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Living with the condition can be hard both physically and emotionally.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Support groups, either local or online, can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Disability organisations can advise on legal rights, work opportunities and social life.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "A person who thinks they have symptoms of the condition should see a doctor to get them checked.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden weakness or numbness in one arm, sudden vision loss or blurring, or sudden balance problems need urgent medical attention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Health care providers can also be contacted about symptoms that change or worsen.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can multiple sclerosis be cured?",
+   "claim": "There is no cure at present, but treatment can help manage symptoms and slow the disease.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes multiple sclerosis?",
+   "claim": "The exact cause is not known; it is an immune system attack on myelin, and genetic and environmental factors are thought to play a role.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is multiple sclerosis diagnosed?",
+   "claim": "No single test confirms it; doctors use an examination, MRI scans, and sometimes spinal fluid and other tests.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the types of multiple sclerosis?",
+   "claim": "The main types are relapsing-remitting, secondary progressive and primary progressive, plus early or scan-only forms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who gets multiple sclerosis?",
+   "claim": "It is more common in women and most often begins in young to middle-aged adults.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does heat make symptoms worse?",
+   "claim": "Heat and other infections can make symptoms worse.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can people with multiple sclerosis live a full life?",
+   "claim": "Impact varies; some people carry on with work and usual activities, and treatments are improving.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Typical age of onset",
+   "detail": "One page says it most often begins in young to middle-aged adults, and another gives a narrower early-adult range, so exact age ranges differ.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Number of main types",
+   "detail": "Pages list different sets of types: some name three main types, while others also list clinically isolated syndrome and radiologically isolated syndrome.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page covers how to prevent the condition.",
+  "No page lists specific emergency signs of a relapse; the only urgent signs given are stroke-like signs.",
+  "Pages do not describe how the condition affects people in India or South Asia.",
+  "Little detail on pregnancy, children or outlook for each type.",
+  "Treatment access in low- and middle-income countries is mentioned only briefly, with no India detail."
+ ],
+ "aliases": [
+  "MS"
+ ],
+ "stats": {
+  "claims": 81,
+  "multi_source": 45
+ }
+}

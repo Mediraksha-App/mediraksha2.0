@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"Family and carers may need to watch for changes\" is not in the notes.",
+   "fix": "Remove it or limit to the note that constipation can be missed in these groups."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"What matters is a change from your own usual pattern\" is an inference beyond the notes.",
+   "fix": "Keep only that a daily bowel movement is not necessary."
+  }
+ ],
+ "unsupported_claims": [
+  "Family and carers may need to watch for changes",
+  "What matters is a change from your own usual pattern"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Family and carers may need to watch for changes",
+  "Remove or soften (not in the notes): What matters is a change from your own usual pattern"
+ ],
+ "summary": "Claims, red flags and laxative cautions match the notes; only two small unsupported asides.",
+ "reviewed_at": "2026-12-09T17:57:17.431Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

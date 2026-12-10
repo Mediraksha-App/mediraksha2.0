@@ -1,0 +1,610 @@
+{
+ "slug": "hives",
+ "name": "Hives",
+ "category": "skin",
+ "researched_at": "2026-12-10T07:57:18.387Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hives",
+   "url": "https://medlineplus.gov/hives.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2025-08-05T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 5066,
+   "content_hash": "25807992ad31b382",
+   "published": "2025-08-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hives",
+   "url": "https://www.nhs.uk/conditions/hives/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2024-04-25T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 9102,
+   "content_hash": "c3808891c77603e7",
+   "published": "2024-04-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Hives (Wikipedia, CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/wiki/Hives",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 30000,
+   "content_hash": "c1d76f28184765a4",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hives is a skin rash made up of raised, itchy bumps or patches.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hives are very common.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A hives rash usually settles within a few days.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hives often go away by themselves without treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people can manage hives themselves at home.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hives usually fade without leaving lasting marks on the skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hives often come back after an episode has cleared.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Hives develop when histamine and other chemicals are released into the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These released chemicals make the skin swell into raised bumps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The chemical release can be set off by an allergic reaction or by non-allergic causes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Whatever sets off the release of these chemicals is known as a trigger.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Hives that clear within six weeks are called acute, and hives lasting longer than that are called chronic.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some forms of hives are named after their trigger, such as cold, pressure, sunlight, water or sweating.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In dermatographic urticaria, welts appear where the skin has been scratched or firmly stroked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Angioedema is a related condition in which swelling happens deeper under the skin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "An allergic reaction to a medicine or a food is a common cause of hives.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections can bring on hives.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stress can trigger hives.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Insect bites or stings can cause hives.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold, such as cold water or wind, can trigger hives in some people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hot, sweaty skin from exercise or emotional stress can set off hives.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pressure on the skin, such as from tight clothing, or scratching can trigger hives.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sunlight can trigger hives in some people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hives caused by contact with water are rare.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A problem with the immune system can cause hives.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact with certain plants, animals, chemicals or latex can trigger hives.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating spicy food can set off hives in some people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Common colds and other viral illnesses often come with a hive-like rash.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vibration can also act as a trigger.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In many cases, especially long-lasting hives, no cause is ever found.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who have other allergies, such as hay fever, are more likely to get hives.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having asthma is linked with a higher chance of hives.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with long-lasting hives often also have an autoimmune condition, such as thyroid disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is an itchy rash.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash often looks red or pink.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash may sting or burn as well as itch.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hives can appear on any part of the body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bumps or patches come in many shapes and sizes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hives can make the skin swell.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash may stay in one area or spread across the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "On brown or black skin the rash can be harder to see and may be the same colour as the skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small hives can join together into larger raised areas.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Individual hives can last from minutes to days.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Swelling in the airways that makes breathing hard is a medical emergency.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dangerous airway swelling from hives is rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breathing very fast, wheezing, choking or struggling to breathe needs emergency help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden swelling of the lips, mouth, throat or tongue needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A tight throat or trouble swallowing needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin, lips or tongue turning blue, grey or pale needs emergency help; on darker skin this may show more on the palms or soles.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, drowsiness or dizziness needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fainting and not being able to be woken needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child who becomes limp, floppy or unresponsive needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Together with a rash, these signs can mean a serious allergic reaction that needs hospital treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "Antihistamines are a main treatment for hives.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can give advice about antihistamine treatment for hives.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tell the pharmacist about any long-term condition, because antihistamines may not be suitable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antihistamine treatment may not be suitable for young children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe a menthol cream or antihistamines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In some cases a doctor may prescribe steroid tablets.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Serious cases may need medicine or an injection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If hives do not go away with treatment, a doctor may refer you to a skin specialist.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "It is not always possible to prevent hives.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finding out what triggers your hives and avoiding it may help prevent further episodes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Hives and angioedema can happen together.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Long-lasting hives can be linked with poorer emotional well-being and quality of life.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor urgently if hives do not improve after two days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried about your child's hives.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if the rash is spreading.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if hives keep coming back, as you may be allergic to something.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you also have a high temperature and feel unwell.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you also have swelling under the skin, which may be angioedema.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes hives?",
+   "claim": "Allergic reactions to medicines or foods, infections and stress are common causes, but often no cause is found.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do hives go away on their own?",
+   "claim": "Hives usually settle within a few days.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When are hives an emergency?",
+   "claim": "Swelling of the lips, mouth or throat, or trouble breathing, needs emergency help.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can hives be prevented?",
+   "claim": "Hives cannot always be prevented, but avoiding known triggers may help.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Usual cause",
+   "detail": "MedlinePlus says an allergic reaction to a drug or food usually causes hives, while Wikipedia says the cause stays unknown in about half of cases and in most chronic cases.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Definition of acute versus chronic",
+   "detail": "Only Wikipedia separates acute and chronic hives by a six-week cut-off; the NHS and MedlinePlus pages do not define types.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Diagnosis: the NHS and MedlinePlus pages say nothing on how hives are diagnosed; Wikipedia covers it (appearance, patch and challenge testing) but those Wikipedia-only diagnosis facts were left out.",
+  "Long-term outlook for chronic hives is covered only by Wikipedia (prognosis figures), so it was left out.",
+  "Wikipedia's drug-specific treatment steps (named antihistamines, leukotriene antagonists, immunosuppressants, omalizumab), keeping cool, prevalence figures, history and research sections were deliberately excluded.",
+  "Wikipedia-only safety statements (e.g. cold-water swimming reactions, exercise-induced hives progressing to shock, urticarial vasculitis warning) were excluded because no authoritative page states them.",
+  "MedlinePlus S1 is a short summary page; most of its text is link lists.",
+  "No page mentions India or South Asia."
+ ],
+ "aliases": [
+  "urticaria",
+  "nettle rash"
+ ],
+ "stats": {
+  "claims": 71,
+  "multi_source": 28
+ }
+}

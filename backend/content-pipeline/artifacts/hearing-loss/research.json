@@ -1,0 +1,783 @@
+{
+ "slug": "hearing-loss",
+ "name": "Hearing loss",
+ "category": "ent",
+ "researched_at": "2026-12-09T17:51:21.066Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Deafness and hearing loss",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14283,
+   "content_hash": "a8919046a992214f",
+   "published": "2026-03-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Hearing Disorders and Deafness",
+   "url": "https://medlineplus.gov/hearingdisordersanddeafness.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14181,
+   "content_hash": "bf1ce3c89b97e3fe",
+   "published": "2026-12-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Deafness, see Hearing loss",
+   "url": "https://www.nhs.uk/conditions/hearing-loss/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5139,
+   "content_hash": "81fe416099846d00",
+   "published": "2025-05-30",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hearing loss means a person cannot hear as well as someone with normal hearing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing loss can be mild or severe and can affect one ear or both ears.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing loss can be temporary or permanent depending on the cause.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss is common, and it becomes more common with age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Deafness refers to significant hearing loss, often with very little or no hearing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hard of hearing describes mild to severe loss, and people in this group usually communicate by speaking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A very large number of people worldwide need rehabilitation for disabling hearing loss, including children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people with disabling hearing loss live in low- and middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hearing loss also goes by the name presbycusis when it is age related.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing loss in a child can affect speech development and progress at school.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Conductive hearing loss happens when sound waves cannot pass easily through the outer or middle ear.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sensorineural hearing loss happens when the inner ear or the nerve that carries sound signals to the brain is damaged.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In auditory neuropathy, the inner ear or hearing nerve has trouble sending sound to the brain, so a person may hear sounds but struggle to understand speech.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The three main types of hearing loss are conductive, sensorineural and mixed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mixed hearing loss is a combination of conductive and sensorineural loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Auditory neuropathy spectrum disorder is a separate type of hearing disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing loss is graded as mild, moderate, moderately severe, severe or profound.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Ear infections, especially repeated ones, can cause hearing loss.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Too much earwax can block the ear and reduce hearing.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term or repeated exposure to loud noise can damage hearing.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ageing is a cause of gradual hearing loss in both ears.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines, including certain antibiotics and cancer medicines, can damage hearing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genes passed down in families can cause hearing loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Meningitis and other infections can cause hearing loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An injury to the ear or head can cause hearing loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hole in the eardrum can cause hearing loss.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Otosclerosis, an abnormal bone growth in the middle ear, can reduce hearing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Meniere's disease of the inner ear can cause hearing loss along with ringing and balance problems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluid behind the eardrum can reduce hearing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tumours on the hearing nerve, such as acoustic neuroma, can cause hearing loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems before or around birth, such as early birth, low birth weight and jaundice, can contribute to auditory neuropathy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infections during pregnancy, such as rubella and cytomegalovirus, can cause hearing loss in the baby.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden hearing loss may follow an ear infection, a very loud noise or a change in air pressure, for example from flying.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older adults are more likely to develop hearing loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Often being around loud noise raises the risk of hearing loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of hearing loss raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking certain medicines that can damage hearing raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain infections or an injury to the head or ear raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Health conditions such as diabetes or chronic kidney disease may raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Work-related exposure to noise or chemicals is a risk for hearing loss.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common signs are trouble following conversations, especially in noisy places.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with hearing loss often ask others to repeat themselves.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with hearing loss often turn up the television or radio louder than others like.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss can develop slowly, so it may not be noticed at first.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Someone else may notice a hearing problem before the person does.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trouble hearing on the phone can be a sign of hearing loss.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling tired or stressed from concentrating while listening can be a sign of hearing loss.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ringing or buzzing in the ears, called tinnitus, can occur with hearing loss.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dizziness or unsteadiness can occur when an inner-ear problem affects balance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ear infection can bring earache, a high temperature, itching, a feeling of pressure and discharge from the ear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss can be harder to spot in babies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people hear better in one ear than the other.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden hearing loss in one or both ears needs medical care right away.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden hearing loss is described as a medical emergency, and quick treatment may help recover some or all hearing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing that has been getting worse over days or weeks needs prompt attention.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss together with earache or discharge from the ear needs prompt attention because it may need quick treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and health history and looks inside the ears for earwax, fluid, infection or damage.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing tests show whether one or both ears are affected, how severe the loss is and what type it is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may refer a person to an audiologist, who specialises in hearing and balance, or to an ear, nose and throat doctor.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Screening to find hearing loss early is advised for newborns, children, older adults, and people exposed to noise, chemicals or hearing-damaging medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some pharmacies and opticians may offer a free hearing test.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause and type of hearing loss.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Earwax can be removed or softened with ear drops.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ear infection may be treated with antibiotics.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A medicine may be changed if it is affecting hearing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines may be used for sudden hearing loss or certain inner-ear conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing aids are often recommended for permanent hearing loss and make sounds louder and clearer but do not make hearing perfect.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cochlear implants are an option for some people, including those with profound loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people may need a hearing implant attached to the skull or placed deep in the ear.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery can correct certain causes of hearing loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rehabilitation includes speech and language therapy, sign language training and assistive devices.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Captioning and sign language interpretation help people communicate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speechreading and learning sign language can help communication.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not every hearing disorder can be prevented, but noise-induced hearing loss can be reduced.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Moving away from loud sounds helps protect hearing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Earplugs or protective earmuffs help around loud noise, such as at concerts or when using a lawn mower.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping headphone and earbud volume low protects hearing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccination, good maternal and child care and genetic counselling help prevent some causes of hearing loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Careful use of medicines and workplace noise and chemical programmes help prevent hearing loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Safe listening practices reduce exposure to loud sounds in leisure settings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nothing should be pushed into the ear, including cotton buds, even if it feels blocked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many causes of hearing loss in children are avoidable through public health measures.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Getting hearing checked after noticing a change is advised.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated hearing loss makes communication and daily activities harder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated hearing loss can lead to loneliness, social isolation and stigma.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unaddressed hearing loss can limit access to education and work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unaddressed hearing loss is linked with a higher risk of dementia and faster decline in thinking.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Reducing background noise or moving somewhere quieter helps conversation.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Facing the person who is talking helps you see their mouth, expressions and gestures.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is fine to ask people to repeat, speak more slowly and clearly, or write things down.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Amplifiers for phones and televisions, flashing or vibrating alarms and smartphone apps can help.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rehabilitation helps people stay independent and take part in education, work and family life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wearing ear protection around loud noise avoids further damage.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Music should be played at a comfortable volume, not too loud.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if hearing is slowly getting worse, because the cause may be easy to treat.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if hearing has not returned after treatment for an ear infection or earwax.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not self-diagnose the cause of hearing loss, and see a doctor for advice.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical help straight away for sudden hearing loss.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek help if a hearing problem comes with earache or ear discharge.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can hearing loss be reversed?",
+   "claim": "It depends on the cause: some causes such as earwax or infection can be treated, while permanent loss is managed with hearing aids or implants.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is sudden hearing loss an emergency?",
+   "claim": "Sudden hearing loss in one or both ears needs medical care right away, since quick treatment may help recover hearing.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the first signs of hearing loss?",
+   "claim": "Early signs include trouble following conversations in noisy places, asking people to repeat themselves and turning the volume up.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can loud music damage hearing?",
+   "claim": "Loud noise, including loud headphone volume, can damage hearing, so keep the volume low and use ear protection.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do hearing aids restore normal hearing?",
+   "claim": "Hearing aids make sounds louder and clearer but do not make hearing perfect.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives a clear list of emergency signs beyond sudden hearing loss and worsening with earache or discharge.",
+  "Little detail on how hearing loss in babies is detected and managed.",
+  "No page explains how well treatments work for each cause.",
+  "No India-specific information in the supplied pages."
+ ],
+ "aliases": [
+  "deafness",
+  "hearing disorder",
+  "presbycusis",
+  "hard of hearing"
+ ],
+ "stats": {
+  "claims": 99,
+  "multi_source": 45
+ }
+}

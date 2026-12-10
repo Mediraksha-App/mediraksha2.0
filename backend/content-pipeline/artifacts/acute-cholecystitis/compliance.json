@@ -1,0 +1,56 @@
+{
+ "pass": true,
+ "flags": [],
+ "warnings": [
+  "Images: none used in this article, so no image licences are involved.",
+  "Clinical accuracy still requires sign-off by a qualified clinician (this check is not legal or medical certification).",
+  "3 source conflict(s) recorded; a reviewer should confirm how the article words them.",
+  "evidence gaps noted by research: S4 is an NHS Wales adaptation of S1 with near-identical text, so it is not counted as an independent source; claims are tagged S1 only.; S2 is a surgical guideline cut off partway through its diagnosis section; its antibiotic, timing and drainage sections are not included, so no antibiotic advice is taken from it.; S3 covers gallstones and gallbladder attacks; it is used only where it describes gallbladder inflammation or complications.; No page gives India or South Asia information (S2 lists an author from India, but this is an affiliation, not content)."
+ ],
+ "similarity": [
+  {
+   "source": "S1",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0.003,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 2
+  },
+  {
+   "source": "S2",
+   "org": "National Institutes of Health (NIH)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S3",
+   "org": "NIDDK (National Institutes of Health)",
+   "overlap_6gram": 0.004,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 3
+  },
+  {
+   "source": "S4",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0.003,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 2
+  }
+ ],
+ "max_overlap": 0.004,
+ "references_checked": 3,
+ "authoritative_references": 3,
+ "sources_cited": [
+  "S1",
+  "S2",
+  "S3"
+ ],
+ "orgs": [
+  "NHS (UK National Health Service)",
+  "National Institutes of Health (NIH)",
+  "NIDDK (National Institutes of Health)"
+ ],
+ "images": "none",
+ "disclaimer_note": "Automated similarity and compliance screening only. It is not a legal opinion or certification.",
+ "checked_at": "2026-12-10T07:26:42.148Z"
+}

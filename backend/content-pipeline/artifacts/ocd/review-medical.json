@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "\"a throat or other infection caused by streptococcal bacteria\": \"throat\" is not in the notes, which say only streptococcal infection.",
+   "fix": "Use \"a streptococcal infection\"."
+  },
+  {
+   "severity": "minor",
+   "section": "risk factors",
+   "problem": "\"People more likely to develop OCD include\" states some items (for example shy or neat people) more firmly than the notes, which say \"may be more likely\".",
+   "fix": "Soften to \"may be more likely\"."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Unwanted violent or sexual thoughts are just thoughts\" and \"anxiety disorders\" listed as co-occurring go slightly beyond the notes, which name generalised anxiety disorder.",
+   "fix": "Drop \"just thoughts\" and say generalised anxiety disorder."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, urgent help lines and treatment statements are supported by the notes with no doses or cure promises; only minor wording tightening is needed.",
+ "reviewed_at": "2026-12-09T18:00:20.420Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

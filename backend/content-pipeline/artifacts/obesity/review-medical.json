@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Obesity raises the risk of ... Fatty liver disease' and similar items: the notes say fatty liver disease 'can occur', and metabolic syndrome, pregnancy and fertility problems 'can occur', not that risk rises.",
+   "fix": "Use 'can also lead to' for those items."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Are medicines or surgery options? Yes, for some people, alongside diet and activity changes.' The notes say only medicines are usually given with diet and activity advice.",
+   "fix": "Say medicines are usually given with diet and activity advice, and surgery may be offered in severe obesity."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article stays within the notes, handles BMI limits and South Asian cut-offs honestly, and has only minor wording points.",
+ "reviewed_at": "2026-12-09T17:11:01.746Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 3
+}

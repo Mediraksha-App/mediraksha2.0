@@ -1,0 +1,42 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk factors",
+   "problem": "Risk list presents trauma, family history and lifestyle as 'linked to a higher risk', while the notes only say these 'can affect mental health'.",
+   "fix": "Say 'can affect mental health' for those three items."
+  },
+  {
+   "severity": "minor",
+   "section": "risk factors",
+   "problem": "'Risks during sensitive stages of development, above all early childhood, do the most harm' is firmer than the notes ('particularly harmful').",
+   "fix": "Use 'are particularly harmful'."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'No single diagnostic test or checklist is described here' uses reader-facing meta wording.",
+   "fix": "Say plainly that no single test or checklist confirms a mental health condition on its own."
+  },
+  {
+   "severity": "minor",
+   "section": "urgent signs",
+   "problem": "'needs prompt attention' for thoughts of harming yourself or others adds wording beyond the notes, which only list it as a warning sign.",
+   "fix": "Say it is a warning sign and urge urgent help, as the suicide line already does."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "No emergency signs beyond thoughts of harming self or others and suicide are listed, which matches the notes."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: No emergency signs beyond thoughts of harming self or others and suicide are listed, which matches the notes."
+ ],
+ "summary": "Article stays close to the notes, reflects the risk-framing conflict, and has no critical or major problems, only minor wording overstatements.",
+ "reviewed_at": "2026-12-09T18:26:45.048Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

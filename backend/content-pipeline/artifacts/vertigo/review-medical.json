@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "Types are described twice (bullet list and a later paragraph), repeating the same facts.",
+   "fix": "Remove the repeated paragraph."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Sometimes the cause of vertigo is never found' - the notes say the cause is sometimes not known, not 'never found'.",
+   "fix": "Say 'sometimes the cause is not known'."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Move your head slowly' is listed as advice during an attack; the notes give it only as a way that may reduce how often vertigo happens.",
+   "fix": "Remove it from the attack answer."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, emergency signs and treatment wording match the notes; only minor repetition and wording points remain.",
+ "reviewed_at": "2026-12-09T18:00:29.659Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

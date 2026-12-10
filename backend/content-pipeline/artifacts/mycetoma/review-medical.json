@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'One account says it mostly affects young adult men. Another says it affects people of all ages.' The conflict is stated honestly, but 'one account says / another says' reads as source-referencing wording for a lay reader.",
+   "fix": "Rephrase plainly, e.g. 'It is not certain which age groups are most affected. It has been described mostly in young adult men, but it can affect people of all ages.'"
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'Worsening pain therefore needs prompt medical care.' The notes say a secondary bacterial infection can cause more pain and a dangerous whole-body infection if untreated; they do not name worsening pain as an urgent sign in itself. The advice is reasonable and cautious but is an inference.",
+   "fix": "Optionally tie it to the note: 'More pain can be a sign of a second infection, so get medical care promptly.'"
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "'Many people come into contact with these germs, but only some get sick.' The notes say only that it is not known why only some exposed people develop the disease; 'many people' is a slight addition.",
+   "fix": "Write 'Not everyone exposed to these germs gets sick, and the reason is not known.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The earlier major issue is fixed (no 'no warning signs are known' line; the risk of a dangerous whole-body infection and spread to the blood is stated), all claims match the notes, conflicts on age and surgery are reflected honestly, and only minor wording points remain.",
+ "reviewed_at": "2026-12-10T06:14:43.900Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

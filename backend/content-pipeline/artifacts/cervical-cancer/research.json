@@ -1,0 +1,745 @@
+{
+ "slug": "cervical-cancer",
+ "name": "Cervical cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-09T16:53:55.049Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cervical cancer",
+   "url": "https://www.nhs.uk/conditions/cervical-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 18826,
+   "content_hash": "9d52e938536ed603",
+   "published": "2024-09-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Cervical cancer",
+   "url": "https://medlineplus.gov/cervicalcancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12342,
+   "content_hash": "9679d59147a7f0ab",
+   "published": "2025-01-02",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Cervical cancer",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 16486,
+   "content_hash": "28a93c338565f5ee",
+   "published": "2026-11-10",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Cervical cancer is cancer that starts in the cells of the cervix, the narrow lower end of the womb that opens into the vagina.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone with a cervix can get it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually develops slowly, and how serious it is depends on its size, whether it has spread and general health.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is largely preventable through HPV vaccination and regular screening.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be cured when found early and treated promptly, and is often treatable.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is the fifth most commonly diagnosed cancer in women globally, with about 604,000 new cases and 280,000 deaths in 2024.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The highest rates of cases and deaths are in low- and middle-income countries, reflecting unequal access to vaccination, screening and treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is the leading cause of cancer death in women in 26 countries, mainly in sub-Saharan Africa and parts of South and Central America, Melanesia and South-East Asia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It disproportionately affects younger women, and 20% of children who lose their mother to cancer do so because of cervical cancer.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Before becoming cancer, cervical cells first look abnormal; these changes are called precancers.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If precancers are not destroyed or removed, they may become cancer cells that grow out of control and spread to other parts of the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Persistent HPV infection of the cervix can cause precancerous lesions, which if untreated lead to about 95% of cervical cancers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually takes 15 to 20 years for abnormal cells to become cancer, and 5 to 10 years in people with weak immune systems such as untreated HIV.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Usually the immune system clears high-risk HPV within a year or two, but if it cannot, infection can last for years and turn normal cells abnormal.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Cancers are staged by size and how far they have spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High-risk HPV types 16 and 18 cause around 76% of cervical cancers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Precancers are abnormal cervical cell changes also called precancerous lesions.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Nearly all cervical cancers are caused by long-lasting infection with certain high-risk types of human papillomavirus (HPV).",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "HPV is very common and passes through close skin-to-skin contact, usually during vaginal, anal or oral sex.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "HPV can also spread by sharing sex toys.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Almost all sexually active people are infected at some point, usually without symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Cervical cancer is most common in women in their thirties, though it can occur at any age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, such as from HIV or from immune-suppressing medicines, raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women living with HIV are about six times more likely to develop cervical cancer, and around 5% of cases are linked to HIV.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking, including secondhand smoke, raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term use of the contraceptive pill, having many children or having them at a young age can raise the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The pill only slightly increases risk after more than 5 years, and for many people its benefits outweigh the risks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Obesity is listed as a risk factor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to the medicine DES before birth raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A past vaginal, vulval, kidney or bladder cancer is listed as a risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other sexually transmitted infections and the HPV type also affect risk of progression.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who have had a total hysterectomy removing the womb and cervix cannot get cervical cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early cervical cancer usually causes no symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Precancers rarely cause symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unusual vaginal bleeding, such as after sex, between periods, after menopause, or heavier periods than usual, can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changes to vaginal discharge, such as watery, strong-smelling or blood-containing discharge, can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain during sex and pelvic, lower back or lower tummy pain can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If the cancer has spread, symptoms can include difficult or painful bowel movements or rectal bleeding, painful urination or blood in urine, dull backache, swollen legs, belly pain and fatigue.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight loss and loss of appetite can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "These symptoms are common and can have many causes, so having them does not mean cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Unusual vaginal bleeding, particularly after sex, between periods or after menopause, needs prompt medical assessment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms that change, get worse or do not feel normal for you should be checked by a doctor, even if you have conditions such as fibroids or endometriosis that cause similar symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may do a pelvic examination and take a swab.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An abnormal screening test or symptoms lead to a colposcopy, in which a microscope outside the body is used to look closely at the cervix, taking about 15 to 30 minutes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A small biopsy of the cervix is often taken and examined in a laboratory, and may cause slight bleeding or cramping afterwards.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Results from colposcopy can take several weeks, and a long wait does not definitely mean something is wrong.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If cancer is found, more tests such as blood tests, CT, MRI, PET scan, chest X-ray, or an examination under general anaesthetic help establish the stage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diagnosis and staging should be done before treatment decisions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Screening uses a Pap smear or HPV test on a swab of cervical cells.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Self-collected samples for HPV testing are as reliable as samples taken by a provider.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the size and type of cancer, where it is, whether it has spread and the person's health and preferences.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Options include surgery, radiotherapy, chemotherapy, targeted therapy and immunotherapy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is often the main treatment for early cancer and ranges from removing part of the cervix to removing the womb.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some surgeries keep the womb, so pregnancy may be possible later.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Radiotherapy can be given from outside or inside the body and chemotherapy may be combined with it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Targeted medicines and immunotherapy are for advanced or returning cancer and aim to shrink or limit it, not cure it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Specialists discuss treatment effects on fertility.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If cancer cannot be cured, treatment aims to limit it and its symptoms, and palliative care teams help with comfort.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Precancers can be treated with heat or cold probes, a heated loop excision (LEEP), or cone biopsy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment of precancer is a simple and effective procedure that prevents cancer.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "HPV vaccination and cervical screening are the best ways to protect against cervical cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "HPV vaccines work best if given before exposure to HPV, so before becoming sexually active.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccination is recommended in childhood, with ages given as 9 to 12 or 9 to 14 depending on the source, and 12 to 13 in one national programme.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vaccines protect against HPV types 16 and 18, which cause about 76% of cervical cancers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Screening finds and treats abnormal cells before they turn into cancer and can find cancer early.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Screening is important even after vaccination.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Condoms lower the chance of HPV but do not give full protection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not smoking lowers the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Voluntary male circumcision is listed as a way to reduce HPV spread.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "WHO elimination targets are 90% of girls vaccinated by 15, 70% of women screened by 35 and again by 45, and 90% of women with precancer or cancer treated.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment, precancers can turn into cancer that spreads to other parts of the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced cervical cancer can be very hard to treat and may not be curable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery recovery can be long, and surgery and other treatments carry side effects including effects on fertility.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A team of specialists, including a clinical nurse specialist, looks after the person during diagnosis, treatment and afterwards.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There are regular check-ups, tests and scans during and after treatment, and people can raise concerns without waiting for the next appointment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bringing a support person to appointments can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Care should include psychological, spiritual, physical and palliative support.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer charities offer information and support.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for any symptoms such as unusual bleeding, changed discharge, pain during sex or pelvic or back pain, and try not to be embarrassed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early checking matters because finding cancer early makes treatment more likely to succeed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Persistent back, leg or pelvic pain, weight loss, fatigue, loss of appetite, vaginal discomfort or leg swelling should be discussed with a health professional.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An urgent referral to a specialist does not mean cancer is definitely present.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes cervical cancer?",
+   "claim": "Nearly all cases are caused by long-lasting infection with high-risk types of HPV.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can cervical cancer be prevented?",
+   "claim": "Almost all can be prevented with HPV vaccination, regular screening and treatment of precancers.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the symptoms?",
+   "claim": "Unusual bleeding, changed discharge, pain during sex and pelvic or back pain, though early cancer often has no symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does bleeding after sex mean I have cancer?",
+   "claim": "Not necessarily, as these symptoms have many causes, but they should be checked by a doctor.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "Through an exam, colposcopy and a cervical biopsy, with further scans if cancer is found.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can cervical cancer be cured?",
+   "claim": "Yes, when found early and treated promptly, though advanced cancer may not be curable.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is more likely to get it?",
+   "claim": "People with weak immune systems, smokers, and others with risk factors such as many births or DES exposure.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is screening still needed after the HPV vaccine?",
+   "claim": "Yes, because precancers rarely cause symptoms and the vaccine does not cover all HPV types.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does it take to develop?",
+   "claim": "Usually 15 to 20 years, or 5 to 10 in people with weakened immunity.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I still have children after treatment?",
+   "claim": "Some surgeries keep the womb, but treatment can affect fertility, so ask your care team.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age to start screening",
+   "detail": "The NHS page says people aged 25 to 64 are invited for regular screening, while WHO advises starting at 30 (25 for women living with HIV).",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Recommended age for HPV vaccination",
+   "detail": "NHS offers vaccine to children aged 12 to 13, MedlinePlus recommends ages 9 to 12, and WHO recommends 9 to 14.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Peak age of cervical cancer",
+   "detail": "NHS says most common aged 30 to 35, MedlinePlus says people over 30; broadly consistent but not identical.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India or South Asia specific statistics and programmes",
+  "Survival rates by stage",
+  "Detailed treatment by stage",
+  "Cervical cancer in pregnancy",
+  "Details of how follow-up is scheduled after treatment",
+  "Evidence on complementary therapies"
+ ],
+ "aliases": [
+  "cancer of the cervix"
+ ],
+ "stats": {
+  "claims": 82,
+  "multi_source": 35
+ }
+}

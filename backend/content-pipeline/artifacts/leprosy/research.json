@@ -1,0 +1,653 @@
+{
+ "slug": "leprosy",
+ "name": "Leprosy",
+ "category": "infectious",
+ "researched_at": "2026-12-10T07:03:02.465Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Leprosy",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/leprosy",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 11075,
+   "content_hash": "db363d5ce3095992",
+   "published": "2026-01-23",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Mycobacterial Infections",
+   "url": "https://medlineplus.gov/mycobacterialinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4828,
+   "content_hash": "eee54655d2ffb1d7",
+   "published": "2025-06-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "About leprosy (CDC)",
+   "url": "https://www.cdc.gov/leprosy/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 9560,
+   "content_hash": "d389c7b145d190fb",
+   "published": "2025-12-05",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Clinical overview of leprosy (CDC)",
+   "url": "https://www.cdc.gov/leprosy/hcp/clinical-overview/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 11238,
+   "content_hash": "a38246606ce731cd",
+   "published": "2025-12-29",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Leprosy, also called Hansen's disease, is a long-lasting infection caused by bacteria.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy is caused mainly by a type of mycobacterium called Mycobacterium leprae.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A related bacterium, Mycobacterium lepromatosis, can also cause leprosy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy mainly affects the skin and the nerves outside the brain and spinal cord.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy can also affect the eyes and the lining of the nose.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Leprosy is curable.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy is hard to catch and does not spread through everyday contact.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Leprosy was once feared as highly contagious, but it is now known to be hard to spread and easy to treat.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Leprosy is a neglected tropical disease that still occurs in many countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The same family of germs also causes tuberculosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bacteria that cause leprosy grow very slowly.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs of leprosy can take many years to appear after contact with the bacteria.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacteria damage nerves, which can cause loss of feeling in parts of the body.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people's immune systems can fight off the bacteria, so they do not get leprosy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The form leprosy takes depends on how strongly the body's immune system responds.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fingers and toes do not simply fall off; nerve damage makes them numb and can weaken their muscles.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe nerve damage can lead the body to reabsorb muscle and bone, making fingers or toes look shorter.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "For treatment, leprosy is grouped into paucibacillary and multibacillary types.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Paucibacillary leprosy has few skin patches and no bacteria seen on a skin smear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Multibacillary leprosy has more skin patches, nerve involvement or bacteria seen on a skin smear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A more detailed system places leprosy on a spectrum from tuberculoid to lepromatous, with borderline forms in between.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tuberculoid leprosy has a few clearly outlined pale patches with marked loss of feeling and may heal on its own.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lepromatous leprosy occurs when the body has almost no immune defence, causing many patches with vague edges.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Primary neural leprosy affects only nerves, without skin patches, and is very hard to diagnose.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Leprosy is thought to spread through droplets from the nose and mouth of a person with untreated leprosy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Catching leprosy requires close contact with an untreated person over a long period.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Leprosy does not spread by shaking hands, hugging, sitting next to someone or sharing meals.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person stops spreading leprosy once treatment begins.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy is not spread through sex and is not passed to an unborn baby during pregnancy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some armadillos carry the bacteria and may rarely pass it to people.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Living in a country where leprosy is common raises the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Prolonged close contact with someone who has untreated leprosy raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Leprosy commonly shows up as skin patches and nerve problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin patches may look paler, darker or redder than the surrounding skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Affected skin patches may lose feeling.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nerves may become thickened or swollen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Muscles supplied by affected nerves may become weak.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Body parts such as the hands, feet and eyes may lose the sense of touch and pain.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In some forms, there are many patches and lumps on the skin, often in cooler areas such as the hands, feet or eyebrows.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy reactions can cause painful red lumps on the skin with fever.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some reactions cause existing patches to become swollen and red.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Leprosy is diagnosed mainly by a clinical examination of the skin and nerves.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors check whether skin patches have lost feeling.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin or nerve sample may be looked at under a microscope for the bacteria.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests may be done to rule out other skin diseases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laboratory tests may be needed when the diagnosis is difficult.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Leprosy is treated with a combination of several antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The WHO-recommended combination, called multidrug therapy, uses dapsone, rifampicin and clofazimine.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The length of treatment depends on the type of leprosy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy is cured when the full course of treatment is completed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment takes many months to complete.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO has provided multidrug therapy free of charge.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people with leprosy have an immune reaction at some point, before, during or after treatment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "These reactions are caused by the immune response to the bacteria, not by the medicines.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "WHO recommends checking household, neighbourhood and social contacts of people with leprosy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contacts may be given a preventive antibiotic after exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Finding and treating cases alone has not been enough to stop leprosy spreading.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment, leprosy can cause progressive and permanent disability.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy can cause physical deformity, including changes to the nose and hands.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Burns, cuts and ulcers on numb areas can go unnoticed and lead to infection or loss of fingers or toes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Leprosy reactions can inflame nerves, eyes, joints, testes and kidneys.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treating leprosy late can lead to serious complications.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People with leprosy can live an active, normal life during and after treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People being treated can keep attending work or school and living with family.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular care of numb eyes, hands and feet is important to prevent deformity.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People affected by leprosy often face stigma, social isolation and discrimination.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A global strategy aims for zero leprosy disease, disability, stigma and discrimination.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Early diagnosis and treatment, before nerve damage happens, is the best way to prevent disability.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment in the early stages can prevent disability, while late treatment risks serious complications.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "India is among the three countries reporting the most new leprosy cases each year.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most new leprosy cases worldwide are reported from the WHO South-East Asia region.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Neighbouring countries including Bangladesh, Nepal, Sri Lanka and Myanmar also report many new cases.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Is leprosy curable?",
+   "claim": "Yes. Leprosy can be cured with a combination of antibiotics if the full course is completed.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can you catch leprosy by touching someone?",
+   "claim": "No. It does not spread through casual contact such as shaking hands, hugging or sharing meals.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do fingers and toes fall off in leprosy?",
+   "claim": "No. Nerve damage makes them numb, and unnoticed injuries or weakness can lead to damage or shortening.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Is a person with leprosy still infectious once treated?",
+   "claim": "No. People stop spreading leprosy once treatment begins.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Length of treatment",
+   "detail": "S1 describes WHO course lengths that differ by leprosy type, while S3 and S4 state a typical treatment length that is longer than the shorter WHO course.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Role of laboratory tests in diagnosis",
+   "detail": "S1 says diagnosis is mainly clinical, with laboratory tests needed only in hard cases, while S3 and S4 say the diagnosis is confirmed with a skin or nerve sample.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Number of types",
+   "detail": "S4 key points say there are three types of leprosy, but its body describes a five-group system and a two-group WHO system.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists urgent or emergency warning signs.",
+  "No page gives direct advice on when to see a doctor; the closest stated point, that early diagnosis and treatment prevent disability, is used for when_to_seek_care.",
+  "S2 is a general mycobacterial infections page that mostly lists links; it supports only the facts that a mycobacterium causes leprosy and that more than one medicine is often needed.",
+  "Exact medicine doses and course lengths were not recorded.",
+  "US-specific programmes and clinics on S3 and S4 were not recorded.",
+  "Navigation, reference lists and contact boilerplate were ignored."
+ ],
+ "aliases": [
+  "Hansen's disease",
+  "Hansen disease"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 38
+ }
+}

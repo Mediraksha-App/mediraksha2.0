@@ -1,0 +1,46 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Smaller amounts come from nature, such as volcanoes...' - the notes say human activity is the main source and that volcanoes and rock weathering also release mercury, but give no relative amounts for natural sources.",
+   "fix": "Write 'Mercury is also released naturally, for example by volcanoes and the slow wearing down of rock.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "FAQ 'Who is most at risk?' says pregnant women and people exposed through work 'also need extra care'. The notes name pregnant women as vulnerable and say long-term workplace vapour exposure can cause mild nerve harm, but do not give 'extra care' advice.",
+   "fix": "Say 'Pregnant women are also named as a vulnerable group, and workers who breathe mercury vapour over several years can show mild signs of nerve harm.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Older thermometers and blood pressure devices may too' - the notes say mercury thermometers and blood pressure devices, not 'older' ones.",
+   "fix": "Write 'Thermometers and blood pressure devices that use mercury may too.'"
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'No specific emergency warning signs have been listed' is accurate, but sits apart from the dangers the article describes (mercury salts burning skin, eyes and gut; kidney failure).",
+   "fix": "Optionally add a short line before it pointing back to the harms described, e.g. 'Mercury salts can burn the skin, eyes and gut; see a doctor promptly after any such contact,' keeping the 112 line."
+  }
+ ],
+ "unsupported_claims": [
+  "Natural sources release 'smaller amounts' (relative amount not in notes)",
+  "Pregnant women and workers 'need extra care' (advice not in notes)",
+  "'Older' thermometers and blood pressure devices"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Natural sources release 'smaller amounts' (relative amount not in notes)",
+  "Remove or soften (not in the notes): Pregnant women and workers 'need extra care' (advice not in notes)",
+  "Remove or soften (not in the notes): 'Older' thermometers and blood pressure devices"
+ ],
+ "summary": "The article closely follows the notes, states the lack of treatment detail and emergency signs honestly, and has only minor wording overreach.",
+ "reviewed_at": "2026-12-10T06:12:56.661Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

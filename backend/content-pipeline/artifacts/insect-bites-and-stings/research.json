@@ -1,0 +1,755 @@
+{
+ "slug": "insect-bites-and-stings",
+ "name": "Insect bites and stings",
+ "category": "skin",
+ "researched_at": "2026-12-10T07:30:25.998Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Insect Bites and Stings",
+   "url": "https://medlineplus.gov/insectbitesandstings.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2026-08-01T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 6305,
+   "content_hash": "fb5b8518e3ed3ff3",
+   "published": "2026-08-02",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Insect bites and stings",
+   "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-09-30T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 9465,
+   "content_hash": "f720f37093a387dd",
+   "published": "2026-10-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Insects and Scorpions at Work (CDC NIOSH)",
+   "url": "https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 7721,
+   "content_hash": "e5372bf0f8941f0c",
+   "published": "2026-09-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Insect bites and stings: antimicrobial prescribing (NICE NG182)",
+   "url": "https://www.nice.org.uk/guidance/ng182/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5145,
+   "content_hash": "f0893f3ea43c5c72",
+   "published": "2020-09-22",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Most insect bites and stings are not serious and cause only mild discomfort or pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most insect bites and stings do not become infected.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have a serious, possibly life-threatening allergic reaction to a bite or sting.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some insects can spread diseases, such as malaria from mosquitoes in certain parts of the world.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tick bites can cause Lyme disease.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mites can cause scabies.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Insects may bite with their mouthparts when feeding or defending themselves.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bees, wasps and hornets sting only to defend themselves.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fire ant stings inject venom that causes a burning feeling.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When bees sting, they release a chemical that can draw other bees.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Bees, wasps, hornets and fire ants are common stinging insects, and their stings usually hurt.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mosquito bites are usually small, raised and itchy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Flea bites are usually itchy and often found in groups on the ankles and lower legs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Horsefly bites are large and painful, may bleed and often become infected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Midge bites are small and raised and usually come in groups.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mite bites cause very itchy lumps and sometimes blisters.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ticks are small spider-like creatures that attach to the skin and swell with blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fire ant stings can form red bumps that turn into small fluid-filled spots.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scorpion stings cause stinging or burning with little swelling, and a few kinds can be life-threatening.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Health guidance often groups spider and tick bites with insect bites.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Food attracts insects, so eating outdoors and leftover food raise the chance of stings.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swatting at a stinging insect can provoke it to sting.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sweat and scented products such as perfume may attract or anger bees.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People allergic to insect venom can develop anaphylaxis, a severe allergic reaction.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who work outdoors are more exposed to bites and stings.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bees, wasps and hornets are most plentiful in warmer months.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Travellers may be at risk of infections such as malaria from insect bites.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain and itching where you were bitten or stung are the main symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A small swollen lump often appears at the site.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Redness and itching around a bite are common.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness can be harder to see on brown or black skin, but the lump can still be felt.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fast skin reaction around a bite is usually a mild allergic or inflammatory reaction, not infection.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stinger may be left stuck in the skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An infected bite becomes more swollen and painful.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash shaped like a bullseye after a tick bite can be a sign of Lyme disease.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scorpion stings can cause restlessness, muscle twitches, slurred speech, drooling, tummy cramps or trouble breathing.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden swelling of the lips, mouth, throat or tongue is an emergency.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Struggling to breathe or very fast breathing is an emergency.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty swallowing is an emergency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blue, grey or pale skin, lips or tongue is an emergency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very confused, drowsy or dizzy, or fainting and not waking, is an emergency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child who is limp, floppy or not responding normally needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe chest pain, nausea, heavy sweating or slurred speech after fire ant stings needs emergency care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A serious allergic reaction needs immediate hospital care.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe pain far greater than the wound suggests may signal a dangerous bacterial infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health professional looks at the type and severity of the bite to tell a local reaction from infection or a whole-body reaction.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors also look for signs of Lyme disease after a possible tick bite.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "You can often treat a bite or sting yourself, and a pharmacist can advise on self-care.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "First remove anything left in the skin, such as a stinger.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scrape a stinger out sideways with a fingernail or card edge, and do not squeeze it or use tweezers.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash the area with soap and water.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cold pack or ice can reduce swelling.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Raising the affected area can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painkillers can ease a painful sting.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antihistamines may help relieve itching.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some antihistamines cause drowsiness.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hydrocortisone cream can reduce itching and swelling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid scratching, as it can raise swelling and the risk of infection.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most bites and stings do not need antibiotics; they are used only if a bite becomes infected.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Remove a tick by gripping it close to the skin and pulling slowly upward without squeezing it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Remove caterpillar hairs with sticky tape after rinsing the skin, and wash clothes on a hot cycle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Brush fire ants off quickly, as they grip the skin with their jaws.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After a scorpion sting, contact a health professional, apply ice without soaking in ice water, stay calm and avoid sedatives.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Someone should stay with a person who has been stung to watch for an allergic reaction.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not disturb insects, and stay calm and still if one flies near you.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use insect repellent.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear protective clothing that covers as much skin as possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Take care when eating outside and keep areas clean of food waste.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid perfumes and strongly scented soaps or toiletries.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Light-coloured, smooth clothing may help avoid stings.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If attacked by many stinging insects, run away and get indoors, and do not jump into water.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not stand on or near ant mounds.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shake out clothes and shoes before wearing them in scorpion areas, and wear gloves.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A bite or sting can sometimes become infected.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis is a severe, life-threatening allergic reaction that needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Bites and stings usually settle within several days, though redness and itching can linger.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who know they have severe allergic reactions should carry an adrenaline auto-injector.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with a history of severe reactions should also wear a medical ID bracelet or necklace.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a health professional if the area becomes hot, red, painful, swollen or leaks pus, as it may be infected.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get help if symptoms get worse quickly or do not improve.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if stung in the mouth or throat or near the eyes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you have had a serious allergic reaction to a bite or sting before.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you feel generally unwell, such as with a high temperature, being sick or dizziness.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you were stung more than once.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a baby under one year old has a bite or sting.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have flu-like symptoms or a bullseye rash after a possible tick bite.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get medical advice for fever or lasting sores after a bite abroad, or a bite from an unusual insect.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "For signs of a serious allergic reaction, call your local emergency number (112 in India).",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do insect bites need antibiotics?",
+   "claim": "Most do not; antibiotics are only for bites that become infected.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "How should I remove a bee sting?",
+   "claim": "Scrape the stinger out sideways with a fingernail or card; do not squeeze it or use tweezers.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What helps an itchy bite?",
+   "claim": "A cold pack, antihistamines and not scratching can help.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "When is a sting an emergency?",
+   "claim": "Swelling of the lips, mouth or throat or trouble breathing can mean a serious allergic reaction.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Scope of pages",
+   "detail": "S3 (CDC NIOSH) is written for outdoor workers in the United States and covers US species including scorpions; S4 (NICE NG182) is clinician guidance focused on when antibiotics are needed and also counts spider and tick bites as insect bites. S1 is mostly a list of links with a short summary.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "How long symptoms last",
+   "detail": "S2 says bites usually get better in a few days, while S4 says redness and itching may last for up to around ten days.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Antihistamines",
+   "detail": "S2 and S3 advise antihistamines for itching, while S4 notes there is uncertainty about how well they work for bites and stings.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Order of first aid for stings",
+   "detail": "S2 says remove the stinger first and then wash, while S3 lists washing before removing the stinger.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India or South Asia or insects common there.",
+  "Diagnosis is covered only briefly, mainly from clinician guidance.",
+  "Spider bites are named only as included in S4's definition, with no detail.",
+  "Antibiotic choice and medicine doses were left out as prescribing detail.",
+  "S1 gives only a short summary; most of its page is links."
+ ],
+ "aliases": [
+  "bug bites",
+  "stings",
+  "insect stings"
+ ],
+ "stats": {
+  "claims": 88,
+  "multi_source": 39
+ }
+}

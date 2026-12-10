@@ -1,0 +1,772 @@
+{
+ "slug": "bladder-cancer",
+ "name": "Bladder cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-05T09:00:20.056Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bladder Cancer",
+   "url": "https://medlineplus.gov/bladdercancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 6616,
+   "content_hash": "5582a0b4431b37b7",
+   "published": "2024-10-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Bladder cancer",
+   "url": "https://www.nhs.uk/conditions/bladder-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 16854,
+   "content_hash": "f2a85c392e98d4fc",
+   "published": "2025-04-15",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "The bladder is a hollow organ in the lower abdomen that collects and stores urine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bladder cancer is cancer found anywhere in the bladder, and it occurs in the lining of the bladder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is the sixth most common type of cancer in the United States.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is more common in people over 60.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on the size of the cancer, whether it has spread and general health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bladder cancer can often be treated.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finding it early may make it easier to treat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced bladder cancer may be hard to treat and not possible to cure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bladder cancer can also occur in children.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Bladder cancer starts in the lining of the bladder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The type of cancer depends on where in the bladder it started.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer can spread to other parts of the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer can also affect the renal pelvis and ureter, parts of the urinary tract, in similar ways.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In men the urethra carries urine from the bladder through the prostate and along the penis, while women have a shorter urethra.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are different types of bladder cancer depending on where in the bladder it started.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Specialists work out the type, size and spread (stage) after diagnosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Transitional cell cancer of the renal pelvis and ureter is a related urinary tract cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer that has spread to other areas is considered advanced.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It is not always known what causes bladder cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking is one of the main causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to certain chemicals in the workplace is a cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Using chewing tobacco raises the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Past infection with schistosomiasis (bilharzia) raises the chance.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Workplace chemical exposure raises risk, for example in the textile industry or handling carbon or crude oil.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of bladder cancer raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being older raises risk, especially over 60.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being male raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being white raises risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having had a urinary catheter in for a long time raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having had radiotherapy for cancer before raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being overweight raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain conditions such as diabetes raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A schistosomiasis infection raises risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is blood in the urine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood in the urine may be bright pink, red or dark brown.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A frequent urge to urinate occurs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Needing to urinate very suddenly occurs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain when urinating occurs, and it may feel like burning, stinging or itching.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low back pain occurs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain in the back and lower tummy can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Repeated urinary tract infections can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of appetite and unintended weight loss can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aching, pain or tenderness in the bones can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very tired for no reason or generally unwell can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many of these symptoms are common and can have other causes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Blood in the urine needs urgent medical advice, even if it is the first time, the amount is small, there are no other symptoms, or you are unsure it is blood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may do a rectal or vaginal examination to check for lumps.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person can ask for a male or female doctor and for a chaperone during such an exam.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood test or urine sample may be needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may refer the person to a urologist or hospital specialist, which does not definitely mean cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The main test is cystoscopy, where a thin camera is passed through the urethra to see inside the bladder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cystoscopy may be uncomfortable but should not be painful, and pain relief or general anaesthetic is used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A small sample of bladder lining (biopsy) may be taken during cystoscopy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Results may come the same day or after a few days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Further tests help find the size, type and stage and may include ultrasound, MRI or CT scans, blood tests and a bone scan.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Intravenous pyelogram, urography and urine cytology are also used tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A PDL1 immunotherapy test is listed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Screening for bladder cancer is described in linked material.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatments include surgery, radiation therapy, chemotherapy and biologic therapy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Biologic therapy boosts the body's own ability to fight cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the type, size and location of the cancer, whether it has spread, and general health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery is the main treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can remove the cancer from the bladder lining, or remove all or part of the bladder and make a new way to pass urine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can unblock the ureters or urethra.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery may also be needed if the cancer has spread or returned.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy kills cancer cells and may be given before surgery or radiotherapy, with radiotherapy, after surgery to stop recurrence, or if it has spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy can be given into the bladder or into a vein.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Targeted medicines aim to stop the cancer growing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Immunotherapy helps the immune system find and kill cancer cells.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Targeted medicines or immunotherapy may be used if recurrence risk after surgery is higher, chemotherapy has side effects, the tumour returns during chemotherapy, or it has spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "BCG treatment into the bladder is an option listed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy uses radiation to kill cancer cells, instead of surgery or if the cancer has spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The treatment team explains benefits and side effects and helps manage side effects.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular check-ups and scans follow treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If advanced cancer cannot be cured, treatment aims to slow its growth and spread, help symptoms and help the person live longer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urinary diversion (creating a new way for urine to leave the body) is a linked topic.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Bladder cancer cannot always be prevented, but some steps lower the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Quitting smoking lowers the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Losing weight if overweight lowers the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wearing protective clothes and masks when exposed to harmful chemicals at work lowers the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking and workplace chemicals are the main risk factors.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Cancer can spread to other parts of the body, including bones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The cancer can come back after being removed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced bladder cancer can be hard to treat and may not be curable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Removing the bladder requires a new way for urine to leave the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment can have side effects, including from chemotherapy.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A team of specialists supports the person through diagnosis and treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A clinical nurse specialist is the main contact during and after treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being told of a diagnosis can feel overwhelming and cause anxiety, and bringing someone along can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A palliative or symptom control team helps manage symptoms and comfort when cancer cannot be cured.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The palliative team can help loved ones with support.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Worrying symptoms or side effects should be raised without waiting for the next check-up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "National cancer charities and local support services offer information and support.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coping with bladder cancer and caring for a urostomy stoma and skin are covered in linked resources.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups for cancer are available.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you may have bladder cancer, without embarrassment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for any blood in the urine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms do not definitely mean cancer, but checking early may make it easier to treat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact a provider about painful or frequent urination or low back pain.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is bladder cancer?",
+   "claim": "Cancer in the lining of the bladder, the organ that stores urine.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the main symptom of bladder cancer?",
+   "claim": "Blood in the urine.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes bladder cancer?",
+   "claim": "Smoking and workplace chemicals are main causes, though the cause is not always known.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is at higher risk?",
+   "claim": "Older people, men, smokers, those with a family history and those exposed to chemicals.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "Mainly by cystoscopy with a possible biopsy, followed by scans and blood tests.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it treated?",
+   "claim": "Surgery is the main treatment, with chemotherapy, radiotherapy, targeted medicines and immunotherapy.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can bladder cancer be prevented?",
+   "claim": "Not always, but quitting smoking, losing weight and protecting against chemicals lower the chance.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I see a doctor for blood in my urine?",
+   "claim": "Yes, urgently, even if it is a small amount or only happened once.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Does a cystoscopy hurt?",
+   "claim": "It may be uncomfortable but should not be painful, as pain relief or anaesthetic is given.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can bladder cancer be cured?",
+   "claim": "It can often be treated, but advanced bladder cancer may not be curable.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Cases or services in India or South Asia",
+  "Survival rates",
+  "Specific stage-by-stage treatment details",
+  "How bladder cancer is screened for in the general population"
+ ],
+ "aliases": [
+  "urinary bladder cancer",
+  "urinary bladder neoplasms"
+ ],
+ "stats": {
+  "claims": 100,
+  "multi_source": 13
+ }
+}

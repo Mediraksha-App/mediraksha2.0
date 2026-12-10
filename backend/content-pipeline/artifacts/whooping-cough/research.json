@@ -1,0 +1,563 @@
+{
+ "slug": "whooping-cough",
+ "name": "Whooping cough",
+ "category": "infectious",
+ "researched_at": "2026-12-10T05:55:01.874Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Whooping cough",
+   "url": "https://www.nhs.uk/conditions/whooping-cough/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5340,
+   "content_hash": "c615da5b704104d8",
+   "published": "2026-08-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Whooping cough",
+   "url": "https://medlineplus.gov/whoopingcough.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 8290,
+   "content_hash": "a60d003fa6a2aeb2",
+   "published": "2024-01-19",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Whooping cough, also called pertussis, is an infection of the airways and lungs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Whooping cough spreads very easily from person to person.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Whooping cough can be serious, especially in young babies.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The illness is named after the whooping sound some people make when gasping for breath after coughing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Whooping cough can affect people of any age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is less severe in older children and adults than in babies.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "After a few weeks of illness the bacteria have usually left the body, but symptoms continue because of the damage already done.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coughing fits can return with a later respiratory infection, even months after the first illness.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Whooping cough is caused by the bacterium Bordetella pertussis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It spreads mainly through coughs and sneezes, or by breathing close to someone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can sometimes spread by touching a contaminated surface and then your nose or mouth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People are contagious for some weeks after the cough starts.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking antibiotics can shorten the time a person is contagious and helps stop spread to others.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies who have not yet been vaccinated are at greatest risk of serious illness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies under about half a year old have a higher chance of complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies and others at high risk of serious disease should be kept away from people with whooping cough.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Whooping cough usually begins like a cold, with a runny nose.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sore throat can be an early symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fever in the early stage is mild or uncommon.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "After about a week or two, coughing bouts develop.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coughing fits tend to be worse at night.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A high-pitched whoop can be heard when breathing in after a coughing fit.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not everyone whoops; young babies and some adults may not.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coughing can be so hard that it causes vomiting.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Thick mucus may be brought up during coughing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People may feel exhausted after coughing fits.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults may go very red in the face when coughing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The cough can last for many weeks or even months, and recovery is slow.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies may cough only a little or not at all.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies may have pauses in breathing and turn blue or grey.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start within about a week or two of exposure, but sometimes later.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Lips, tongue, face or skin suddenly turning blue or grey needs emergency help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "On brown or black skin, blue or grey colour may be easier to see on the palms or soles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby who pauses in breathing or starts to turn blue needs medical care right away.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing or shallow breathing is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest pain that is worse when breathing or coughing can be a sign of pneumonia and needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child having seizures needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may diagnose whooping cough from your symptoms, history and an examination.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sample of mucus taken from the back of the nose or throat can be tested for the bacteria.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests and a chest X-ray may also be used.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics are the usual treatment for whooping cough.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics work best when started early in the illness and may not help if started late.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe whooping cough may need hospital treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young babies with whooping cough usually need treatment in hospital.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment depends on age and how long the person has been ill.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The full antibiotic course should be finished even if you feel better, to stop the infection returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rest, plenty of fluids and common pain relievers such as paracetamol or ibuprofen can ease discomfort.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be given to children under sixteen.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent whooping cough.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Whooping cough vaccines are given in combination with protection against other diseases such as tetanus and diphtheria.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies and children are protected through routine childhood vaccines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnant women should be vaccinated to help protect their baby in the first weeks of life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Family members or exposed contacts are sometimes given antibiotics to prevent illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with whooping cough should stay off school, work or nursery until they are no longer contagious.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Washing hands often, covering coughs and sneezes, and cleaning frequently touched surfaces help limit spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding close contact with sick people helps prevent spread.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Young babies can develop dehydration, breathing difficulties, pneumonia and seizures.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "About half of babies under one year old who get whooping cough need hospital care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In older children and adults, coughing can cause sore ribs, hernia, ear infections and leaking urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pneumonia can develop as a complication.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery is gradual, with the cough becoming milder and less frequent over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if a baby under about half a year old has whooping cough symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for a very bad cough that is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnant women who have been in contact with someone with whooping cough should seek urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor or midwife if you are pregnant and have not been offered the whooping cough vaccine.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Why is it called whooping cough?",
+   "claim": "Because of the whooping sound some people make when gasping for air after coughing.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does the cough last?",
+   "claim": "It can last for many weeks or even months.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is whooping cough dangerous for babies?",
+   "claim": "Yes, babies are most at risk and often need hospital care.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is whooping cough treated?",
+   "claim": "Usually with antibiotics, which work best when started early.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can whooping cough be prevented?",
+   "claim": "Vaccination, including during pregnancy, is the best protection.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long a person is contagious",
+   "detail": "S1 says people are contagious for up to around three weeks after coughing starts, while S2 says about two weeks.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Effect of antibiotics on symptoms",
+   "detail": "S1 says antibiotics are mainly given to stop spread and may not reduce symptoms, while S2 says early antibiotics may make the infection less serious.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Fever",
+   "detail": "S1 says a high temperature is uncommon, while S2 lists mild fever among early symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes the outlook or long-term effects after recovery beyond slow improvement of the cough.",
+  "No page mentions whooping cough in India or South Asia.",
+  "Vaccine schedules on the pages are country-specific (UK and US) and are not recorded."
+ ],
+ "aliases": [
+  "pertussis"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 28
+ }
+}

@@ -106,9 +106,9 @@ const services = [
   },
   {
     icon: <Stethoscope size={26} />,
-    title: "Disease solution",
-    desc: "Symtoms and solutions map for 1000+ disease get details now.",
-    to: "/disease",
+    title: "HealthHub",
+    desc: "Explore diseases and conditions: symptoms, causes, treatment approaches and trusted references.",
+    to: "/healthhub",
     color: "text-rose-600",
     bg: "bg-rose-50",
     border: "border-rose-100",

@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"If you have been hurt by medical waste, such as a needle-stick or a cut from a used blade, or you think you have been exposed to harmful material, see a doctor. A doctor can advise you on your own situation.\" The notes give no post-exposure advice, but this line is a plain see-a-doctor instruction: it adds no urgency, timing, testing, preventive treatment or outcome claim, and its triggers (needle-stick, sharps cuts, toxic or infectious exposure) are harms the notes name. It is house style, not a new medical claim.",
+   "fix": "Keep as is. Do not add any timing, testing, post-exposure medicine or reporting advice, which the notes do not support."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Cuts and stab wounds from needles, blades and other sharp waste\" - 'stab wounds' adds wording beyond the notes' 'sharps injuries'.",
+   "fix": "Say 'Injuries from needles, blades and other sharp waste'."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"Burning medical waste can fill the air with fine particles\" is firmer than the notes ('pollute the air with fine particles').",
+   "fix": "Say 'can pollute the air with fine particles'."
+  },
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"where workers may breathe them in\" adds a route of exposure; the notes only say grinding live cultures releases germs into the air and exposes workers.",
+   "fix": "Say 'can release germs into the air and expose workers'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, numbers and the S1/S2 conflict match the notes and no emergency signs are invented; the post-injury see-a-doctor line is general house style, so only minor wording points remain.",
+ "reviewed_at": "2026-12-10T06:37:30.387Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

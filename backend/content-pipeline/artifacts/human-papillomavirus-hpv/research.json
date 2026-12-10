@@ -1,0 +1,634 @@
+{
+ "slug": "human-papillomavirus-hpv",
+ "name": "Human papillomavirus (HPV)",
+ "category": "cancer",
+ "researched_at": "2026-12-09T16:58:30.539Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Human papillomavirus and cancer",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14680,
+   "content_hash": "3d2da099130e39ce",
+   "published": "2024-03-05",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Genital warts",
+   "url": "https://www.nhs.uk/conditions/genital-warts/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7929,
+   "content_hash": "ed4245a5e0d7e68b",
+   "published": "2023-07-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Genital Warts",
+   "url": "https://medlineplus.gov/genitalwarts.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6259,
+   "content_hash": "b9faf690637f7ddb",
+   "published": "2025-05-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Human papillomavirus (HPV)",
+   "url": "https://www.nhs.uk/conditions/human-papilloma-virus-hpv/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3562,
+   "content_hash": "225e335500893e89",
+   "published": "2026-03-10",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Human papillomavirus (HPV) is the name for a very common group of viruses.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most HPV infections cause no problems.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some types of HPV cause genital warts or cancer.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Almost all sexually active people will get HPV at some point.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "HPV can affect the skin, the genital area, the mouth and the throat.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The body usually clears HPV within a year or two, but sometimes the virus stays longer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "HPV is a common sexually transmitted infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "An HPV infection that does not go away can change cervical cells and lead to precancers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Precancers may become cervical cancer if left untreated.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cervical cancer usually takes many years to develop after HPV infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HPV stays in the body even after warts are treated.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are many types of HPV, and the number given differs between pages.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some types cause genital warts, while other types can cause cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Types linked to cancer are called high-risk types.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "HPV spreads through skin-to-skin contact of the genital area.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "HPV spreads through vaginal, anal or oral sex.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sharing sex toys can pass on HPV.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Penetrative sex is not needed to catch HPV.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person can catch HPV the first time they have sex.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus can pass on even when there are no visible warts.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "HPV can pass from a mother to her baby during birth, but this is rare.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital warts cannot be caught from kissing or from sharing towels, cups or toilet seats.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person can carry HPV for many years without it causing problems.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "HPV is more common in people living with HIV, people with weakened immune systems and people with other sexually transmitted infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking increases the chance of a long-lasting HPV infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "HPV usually causes no symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital warts are small rough lumps that can appear around the vagina, penis or anus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital warts can appear alone or in groups that look like a cauliflower.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital warts can be painful, itchy or bleed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital warts may take weeks or months to appear after infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early cervical changes and precancers mostly cause no symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cervical cancer may cause bleeding between periods or after sex, or a foul-smelling vaginal discharge, but these can also have other causes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "There is no blood test for HPV.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "HPV testing is done on cells taken from the cervix as part of cervical screening.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cervical cancer is the only HPV-linked cancer with a screening test.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors can usually diagnose genital warts by looking at them.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A clinic may ask about symptoms and sexual partners.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a positive HPV test, a provider can look for changes on the cervix.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It may not be possible to find out who passed on genital warts or how long the infection has been there.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no treatment for the HPV infection itself.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems caused by HPV, such as genital warts and cervical cell changes, can be treated.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital wart treatments include creams or ointments, freezing, and removal by surgery, heat or laser.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital warts do not always need treatment and may go away on their own.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital warts can come back after treatment, and treatment can take weeks or months to work.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wart treatments can cause pain, irritation or a burning feeling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wart treatments from a pharmacy are not made for genital warts and should not be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking makes many genital wart treatments work less well.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating cervical precancers prevents cervical cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancers caused by HPV can be treated with surgery, radiotherapy or chemotherapy, and treatment works better when the cancer is found early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some wart treatments are not suitable in pregnancy.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent HPV infection and HPV-related cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The HPV vaccine protects against the types of HPV that cause most genital warts and cervical cancer.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The vaccine does not protect against every type of HPV.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The vaccine works best when given before sexual activity starts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vaccine does not treat an existing HPV infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The vaccine contains no live virus, so it cannot cause cancer or HPV illness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Condoms help prevent HPV but do not give full protection, because they do not cover all the genital skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not smoking lowers the chance of a long-lasting HPV infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cervical screening can find precancers so they can be treated before they become cancer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Male circumcision reduces the risk of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with genital warts should avoid sex during treatment, and use a condom if they do have sex.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Current sexual partners of someone with genital warts should consider getting checked.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "High-risk HPV can cause cervical, anal, penile, vulval, vaginal and some mouth and throat cancers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cervical cancer is the most common cancer caused by HPV.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genital warts are not usually harmful in pregnancy, but they may grow bigger or be more easily irritated.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genital warts can rarely be passed to a baby during birth.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Pregnant people with genital warts are usually referred to a sexual health specialist.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Go to a sexual health clinic about painless lumps or growths around the vagina, penis or anus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go to a sexual health clinic about itching or bleeding from the genitals or anus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go to a sexual health clinic if a sexual partner has genital warts, even if there are no signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speak to a healthcare provider about bleeding between periods, bleeding after sex or foul-smelling discharge.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does HPV go away on its own?",
+   "claim": "Usually yes. The body clears it within a year or two in most people.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can HPV be treated?",
+   "claim": "There is no treatment for the infection itself, but warts and cervical changes can be treated.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How can I protect myself from HPV?",
+   "claim": "Vaccination is the best protection, and condoms help but do not give full protection.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does HPV cause cancer?",
+   "claim": "Some high-risk types can cause cervical and other cancers.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Number of HPV types",
+   "detail": "One page counts a larger number of known HPV types than the other page, which says there are more than a hundred.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Who is offered screening and from what age",
+   "detail": "The pages describe different screening starting ages and who is offered screening, reflecting different national programmes.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs for HPV.",
+  "No page names India or South Asia.",
+  "Vaccine schedules and doses are described but not recorded here.",
+  "Complications of HPV outside cancer and warts are not described.",
+  "Living with HPV day to day is not covered."
+ ],
+ "aliases": [
+  "HPV",
+  "Genital warts (HPV-related)"
+ ],
+ "stats": {
+  "claims": 71,
+  "multi_source": 33
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"Infection with a high-risk type of HPV is the main risk factor.\" The notes say high-risk HPV raises the chance but do not rank it as the main risk factor.",
+   "fix": "Reword to say infection with a high-risk type of HPV raises the chance of anal cancer."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"check by touch for swelling or any abnormal area\" - the notes say the finger feels for lumps or anything unusual; swelling is not named.",
+   "fix": "Use \"lumps or anything unusual\"."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"They are different conditions\" (piles vs anal cancer) is implied rather than stated in the notes.",
+   "fix": "Say the symptoms can look similar to piles and fissures, which are common and less serious, so any symptoms should be checked."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The notes give no emergency warning signs and the article says so honestly; the generic urgent-care line is acceptable but no concrete emergency signs can be listed."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The notes give no emergency warning signs and the article says so honestly; the generic urgent-care line is acceptable but no concrete emergency signs can be listed."
+ ],
+ "summary": "The article is faithful to the notes, states the gaps and the condom/HPV uncertainty honestly, and has only minor wording issues.",
+ "reviewed_at": "2026-12-06T05:27:40.567Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

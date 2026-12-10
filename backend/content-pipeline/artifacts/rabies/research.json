@@ -1,0 +1,628 @@
+{
+ "slug": "rabies",
+ "name": "Rabies",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:50:07.683Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Rabies - NHS",
+   "url": "https://www.nhs.uk/conditions/rabies/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10735,
+   "content_hash": "f1a00da1ed229989",
+   "published": "2026-08-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Rabies",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 17058,
+   "content_hash": "505e33d7854688d7",
+   "published": "2026-09-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Rabies",
+   "url": "https://medlineplus.gov/rabies.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4966,
+   "content_hash": "49dbf8e7c04e9de8",
+   "published": "2026-01-23",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [
+  {
+   "url": "https://rabiesfreeindia.mohfw.gov.in/",
+   "error": "fetch failed"
+  }
+ ],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Rabies is a serious viral disease of animals that can pass to people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It attacks the brain and nerves.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Once symptoms start, it is almost always fatal.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Deaths can be prevented if treatment is given promptly after an exposure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is found on every continent except Antarctica.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a neglected tropical disease that mainly affects marginalised groups.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rabies is described as a serious public health problem mainly in Asia and Africa.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Real death numbers are likely higher than reported because surveillance is weak and cases are missed or misdiagnosed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children are among the most frequent victims.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The virus passes in saliva, usually through a bite, a scratch, or contact with eyes, mouth or open wounds.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Prompt treatment works by stopping the virus before it reaches the central nervous system.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After it reaches the brain and spinal cord, progressive and fatal inflammation develops.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "How long symptoms take to appear depends on factors such as where the virus entered and how much entered.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Furious rabies causes restlessness, hallucinations, poor coordination, and fear of water and of draughts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Death in furious rabies comes after a few days from heart and breathing failure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Paralytic rabies makes up about one in five human cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In paralytic rabies, muscles weaken gradually from the wound site, then coma and death follow.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Paralytic rabies is often misdiagnosed, which adds to under-reporting.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Dogs cause nearly all human cases worldwide.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bats, foxes, raccoons and skunks can also carry the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Where dog rabies is mostly controlled, as in the Americas, blood-feeding bats are now the main source.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bites from rodents are not known to spread rabies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infection through inhaled virus, raw meat or milk, or organ transplants is extremely rare.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spread from one person to another has never been confirmed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Travelling to parts of Asia, Africa and Central and South America carries more risk than the UK.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Outdoor activity, long stays, and being far from quick medical help increase travellers' risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some jobs carry risk, including lab staff, vets, wildlife workers and bat handlers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Touching or feeding stray or wild animals raises risk, and an animal with rabies may look well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children aged between about five and fourteen are frequent victims.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early signs are fever, pain and tingling, pricking or burning at the wound site.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever, headache and tiredness can come first, followed by confusion.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Later signs include hallucinations, anxiety or agitation, trouble swallowing or breathing, and paralysis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually take some weeks to months to appear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In rare cases symptoms appear after a few days or only after a year or more.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Animals with rabies may be aggressive, or may be tired and weak.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A bite or scratch from an animal that may have rabies needs medical help immediately.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An animal lick on the eyes, nose, mouth or a wound also needs immediate help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medical help is needed straight away even if you were vaccinated before.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment can prevent symptoms, but it cannot treat rabies once symptoms appear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "No approved test can detect rabies before symptoms begin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors judge the risk from the animal history and the type of exposure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without a clear history of contact, clinical diagnosis is difficult.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fear of water or of draughts is a specific clue.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lab confirmation after death looks for virus in brain, skin or saliva.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The biting animal should be tested where possible.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "First step is washing the wound well with soap and water for at least fifteen minutes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment after exposure is a course of rabies vaccine.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rabies immunoglobulin or monoclonal antibodies are added for severe exposures.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People never vaccinated before, or with weak immunity, may need immunoglobulin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If started quickly, treatment is usually very effective.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Touching an animal or a lick on unbroken skin needs only washing and no vaccine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bites, broken skin contact with saliva, or bat contact count as severe exposures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Once symptoms appear, care aims at comfort and palliative support.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clinical rabies can be managed but very rarely cured, and not without severe nerve damage.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccinating dogs is the most cost-effective way to prevent human rabies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Culling free-roaming dogs does not control rabies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pet vaccination is advised, and pets should not roam.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not approach or feed wild, stray or zoo animals.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccination before exposure is advised for travellers to higher-risk places and for high-risk workers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vaccination before exposure does not replace care after an exposure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vaccine does not fully protect everyone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travellers should seek advice from a travel clinic well before departure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Public education on dog behaviour and bite prevention supports vaccination programmes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people can have the vaccine, including children and pregnant women, unless they had a severe allergy to it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccine side effects are mostly mild, such as pain at the injection site, headache or fever.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Rabies leads to fatal brain and spinal cord inflammation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It ends in death from heart and breathing failure or from coma.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Survivors of clinical rabies are very rare and face severe nerve damage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The cost of treatment after exposure is a burden for people on low daily incomes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Go to a medical facility immediately after any bite, scratch or lick from a possibly rabid animal.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not wait to return home if bitten abroad.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you were treated abroad, tell your doctor on return so they can check for more treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "Two of the three WHO-prequalified human rabies vaccines are made by companies based in India.",
+    "src": [
+     "S2"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What should I do right after an animal bite?",
+   "claim": "Wash the wound with soap and water for at least fifteen minutes and get medical help at once.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can rabies be cured once symptoms start?",
+   "claim": "It is almost always fatal once symptoms appear, so prompt care after exposure matters.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do I still need care if I was vaccinated?",
+   "claim": "Yes, medical help is still needed after an exposure even if vaccinated.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Which animals spread rabies?",
+   "claim": "Dogs cause nearly all cases, and bats and other wild mammals can also spread it.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long before symptoms show?",
+   "claim": "Usually a few weeks to months, but sometimes a few days or over a year.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can rabies spread from person to person?",
+   "claim": "This has never been confirmed.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Typical time before symptoms",
+   "detail": "One page gives a typical window of about three to twelve weeks, another gives about two to three months; both agree it can range from days to years.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "The pages describe vaccine schedules, but these are not recorded here as no schedules are allowed.",
+  "India-specific rabies burden and local care services are not covered.",
+  "No page lists which animals are common rabies sources in India."
+ ],
+ "aliases": [
+  "hydrophobia"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 22
+ }
+}

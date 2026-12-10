@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Is diverticulitis treated with antibiotics? Yes, unless it is very mild.\" The notes say antibiotics are used when infection is the cause, except in very mild cases.",
+   "fix": "Say \"Antibiotics are used when infection is the cause, except in very mild cases.\""
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "The prevention list says \"These steps are advised\" and includes avoiding NSAIDs and opioids, which only one source advises; the conflict on painkillers is stated later.",
+   "fix": "Attribute that bullet to some guidance, or add a pointer to the painkiller conflict below."
+  },
+  {
+   "severity": "minor",
+   "section": "conflicts",
+   "problem": "The red meat disagreement is explained twice in nearly the same words (prevention and conflicts sections).",
+   "fix": "State it once and cross-refer."
+  },
+  {
+   "severity": "minor",
+   "section": "gaps",
+   "problem": "Reader-facing wording \"are not covered here\" and \"Some guidance...Other guidance\".",
+   "fix": "Use plainer phrasing such as \"There is no reliable information here on how often it comes back or on long-term outlook.\""
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, emergency signs, medicine advice and the red meat and painkiller conflicts all match the notes, with only minor wording and repetition points.",
+ "reviewed_at": "2026-12-09T17:57:24.344Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "FAQ",
+   "problem": "'Is surgery always needed? No.' is still firmer than the notes, which only say surgery may be needed in certain cases.",
+   "fix": "'Not always. Surgery may be needed if...'."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Little is known about the outlook beyond the recovery period' turns a gap in the pages into a claim about the state of knowledge.",
+   "fix": "'The longer-term outlook is not well described' or remove."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Earlier majors are fixed (single risk list, meta wording removed, durations in words) and urgent signs match the notes; only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T07:07:19.381Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

@@ -1,0 +1,585 @@
+{
+ "slug": "type-1-diabetes",
+ "name": "Type 1 diabetes",
+ "category": "endocrine",
+ "researched_at": "2026-12-09T16:45:18.553Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Type 1 diabetes",
+   "url": "https://www.nhs.uk/conditions/type-1-diabetes/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 27473,
+   "content_hash": "848e71e9da819ae4",
+   "published": "2024-10-31",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Type 1 diabetes",
+   "url": "https://medlineplus.gov/diabetestype1.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10102,
+   "content_hash": "d0cb2c8154e09245",
+   "published": "2026-08-24",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "In type 1 diabetes the body makes little or no insulin, a hormone that lets glucose enter cells for energy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without insulin, too much glucose stays in the blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It often starts in children and young adults but can begin at any age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a long-term condition, and daily insulin is needed to manage it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is different from type 2 diabetes, which is more common in older and overweight people.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The immune system mistakenly attacks the insulin-making cells of the pancreas.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The body can make glucose itself, and glucose also comes from food.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "When there is not enough insulin, the liver breaks down fat for energy, which makes ketones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If ketones build up too quickly they can reach dangerous levels, a state called diabetic ketoacidosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Type 1 is distinct from type 2 diabetes, and a specialist usually decides which type a person has using age, weight and symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When the type is unclear, extra blood tests may be needed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Type 1 diabetes is an autoimmune condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Researchers do not yet know exactly why the immune system attacks the pancreas.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genes and environmental factors may help trigger it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A parent or sibling with type 1 diabetes may raise the chance of developing it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other autoimmune conditions in the person or family also make it more likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is not possible to prevent type 1 diabetes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms are passing urine more often, including at night, and feeling very thirsty.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people also feel very tired and lose weight without trying.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blurred vision is another symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sores or cuts that heal slowly can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young children may wet the bed or have heavier nappies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breath that smells sweet or fruity, and frequent infections such as thrush, can also be signs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling very hungry, and numbness or tingling in the feet or hands, are also listed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms often come on fast over days or weeks, especially in children, and may be slower in adults.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The symptoms resemble type 2 diabetes, but type 2 usually develops more slowly.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Quickly worsening symptoms with stomach pain, vomiting or diarrhoea can signal diabetic ketoacidosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sleepiness or confusion, or breathing faster and deeper than usual, are further warning signs of this emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetic ketoacidosis is life-threatening and needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person with these signs should not drive themselves to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors check for high blood glucose with a finger-prick test and may also test urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests that measure glucose show whether it is higher than normal for the person.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who may have type 1 diabetes are usually seen by a hospital specialist for further tests and to start treatment, often the same day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In children, a cold, tonsillitis or tummy pain can hide the early signs and delay diagnosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blood test called HbA1c, also called A1c, shows how well glucose has been controlled over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatment is insulin every day, given by injections with a pen or through an insulin pump.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are different types of insulin taken at different times, and the care team helps pick a routine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people also use another diabetes medicine alongside insulin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People learn to match insulin to what they eat and drink, which is called carbohydrate counting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Care teams also teach how to spot and treat low and high blood glucose and what to do when ill.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular glucose checks are part of care, and a continuous glucose monitor can reduce finger-prick tests.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An insulin pump gives small amounts of insulin all day and may reduce low glucose episodes compared with injections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some pumps work with a continuous monitor to adjust insulin automatically, known as a hybrid closed loop.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetes courses are recommended for everyone with the condition to build confidence and skills.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is currently no cure, but the condition can be managed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Type 1 diabetes itself cannot be prevented.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes-related health problems may be prevented or delayed by managing glucose with checks or a continuous monitor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healthy food choices and regular exercise also help lower the chance of later problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-term high glucose can harm the heart, eyes, kidneys, nerves, gums and teeth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Damaged blood vessels can lead to heart disease and stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nerve damage can reduce feeling in the feet, so injuries go unnoticed and may lead to ulcers and infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye damage, called retinopathy, can threaten sight, though blindness is uncommon; cataracts and glaucoma are also more likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney disease often has no early symptoms, so yearly kidney checks matter.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High glucose raises the chance of gum disease and infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with type 1 diabetes are more likely to have other autoimmune conditions such as thyroid disease and coeliac disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Too much insulin or too few carbohydrates can cause low blood glucose, called a hypo.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hypo symptoms include hunger, dizziness, sweating and shaking, and treating quickly with a sugary drink or snack helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mild hypos are common and usually cause no lasting problems.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Managing the condition takes planning around school, work, travel, eating out and exercise.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Constantly chasing glucose targets can lead to burnout.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With good treatment and support, people can eat normally, work and enjoy their usual activities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping glucose within target ranges more of the time lowers the chance of future complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People are advised to carry fast-acting sugar, wear medical identification and make sure family know how to spot a hypo.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Glucose should be checked more often around exercise, alcohol, illness and hot weather.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people avoid complications and live long, healthy lives, and outlook is improving with newer treatments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A healthy pregnancy is possible, but planning ahead and extra care from the diabetes team reduce risks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetes can affect mental health, and talking therapies and peer support groups can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular check-ups include eye screening, foot checks and kidney, cholesterol and blood pressure tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Anyone who thinks they or their child may have type 1 diabetes should get urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changes in sight such as worsening vision or floaters need urgent attention from a doctor or diabetes team.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain, tingling, numbness or blisters in the feet should be checked by a doctor or diabetes nurse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mouth problems such as soreness or bleeding gums need a dentist soon.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can type 1 diabetes be cured?",
+   "claim": "There is currently no cure, but it can be managed with daily insulin, glucose checks and healthy habits.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can type 1 diabetes be prevented?",
+   "claim": "No, it cannot be prevented, but later health problems may be prevented or delayed.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes type 1 diabetes?",
+   "claim": "The immune system attacks the insulin-making cells of the pancreas, and the exact reason is not known.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the early symptoms?",
+   "claim": "Frequent urination, great thirst, tiredness and weight loss without trying are the main early signs.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is diabetic ketoacidosis?",
+   "claim": "It is a life-threatening state where too little insulin leads to a build-up of ketones in the blood.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is type 1 different from type 2 diabetes?",
+   "claim": "Type 1 is autoimmune and starts quickly, often in younger people, while type 2 is more common in older and overweight people and develops slowly.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Neither page describes the exact numbers used to diagnose diabetes.",
+  "Neither page covers daily insulin amounts, by design.",
+  "Neither page names India or South Asia, so no India-specific information is available.",
+  "The MedlinePlus page is mostly a list of links, so it adds few details beyond the NHS page.",
+  "Neither page gives clear information on how common type 1 diabetes is."
+ ],
+ "aliases": [
+  "insulin-dependent diabetes",
+  "juvenile diabetes",
+  "type I diabetes",
+  "T1D"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 21
+ }
+}

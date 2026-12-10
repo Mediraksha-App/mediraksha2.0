@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Breast cancer can also affect fertility, bone health, sleep and energy levels' rests only on related-topic lists in one page, not a stated claim.",
+   "fix": "Soften or drop this line."
+  },
+  {
+   "severity": "minor",
+   "section": "emergencies",
+   "problem": "'No specific emergency signs are listed' while the notes name an abnormal lump and a non-healing breast wound as needing a doctor's check; the article does cover both elsewhere.",
+   "fix": "Optionally point back to these as the signs to get checked promptly."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The hormone-therapy line says it 'lowers recurrence' for hormone-positive cancers without saying it applies to those cancers only in the notes' wording; also 'These groups guide treatment' is only loosely supported.",
+   "fix": "Keep wording tied to hormone-positive cancers."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Facts, numbers and source disagreements on screening age and hormone risk are reported faithfully; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T17:11:16.528Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

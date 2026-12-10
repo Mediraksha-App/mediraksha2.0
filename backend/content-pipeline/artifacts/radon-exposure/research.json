@@ -1,0 +1,513 @@
+{
+ "slug": "radon-exposure",
+ "name": "Radon Exposure",
+ "category": "cancer",
+ "researched_at": "2026-12-10T06:06:32.334Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Radon",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/radon-and-health",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 14539,
+   "content_hash": "21295b21296cedb7",
+   "published": "25 january 2023",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Radon and Your Health",
+   "url": "https://www.cdc.gov/radon/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 7911,
+   "content_hash": "f56e2a1fa88f5c85",
+   "published": "2026-06-18",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Radon is a natural radioactive gas with no smell, colour or taste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is released from rocks, soil and water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon can collect inside homes and other buildings and build up in the air.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon is a leading cause of lung cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Outdoors, radon spreads out quickly and is generally not a problem.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "All indoor and outdoor air contains some radon.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People can live or work in very high radon levels without knowing it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Radon comes from the natural breakdown of uranium found in rocks and soil.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When radon breaks down in air it forms radioactive particles that can be breathed in.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "These particles settle in the airways and lungs, where they can damage cells and may lead to lung cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The lung cancer risk is thought to rise steadily as long-term radon exposure rises.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inhaled radon delivers much less radiation to other organs than to the lungs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Exposure can come from indoor air in homes, workplaces and schools.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon can also be present in drinking water, especially from wells, springs and boreholes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Radon gets into buildings through cracks in floors and walls, gaps around pipes and cables, and drains.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some building materials can release radon.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Indoor levels depend on local rocks and soil, how the building is built and how well it is ventilated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Radon can build up in any home, whether new or old, sealed or drafty, with or without a basement.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon in water is released into indoor air when the water is used.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking, now or in the past, greatly raises the lung cancer risk from radon.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High radon levels in the home or a building where you spend a lot of time increase risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Levels are often higher in basements and rooms in contact with the ground.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Burning wood, coal or other materials that add particles to the air raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Second-hand smoke combined with high radon raises lung cancer risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children may breathe in more radon than adults at the same level, though it is unclear if their cancer risk is higher.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mines, caves and water treatment sites can have the highest radon levels.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main health effect of radon is lung cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon itself causes no noticeable symptoms because it cannot be seen, smelled or tasted.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lung cancer takes many years to develop after exposure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people have no symptoms until lung cancer is advanced.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "No other cancers or health effects from radon have been confirmed so far.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Studies have not confirmed a link between radon in drinking water and stomach cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Testing is the only way to know if radon levels at home or work are high.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon can be measured simply and cheaply with small detectors or test kits.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon levels change from day to day and hour to hour, so longer tests give a better average.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Short-term tests can help in urgent situations, such as selling a home or checking repairs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Levels can differ a lot even between neighbouring buildings.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Proven, lasting and affordable methods exist to lower radon in existing buildings.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sealing cracks in floors and walls helps reduce radon entry.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Under-floor venting with a pipe and fan can draw radon out from beneath the building.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Improving airflow with open windows, fans and vents can help, though natural ventilation is only a short-term fix.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fixing high radon needs special skills, so use a qualified professional.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Test again after any repair to make sure it worked.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon in drinking water can be reduced by aeration or activated carbon filters.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no known safe level of radon, so the aim is to keep it as low as possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radon protection is cheaper and easier to build into new buildings than to add later.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not smoking and not allowing smoking at home helps prevent lung cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some countries include radon protection in building codes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "National radon programmes and public information are recommended to reduce risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Where high radon in drinking water is expected, measuring it is sensible.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Lung cancer found late is harder to treat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smokers face a far greater lung cancer risk from radon than non-smokers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most radon exposure happens at home, where people spend most of their time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lowering radon at home always helps reduce lung cancer risk, even when levels are not very high.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reducing radon exposure throughout life helps prevent lung cancer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Because lung cancer often causes no symptoms until it is advanced, reducing exposure early matters.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If a test shows high radon, get a qualified professional to fix the building and test again afterwards.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I tell if my home has radon?",
+   "claim": "No. Radon has no smell, colour or taste, so testing is the only way to know.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What illness does radon cause?",
+   "claim": "Radon is a leading cause of lung cancer.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does smoking make radon more dangerous?",
+   "claim": "Yes. Smokers face a much higher lung cancer risk from radon than non-smokers.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is there a safe level of radon?",
+   "claim": "No safe level is known, so it is best to keep levels as low as possible.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How can radon be reduced at home?",
+   "claim": "Sealing cracks, under-floor venting with a fan and better ventilation can lower radon levels.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Role of ventilation",
+   "detail": "S1 lists improving building ventilation as a common way to reduce radon, while S2 says natural ventilation such as opening windows is only a temporary strategy.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Level at which to act",
+   "detail": "S1 recommends a national reference level set by each country, while S2 cites a separate US agency action level and also stresses that no level is known to be safe.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Outdoor radon",
+   "detail": "S1 says outdoor radon is generally not a problem, while S2 emphasises that there is no known safe level of radon.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India or South Asia specific information on radon levels or testing.",
+  "No emergency or urgent warning signs are described; radon exposure has no immediate symptoms.",
+  "No guidance on lung cancer screening or when a person exposed to radon should see a doctor.",
+  "No information on symptoms of lung cancer itself.",
+  "S2 points to US-only services and contacts, which are not recorded."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 57,
+  "multi_source": 27
+ }
+}

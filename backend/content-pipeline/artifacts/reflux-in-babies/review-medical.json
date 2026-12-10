@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"A health visitor\" is a UK-specific service.",
+   "fix": "Say \"a child health worker or nurse\"."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Tests are usually only done if...\" is more restrictive than the notes, which say tests may be done in these situations.",
+   "fix": "Write \"Tests may be done if...\"."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Some doctors check for it... Others may suggest...\" recasts a difference between two pages as different doctors' practice.",
+   "fix": "Say a doctor may check for cow's milk allergy, and may suggest a special formula or removing cow's milk protein from the mother's diet."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "All urgent signs, safe-sleep advice and the timing conflict match the notes; only minor wording and a UK-specific service term remain.",
+ "reviewed_at": "2026-12-10T07:11:46.561Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

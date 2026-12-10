@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'Many people who are infected feel only a little ill, or not ill at all' and later 'Many infected people never have symptoms' soften and split the note that MOST infected people have mild symptoms or none.",
+   "fix": "Say 'Most people who are infected have mild symptoms or none at all' once, and drop the separate 'never have symptoms' line."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "The conflict between sources on where Lassa fever occurs (one limits it to rural West Africa; the other names countries, says it is probably present in others, and notes rare cases in returning travellers) is not stated.",
+   "fix": "Add one plain sentence that sources describe its range slightly differently, and that rare cases have been seen in travellers returning from the region."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Lassa fever is caused by the Lassa virus' is repeated from the overview.",
+   "fix": "Remove the repeated sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "Most detailed claims rest on a single source; this is not signalled anywhere.",
+   "fix": "Optionally note in uncertainty notes that detail comes mainly from one source."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Earlier airborne-spread issue is fixed (now 'no evidence'); all claims and late-stage warning signs match the notes, with only minor wording and conflict-reporting points.",
+ "reviewed_at": "2026-12-10T06:08:45.667Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

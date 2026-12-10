@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview/faq",
+   "problem": "\"a serious one can be life-threatening\" and \"A food allergy can be life-threatening\" are not stated in the notes, which say a serious allergic reaction (anaphylaxis) needs immediate hospital treatment.",
+   "fix": "Say a serious allergic reaction needs emergency hospital treatment."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"These products can reduce or prevent symptoms\" is firmer than the notes, which say lactase products can help some people manage symptoms.",
+   "fix": "Say lactase products can help some people manage symptoms."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"A doctor or dietitian can help you get enough [calcium]\" adds the doctor; the notes say a dietitian can help with nutrients.",
+   "fix": "Name a dietitian, or keep 'talk to a doctor or dietitian before cutting foods out'."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"a natural sugar\" adds 'natural', which the notes do not state.",
+   "fix": "Say 'a sugar found in milk'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Symptoms, causes, tests, management, see-a-doctor points and the allergy emergency signs all match the notes; only minor overstatements in wording remain.",
+ "reviewed_at": "2026-12-10T07:11:43.781Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

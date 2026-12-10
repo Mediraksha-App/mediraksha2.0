@@ -1,0 +1,761 @@
+{
+ "slug": "breast-cancer",
+ "name": "Breast Cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-09T16:53:54.888Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Breast cancer - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 17108,
+   "content_hash": "c4d47a873e9100ff",
+   "published": "2026-07-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Breast cancer in women - NHS",
+   "url": "https://www.nhs.uk/conditions/breast-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 22017,
+   "content_hash": "5f293f39d57f4498",
+   "published": "2024-03-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Breast Cancer - MedlinePlus",
+   "url": "https://medlineplus.gov/breastcancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 17730,
+   "content_hash": "87b8450b24ea55f3",
+   "published": "2026-08-03",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Breast cancer is a disease in which abnormal cells in the breast grow out of control and form tumours.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It starts in the milk ducts or the milk-producing lobules of the breast.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The earliest form, called in situ, stays in place and is not life-threatening.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Invasive cancer spreads into nearby tissue and can reach lymph nodes or other organs, which can be fatal.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An estimated 2.4 million women were diagnosed and 694,000 died of breast cancer worldwide in 2024.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It was the most common cancer in women in 164 of 186 countries in 2024.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breast cancer occurs in every country, at any age after puberty, with rates rising in later life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "About 99 percent of cases occur in women and about 0.5 to 1 percent in men.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on the size, spread and the person's general health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Death rates in high-income countries fell by about 40 percent between the 1980s and 2020.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In very high development countries about 1 in 12 women are diagnosed in their lifetime and 1 in 71 die of it, while in low-development countries it is 1 in 27 diagnosed and 1 in 48 dying.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Breast cancer arises when changes in the genetic material (DNA) of breast cells make them grow out of control.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cells keep growing when not needed and old cells do not die when they should, forming a mass.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer can spread through the lymph system or blood, most often first to the lymph nodes under the arm.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Over time it can reach lungs, liver, brain and bones, causing symptoms such as bone pain or headaches.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer that has spread elsewhere is called secondary or metastatic breast cancer; it most commonly affects bones, liver, lungs or brain.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Ductal carcinoma, starting in the milk ducts, is the most common type.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lobular carcinoma starts in the lobules and is more often found in both breasts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflammatory breast cancer is rare and makes the breast warm, red and swollen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Paget's disease of the breast involves the nipple skin and is rare.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancers are also grouped by biology: hormone receptor positive, HER2 positive and triple negative.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Triple-negative breast cancers are more aggressive than some other subtypes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone receptor positive cancers tend to respond to hormone therapies.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of the genetic changes is often unknown.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some genetic changes are inherited; BRCA1 and BRCA2 gene changes raise risk of breast, ovarian and other cancers.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lifestyle and environment can also affect risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Higher exposure to hormones such as oestrogen is linked with higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Being female is the strongest risk factor, and risk rises with age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About 80 percent of breast cancers occur in women with no risk factors other than being female and over 40.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A family history of breast or ovarian cancer raises risk, but most women with breast cancer have no known family history.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inherited BRCA1, BRCA2 and PALB2 gene mutations greatly raise risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dense breast tissue and some benign breast conditions raise risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early first periods, late menopause, never having given birth or late first pregnancy raise risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not breastfeeding may raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Menopausal hormone therapy raises risk; the contraceptive pill is linked with a slight increase.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Obesity, alcohol, tobacco use and prior radiation to the chest raise risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "For trans and non-binary people, risk depends on surgery and hormones; breast removal may lower risk, while feminising hormones over time may raise it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A new breast lump or thickening, often painless, is a main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lump or swelling can also be in the chest or armpit.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changes in breast size or shape can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin dimpling, puckering or redness, sometimes like orange peel, can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nipple changes include turning inward, a rash, scaling, or discharge that may contain blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breast pain on its own is not usually a sign of breast cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced cancers can break through the skin to cause sores that are not always painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Secondary breast cancer can cause tiredness, loss of appetite, weight loss and nausea.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most breast lumps are not cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Knowing how your breasts normally look and feel helps you notice changes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "An abnormal breast lump should be checked by a doctor even if it does not hurt.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breast wounds that do not heal should be assessed by a doctor with a biopsy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and family history and examines the breasts.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Imaging includes mammogram, ultrasound and sometimes MRI.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy takes a small sample of cells to confirm cancer and check for certain proteins.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests such as HER2, hormone receptor and genetic tests guide treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staging tests, including scans and a sentinel lymph node biopsy, show whether the cancer has spread.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A breast clinic usually provides the needed tests in one visit, and biopsy results can take 1 to 2 weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A referral does not definitely mean cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mammography screening, usually for women aged 50 to 69, finds lesions before symptoms appear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Screening can find cancer too small to feel or see, making treatment more likely to work.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the subtype, size and spread of the cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery is usually the main treatment and may remove just the tumour (lumpectomy) or the whole breast (mastectomy).",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lymph nodes may be removed; a smaller sentinel node procedure is now preferred as it has fewer complications.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breast reconstruction may be offered after mastectomy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy lowers the chance of cancer returning and can sometimes avoid a mastectomy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chemotherapy can be given before surgery to shrink the cancer or after to lower recurrence.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormone therapy, such as aromatase inhibitors, lowers recurrence in hormone-positive cancers by nearly half and may cause menopause-like symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Targeted therapies are used for HER2-positive cancers and are combined with chemotherapy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Immunotherapy may also be used.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Completing the full course of treatment matters; partial treatment is less likely to work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A multidisciplinary team, rehabilitation and patient navigation improve outcomes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exercise, nutrition and psychological support between diagnosis and treatment help reduce treatment complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For advanced or secondary cancer, treatment aims to slow spread, ease symptoms and help people live longer, with palliative care support.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Breast cancer cannot always be prevented, but healthy habits lower the chance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying at a healthy weight, limiting alcohol, exercising, not smoking and breastfeeding when possible help.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limiting hormone therapy can reduce risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular mammograms help find breast cancer early.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women at very high risk, such as those with BRCA changes, may consider risk-reducing medicines or removal of both breasts.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetic testing may be offered to people with a strong family history of breast or ovarian cancer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "If the cancer spreads it can become fatal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer can spread to bone, liver, lungs and brain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breast cancer can affect fertility, bone health, sleep and fatigue, as shown in related topic lists.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular check-ups during and after treatment are important.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Specialist nurses and support teams help people through diagnosis and treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people with advanced cancer can live a normal life for years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patients should report symptoms or side effects without waiting for the next appointment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resources on coping with stress, eating well, follow-up care and quality of life are available.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about any lump or swelling in the breast, chest or armpit.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor about breast or nipple changes that are not normal for you.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor about breast or armpit pain if breast or ovarian cancer runs in your family.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breast cancer lumps are more likely to be successfully treated when small and before spreading to lymph nodes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can men get breast cancer?",
+   "claim": "Yes, but rarely: about 0.5 to 1 percent of cases.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Are most breast lumps cancer?",
+   "claim": "No, most breast lumps are not cancer, but any new lump should be checked.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is breast pain a sign of breast cancer?",
+   "claim": "Breast pain alone is not usually a symptom of cancer.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What increases the chance of breast cancer?",
+   "claim": "Older age, family history, BRCA gene changes, obesity, alcohol, hormone exposure and dense breast tissue.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is breast cancer treated?",
+   "claim": "Mostly with surgery, often combined with radiotherapy, chemotherapy, hormone therapy and targeted therapy.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Why is early detection important?",
+   "claim": "Small cancers that have not reached lymph nodes are more likely to be treated successfully.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Screening ages",
+   "detail": "WHO describes mammography screening usually for women aged 50 to 69, while NHS mentions screening for those aged 50 to 71 in its transgender guidance; MedlinePlus gives no ages.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Age risk threshold",
+   "detail": "WHO says most cases arise in women over 40, while NHS lists being over 50 as a risk factor.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Contraceptive pill and hormone therapy",
+   "detail": "NHS says the pill and hormone replacement therapy only slightly increase risk and the benefits often outweigh the risks; WHO lists postmenopausal hormone therapy as a risk factor without that nuance.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information or screening programmes.",
+  "No page gives survival rates by stage.",
+  "No page explains breast self-examination in detail beyond encouraging breast awareness."
+ ],
+ "aliases": [
+  "breast carcinoma",
+  "cancer of the breast"
+ ],
+ "stats": {
+  "claims": 89,
+  "multi_source": 44
+ }
+}

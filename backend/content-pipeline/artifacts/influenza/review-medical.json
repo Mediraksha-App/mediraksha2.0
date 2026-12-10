@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "'Flu is one illness whose severity varies' is repeated twice.",
+   "fix": "Keep a single mention."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'No facts about flu in India or South Asia are available here' is reader-facing gap wording.",
+   "fix": "Rephrase or drop the FAQ item."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article stays within the notes, lists the urgent signs the notes name, and has no dosing or cure claims.",
+ "reviewed_at": "2026-12-09T17:08:17.428Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

@@ -1,0 +1,669 @@
+{
+ "slug": "type-2-diabetes",
+ "name": "Type 2 Diabetes",
+ "category": "endocrine",
+ "researched_at": "2026-12-09T16:45:18.716Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Type 2 diabetes - NHS",
+   "url": "https://www.nhs.uk/conditions/type-2-diabetes/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 17943,
+   "content_hash": "0a91063b2bcca997",
+   "published": "2025-02-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Diabetes - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13903,
+   "content_hash": "e091196ec353e8b9",
+   "published": "2026-11-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Diabetes - MedlinePlus",
+   "url": "https://medlineplus.gov/diabetes.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15194,
+   "content_hash": "4fd820d9b50bb919",
+   "published": "2025-02-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Diabetes",
+   "url": "https://www.nhs.uk/conditions/diabetes/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4390,
+   "content_hash": "952a75e6a5911460",
+   "published": "2025-06-26",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Type 2 diabetes is a long-term condition in which sugar stays too high in the blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is the most common kind of diabetes, making up well over nine in ten cases worldwide.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Over the years, high blood sugar harms the nerves and blood vessels throughout the body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The number of people living with diabetes has risen very sharply since 1990, and faster in low- and middle-income countries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes is linked with blindness, kidney failure, heart attacks, stroke and loss of a limb.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "More than half of adults with diabetes were not taking any diabetes medicine in 2022.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Insulin is a hormone that helps the body move sugar from the blood into cells to use as energy.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In type 2 diabetes the body may still make insulin, but the cells do not respond to it well.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The problem can also be that the pancreas makes too little insulin, so sugar builds up in the blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Type 1 diabetes happens when the immune system destroys the cells that make insulin, so the body makes little or none.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gestational diabetes appears during pregnancy and is found through screening rather than symptoms.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gestational diabetes usually goes away after birth, but it raises the later risk of type 2 diabetes.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Prediabetes means blood sugar is above normal but not yet in the diabetes range, and it raises the chance of type 2 diabetes later.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Type 2 diabetes used to be called adult-onset, but it is now seen more often in children.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Type 2 diabetes has several causes, including lifestyle factors and genes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being overweight and not being active are the lifestyle factors named as contributing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a parent, brother or sister with diabetes raises the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being overweight or living with obesity raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not being physically active raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some ethnic backgrounds carry a higher risk, and south Asian background is named among them.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Risk goes up with age, although the age at which risk is flagged differs between pages.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other conditions such as high blood pressure, prediabetes, past gestational diabetes or polycystic ovary syndrome add to the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The most common signs are strong thirst, passing urine more often, tiredness and weight loss without trying.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blurred vision is another common sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cuts or sores that heal slowly can be a sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In type 2 diabetes the signs often build slowly and can be so mild that they go unnoticed for years.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not everyone with diabetes has symptoms, so checking is important.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repeated thrush or itching around the genitals, numb or tingling hands and feet, and extra hunger are also listed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "High blood sugar can rarely cause two dangerous states, called hyperosmolar hyperglycaemic state and diabetic ketoacidosis, and both can threaten life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy urination, great thirst, nausea, confusion or unusual sleepiness, drowsiness and breathlessness together call for emergency help at once.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vomiting, diarrhoea or a very high temperature while taking diabetes medicine needs urgent advice from a doctor or care team.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diabetes is diagnosed with blood tests that measure glucose, including the A1C test.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests also help tell type 1 diabetes apart from type 2.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early detection through regular check-ups and blood tests helps prevent the worst effects.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Because symptoms are mild, type 2 diabetes is sometimes found years after it began, when complications have already started.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood glucose testing is described as fairly low in cost.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Lifestyle change is a main part of treatment: healthy eating, regular activity and a healthy weight.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes can sometimes bring blood sugar back to normal, which is called remission, and may let people avoid medicine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with type 2 diabetes also need medicines to manage blood sugar.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Metformin is one of the named medicines for type 2 diabetes.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A medicine type called an SGLT2 inhibitor is also named.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Insulin may be needed in type 2 diabetes if other medicines do not work well enough.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Too much insulin can push blood sugar too low, which is called a hypo.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People should not stop diabetes medicine unless a doctor or care team tells them to.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines to lower blood pressure and statins are often needed alongside blood sugar treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Checking blood glucose at home is part of managing diabetes, and the provider advises how to do it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Type 2 diabetes can often be prevented or delayed through healthy eating, a healthy weight and regular activity.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding tobacco is also advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Type 1 diabetes cannot be prevented.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with prediabetes can lower their later risk through lifestyle change.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Diabetes can damage blood vessels, leading to heart disease and stroke.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Kidney damage and kidney failure can follow.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eye damage called diabetic retinopathy can cause lasting loss of sight.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nerve damage and poor blood flow can cause foot ulcers and infections, which sometimes end in amputation.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gum disease is more likely with diabetes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping blood sugar well managed and staying close to the agreed target lowers the chance of complications.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular check-ups should include an average blood sugar test, foot checks, eye screening, and checks of weight, cholesterol, blood pressure and kidneys.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Education courses for people with type 2 diabetes build confidence and self-management skills.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limiting alcohol, not smoking and having regular dental check-ups are advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A very strict low-calorie diet should not be started without talking to a health professional first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wearing a medical ID and carrying medicines when travelling are suggested.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People planning pregnancy should talk to their care team early, because medicines may need to change.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping appointments and not skipping tests helps find complications early.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you or your child may have diabetes or if you are at higher risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor or diabetes nurse for blisters or cracked skin on the feet, pain, tingling or numbness, or worsening vision.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "A south Asian ethnic background is listed as a higher-risk group, with risk flagged at a younger age than in some other groups.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What is type 2 diabetes?",
+   "claim": "It is a long-term condition where the body does not make enough insulin or cannot use it well, so blood sugar stays too high.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can type 2 diabetes be prevented?",
+   "claim": "It can often be prevented or delayed with healthy eating, a healthy weight, regular activity and avoiding tobacco.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can type 2 diabetes go into remission?",
+   "claim": "Lifestyle changes can sometimes bring blood sugar back to a normal level, which is called remission.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does type 2 diabetes always cause symptoms?",
+   "claim": "No. Many people have mild signs or none, so checking is important.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What problems can diabetes cause over time?",
+   "claim": "It can harm the heart, eyes, kidneys, nerves and feet, and can raise the risk of stroke.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "A blood test measures glucose, including the A1C test.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is type 2 diabetes different from type 1?",
+   "claim": "Yes. Type 1 involves the immune system destroying insulin-making cells and cannot be prevented, while type 2 is mostly linked to lifestyle and genes.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age at which type 2 risk rises",
+   "detail": "One NHS page flags risk over a younger age for some ethnic groups and a higher age for others, while MedlinePlus gives a single age cut-off for everyone.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Wording on whether type 2 can be reversed",
+   "detail": "NHS calls blood sugar returning to normal remission, while MedlinePlus says people may manage or even reverse it.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific numbers, screening advice or services.",
+  "Exact blood test cut-offs for diagnosing diabetes are not stated.",
+  "Medicine side effects are mentioned only briefly and not explained.",
+  "Little detail on mental health or emotional support.",
+  "Gestational diabetes care is covered only briefly.",
+  "Costs of care and access to treatment are not covered apart from a global note on low treatment coverage."
+ ],
+ "aliases": [
+  "diabetes mellitus",
+  "DM",
+  "non-insulin dependent diabetes",
+  "adult-onset diabetes"
+ ],
+ "stats": {
+  "claims": 66,
+  "multi_source": 42
+ }
+}

@@ -1,0 +1,794 @@
+{
+ "slug": "pcos",
+ "name": "Polycystic Ovary Syndrome (PCOS)",
+ "category": "reproductive",
+ "researched_at": "2026-12-04T17:54:47.346Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Polycystic ovary syndrome - NHS",
+   "url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 5945,
+   "content_hash": "99353bfd6890145d",
+   "published": "2026-06-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Polycystic Ovary Syndrome - MedlinePlus",
+   "url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 11242,
+   "content_hash": "ea66ad122e4cf397",
+   "published": "2026-09-22",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Polycystic ovary syndrome",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 12906,
+   "content_hash": "415c795029d34d91",
+   "published": "2026-01-22",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Ovarian Cysts",
+   "url": "https://medlineplus.gov/ovariancysts.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 4527,
+   "content_hash": "8f363d12f5a3f468",
+   "published": "2024-08-13",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "PCOS is a common hormonal disorder that affects the ovaries and many other parts of the body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The condition is now also called polyendocrine metabolic ovarian syndrome (PMOS).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can affect hair growth, periods, fertility and mood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An estimated 10 to 13 percent of women of reproductive age are thought to have PCOS.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Up to 70 percent of affected women worldwide may not know they have it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "PCOS is a chronic metabolic condition that continues beyond the reproductive years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is the most common cause of anovulation globally and a leading cause of infertility.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure, but treatments and lifestyle changes can help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect anyone who has ovaries.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Inappropriate hormonal signalling leads to higher than normal androgen levels and other hormone imbalances.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormones such as insulin and testosterone may not be working properly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The egg may not develop properly or may not be released, so ovulation is abnormal or absent.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Higher androgen levels can lead to extra body or facial hair.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Growths in the ovaries are often clumps of follicles that stopped developing and may look like small fluid-filled cysts.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Insulin resistance means the body cannot use insulin properly, which can raise blood glucose.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some people have ovarian growths while others have PCOS without them, so cysts are not required for diagnosis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person may have symptoms and high androgens without ovulating even though no ovarian growths are seen.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of PCOS is unknown.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetics may play a role because PCOS tends to run in families.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Imbalances in androgen levels may contribute.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Insulin resistance may contribute.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a close relative with PCOS raises the likelihood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of type 2 diabetes raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People from an Asian background may be more likely to have it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Prevalence may be higher in some racial or ethnic groups, and some women have a higher genetic tendency to metabolic complications.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms often start at puberty, as early as age 11 or 12, but can develop later.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms vary from person to person and can change over time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have mild symptoms or none at all and may only discover PCOS when struggling to get pregnant.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Periods may be irregular, infrequent, absent, or in some cases heavy, long or painful.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extra hair on the face or body is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hair loss or female-pattern thinning can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acne and oily skin are common and acne can be hard to treat.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight gain or difficulty losing weight is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Thick dark skin patches (acanthosis nigricans) can appear on the neck or armpits.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty getting pregnant is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depression and anxiety can accompany PCOS.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating disorders and negative body image can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ovarian cysts in general often cause no symptoms but can cause pressure, bloating, swelling or lower belly pain.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "For ovarian cysts in general, a burst cyst or one causing bleeding needs medical help right away.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "No single specific test exists for PCOS.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis needs at least two of three features: signs of high androgens or raised testosterone, irregular or absent periods, and polycystic ovaries on ultrasound, after other causes are excluded.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Providers do a physical exam and ask about medical and family history.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pelvic exam may check for signs of extra male hormones and enlarged ovaries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pelvic ultrasound can look for ovarian growths and the thickness of the womb lining.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests can check hormone levels and insulin resistance.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ultrasound of the ovaries is only done in people over 18 according to one page.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Providers consider life stage because irregular periods can be normal at the start or end of the reproductive years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Newly diagnosed women are advised to have more blood tests for insulin resistance and cardiovascular risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may refer to a gynaecologist or endocrinologist for tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatments aim to manage symptoms, assist fertility and protect long-term health.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Healthy eating and regular activity help, even if they do not lead to weight loss.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Combined hormonal pills can regulate periods and may reduce acne and excess hair.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Progestogen-only pills or a hormonal intrauterine system can help irregular periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormonal birth control is only an option for those not trying to conceive.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anti-androgen medicines or androgen receptor blockers can reduce unwanted hair, hair loss and acne.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anti-androgen medicines can cause problems during pregnancy and may be taken with birth control.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anti-androgen and insulin-sensitising medicines are used but are not approved by a US regulator specifically for PCOS.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Insulin-sensitising medicines, such as a type 2 diabetes medicine, can steady glucose and may lower androgens and ease tiredness and weight problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acne medicines and hair removal methods such as creams, laser and electrolysis can be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight loss medicines may be offered to those who are overweight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fertility treatments include medicines to stimulate ovulation, surgery, and in-vitro fertilisation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laparoscopic ovarian drilling uses heat or laser to remove ovarian tissue and may help release more eggs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking therapy can help if symptoms cause depression or anxiety.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment choices should be based on shared decision-making with the person's preferences.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Birth control pills can help prevent new ovarian cysts in general.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "The cause is unknown so no way to prevent PCOS itself is stated.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes and regular check-ups can lower the risk of related conditions.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seeking care early helps protect health during and beyond reproductive years.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "PCOS raises the risk of insulin resistance, prediabetes and type 2 diabetes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It raises the risk of high blood pressure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It raises the risk of heart and cardiovascular disease, which grows with age.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cholesterol may be unfavourable, with high LDL and low HDL.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Non-alcoholic fatty liver disease or metabolic steatohepatitis is a possible complication.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Endometrial hyperplasia, a thickened womb lining, can raise the risk of womb cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea is linked to PCOS.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Obesity and belly weight gain are linked to PCOS.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnancy-related risks include gestational diabetes and high blood pressure, and generally higher risk of pregnancy complications needing extra monitoring.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression and anxiety are linked, though it is unclear whether PCOS causes them or the reverse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not everyone with PCOS will have all these problems.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "PCOS can be difficult to live with physically and emotionally.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular check-ups let problems be spotted and treated early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support from charities, organisations and other people with the condition may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infertility, obesity and unwanted hair growth carry social stigma in many settings, which can affect relationships, work and well-being.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many women with PCOS can still become pregnant.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hair removal choices include shaving, waxing, creams, electrolysis or laser.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms may stop or change after menopause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you might have PCOS.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms affect daily life, work or relationships.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The symptoms are common to many conditions, so having them does not mean you definitely have PCOS but they should be checked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trouble getting pregnant is a reason to seek assessment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is PCOS the same as PMOS?",
+   "claim": "Yes, PMOS is the newer name for PCOS.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can PCOS be cured?",
+   "claim": "No cure exists, but lifestyle changes, medicines and fertility treatments can help.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "claim": "Cysts are not required for a diagnosis, so some people with PCOS have no ovarian cysts.",
+   "question": "Do you need ovarian cysts to have PCOS?",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is PCOS diagnosed?",
+   "claim": "By at least two of high androgen signs, irregular or absent periods and polycystic-looking ovaries on ultrasound, once other causes are excluded.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I get pregnant with PCOS?",
+   "claim": "Many women with PCOS can become pregnant, sometimes with fertility treatment.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes PCOS?",
+   "claim": "The cause is unknown, but genetics, androgen imbalance and insulin resistance may play roles.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What health problems are linked to PCOS?",
+   "claim": "Type 2 diabetes, high blood pressure, heart disease, fatty liver, sleep apnoea, womb lining overgrowth and mood problems are linked.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How common is PCOS?",
+   "claim": "Around 10 to 13 percent of women of reproductive age are thought to have it, and many are undiagnosed.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Role of ultrasound in diagnosis",
+   "detail": "S1 says an ovarian ultrasound is only done in those over 18, while S2 lists pelvic ultrasound as an option without an age limit; S3 treats polycystic ovaries on ultrasound as one of three possible criteria.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Prevalence and practices specific to India or South Asia",
+  "Whether PCOS can be prevented",
+  "Dietary specifics",
+  "Natural history after menopause beyond a brief mention"
+ ],
+ "aliases": [
+  "PCOS",
+  "polycystic ovary syndrome",
+  "PMOS",
+  "polyendocrine metabolic ovarian syndrome",
+  "Stein-Leventhal syndrome"
+ ],
+ "stats": {
+  "claims": 91,
+  "multi_source": 42
+ }
+}

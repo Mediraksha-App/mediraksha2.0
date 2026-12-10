@@ -1,0 +1,695 @@
+{
+ "slug": "bronchitis",
+ "name": "Bronchitis",
+ "category": "respiratory",
+ "researched_at": "2026-12-09T18:14:49.155Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bronchitis",
+   "url": "https://www.nhs.uk/conditions/bronchitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3822,
+   "content_hash": "dd009353c5a3adef",
+   "published": "2026-08-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Chronic bronchitis",
+   "url": "https://medlineplus.gov/bronchitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9937,
+   "content_hash": "b17489f2bf98db0b",
+   "published": "2024-01-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Bronchitis",
+   "url": "https://www.nhlbi.nih.gov/health/bronchitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7113,
+   "content_hash": "4a71f50449ed878e",
+   "published": "2022-12-02",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bronchitis means the airways in the lungs are inflamed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute bronchitis is short-term, while chronic bronchitis is long-term.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute bronchitis is very common and most people recover within a few days or weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic bronchitis is one form of chronic obstructive pulmonary disease, or COPD.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic bronchitis can make it harder to breathe because the airway lining stays swollen and makes extra mucus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people with COPD have both emphysema and chronic bronchitis, to differing degrees.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In bronchitis the airway tubes swell and irritation leads to mucus production.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The swelling and mucus in chronic bronchitis make it harder for oxygen to move in and carbon dioxide to move out.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acute bronchitis usually follows an infection that inflames the airways.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Bronchitis can be acute or chronic.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic bronchitis is defined as lasting at least three months and coming back for at least two years in a row.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic bronchitis is a type of COPD; the other main type is emphysema.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Acute bronchitis is usually caused by an infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viruses behind acute bronchitis include the cold, flu, RSV and COVID-19 viruses.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bacterial infection occasionally causes acute bronchitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic bronchitis is usually caused by long-term exposure to irritants that damage the lungs and airways.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cigarette smoke is the main cause of chronic bronchitis in the United States, and other tobacco smoke can also cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Secondhand smoke, air pollution, and chemical fumes or dusts can contribute to chronic bronchitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely, an inherited condition called alpha-1 antitrypsin deficiency plays a role in chronic bronchitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking is the main risk factor for chronic bronchitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being exposed to secondhand smoke raises the risk of chronic bronchitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term exposure to fumes, dust or air pollution is a risk factor.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older age is a risk factor, and most people with chronic bronchitis are over forty when symptoms begin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of COPD is a risk factor.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A history of lung conditions such as asthma, cystic fibrosis or bronchiectasis is a risk factor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gastro-oesophageal reflux disease is listed as a risk factor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Health problems such as diabetes make a person more vulnerable to bronchitis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A cough, often bringing up mucus, is the main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest pain can occur, including when coughing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wheezing can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bronchitis symptoms can resemble a cold or flu, with a sore throat, runny nose or raised temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tiredness and a low fever can occur with acute or chronic bronchitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms are the same in acute and chronic bronchitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In acute bronchitis, symptoms usually clear within a few weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In chronic bronchitis a mucus-producing cough can last three months or more.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early chronic bronchitis may cause no symptoms or only mild ones, which usually get worse as the disease advances.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chest tightness and frequent colds or other chest infections can occur in chronic bronchitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Struggling to breathe, or being unable to speak because of breathlessness, needs emergency help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lips or skin turning very pale, blue or grey is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden confusion is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being unable to wake a baby, or a baby who feels floppy, is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coughing up blood or blood-stained mucus calls for urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health care provider asks about symptoms and medical history and does a physical exam.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A chest x-ray may be used to check how the lungs and airways look.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests can be used, for example to look for signs of infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lung function tests may be used for chronic bronchitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests are needed because cough is also a symptom of conditions such as pneumonia, COVID-19, reflux and asthma.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A history of wheezing and coughing is linked with asthma.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Acute bronchitis often gets better without treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics are offered only when a bacterial or more serious infection is found.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Resting, drinking fluids and using painkillers can ease acute bronchitis symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Honey in a warm drink may soothe the throat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Honey should not be given to babies under one year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Over-the-counter cough medicines, lozenges and a humidifier may help acute bronchitis at home.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A prescribed inhaled medicine may relieve acute symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure for chronic bronchitis, but treatment can ease symptoms, slow progress and help people stay active.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The goal of chronic bronchitis treatment is to help breathing and control symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Quitting smoking is the most important step in treating chronic bronchitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines such as bronchodilators, usually inhaled, relax the airways and make breathing easier.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oxygen therapy can help people with severe chronic bronchitis breathe better.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pulmonary rehabilitation teaches breathing techniques and helps prevent symptoms getting worse.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lung transplant is a last resort for severe chronic bronchitis that medicines have not helped.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vaccines against flu and pneumococcal pneumonia are advised because serious infections are a bigger risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not smoking, or quitting, is the best way to prevent chronic bronchitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding fumes, air pollution, dust and secondhand smoke lowers the chance of bronchitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yearly flu vaccination can help prevent bronchitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pneumonia and COVID-19 vaccines at the recommended times can help prevent bronchitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Covering coughs and sneezes, using tissues and washing hands reduce the spread of infections that cause bronchitis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Chronic bronchitis raises the risk of complications after COVID-19, though not the risk of catching it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with chronic bronchitis are at higher risk of serious problems from flu and pneumococcal pneumonia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe chronic bronchitis can cause weight loss, weak lower muscles and swollen ankles, feet or legs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bronchitis can sometimes be linked with pneumonia, which brings a high fever, fast breathing and a faster heart rate.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People with chronic bronchitis can ask their provider about an eating plan and how much physical activity is suitable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Physical activity can strengthen the breathing muscles and improve overall wellness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staying at home and avoiding others while unwell helps stop infections spreading.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "COPD gets worse over time.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a health care provider if a cough has not gone away after about three weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a provider if the cough gets worse or breathing becomes difficult.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urgent advice is suggested for chest pain that comes and goes, or feeling short of breath.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People over sixty-five, pregnant women, and people with long-term heart, lung, kidney or immune problems should seek advice early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with chronic bronchitis should get help if symptoms worsen or signs of infection such as fever appear.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does acute bronchitis last?",
+   "claim": "Most acute bronchitis clears on its own within a few weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do I need antibiotics for bronchitis?",
+   "claim": "Antibiotics are usually kept for cases with a bacterial or more serious infection.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is chronic bronchitis curable?",
+   "claim": "There is no cure, but treatment can ease symptoms and slow the disease.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can bronchitis be prevented?",
+   "claim": "Not smoking and avoiding lung irritants lower the risk, and vaccines can help.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When should I see a doctor for a cough?",
+   "claim": "See a doctor if the cough lasts beyond about three weeks, gets worse or breathing is hard.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is bronchitis contagious?",
+   "claim": "Acute bronchitis from infection can spread through coughs and sneezes.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long a cough should last before seeing a doctor",
+   "detail": "One page says see a doctor after about three weeks; another says two to three weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Cause of chronic bronchitis wording",
+   "detail": "One page describes chronic bronchitis as a type of COPD, another calls it a frequent symptom of COPD alongside emphysema and asthma.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page names India or South Asia.",
+  "No page gives a clear list of emergency signs specific to chronic bronchitis beyond severe breathing trouble.",
+  "No page explains how long recovery from the cough itself can take beyond a few weeks.",
+  "Pages disagree little on acute care but give little detail on children with bronchitis."
+ ],
+ "aliases": [
+  "acute bronchitis",
+  "chronic bronchitis",
+  "chest cold"
+ ],
+ "stats": {
+  "claims": 82,
+  "multi_source": 37
+ }
+}

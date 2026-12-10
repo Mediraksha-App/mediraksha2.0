@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The conflict is misstated: the 'up to several times' estimate is about women being blinded, while the 'three times' figure is about how common trachoma is in women. The article presents both as how often women are 'affected'. \"One estimate ... another says\" also borders on source wording.",
+   "fix": "Write: 'Estimates of the gap differ. Women may be blinded up to several times as often as men, and trachoma may be about three times as common in women.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Antibiotics clear the infection\" is firmer than the note ('are used to clear'). The FAQ also leaves out the point that antibiotics alone do not prevent vision loss once trichiasis has developed.",
+   "fix": "Write: 'Antibiotics are used to clear the infection. Once eyelashes turn inwards, surgery is needed, because antibiotics alone do not prevent this loss of sight.'"
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"trachoma itself is not a deadly illness, but blindness from it is hard to reverse\" links two unrelated notes with 'but', which reads oddly.",
+   "fix": "Split into two separate sentences."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The India conflict (an older statement says trachoma is widespread; India has since been validated as having eliminated it) is handled correctly as based on older data"
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes. When-to-seek-care correctly covers only in-turned eyelashes needing surgery, with no invented signs, and the surgery-only and permanent-clouding warnings are kept, so the article passes with minor wording fixes.",
+ "reviewed_at": "2026-12-10T07:15:41.755Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,33 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"A broken bone is a very rare first sign.\" The notes call a broken bone a very rare symptom, not a first sign.",
+   "fix": "Say \"A broken bone is a very rare sign of bone cancer.\""
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"The chance changes with age\" is a loose restatement of the note that age affects the chance.",
+   "fix": "Keep close to the note: \"Age affects the chance.\""
+  }
+ ],
+ "unsupported_claims": [
+  "A broken bone is a very rare first sign (notes say symptom, not first sign)."
+ ],
+ "safety_gaps": [
+  "No emergency warning signs are named in the notes; the article says so plainly and uses the house emergency line, which is acceptable."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): A broken bone is a very rare first sign (notes say symptom, not first sign).",
+  "Safety wording to check: No emergency warning signs are named in the notes; the article says so plainly and uses the house emergency line, which is acceptable."
+ ],
+ "summary": "The article follows the notes closely, states the gaps honestly, and has only minor wording issues.",
+ "reviewed_at": "2026-12-09T18:21:00.490Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

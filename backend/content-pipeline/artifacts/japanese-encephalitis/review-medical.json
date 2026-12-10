@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "\"There are no separate types of the disease in the material reviewed\" is reader-facing meta wording and states a fact the notes do not make.",
+   "fix": "Say plainly that the infection ranges from no symptoms to severe brain infection, without mentioning material reviewed."
+  },
+  {
+   "severity": "minor",
+   "section": "recovery",
+   "problem": "\"No information was found on the usual recovery time\" is meta wording.",
+   "fix": "Rephrase as \"How long recovery takes is not clearly known.\""
+  },
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"So people are a dead end for the virus\" and \"Mosquitoes pick up the virus from them\" go slightly beyond the notes.",
+   "fix": "Keep to: infected people do not carry enough virus to infect feeding mosquitoes."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes and emergency signs are all supported; only minor wording issues remain.",
+ "reviewed_at": "2026-12-09T17:14:21.677Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

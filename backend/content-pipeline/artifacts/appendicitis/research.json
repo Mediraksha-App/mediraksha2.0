@@ -1,0 +1,587 @@
+{
+ "slug": "appendicitis",
+ "name": "Appendicitis",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:04:06.839Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Appendicitis",
+   "url": "https://www.nhs.uk/conditions/appendicitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9446,
+   "content_hash": "d7499f06ec5dafe8",
+   "published": "2024-08-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Appendicitis",
+   "url": "https://medlineplus.gov/appendicitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5537,
+   "content_hash": "15b6b4f47c0124cc",
+   "published": "2025-12-02",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Appendicitis is swelling and infection of the appendix, a small pouch joined to the bowel.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It usually causes pain in the lower right side of the abdomen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Appendicitis is treated as an emergency that needs urgent hospital care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Appendicitis is common and can happen at any age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is most common in children over 10 and young adults, with MedlinePlus giving the 10 to 30 age range.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is rare in babies under 12 months old.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The appendix has no known function, and one page says it is not harmful to remove it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A blockage inside the appendix raises pressure, disturbs blood flow and causes inflammation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The blockage is often something stuck in the appendix, such as a small piece of undigested food or hard stool.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If not treated, the appendix can burst and spread infection into the abdomen, causing peritonitis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A burst appendix is also called a perforated or ruptured appendix.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An appendix mass is a lump where part of the abdomen and bowel stick to the appendix.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stump appendicitis is when appendicitis returns in the small part of the appendix left behind after surgery.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Appendicitis happens when the appendix becomes infected and swollen, often because something blocks it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blockage inside the appendix is named as the cause of appendicitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Age is the main risk pattern: more common in children over 10 and young adults, and especially people aged 10 to 30.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnancy, young children and older people are more likely to have unusual or less typical symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain often starts in the middle of the abdomen around the belly button.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a few hours the pain usually moves to the lower right side and gets worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The main symptom is abdominal pain, often on the right side, that is usually sudden and worsens over time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain may be worse with movement, coughing or pressing on the area, and slightly better when knees are pulled to the chest.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other symptoms can include feeling or being sick, loss of appetite and a high or low-grade temperature.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Constipation or diarrhoea can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swelling of the abdomen and inability to pass gas can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Peeing more than usual can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden confusion can occur in older people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not everyone has all the symptoms, and some people lack the usual pain pattern, with pain that is milder, slower to develop or in a different place.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the appendix bursts, pain may briefly improve and then become severe and spread across the whole abdomen.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe abdominal pain needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Confusion, blotchy or paler than usual skin, or difficulty breathing could be signs of sepsis and need emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "On brown or black skin, paleness may be easier to see on the palms or soles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Appendicitis is described as a medical emergency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital in an emergency; ask someone to drive you or call your local emergency number (112 in India), and bring any medicines you take.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor feels the abdomen to check for pain and swelling, and the person needs to go to hospital for tests and treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests can include blood tests, a urine sample, scans such as ultrasound or CT, and a pregnancy test if pregnancy is possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "No single test can always show whether someone has appendicitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can be hard to diagnose because symptoms resemble other conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors sometimes wait a few hours in hospital to see how symptoms develop.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If appendicitis is very likely or the appendix may have burst, doctors may recommend surgery rather than waiting for more tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other conditions that can cause abdominal pain include urinary tract infections, kidney stones, gallstones, irritable bowel syndrome, Crohn's disease, pelvic inflammatory disease, a ruptured ovarian cyst and ectopic pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not try to diagnose the problem yourself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "MedlinePlus links to CT, ultrasound and appendicitis test information.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment almost always involves removing the appendix (appendectomy).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery is done as soon as possible, though there may be a wait of a few hours.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The operation usually takes about an hour and is done under general anaesthetic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery is usually keyhole, using small cuts and a thin tube with a camera, and sometimes needs a larger open cut.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If the appendix has burst, the area is cleaned during surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sometimes antibiotics rather than surgery can be used, when the infection has not spread and surgery is high risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "MedlinePlus links to information comparing surgery with antibiotic treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "With an appendix mass, antibiotics are usually given first and surgery follows a few weeks later if symptoms continue.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A burst appendix with complications needs urgent surgery and antibiotics.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "A burst appendix can lead to peritonitis, sepsis, an abscess, a bowel blockage and problems in pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sepsis is a life-threatening reaction to infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery complications are rare and include wound infection, bleeding, scar tissue (adhesions) that can block the bowel, and in rare cases an abscess.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Appendicitis can come back in the stump of appendix left behind.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated blockage can lead to bursting and spread of infection in the abdomen.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover in 1 to 2 weeks, and longer if there were complications such as a burst appendix.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After surgery there are small wounds, usually with dissolving stitches, some pain, and possibly constipation or diarrhoea for several days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keyhole surgery may allow going home the next day, while open surgery or complications may mean a few days in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors usually want the person to be eating, drinking and able to pass stool before going home.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People may need 1 to 2 weeks off work or school, or longer depending on the work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Return to usual activities when ready, avoid strenuous activity such as sport until fully recovered, and do not drive until an emergency stop can be done comfortably.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep wounds dry or replace dressings if they get wet, and finish any antibiotic course.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fibre and fluids help constipation, and a pharmacist can advise on a mild laxative.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A follow-up appointment may be offered but is not always needed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get an urgent doctor appointment or medical advice if abdominal pain is getting worse, does not go away, or moves to the lower right side.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice after appendix surgery if there is worsening soreness or redness around the wound, bleeding or pus, or a high temperature, which could signal infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Redness may be less obvious on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek emergency help for severe abdominal pain, confusion, blotchy or pale skin, or difficulty breathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone worried should get medical help rather than waiting.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Where is appendicitis pain?",
+   "claim": "It often starts around the belly button and then moves to the lower right abdomen and worsens.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is appendicitis an emergency?",
+   "claim": "Yes, it is treated as a medical emergency needing urgent hospital care.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "claim": "No single test can always confirm it, so doctors combine an exam, blood and urine tests and scans.",
+   "question": "How is appendicitis diagnosed?",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is it treated?",
+   "claim": "Usually by surgery to remove the appendix, with antibiotics alone used in some cases.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long is recovery?",
+   "claim": "Most people recover in 1 to 2 weeks, longer if the appendix burst.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can I live without an appendix?",
+   "claim": "Yes, the appendix has no known function and removing it is not harmful.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What happens if the appendix bursts?",
+   "claim": "Infection can spread in the abdomen, causing peritonitis, sepsis or abscess, and needs urgent treatment.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who gets appendicitis?",
+   "claim": "Anyone can, but it is most common between ages 10 and 30 and rare in babies under 12 months.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can symptoms be different from the usual pattern?",
+   "claim": "Yes, pregnant people, young children and older people may have less typical pain.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Whether appendicitis can be prevented",
+  "Exact causes of why some blockages occur",
+  "India or South Asia specific information",
+  "Antibiotic-only treatment success rates and long-term outcomes",
+  "Detailed guidance for children, pregnancy and older people",
+  "How common appendicitis is in numbers"
+ ],
+ "aliases": [
+  "inflamed appendix",
+  "burst appendix (when ruptured)"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 14
+ }
+}

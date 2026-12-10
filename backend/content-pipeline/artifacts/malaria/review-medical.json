@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"This helps them think of malaria.\" adds a small reason beyond the note that telling the doctor about travel helps.",
+   "fix": "Say only that telling the doctor about recent travel to a malaria area helps."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"WHO describes it as curable with medicine when it is treated early.\" The note says WHO calls malaria curable; the early-treatment condition is added.",
+   "fix": "Say WHO describes malaria as preventable and curable, and that quick treatment matters."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "Time to symptoms is given as one to two weeks, but the notes record a conflict (WHO about ten to fifteen days, NHS about seven to eighteen days) that the article does not mention.",
+   "fix": "Add one plain sentence that sources give slightly different time ranges."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article stays within the notes, avoids doses, lists emergency signs the notes name and states the species conflict; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T16:58:24.641Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

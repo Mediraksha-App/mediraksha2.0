@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types / risk",
+   "problem": "\"These patterns are described under types below\" is structural filler; the risk list repeats the causes paragraph and says \"higher chance\" where the notes only say \"linked with\" for premature birth, epilepsy, brain injury and autism.",
+   "fix": "Drop the filler sentence and use \"linked with\" wording for those items."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"A child may have to try several medicines\" is slightly firmer than the notes (may need to try more than one).",
+   "fix": "Say \"more than one medicine\"."
+  },
+  {
+   "severity": "minor",
+   "section": "FAQ: medicine",
+   "problem": "\"support at home and school helps\" is a general statement; the notes list such support under living with ADHD.",
+   "fix": "Say support at home and school can help."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Faithful to the notes with correct age, duration and suicide-risk safety content; only minor wording tweaks needed.",
+ "reviewed_at": "2026-12-09T17:57:15.524Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

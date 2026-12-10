@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "emergency",
+   "problem": "\"or go to hospital now\" is a slight addition to the notes' instruction to get care straight away.",
+   "fix": "Optional: say \"get care straight away\" to match the notes."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"What are the first signs\" answer lists signs as common rather than first; the notes do not rank signs by order of appearance.",
+   "fix": "Rename the question to \"What are common signs of sepsis?\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, emergency signs and the older-adult age conflict are all supported or honestly handled, with only minor wording points.",
+ "reviewed_at": "2026-12-09T17:08:19.905Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

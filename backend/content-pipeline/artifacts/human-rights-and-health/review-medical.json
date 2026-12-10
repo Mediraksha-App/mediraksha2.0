@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"signed up to\" and FAQ \"has signed at least one treaty\" are weaker than the notes' 'ratified'; signing and ratifying differ legally.",
+   "fix": "Use 'ratified'."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "Universal health coverage as \"one of the main ways the right to health is put into practice\" overstates the notes, which say it helps make the right real.",
+   "fix": "Say it helps make the right to health real."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"shows how many maternal deaths that could have been avoided trace back to rights violations\" can read as a quantity claim; the notes give no figures.",
+   "fix": "Say it shows how preventable maternal deaths can come from rights violations."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Read as a public-health rights explainer, the article tracks the notes, contains no invented personal medical advice (only the house-style 112 line) and states the grouping conflict plainly; only minor wording points remain.",
+ "reviewed_at": "2026-12-10T07:23:03.689Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

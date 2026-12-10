@@ -1,0 +1,733 @@
+{
+ "slug": "malaria",
+ "name": "Malaria",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:50:06.185Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "NCVBDC: Malaria (National Centre for Vector Borne Diseases Control)",
+   "url": "https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=1&sublinkid=5784&lid=3689",
+   "org": "Ministry of Health and Family Welfare, India (MoHFW)",
+   "host": "ncvbdc.mohfw.gov.in",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 1613,
+   "content_hash": "7544c20b7974488a",
+   "published": "2026-12-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Malaria - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 18719,
+   "content_hash": "a6d9842bf4cbf543",
+   "published": "2026-12-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Malaria - NHS",
+   "url": "https://www.nhs.uk/conditions/malaria/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4423,
+   "content_hash": "3969412c8326d8f7",
+   "published": "2025-07-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Malaria - MedlinePlus",
+   "url": "https://medlineplus.gov/malaria.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5120,
+   "content_hash": "4fca6d0b8b5a53f1",
+   "published": "2025-12-05",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Malaria is a serious, life-threatening illness caused by a parasite and passed on by mosquito bites.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is mostly found in tropical and warm-climate countries.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Without quick diagnosis and treatment, malaria can lead to death.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The WHO page calls malaria both preventable and curable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A mild illness can be treated early so that it does not become severe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In 2025 there were an estimated 287 million cases and 634 thousand deaths worldwide, according to the WHO page.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The WHO African region carries by far the largest share of cases and deaths, roughly nine in ten of each.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young children account for about three in four malaria deaths in the African region.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Malaria is almost wiped out in the United States but remains a major cause of death worldwide.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The NHS page says malaria is not found in the UK.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Case numbers rose in 2025 compared with the year before, and deaths rose slightly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many countries have now been certified malaria-free after years of zero local cases, and more are working towards it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The infection is caused by a parasite and spreads mainly through bites from infected female Anopheles mosquitoes.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It does not usually spread from one person to another.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely, it can pass from a mother to her unborn baby, through blood transfusion, or through a needle-stick injury or contaminated needles.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Just one bite from an infected mosquito can cause infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After travel, parasites may still emerge from the liver for a period after the last possible exposure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some malaria can come back and then needs to be treated again.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Five parasite species of the Plasmodium group cause malaria in humans.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Two species, P. falciparum and P. vivax, pose the greatest threat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "P. falciparum is the deadliest and the most common in Africa.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "P. vivax dominates in most countries outside sub-Saharan Africa.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The other species that infect people are P. malariae, P. ovale and P. knowlesi.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Another page describes four types caused by four related parasites, with the deadliest type found in Africa south of the Sahara.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Malaria is caused by being bitten by an infected mosquito.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood transfusion and contaminated needles can also transmit it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Travelling to areas where malaria is common puts people at risk.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infants, young children, pregnant women, travellers and people with HIV or AIDS are at higher risk of severe infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who are pregnant, have a weak immune system, have no spleen, are young children or are older adults should seek travel advice because they may become seriously ill.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who now live outside a high-risk country but were born or lived there before are no longer immune and are still at risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Malaria is found in large parts of Africa and Asia, Central and South America, Haiti and the Dominican Republic, parts of the Middle East and some Pacific islands.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Malaria during pregnancy can cause premature delivery or a baby with low birth weight.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common early symptoms are fever, headache and chills.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can also include sweating, tiredness, sickness, vomiting, tummy pain and diarrhoea.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of appetite, muscle pains, sore throat and cough can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jaundice, meaning yellow eyes or skin, can occur, though it may be harder to see on brown or black skin.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms usually appear about one to two weeks after the bite.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sometimes symptoms do not appear for months after travel, and rarely for years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early symptoms can look like many other fevers, so malaria is hard to recognise.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who have had malaria before may have milder symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Malaria symptoms can resemble flu.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe malaria can cause extreme tiredness, confusion or impaired consciousness, repeated seizures and difficulty breathing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dark or bloody urine, jaundice and abnormal bleeding are also severe signs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with severe symptoms should get emergency care right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Malaria is treated as an emergency that needs quick treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An untreated falciparum infection can become severe or fatal very quickly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone with malaria symptoms who has travelled to a malaria area in the past year should get medical advice urgently.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If symptoms start while travelling, seek advice at once rather than waiting to return home.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A blood test can diagnose malaria.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO advises confirming every suspected case with a parasite-based test, either microscopy or a rapid diagnostic test.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Because symptoms are not specific, getting tested early is important.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some parasites carry genetic changes that stop certain rapid tests from detecting them, so some patients may be missed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Telling the doctor about any recent travel to a malaria area helps.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Malaria always needs treatment with medicine.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The choice of medicine depends on the type of malaria, drug resistance, the person's age or weight, and pregnancy.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Artemisinin-based combination medicines are the most effective for falciparum malaria.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chloroquine is advised for vivax malaria only where the parasite is still sensitive to it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A second medicine is added for vivax and ovale malaria to prevent relapses.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most medicines are given as pills, but some people need injectable medicine at a health centre or hospital.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people may need to stay in hospital for specialist care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Partial resistance of parasites to artemisinin has been confirmed in several African countries and in the Greater Mekong area.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Malaria can be prevented by avoiding mosquito bites and, for travellers, by taking protective medicine.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Travellers should see a doctor or travel clinic well before departure for advice and medicines.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Protective medicine should be taken on schedule for the whole stay and for a period after leaving the risk area.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleeping under mosquito nets, ideally treated with insecticide, lowers risk.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Insect repellent containing DEET helps protect the skin.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Covering arms and legs with long clothing, especially in the evening, helps.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Window screens, coils and vaporisers can also help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mosquitoes are most active after dusk, so repellents are advised then.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Insecticide-treated nets and indoor spraying are the two core vector-control measures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resistance of mosquitoes to insecticides threatens progress, and newer nets are becoming available.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Preventive medicine courses are given to vulnerable groups at times of highest risk in some regions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Two malaria vaccines are recommended by WHO for children in areas with moderate to high transmission.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vaccines work best alongside nets and preventive medicines.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe malaria can lead to death, particularly in young children and untreated falciparum infection.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Malaria in pregnancy can cause early birth or low birth weight.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Malaria can return, so people who have had it should seek care again if symptoms come back.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone who travelled with an ill person should also be told to get help if they have symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical advice before travelling to a malaria area, especially if at higher risk.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for malaria-like symptoms after travel to a malaria area within the past year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number (112 in India) for severe symptoms such as confusion, seizures or trouble breathing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "The invasive mosquito Anopheles stephensi, originally native to parts of South Asia, thrives in cities and resists many insecticides.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "India is among seven countries where parasites missing certain proteins made some rapid tests unreliable at one or more sites.",
+    "src": [
+     "S2"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "How do you get malaria?",
+   "claim": "Mainly from the bite of an infected female Anopheles mosquito.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can malaria spread from person to person?",
+   "claim": "Not usually; rare routes are mother to baby, blood transfusion and needle-stick injury.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is malaria curable?",
+   "claim": "WHO calls malaria preventable and curable with medicines when treated early.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "What are the early symptoms of malaria?",
+   "claim": "Fever, headache and chills, which can look like flu.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How soon do symptoms appear?",
+   "claim": "Usually about one to two weeks after the bite, but sometimes months later.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can travellers prevent malaria?",
+   "claim": "See a doctor before travel, take advised medicine, use repellent and nets, and cover skin.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is there a malaria vaccine?",
+   "claim": "WHO recommends two vaccines for children in areas with moderate to high transmission.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Number of human malaria parasite species",
+   "detail": "WHO lists five species, while MedlinePlus describes four types caused by four related parasites.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Time from bite to symptoms",
+   "detail": "WHO gives about ten to fifteen days, while NHS gives about seven to eighteen days.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Who is at higher risk",
+   "detail": "WHO emphasises young children under five, pregnant women, travellers and people with HIV; NHS adds older adults over sixty-five and people without a spleen.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "The Indian vector-borne disease centre page (S1) returned only a chikungunya navigation page, so it was ignored.",
+  "Medicine doses and schedules (not recorded).",
+  "India-specific case numbers and national treatment guidance are not given.",
+  "Long-term outlook after recovery is not described.",
+  "Malaria in children and pregnancy is covered only briefly.",
+  "How common malaria is in India is not stated."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 83,
+  "multi_source": 27
+ }
+}

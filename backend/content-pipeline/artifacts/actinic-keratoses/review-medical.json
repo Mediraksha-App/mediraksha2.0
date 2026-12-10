@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Skin cancer itself is confirmed with a close look at the skin and a biopsy\" sits straight after the dermatologist referral and could be read as how actinic keratosis is diagnosed.",
+   "fix": "Keep the explicit skin-cancer framing and add that this describes how skin cancer, not the patches, is confirmed, or move it beside the squamous cell carcinoma text."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"most often the face, hands and lips\" puts the lips among the most common sites; the notes name face and hands as common and say only that lips can be affected.",
+   "fix": "Say 'most often the face and hands; the lips can also be affected'."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Flat or slightly raised\" adds 'slightly'; the notes say flat or raised.",
+   "fix": "Say 'flat or raised'."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"This is one reason to have changing patches checked\" is an inference the notes do not draw.",
+   "fix": "Remove the linking sentence; the check-up advice is already in when to seek care."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Skin-cancer risk factors (fair complexion, sunburn, immune, radiation, age) are left out and the family-history and biopsy points are framed as skin-cancer facts, so nothing from the cancer page is presented as actinic keratosis fact; only minor wording points remain.",
+ "reviewed_at": "2026-12-10T07:23:02.976Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

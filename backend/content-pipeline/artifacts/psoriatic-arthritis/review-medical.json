@@ -1,0 +1,49 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Their benefit may take months to appear, so an early lack of improvement is expected.\" The notes say DMARDs can take several months to work and should be continued even without quick improvement; \"is expected\" slightly overstates and the continue-treatment point is only implied.",
+   "fix": "Say \"DMARDs can take several months to work, so they are usually continued even if there is no quick improvement; ask your doctor before changing anything.\" Avoid instructing the reader on their own medicine beyond the notes."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"raised red patches\" - the notes describe \"thick red skin with silvery scales\"; \"raised\" is not in the notes.",
+   "fix": "Use \"thick red patches covered in silvery scales\"."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"most often appear\" and \"Gentle, low-impact activity\" - notes say \"commonly\" and \"low-impact\"; \"Gentle\" is an added qualifier.",
+   "fix": "Use \"commonly appear\" and drop \"Gentle\"."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors/overall",
+   "problem": "Repeated phrases such as \"The sources we used\" and \"The sources do not describe...\" refer to internal research materials.",
+   "fix": "Reword to \"Health services do not describe...\" or \"The pages we reviewed did not describe...\" consistently."
+  }
+ ],
+ "unsupported_claims": [
+  "\"raised\" patches",
+  "\"Gentle\" activity",
+  "\"an early lack of improvement is expected\" (stronger than the notes)"
+ ],
+ "safety_gaps": [
+  "Notes give no emergency warning signs and the article says so honestly; no gap beyond the notes."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): \"raised\" patches",
+  "Remove or soften (not in the notes): \"Gentle\" activity",
+  "Remove or soften (not in the notes): \"an early lack of improvement is expected\" (stronger than the notes)",
+  "Safety wording to check: Notes give no emergency warning signs and the article says so honestly; no gap beyond the notes."
+ ],
+ "summary": "The article is faithful to the notes, has no doses or cure claims, and honestly states gaps, with only minor wording and emphasis issues.",
+ "reviewed_at": "2026-12-06T05:00:58.269Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

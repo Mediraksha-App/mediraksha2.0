@@ -1,0 +1,779 @@
+{
+ "slug": "migraine",
+ "name": "Migraine",
+ "category": "neurological",
+ "researched_at": "2026-12-09T17:51:23.567Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Migraine - NHS",
+   "url": "https://www.nhs.uk/conditions/migraine/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6309,
+   "content_hash": "f47ae13241cd443c",
+   "published": "2026-03-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Migraine - MedlinePlus",
+   "url": "https://medlineplus.gov/migraine.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11219,
+   "content_hash": "35b0d01882a519ba",
+   "published": "2025-11-20",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Migraine is a condition that brings severe headache, nausea and sensitivity to light.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A migraine headache is typically throbbing or pulsing and often sits on one side of the head.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Migraine comes in repeated attacks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment can help manage migraine symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Migraine cannot be cured, but treatment can relieve symptoms and help prevent attacks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finding a treatment that works may take a combination of approaches.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Migraine happens when there are changes to nerves and blood vessels in the brain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The exact cause of migraine is not known.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Researchers believe migraine has a genetic cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A migraine attack can move through several phases, and not every attack includes every phase.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Menstrual migraine is a migraine attack that happens just before or during a period.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Menstrual migraine attacks are often longer and more severe than attacks at other times.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aura is a set of warning signs that some people get before a migraine attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have a migraine without a headache.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A close family member with migraine makes migraine more likely.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress can trigger an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anxiety can trigger an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skipping meals or not eating regularly can trigger an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Too much caffeine can trigger an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tiredness or too little sleep can trigger an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Periods and hormonal changes can trigger an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Triggers differ from person to person.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bright or flashing lights, loud noises and strong smells can trigger migraine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden changes in weather and overexertion are listed as possible triggers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tobacco, caffeine withdrawal and overusing migraine medicine are listed as possible triggers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some foods, such as alcohol, chocolate, aged cheese, MSG and cured meats, can trigger headaches for some people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not getting enough regular exercise is listed as a possible trigger.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depression is listed as a possible trigger.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Women are more likely than men to get migraine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of migraine raises the chance of having it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women are about three times as likely as men to have migraines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety, bipolar disorder, sleep disorders and epilepsy often occur alongside migraine.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptoms are a throbbing headache, nausea or vomiting, and sensitivity to light and sound.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The headache can be severe and is often on one side of the head.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain can get worse with movement.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early symptoms can include tiredness, frequent yawning, food cravings and mood changes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early symptoms can also include passing urine more often.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A stiff neck can be an early symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aura can bring zigzag lines or flashing lights.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aura can bring numbness or pins and needles, dizziness or difficulty speaking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aura may also bring muscle weakness or a feeling of being touched or grabbed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a migraine a person may feel exhausted, weak and confused for up to a day.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Attacks usually last from hours up to about three days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have attacks several times a week, while others have them less often.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aura symptoms should not last longer than an hour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Migraines are more common in the morning, and people often wake up with them.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A headache that comes on suddenly and is extremely painful needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Problems speaking or remembering things need an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Loss of vision, blurred vision or double vision needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling drowsy or confused needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A seizure or fit needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A very high temperature with symptoms of meningitis needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weakness or being unable to move the arms or legs on one side of the body, or one side of the face, needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A recent head injury with these headache symptoms needs an emergency call.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A migraine attack lasting longer than about three days needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aura symptoms lasting longer than an hour at a time need urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A migraine attack during pregnancy or just after having a baby needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with these warning signs should not drive themselves to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The doctor takes a medical history and asks about symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A physical and neurological exam is part of diagnosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An important part of diagnosis is ruling out other conditions that could cause the symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests, MRI or CT scans may be used to rule out other causes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping a migraine diary can help work out what triggers attacks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If treatments do not help, a person may be referred to a specialist for more tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on how severe the migraine is and how often attacks happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painkillers such as ibuprofen and paracetamol are used for attack symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Triptans are a type of medicine used to relieve a migraine attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gepants and medicines that stop nausea and vomiting are also used for attacks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ergotamine drugs are another type of attack medicine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking medicine as soon as the headache starts works better.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resting or lying down in a quiet, dark room can help during an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cool cloth or ice pack on the forehead and drinking fluids can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Preventive medicines include beta blockers, antidepressants and medicines for epilepsy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with frequent or severe migraines may need medicine to prevent further attacks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acupuncture, relaxation techniques and cognitive behavioural therapy are listed for prevention.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamin B2 (riboflavin) may help prevent migraines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coenzyme Q10 and magnesium for low levels are also mentioned for prevention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Butterbur may not be safe for long-term use, and supplements should be checked with a doctor first.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone therapy may help some women whose migraines are linked to their menstrual cycle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking painkillers too often can cause more headaches and make migraine harder to treat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Eating meals at regular times helps manage migraine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutting down on caffeine helps manage migraine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staying hydrated and limiting alcohol is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Getting plenty of sleep and keeping a steady sleep routine is advised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular exercise and stress management may reduce how many migraines happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Relaxation techniques and biofeedback may lessen how often and how severe migraines are.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight, or losing weight if obese, may help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding known triggers is an important part of managing migraine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Painkillers taken too often can lead to more headaches.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Overusing medicine is itself a listed trigger.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people find attacks slowly get better with age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Migraine in women often gets better after the menopause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Migraine sometimes improves during pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Identifying and avoiding triggers is a key part of daily management.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resting in a darkened room helps during an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if attacks are severe, getting worse or lasting longer than usual.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if attacks happen more than once a week.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if migraine is hard to control.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if migraine regularly comes before or during periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk with a provider before taking any supplement.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can migraine be cured?",
+   "claim": "Migraine cannot be cured, but treatment can relieve symptoms and help prevent attacks.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What triggers a migraine?",
+   "claim": "Common triggers include stress, anxiety, skipped meals, too much caffeine, poor sleep and hormonal changes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is an aura?",
+   "claim": "Aura is a set of warning signs, such as zigzag lines or flashing lights, that some people get with migraine.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is more likely to get migraine?",
+   "claim": "Women and people with a family history of migraine are more likely to get it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why does taking painkillers often make things worse?",
+   "claim": "Taking painkillers too often can cause more headaches and make migraine harder to treat.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I find my triggers?",
+   "claim": "Keeping a migraine diary helps show what triggers attacks.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How early before the headache the first warning symptoms start",
+   "detail": "S1 says early symptoms can begin up to two days before the head pain, while S2 says this early phase starts up to a day before the migraine.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Neither page explains why migraine pain develops beyond saying nerves and blood vessels change or that it is likely genetic.",
+  "Neither page covers migraine in children in detail.",
+  "Neither page gives a specific India or South Asia context.",
+  "S1 gives migraine counts and S2 gives US rates, but these are not recorded because they are for other countries."
+ ],
+ "aliases": [
+  "migraine attack",
+  "menstrual migraine",
+  "migraine with aura"
+ ],
+ "stats": {
+  "claims": 100,
+  "multi_source": 38
+ }
+}

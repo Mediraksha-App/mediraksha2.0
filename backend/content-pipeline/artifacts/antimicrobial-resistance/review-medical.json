@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "'No symptoms specific to a resistant infection are described' reads as reader-facing meta wording about the source material.",
+   "fix": "State it plainly, e.g. 'There are no symptoms specific to a resistant infection. The main sign is that the infection does not get better with the usual medicine.'"
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'How resistance is tested for in a single patient is not explained in detail.' is meta wording about missing information rather than patient guidance.",
+   "fix": "Remove, or replace with 'Your doctor can explain which tests you may need.'"
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'No specific warning signs for an individual patient are described' is meta wording.",
+   "fix": "Rephrase plainly, e.g. 'There are no specific warning signs of resistance itself. If an infection is not getting better with treatment, see a doctor.' Keep the 112 line."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "The bullet list follows 'The main drivers of resistance are misuse and overuse', so water, sanitation, infection control and access items read as forms of misuse.",
+   "fix": "Split into two lists: misuse/overuse examples, then 'Other things that help resistance develop or spread'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims closely match the notes with no unsupported medical statements; only minor meta wording and list-structure fixes are suggested.",
+ "reviewed_at": "2026-12-10T06:04:45.786Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

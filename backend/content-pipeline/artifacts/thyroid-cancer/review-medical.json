@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Surgery is the usual first choice\" is slightly stronger than the notes, which say surgery is the most common treatment and usually part of the plan.",
+   "fix": "Use \"Surgery is the most common treatment and is usually part of the plan\"."
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "\"After surgery, radioactive iodine is given as radiation to destroy cancer cells that are left behind\" reads as routine for everyone, whereas the notes say it is used after surgery to kill leftover cells or to treat cancer that returned or spread, depending on the case.",
+   "fix": "Say that radioactive iodine may be used after surgery, depending on the person's situation."
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "\"which is why the body needs them replaced if the thyroid is removed\" links two separate notes with a reasoning step the sources do not state in that way.",
+   "fix": "State the two facts separately: the hormones help with digestion, muscles and the heart, and they must be replaced after thyroid removal."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article follows the notes, reports the age-range conflict openly, avoids doses and self-diagnosis, and lists difficulty breathing as urgent, with only minor wording points.",
+ "reviewed_at": "2026-12-06T05:36:06.000Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

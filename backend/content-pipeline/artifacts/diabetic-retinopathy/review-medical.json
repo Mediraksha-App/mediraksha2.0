@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Early disease causes no symptoms\" drops the \"usually\" used in the notes.",
+   "fix": "Say \"usually causes no symptoms\"."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Lost sight cannot be restored\" rephrases the note that sight loss already caused cannot be cured.",
+   "fix": "Use \"sight loss already caused cannot be cured\" to match the notes."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "FAQ treatment answer lists \"depending on the stage\" for laser, injections, implants and surgery; the notes only tie monitoring versus referral to stage.",
+   "fix": "Say \"depending on the problem found and the advice of the eye specialist\" or drop the phrase."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article follows the notes closely, lists the urgent signs the notes name, states gaps honestly and has only minor wording points.",
+ "reviewed_at": "2026-12-09T17:57:17.935Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

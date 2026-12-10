@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"For most congenital disorders the cause is unknown. This is the case for club foot, cleft lip or palate and heart defects.\" The notes say most have unknown causes, including these; the wording could read as if every case of these is unexplained.",
+   "fix": "Say that the cause is often unknown for these, or that most cases have no known cause."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"so even with all these steps, a defect cannot be ruled out\" is an inference not stated in the notes.",
+   "fix": "Rephrase as: many congenital disorders have unknown causes, so not all can be prevented."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"a serious cause of death in young children\" and \"Most children ... about 90 percent\" are paraphrases of the notes (nine in ten; 94% elsewhere). Both figures appear in the article, so the numbers look slightly inconsistent to a reader.",
+   "fix": "Optionally note that the two figures come from different statements (nine in ten children, about 94% of severe disorders)."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Single-source statements (parental blood relationship, low income) are placed alongside multi-source risk factors without attribution.",
+   "fix": "Optionally attribute these to WHO."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article follows the notes closely, with accurate numbers and the genetics conflict stated honestly, and has only minor wording points.",
+ "reviewed_at": "2026-12-04T18:26:53.739Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

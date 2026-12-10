@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"No emergency warning signs for skin cancer are listed here\" uses reader-facing meta wording, though the content is honest.",
+   "fix": "Rephrase to say plainly that no emergency signs are known for skin cancer and to see a doctor early."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"A sore or patch that stings\" differs slightly from the notes' \"hurts\".",
+   "fix": "Use \"hurts\"."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"Skin cancer that is not treated can spread\" is general, while the notes say basal cell carcinoma rarely spreads and only some types spread.",
+   "fix": "Say \"some types of skin cancer\"."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Treatment works better when the cancer is found early\" is firmer than the notes' \"more likely to work well\".",
+   "fix": "Use \"is more likely to work well\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article follows the notes closely with no critical or major problems; only minor wording precision points.",
+ "reviewed_at": "2026-12-09T17:08:26.467Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,48 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "The article says atopic eczema has no cure and also that it 'may go away in childhood'. The notes record this as a conflict between pages, but the article does not say plainly that sources differ.",
+   "fix": "State once that outlook in childhood is reported differently: symptoms tend to ease with age, some people improve, and in some the skin stays dry and easily irritated."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "The no-cure statement and the 'stays dry and easily irritated' statement are repeated in two places, which reads as repetition.",
+   "fix": "Keep one version of each."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "The notes say no page explains how eczema is diagnosed. The article does not say this gap exists.",
+   "fix": "Add a plain line that how a doctor diagnoses eczema is not described here."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Eczema is a group of skin conditions that cause dry, itchy, inflamed skin' - 'inflamed' and 'group of conditions' paraphrase the notes ('skin swelling', 'general term for several types').",
+   "fix": "Use 'skin swelling' wording from the notes."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Living with atopic eczema can be difficult' appears twice, and 'tell your doctor' about mental health goes slightly beyond the notes, which say a person may be referred to a mental health specialist.",
+   "fix": "Remove the duplicate sentence and keep the referral wording."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "Diagnosis gap and India context gap are not stated to the reader."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: Diagnosis gap and India context gap are not stated to the reader."
+ ],
+ "summary": "Claims, urgent signs, numbers and treatment wording are supported by the notes, with no doses or cure promises; only minor wording, repetition and gap-disclosure points remain.",
+ "reviewed_at": "2026-12-09T18:05:44.608Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

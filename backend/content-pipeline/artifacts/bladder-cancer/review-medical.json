@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The risk factors are given as one list with no note that the sources do not separate those a person can change from those they cannot, although the prevention section implies smoking, weight and workplace chemicals are changeable.",
+   "fix": "Add a brief line that smoking, weight and workplace chemical exposure are the factors the sources link to preventive steps."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"A test called PDL1, which relates to immunotherapy, is also mentioned\" is thin; the notes only list it as a PDL1 immunotherapy test and do not say what it shows.",
+   "fix": "State that the sources do not explain what the test shows."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"If someone is severely unwell, contact your local emergency number\" is general safety wording; the notes make blood in the urine the urgent sign but do not describe other emergency signs.",
+   "fix": "Optionally state that the sources list no other emergency signs."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article reflects the notes accurately, states that blood in the urine needs urgent advice, avoids doses and self-diagnosis, and notes the single-source risk factor, with only minor wording points.",
+ "reviewed_at": "2026-12-06T05:35:36.785Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

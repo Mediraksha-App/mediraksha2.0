@@ -1,0 +1,725 @@
+{
+ "slug": "gout",
+ "name": "Gout",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-09T17:51:20.801Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Gout - NHS",
+   "url": "https://www.nhs.uk/conditions/gout/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5530,
+   "content_hash": "63fae6dceaa00a0d",
+   "published": "2023-08-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Gout - MedlinePlus",
+   "url": "https://medlineplus.gov/gout.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9739,
+   "content_hash": "fa45bb76d1ca1133",
+   "published": "2024-02-26",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Gout is a type of arthritis that brings sudden, severe joint pain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A gout attack makes the affected joint swollen and red.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Attacks often begin in the big toe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "With early diagnosis, treatment and lifestyle changes, gout is one of the more controllable forms of arthritis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment and lifestyle changes may help people avoid flares, ease symptoms, and sometimes become free of gout.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gout is also called gouty arthritis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Gout develops when the blood holds too much uric acid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Extra uric acid can form crystals around the joints, and these crystals cause the pain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Uric acid is a waste product the body makes when it breaks down purines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Purines are found in body tissues and in many foods.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Normally the kidneys filter uric acid out of the blood and it leaves the body in urine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The body can make too much uric acid or fail to clear enough of it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Too much uric acid in the blood is called hyperuricemia, and it does not cause health problems for everyone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Uric acid crystals can also lead to kidney stones.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Pseudogout, also called calcium pyrophosphate arthritis, is a related disease with similar symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pseudogout is sometimes confused with gout but comes from a buildup of calcium phosphate, not uric acid.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gout that returns over a long period without treatment is called chronic gout.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Gout is caused by having too much uric acid in the blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gout sometimes runs in families.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A few rare genetic conditions raise uric acid levels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An illness with a high temperature can set off an attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy drinking or a very large meal can set off an attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dehydration, a joint injury, or certain medicines can also trigger an attack.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Gout is more common in men and becomes more likely with age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being overweight or having obesity raises the chance of gout.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking alcohol raises the chance of gout.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Water tablets (diuretics) are linked with a higher chance of gout.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High blood pressure is linked with a higher chance of gout.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Kidney problems are linked with a higher chance of gout.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood pressure medicines such as ACE inhibitors are named as a possible risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High cholesterol, osteoarthritis and diabetes are named as linked conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having been through the menopause, or having had surgery or an injury, is named as a risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart failure and metabolic syndrome are named as linked conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Conditions that break down cells faster, such as psoriasis or some cancers, are named as risks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating many foods rich in purines, such as red meat, organ meats and some seafood, raises the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Foods and drinks with lots of fructose are linked with gout.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low-dose aspirin, some medicines that weaken the immune system, and high amounts of niacin are named as risks.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is sudden, severe pain in a joint, usually the big toe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other joints can be hit too, such as the ankles and knees.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The skin over the joint can look hot, swollen and red, and redness can be harder to see on black or brown skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The joint is usually swollen, red and warm during a flare.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gout usually affects one joint at a time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Flares often start suddenly at night, and the pain can be bad enough to wake a person.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An untreated attack usually lasts about a week or two.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Between flares there are usually no symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gout can return every few months or only after years.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without treatment, attacks can come more often and last longer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden joint pain and swelling that is getting worse, together with a very high temperature or feeling hot, cold or shivery, needs urgent help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden joint pain and swelling together with feeling sick or being unable to eat also needs urgent help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These symptoms could mean an infection inside the joint, which needs urgent medical help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The doctor asks about symptoms and diet and may ask whether you drink alcohol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor examines the painful joint.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood test can measure how much uric acid is in the blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A urine test for uric acid may also be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sample of fluid taken from the joint with a thin needle can be checked under a microscope for uric acid crystals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ultrasound or a special CT scan can look for crystal buildup and check for other causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If tests are unclear, a doctor may refer a person to a joint specialist called a rheumatologist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Gout attacks are usually treated with anti-inflammatory painkillers such as ibuprofen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If pain and swelling do not improve, steroids as tablets or an injection may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Colchicine and acetaminophen are also named as options for flare pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with frequent attacks or high uric acid may need medicine that lowers uric acid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Uric acid-lowering medicine should be taken regularly, even when there are no symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A prescribed medicine for an attack should be taken as soon as possible, and it should start working within two days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "During an attack, rest the joint and raise the limb.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A cold pack wrapped in a towel can cool the joint for short periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of water helps during an attack unless a doctor says otherwise.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping bedclothes off the joint at night and avoiding pressure on it can ease pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment should start immediately when an attack is felt coming.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A provider may suggest stopping or changing medicines that raise uric acid.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The best treatment depends on symptoms and the cause of the gout.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Losing weight if overweight may help prevent attacks, but crash diets should be avoided.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutting back on alcohol helps reduce attacks, including having some alcohol-free days each week.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A healthy diet helps, and a doctor may give a list of foods to include or limit.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding foods high in purines is part of the advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluids helps avoid dehydration.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular exercise is advised, but intense exercise or heavy pressure on joints should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Quitting smoking and avoiding lots of sugary drinks and snacks is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People can ask a doctor about vitamin C supplements.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-term untreated gout can damage the joints.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated gout can cause hard lumps called tophi under the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tophi can start painless but may become painful and affect daily life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tophi usually appear on the ears, fingers or elbows.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tophi can also damage bone and soft tissue and leave joints misshapen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Kidney stones can result from repeated gout.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lasting chronic arthritis can follow untreated gout, but this is rare.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Lifestyle choices can stop or reduce further attacks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have flares often, while others go years without another one.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping up preventive medicine matters even when symptoms have gone.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have gout symptoms for the first time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have gout and your usual treatments are not helping an attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask for an urgent appointment if joint pain and swelling come with worsening pain, a very high temperature, or feeling sick.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Leaving gout untreated can cause lasting joint damage.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes gout?",
+   "claim": "Gout is caused by too much uric acid in the blood, which can form crystals around joints and cause pain.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which joint does gout usually affect?",
+   "claim": "Gout often starts in the big toe but can affect other joints such as the ankle and knee.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does a gout attack last?",
+   "claim": "An attack usually lasts about a week or two.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is gout diagnosed?",
+   "claim": "Doctors may use a blood test for uric acid, a joint fluid sample, or imaging scans.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What can trigger a gout attack?",
+   "claim": "Triggers include illness with a high temperature, heavy alcohol, a very large meal, dehydration and joint injury.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can gout lead to other problems?",
+   "claim": "Untreated gout can cause joint damage, tophi and kidney stones.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the difference between gout and pseudogout?",
+   "claim": "Pseudogout has similar symptoms but comes from calcium phosphate buildup, not uric acid.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Neither page gives the number of people with gout in India or South Asia.",
+  "Neither page covers gout in children.",
+  "Neither page gives a clear long-term outlook for how often attacks return after treatment.",
+  "S1 recommends vitamin C supplements only as a question for a doctor; S2 does not cover vitamin C.",
+  "Neither page lists specific foods to avoid beyond broad groups such as red meat, organ meats, some seafood and sugary drinks."
+ ],
+ "aliases": [
+  "gouty arthritis"
+ ],
+ "stats": {
+  "claims": 92,
+  "multi_source": 36
+ }
+}

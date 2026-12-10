@@ -1,0 +1,56 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care / emergency",
+   "problem": "'No general list of emergency signs exists for cancer as a whole.' The notes only say the pages do not give such a list; the article turns a gap into a factual claim about the world, which could suggest nothing about cancer is ever urgent.",
+   "fix": "Rephrase to 'No single set of emergency signs applies to every cancer. If someone becomes seriously unwell, call your local emergency number (112 in India).'"
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'Cancer often causes no pain at first.' The notes say cancer often does not cause pain, without the 'at first' timing.",
+   "fix": "Use 'Cancer often causes no pain.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq (How do doctors find out if it is cancer?)",
+   "problem": "'Doctors use your history, an exam, blood tests and scans' states tests as always used; the notes say blood tests or imaging 'may be ordered' depending on symptoms.",
+   "fix": "Write 'and may order blood tests or scans'."
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "'One major health body counts more than two hundred. Another says more than one hundred.' Source-attribution phrasing borders on meta wording.",
+   "fix": "Write 'Estimates range from more than one hundred to more than two hundred types.'"
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "Leukaemia, lymphoma and myeloma are placed under grouping 'by the kind of cell involved'; the notes list them as cancers affecting blood, bone marrow and the immune system, not as a cell-type class.",
+   "fix": "Move them to a separate line: 'Some cancers, such as leukaemia, lymphoma and myeloma, affect the blood, bone marrow and immune system.'"
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "'not using tobacco in any form' adds 'in any form', not in the notes.",
+   "fix": "Use 'not using tobacco'."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "Gaps (no India-specific information, no survival figures for specific cancers) are not mentioned.",
+   "fix": "Optionally add one plain line that India-specific figures and survival rates for individual cancers are not given here."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, numbers and the urgent-review bleeding signs match the notes with no critical or major issues; a few minor wording and certainty tweaks are suggested.",
+ "reviewed_at": "2026-12-10T05:54:57.519Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

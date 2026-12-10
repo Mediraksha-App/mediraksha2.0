@@ -1,0 +1,40 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"The serious risks come from health problems linked to obesity\" implies obesity is the only serious risk, while the notes also list choking, food poisoning, stomach rupture and psychosis.",
+   "fix": "Say obesity-related problems can be life-threatening."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"(explained under types)\" is navigation wording.",
+   "fix": "Briefly define paternal deletion in place or drop the aside."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"This is often done when a newborn baby is floppy\" is firmer than the notes, which say such a baby may be offered testing.",
+   "fix": "Say testing may be offered to a floppy newborn with feeding problems."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Can medicines or surgery control the hunger?\" frames weight loss surgery as a hunger treatment; the notes only say it is not recommended.",
+   "fix": "Reword the question to cover treatments for weight or appetite."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Management, complications and urgent advice rest mainly on S2, which was last reviewed some years ago."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The urgent items (vomiting or stomach pain as a possible stomach rupture, and a sudden unusual behaviour change as possible psychosis) match the notes, and the pain-tolerance warning is kept; only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T07:19:44.264Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

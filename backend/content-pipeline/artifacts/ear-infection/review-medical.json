@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Some medical information says...' and 'Some stress watching and waiting, while others say...' use mild meta wording.",
+   "fix": "State the disagreement plainly without referring to sources."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'Using a dummy after a child is six months old. Avoiding this is advised.' is slightly firmer than the note ('something to avoid').",
+   "fix": "Keep wording close to the note."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Many clear by themselves within a few days' combines two notes (many get better alone; most clear within about three days).",
+   "fix": "Acceptable; optionally split."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article is supported by the notes, states conflicts and the lack of listed emergency signs honestly, with only minor wording points.",
+ "reviewed_at": "2026-12-09T18:26:50.459Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

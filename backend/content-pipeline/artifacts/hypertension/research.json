@@ -1,0 +1,658 @@
+{
+ "slug": "hypertension",
+ "name": "Hypertension (High Blood Pressure)",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-09T16:45:10.202Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "High blood pressure (hypertension) - NHS",
+   "url": "https://www.nhs.uk/conditions/high-blood-pressure-hypertension/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6258,
+   "content_hash": "1e6fed58b48ae766",
+   "published": "2024-07-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hypertension - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14200,
+   "content_hash": "9cb8736f5b227e2c",
+   "published": "2025-09-25",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "High Blood Pressure - MedlinePlus",
+   "url": "https://medlineplus.gov/highbloodpressure.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12640,
+   "content_hash": "2791713fccb2f17c",
+   "published": "2026-01-22",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Blood pressure (high), see High blood pressure",
+   "url": "https://www.nhs.uk/conditions/high-blood-pressure/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6258,
+   "content_hash": "1e6fed58b48ae766",
+   "published": "2024-07-19",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hypertension, also called high blood pressure, means the pressure in the blood vessels stays too high.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is very common, especially in older adults.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often has no symptoms, so the only way to know is to have blood pressure checked.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Left untreated, it can lead to heart attack, stroke and kidney problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Around one in three adults aged thirty to seventy-nine worldwide had hypertension in 2024.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nearly half of adults with hypertension do not know they have it, and fewer than one in four have it under control.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hypertension is a major cause of early death worldwide.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most adults with hypertension live in low- and middle-income countries.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Blood pressure is the force of blood pushing on artery walls, and it is highest each time the heart beats.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A reading has two numbers: the top one is pressure during a heartbeat and the bottom one is pressure while the heart rests.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When pressure stays high, the heart has to work harder and vessels, brain, kidneys and eyes come under strain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Excess pressure can harden arteries, which cuts the blood and oxygen reaching the heart.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary, or essential, high blood pressure is the most common type and usually develops gradually with age.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary high blood pressure is caused by another medical condition or by certain medicines.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary high blood pressure often improves once the other condition is treated or the medicine is stopped.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Secondary high blood pressure has an identifiable trigger such as another illness or a medicine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "No single cause is given for primary high blood pressure beyond ageing and the risk factors listed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Getting older raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Family history or genetics raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A diet high in salt raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking or using tobacco raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not being physically active raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long periods of stress are listed as a risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Black African, Black Caribbean and south Asian ethnic backgrounds carry a higher risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Air pollution, a diet high in saturated and trans fats, and having diabetes or kidney disease also add to risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people with high blood pressure feel nothing at all.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headaches, blurred vision and chest pain can occur, mainly when pressure is very high.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very high readings can bring severe headache, dizziness, trouble breathing, nausea, vomiting, confusion, anxiety, buzzing in the ears, nosebleeds or an abnormal heartbeat.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden chest pain that does not ease, or pain spreading to the arm, neck, jaw, stomach or back, may be a heart attack and needs your local emergency number (112 in India).",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest pain with sweating, feeling sick, light-headedness or breathlessness is another warning of a heart attack.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very high reading together with symptoms such as severe headache or chest pain means care should be sought immediately.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Blood pressure is measured with a cuff around the upper arm.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors take readings at more than one visit or on separate days before confirming the diagnosis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Home monitoring or a portable monitor worn for a full day can help confirm high blood pressure.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A reading of about one hundred forty over ninety or more in a clinic is generally taken as high.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Home readings use a slightly lower cut-off than clinic readings.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Measuring is quick and painless, and a health professional assessment matters even if you use a home device.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "MedlinePlus groups readings into normal, elevated, stage one, stage two and a dangerous crisis range.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For children and teens, readings are compared with what is normal for the same age, height and sex.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Healthy lifestyle changes are a first step and can lower blood pressure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicine is usually added if pressure is very high, if heart or stroke risk is high, or if lifestyle changes are not enough.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people need more than one type of medicine.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The medicine chosen depends on how high the pressure is, and on age and ethnicity.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Common medicine groups include ACE inhibitors, angiotensin receptor blockers, calcium channel blockers and diuretics.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with heart disease, diabetes, kidney disease or high cardiovascular risk may be given a lower blood pressure goal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment may sometimes be lifestyle changes alone, which can work well.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Eating more fruit and vegetables, cutting down on salt and keeping a healthy weight help prevent and lower high blood pressure.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being more active and sitting less helps.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not smoking and limiting alcohol help.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Managing stress, checking blood pressure regularly and avoiding polluted air also lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking medicine as prescribed, keeping appointments and never sharing medicine are advised.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "High blood pressure can cause heart attack, heart failure and chest pain from reduced blood flow.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause an irregular heartbeat that may lead to sudden death.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can burst or block brain arteries, causing stroke.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can damage the kidneys and lead to kidney failure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vascular dementia is listed as a possible result.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lowering blood pressure even slightly can reduce these risks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Many people who make lifestyle changes still need to take medicine as well.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limiting caffeine from coffee, tea and cola is part of NHS advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reducing blood pressure prevents heart attack, stroke and kidney damage, among other problems.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get blood pressure checked if you think you might have it or be at risk, and adults over forty who have not been checked in a long time should do so.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Frequent headaches or blurred vision, or chest pain that comes and goes, should be discussed with a health service promptly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "A south Asian ethnic background is listed as a higher-risk group for high blood pressure.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What is high blood pressure?",
+   "claim": "It means the force of blood against artery walls stays too high, and it is also called hypertension.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does high blood pressure cause symptoms?",
+   "claim": "Usually not. Headaches, blurred vision and chest pain can occur, mostly at very high levels.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How do I find out if I have it?",
+   "claim": "Only a blood pressure check can show it, and readings are taken more than once to confirm.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What problems can it cause?",
+   "claim": "Heart attack, stroke, heart failure and kidney disease are the main risks.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can lifestyle changes help?",
+   "claim": "Yes. Less salt, more activity, a healthy weight and no tobacco can lower blood pressure, though some people still need medicine.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the two numbers in a reading?",
+   "claim": "The top number is pressure when the heart beats and the bottom number is pressure when it rests.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Where high blood pressure begins",
+   "detail": "NHS and WHO treat readings of about one hundred forty over ninety as high, while MedlinePlus starts stage one at a lower level of about one hundred thirty over eighty.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Clinic versus home readings",
+   "detail": "NHS gives a lower cut-off for home readings than clinic readings, while WHO and MedlinePlus give one set of numbers without a home-specific cut-off.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific figures, screening or services.",
+  "Pregnancy-related high blood pressure is not covered in the supplied text.",
+  "Treatment for children is not explained.",
+  "Side effects of blood pressure medicines are not described.",
+  "The fourth page repeats the first NHS page, so it adds no independent support.",
+  "How often healthy adults should be checked is only given in one page and for adults over forty."
+ ],
+ "aliases": [
+  "high blood pressure",
+  "HBP",
+  "HTN",
+  "essential hypertension",
+  "benign essential hypertension"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 42
+ }
+}

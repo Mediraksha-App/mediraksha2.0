@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"The people at greatest risk of bacterial endocarditis are told to take antibiotics ahead of dental appointments\" could be read as a general instruction; the notes say this applies only to the highest-risk group and a provider should be asked.",
+   "fix": "Keep the sentence but make clear that only a doctor can say whether it applies, and that nobody should start antibiotics on their own."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"Many people recover fully\" is supported, but the article does not state that this is not guaranteed and that complications such as stroke and heart failure can occur.",
+   "fix": "Add a short clause that outcomes vary between people."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The notes mention a mild difference in the way age and sex are described across the two pages (older age generally versus men and over 50); the article states only the more specific version.",
+   "fix": "State that one source lists older age in general and the other names men and people over 50."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article follows the notes, gives clear stroke and sepsis emergency wording, avoids doses and self-diagnosis, and has only minor wording points.",
+ "reviewed_at": "2026-12-06T05:35:45.319Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

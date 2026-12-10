@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { ArrowLeft, Stethoscope } from "lucide-react";
 import { toast } from "react-hot-toast";
@@ -32,8 +32,16 @@ const DoctorAuth = () => {
   const [loginEmail, setLoginEmail] = useState("");
   const [loginPassword, setLoginPassword] = useState("");
 
+  useEffect(() => {
+    const err = new URLSearchParams(window.location.search).get("error");
+    if (err) {
+      toast.error(`Google sign-in failed (${err.replace(/_/g, " ")}).`);
+      window.history.replaceState(null, "", window.location.pathname);
+    }
+  }, []);
+
   const handleGoogleAuth = () => {
-    window.location.href = `${import.meta.env.VITE_API_BASE_URL}/auth/doctor/google`;
+    window.location.href = `${import.meta.env.VITE_API_BASE_URL || "/api"}/auth/doctor/google`;
   };
 
   const validatePasswordRules = (pwd: string): boolean => {

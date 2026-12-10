@@ -1,0 +1,643 @@
+{
+ "slug": "health-care-waste",
+ "name": "Health-care waste",
+ "category": "infectious",
+ "researched_at": "2026-12-10T06:33:14.462Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Health-care waste",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/health-care-waste",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 17666,
+   "content_hash": "518281d5d9d99564",
+   "published": "24 October 2024",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Regulated Medical Waste (CDC)",
+   "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/regulated-medical-waste.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 26954,
+   "content_hash": "a37d1defc3d027a9",
+   "published": "2026-12-04",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Health care saves lives but also produces waste and by-products that must be managed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most waste from health-care facilities is general waste that is no more hazardous than household waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A smaller part of health-care waste is hazardous and may be infectious, chemical, toxic or radioactive.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Safe and environmentally sound waste management protects both human health and the environment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Laws, regulations and guidelines play a central role in defining and controlling medical waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many hospitals around the world still lack basic health-care waste services, and the gap is worse in fragile settings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In low-income countries waste is often not separated, so the true amount of hazardous waste is higher than reported.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Health-care waste can contain harmful germs that may infect patients, health workers and the public.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drug-resistant germs can spread from health facilities into the wider environment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unsafe storage, treatment and disposal of medicine waste can help spread antimicrobial resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Burning materials that contain chlorine can produce dioxins and furans, which cause cancer in humans.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Burning items with heavy metals such as lead, mercury or cadmium can spread toxic metals into the environment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated waste dumped in poorly built landfills can contaminate drinking water and ground water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Grinding or shredding live microbial cultures can release germs into the air and expose workers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prions, which cause diseases such as CJD, resist many methods of inactivation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many blood-borne viruses do not survive long outside the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dilution with water, chemicals in sewage and sewage treatment all help inactivate blood-borne germs.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Infectious waste includes items contaminated with blood or other body fluids.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Laboratory cultures and stocks of microorganisms are among the most infectious types of waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pathological or anatomical waste includes human tissues, organs and body parts.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sharps waste includes needles, syringes, scalpels, blades and similar items.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood products and blood specimens are treated as a category of medical waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Waste linked to patients with highly infectious diseases needs extra care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemical waste includes solvents, disinfectants and heavy metals such as mercury from broken thermometers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pharmaceutical waste includes expired or unneeded medicines, and cytotoxic waste includes cancer drugs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Radioactive waste includes materials used in some tests and cancer treatments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The term regulated medical waste is used instead of infectious waste to stress the role of regulation.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Hospitals and other health facilities are major sources of health-care waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Laboratories and research centres also produce health-care waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mortuaries, blood banks, animal research laboratories and nursing homes are other sources.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not all needles and syringes are disposed of safely after injections.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Weak laws, low awareness, poor training, missing disposal systems, low funding and low priority all lead to poor waste services.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many countries lack suitable waste regulations or do not enforce them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who handle, sort or treat medical waste are at risk of injury and exposure to infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scavenging at dump sites and hand-sorting hazardous waste are common in many low- and middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Sharps injuries from needles, blades and other sharp waste are a direct health harm linked to health-care waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sharp items contaminated with blood carry a risk of infection as well as a wound.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infection with hepatitis B, hepatitis C or HIV can follow a needle-stick from a needle used on an infected patient.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exposure to toxic medicines, mercury or dioxins released during handling or burning of waste can harm health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dioxins and furans from burning waste have been linked to a range of harmful health effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemical burns, heat injuries and radiation burns are among the reported harms of waste treatment and burning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Workers exposed to germs released into the air from shredded laboratory waste developed tuberculosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "Hazardous medical waste is treated before disposal to reduce germs and make it safer to handle.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Incineration is a widely used way to treat medical waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor incineration, or burning unsuitable materials, releases pollutants into the air.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Incinerators must be properly engineered to keep emissions within standards.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steam treatment (autoclaving), microwave treatment and chemical disinfection are alternatives to burning.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "WHO favours safe non-burning treatment methods over incineration where they are feasible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemical disinfectants used on waste can pollute the environment if not handled and disposed of properly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treated medical waste does not need to be made fully sterile.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After steam treatment, waste residue can be discarded with ordinary solid waste under local rules.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Live laboratory cultures should preferably be decontaminated on site, ideally within the laboratory.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment methods that can spread germs into the air from live cultures should be avoided unless fully contained.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small amounts of blood and body fluids can be safely poured into the sanitary sewer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Large volumes of blood and body fluids might disturb how a sewage system works.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A properly working septic system is adequate for inactivating blood-borne germs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Waste from caring for people with CJD can be managed the same way as other patient waste.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Reducing the amount of health-care waste produced should be a priority.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Waste can be reduced through greener purchasing, safe reusable items, ordering medicines only as needed and recycling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Only part of health-care waste needs special precautions, so waste should be identified and separated by risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Every facility needs a planned system for managing its medical waste.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Waste must be handled, stored and transported safely before treatment and disposal.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Used sharps should go into puncture-resistant containers placed where they are used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Needles should not be recapped, bent or broken by hand.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medical waste should be held in sturdy, leak-resistant biohazard bags, with a second bag if the first is damaged.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stored waste should be in labelled, leak-proof containers in a ventilated area kept free of pests.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Facilities should dispose of medical waste regularly so it does not build up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Raising awareness of risks and training staff in safe practices improves waste management.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Efforts to stop reuse of injection equipment have greatly reduced unsafe injections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term improvement needs government commitment, though local action can start at once.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Sharps can cause injuries during or after use.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sharps contaminated with blood can cause infection as well as injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A needle-stick from an infected patient can pass on hepatitis B, hepatitis C or HIV, with hepatitis B the most likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unsafe injections have caused large numbers of new HIV and hepatitis infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Handling or burning waste can expose people to toxic medicines, mercury and dioxins.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Disinfection and waste treatment can cause chemical burns.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Burning medical waste can pollute the air with fine particles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Open burning and incinerators can cause heat injuries, and radioactive waste can cause radiation burns.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An outbreak of tuberculosis occurred among workers at a waste treatment plant that shredded live cultures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no evidence that ordinary hospital waste disposal has caused disease in the community, apart from sharps injuries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no evidence that blood-borne diseases have spread through sewage or septic tanks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no evidence linking CJD infection to medical waste disposal.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "Waste handlers are at immediate risk of needle-stick injuries and of exposure to toxic or infectious materials.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is all hospital waste dangerous?",
+   "claim": "No. Most of it is general waste similar to household waste; a smaller part is hazardous.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the main health risks of health-care waste?",
+   "claim": "Sharps injuries, infection, toxic and chemical exposure, burns and air pollution.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is burning the best way to deal with medical waste?",
+   "claim": "Incineration is common, but poor burning pollutes the air and WHO favours safe alternatives such as steam treatment where feasible.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How infectious health-care waste is",
+   "detail": "S1 stresses that health-care waste contains harmful germs that can infect patients, workers and the public, while S2 says there is no evidence that most hospital waste is more infective than household waste, apart from sharps injuries.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Role of incineration",
+   "detail": "S1 favours non-burning treatment over incineration where feasible because of pollution, while S2 lists on-site incineration as an acceptable option if the incinerator meets emission standards.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes the physical symptoms of exposure; the symptoms area lists the health harms the pages name (sharps injuries, infections, toxic exposure, burns).",
+  "No page says when to seek medical care, post-exposure care, testing or how to report a needle-stick or other exposure; the when_to_seek_care area holds only the closest related claim, the immediate risk to waste handlers of needle-stick injuries and toxic or infectious exposure.",
+  "No page covers India or South Asia.",
+  "S2 is mainly a national regulatory guideline; its country-specific agency rules were not recorded."
+ ],
+ "aliases": [
+  "medical waste",
+  "regulated medical waste"
+ ],
+ "stats": {
+  "claims": 83,
+  "multi_source": 24
+ }
+}

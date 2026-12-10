@@ -1,0 +1,44 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"It is called a neglected tropical disease because it mostly affects marginalised groups\" adds a causal reason not stated in the notes.",
+   "fix": "State that it is a neglected tropical disease that mainly affects marginalised groups."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Touching an animal, or a lick on unbroken skin, needs only washing and no vaccine\" is one page's statement and sits beside the advice to go to a medical facility after any lick, which may confuse readers.",
+   "fix": "Say a doctor decides what treatment is needed after any exposure, and keep the instruction to seek care at once."
+  },
+  {
+   "severity": "minor",
+   "section": "india",
+   "problem": "\"No further detail on rabies care in India is available here\" is reader-facing meta wording.",
+   "fix": "Say plainly that local care services should be asked about."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"swelling in the brain and spinal cord\" renders inflammation less precisely and could be read as a different condition.",
+   "fix": "Use inflammation of the brain and spinal cord."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"The good news is\" is an informal, reassuring tone for a nearly always fatal disease.",
+   "fix": "Use neutral wording."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, urgency of washing and seeking care after exposure is clear, and no doses or cure promises appear; only minor wording issues.",
+ "reviewed_at": "2026-12-09T17:23:02.678Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 3
+}

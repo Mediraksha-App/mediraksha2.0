@@ -1,0 +1,58 @@
+{
+ "pass": true,
+ "flags": [],
+ "warnings": [
+  "non-authoritative reference host(s): pcds.org.uk, en.wikipedia.org",
+  "Images: none used in this article, so no image licences are involved.",
+  "Clinical accuracy still requires sign-off by a qualified clinician (this check is not legal or medical certification).",
+  "4 source conflict(s) recorded; a reviewer should confirm how the article words them.",
+  "evidence gaps noted by research: S2 (MedlinePlus skin pigmentation disorders) is a general pigmentation page that does not describe acanthosis nigricans beyond a link; no claims were tagged to it.; No page gives prevention advice.; No page describes complications beyond the cancer association; the rare cancer-linked form is recorded under urgent_signs.; No page names emergency signs; the closest is the PCDS advice that suspected cancer-linked cases need urgent referral."
+ ],
+ "similarity": [
+  {
+   "source": "S1",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0.002,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 2
+  },
+  {
+   "source": "S2",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S3",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S4",
+   "org": "Wikipedia",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  }
+ ],
+ "max_overlap": 0.002,
+ "references_checked": 3,
+ "authoritative_references": 1,
+ "sources_cited": [
+  "S1",
+  "S3",
+  "S4"
+ ],
+ "orgs": [
+  "NHS (UK National Health Service)",
+  "MedlinePlus (U.S. National Library of Medicine)",
+  "Primary Care Dermatology Society (PCDS)",
+  "Wikipedia"
+ ],
+ "images": "none",
+ "disclaimer_note": "Automated similarity and compliance screening only. It is not a legal opinion or certification.",
+ "checked_at": "2026-12-10T08:08:13.437Z"
+}

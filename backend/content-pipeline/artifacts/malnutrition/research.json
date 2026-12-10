@@ -1,0 +1,973 @@
+{
+ "slug": "malnutrition",
+ "name": "Malnutrition",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:34:04.530Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Malnutrition",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/malnutrition",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14532,
+   "content_hash": "84be7ef81ab1f2f9",
+   "published": "2024-03-01",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Malnutrition",
+   "url": "https://www.nhs.uk/conditions/malnutrition/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15229,
+   "content_hash": "d7837b25bae4b4e0",
+   "published": "2023-05-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Malnutrition (medlineplus.gov)",
+   "url": "https://medlineplus.gov/malnutrition.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8025,
+   "content_hash": "f94fd29b0c4e7147",
+   "published": "2026-10-13",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Malnutrition means the body gets too little, too much or an unbalanced mix of energy and nutrients.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is described as a serious condition linked to poor nutrition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It covers both undernutrition and overnutrition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The World Health Organization also counts overweight, obesity and diet-related long-term diseases as forms of malnutrition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Every country in the world is affected by at least one form of malnutrition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Malnutrition can affect people of any age.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children, older adults and people with long-term illness have a higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The effects on health, society and the economy are serious and lasting for individuals, families, communities and countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Close to half of deaths in children under five are linked to undernutrition, mostly in low- and middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Malnutrition raises health care costs, lowers productivity and slows economic growth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fighting malnutrition in all its forms is called one of the greatest global health challenges.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Undernutrition is an especially serious concern for children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Malnutrition comes from a lack of nutrients, either through a poor diet or through trouble absorbing nutrients from food.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vitamins and minerals help the body make enzymes, hormones and other substances needed for growth and development.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Without the right vitamins the body cannot stay healthy and can develop specific diseases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wasting usually signals recent, severe weight loss from too little food, an infection such as diarrhoea, or both.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stunting results from long-lasting or repeated undernutrition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A body that needs more energy than usual can become malnourished, for example while healing after surgery or a burn.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Overweight and obesity come from taking in more energy than the body uses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Worldwide, people are eating more energy-dense foods high in sugars and fats and moving less.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Undernutrition leaves children much more open to disease and death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Malnutrition can follow long-lasting illness that reduces appetite or nutrient absorption.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The World Health Organization groups malnutrition into three broad kinds: undernutrition, vitamin and mineral related malnutrition, and overweight, obesity and diet-related long-term diseases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Undernutrition has four sub-forms: wasting, stunting, underweight, and vitamin and mineral deficiencies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wasting means low weight for height.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stunting means low height for age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Underweight means low weight for age, and an underweight child may also be stunted, wasted or both.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamin and mineral problems can be a deficiency or an excess.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Iodine, vitamin A and iron are named as the most important micronutrients for public health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Protein-energy undernutrition happens when the body gets too little protein or calories, and kwashiorkor and marasmus are two serious forms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can get enough calories but too few vitamins or minerals, which is an imbalanced nutritional status.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person at a healthy weight or even overweight can still be malnourished if the diet lacks some vitamins and minerals.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Examples of vitamin deficiency diseases are scurvy from too little vitamin C, rickets from too little vitamin D, and anaemia from too little iron or vitamin B12.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Faltering weight or growth is when a child does not gain weight or grow as expected.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Overnutrition means taking in more calories or nutrients than needed and may lead to obesity.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diet-related long-term diseases include heart disease, stroke, diabetes and some cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Body mass index is a weight-for-height measure used to classify overweight and obesity.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "An unbalanced diet that lacks variety or specific nutrients can cause malnutrition.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term conditions that cause poor appetite, nausea or bowel changes can lead to malnutrition, including cancer, liver disease and some lung conditions.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Conditions that disrupt digestion or absorption, such as Crohn's disease, ulcerative colitis or malabsorption syndromes, can lead to malnutrition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression and other mental health conditions can reduce the desire to eat.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dementia can cause a person to forget to eat or neglect their wellbeing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating disorders such as anorexia can cause malnutrition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swallowing problems, digestion problems and dental problems can lead to malnutrition.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poorly fitting dentures or bad teeth can make eating painful or difficult.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines cause nausea, poor appetite or diarrhoea, or change how food tastes and smells, so a person eats less or absorbs less.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being unable to get food or cook, because of illness, mobility problems or low income, can lead to malnutrition.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol or drug dependency can contribute to malnutrition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stunting is usually linked to poor living conditions, poor maternal health and nutrition, frequent illness, and poor infant and young child feeding and care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In children, malnutrition is often caused by long-term conditions that reduce appetite, disrupt digestion or raise energy needs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some children become malnourished because of an eating disorder or a behavioural or psychological condition that makes them avoid food.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Women, infants, children and adolescents are at particular risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Older adults and young children are at higher risk, and weight loss is not an unavoidable result of old age.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poverty and low income raise the risk of malnutrition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a long-term illness raises the risk.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limited knowledge about nutrition or cooking raises the risk.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not having access to a variety of foods raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Social isolation, living alone and limited mobility raise the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with swallowing problems are at higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who need extra energy, such as those with cystic fibrosis, serious injury, burns, tremors or shaking hands, are at higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nutrition in the first stretch of life, from conception to a child's second birthday, shapes long-term benefits.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children are at higher risk of malnutrition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Unintentional weight loss is the main symptom of undernutrition, though it is not always obvious.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low body weight can be a sign of malnutrition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clothes, belts and jewellery becoming looser over time can be a sign.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reduced appetite and lack of interest in food and drink can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling tired all the time is a common symptom.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness is a common symptom.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Getting ill often, or taking a long time to recover or heal, can be a sign.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poor concentration, feeling cold most of the time, and low mood can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dizziness can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dry skin and brittle hair and nails can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling in the legs, feet or belly can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with malnutrition have no symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may not grow or put on weight at the expected rate.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may show behaviour changes such as being unusually irritable, slow or anxious, and may tire more easily.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight can fall without the person trying.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A health care provider may ask about weight loss, appetite changes and the ability to eat as a nutritional screening.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor can check risk by measuring weight and height and asking about medical problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A physical exam and blood tests may be used to look for signs of too few nutrients.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person may be referred to a nutrition specialist such as a dietitian.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Body mass index is used as a weight-for-height measure in assessing weight.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In children, treatment progress is checked by regular weight and height measurements.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the underlying cause and how severe the malnutrition is.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment may include improving the diet, replacing missing nutrients and treating the underlying cause.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "First dietary advice is usually fortified foods high in calories and protein, snacks between meals and high-calorie drinks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A dietitian may make a tailored diet plan.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If diet changes are not enough, a doctor, nurse or dietitian may suggest nutritional drinks or supplements.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Supplements should only be taken on the advice of a healthcare professional.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular appointments check whether diet changes are helping, and the diet may be adjusted.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe cases may need treatment in hospital.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If a person cannot eat enough, a feeding tube through the nose or directly into the stomach may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nutrition can also be given straight into a vein.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tube and vein feeding usually start in hospital but can continue at home if the person is well enough.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need extra care, such as home care visitors, occupational therapy, meals at home or speech and language therapy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healthcare staff must ask for consent when starting or stopping nutrition support.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A young child who is moderately or severely wasted has a higher risk of death, but treatment is possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children's treatment may include high-energy foods, support for families, treatment of underlying conditions, and vitamin and mineral supplements.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severely malnourished children must be fed and rehydrated with great care and cannot have a normal diet straight away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severely malnourished children usually need special care in hospital before gradually returning to a normal diet.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child is referred to specialist services if there is no improvement.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "The best way to prevent malnutrition is to eat a healthy, balanced diet with many different foods.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A balanced diet includes fruit and vegetables, starchy foods, dairy or alternatives, and protein sources such as meat, fish, eggs and beans.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with a health problem that raises their risk should speak to a doctor or specialist, as they may need a special diet or supplements.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People worried about diet, weight loss or a child's growth should talk with their provider.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Good nutrition early in life gives the best start with long-term benefits.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The World Health Organization works toward healthy diets from sustainable and resilient food systems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The UN decade of action on nutrition calls for policy action such as social protection, nutrition education and health systems that meet nutrition needs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Undernutrition makes children more likely to get diseases and to die.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stunting holds children back from reaching their physical and mental potential.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Iodine, vitamin A and iron deficiency are a major threat to health and development, particularly for children and pregnant women in low-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamin deficiencies can lead to specific diseases such as scurvy and rickets.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Overnutrition may lead to obesity or other health problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unhealthy diets are among the top risk factors for heart disease, stroke, diabetes and some cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Malnutrition can feed a cycle of poverty and ill-health.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Treatment is monitored regularly and the diet adjusted to make it work better.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight loss is not an unavoidable part of getting older.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Home support such as meals at home, shopping help and therapy can make eating easier.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Families of a malnourished child may need advice and support on the reasons it happened.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have unintentionally lost a lot of weight over the last few months.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have other symptoms of malnutrition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you worry that a child or older person in your care may be malnourished.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Encourage a friend or family member who has lost a lot of weight to get help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are concerned about a child's health or development.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talk to a doctor if you are worried about weight loss or a child not growing as expected.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is malnutrition?",
+   "claim": "It means the body gets too little, too much or an unbalanced mix of nutrients.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can someone be malnourished and still look a healthy weight?",
+   "claim": "Yes, a person at a healthy weight or overweight can lack some vitamins and minerals.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the signs of malnutrition?",
+   "claim": "Unintentional weight loss, tiredness, weakness and getting ill often are common signs.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Children, older adults, people with long-term illness and people on low incomes.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is malnutrition treated?",
+   "claim": "Treatment depends on the cause and severity and may include diet changes, supplements or feeding support.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can malnutrition be prevented?",
+   "claim": "Eat a healthy, balanced diet with many different foods.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can malnutrition in young children be treated?",
+   "claim": "Treatment is possible for a moderately or severely wasted young child.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Scope of the term malnutrition",
+   "detail": "The World Health Organization and MedlinePlus include overnutrition and obesity under malnutrition, while the NHS pages focus on undernutrition and refer readers elsewhere for obesity.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Whether symptoms always appear",
+   "detail": "MedlinePlus says some people have no symptoms, while the NHS names unintentional weight loss as the main symptom, though it may not be obvious.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs that need urgent care.",
+  "No page mentions India or South Asia in its health content, so there is no India-specific information.",
+  "No page gives a long-term outlook for adults with malnutrition.",
+  "No page explains in detail how doctors diagnose overnutrition or what treatment it needs.",
+  "Medicine and supplement amounts are not given, and none are recorded here.",
+  "Several NHS statements are tied to UK services and are not recorded.",
+  "The World Health Organization page is mostly about global statistics and policy, with little on individual care.",
+  "Page menus, links and footers on all three pages are boilerplate and were ignored."
+ ],
+ "aliases": [
+  "undernutrition",
+  "poor nutrition",
+  "overnutrition",
+  "malnourishment"
+ ],
+ "stats": {
+  "claims": 125,
+  "multi_source": 42
+ }
+}

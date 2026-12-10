@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "Miscarriage, stillbirth and low birth weight are listed under 'Severe infection can lead to...', but the notes say listeriosis in pregnancy can cause miscarriage or stillbirth without tying it to severe infection; this framing could make mild illness in pregnancy seem harmless.",
+   "fix": "Move pregnancy and newborn complications to a separate line: 'Listeriosis in pregnancy can cause miscarriage or stillbirth. Infected newborns may have low birth weight.'"
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'These complications matter because severe listeriosis has a high death rate' adds a causal link the notes do not make.",
+   "fix": "Replace with 'Severe listeriosis has a high death rate.' or remove."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Being near sheep, cows or other farm animals as they give birth' loosens the note's 'close contact'.",
+   "fix": "Use 'Close contact with farm animals giving birth, especially sheep and cows'."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "For people with weakened immunity the notes say 'get urgent advice', while the article folds them into 'urgent appointment with a doctor'.",
+   "fix": "Acceptable; optionally say 'get urgent medical advice' for that group."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Earlier issues are fixed ('much higher risk' only for pregnant women, no food-risk ranking); claims, emergency signs and the antibiotic conflict match the notes, with minor framing fixes only.",
+ "reviewed_at": "2026-12-10T06:08:45.934Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

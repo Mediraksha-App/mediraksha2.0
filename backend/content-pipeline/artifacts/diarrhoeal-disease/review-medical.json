@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Diarrhoea with blood and sometimes mucus, caused by an infection\" - the notes do not state dysentery is caused by an infection.",
+   "fix": "Remove \"caused by an infection\"."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"Serious bacterial infections of the blood\" is a gloss of \"septic bacterial infections\".",
+   "fix": "Use \"septic bacterial infections\"."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"fluids through a vein in hospital\" adds \"in hospital\"; the notes say fluids given through a vein and that severe cases may need hospital treatment.",
+   "fix": "Drop \"in hospital\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Dehydration signs, urgent signs and the anti-diarrhoea conflict are accurate and clearly stated; only minor wording issues.",
+ "reviewed_at": "2026-12-09T17:08:30.370Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

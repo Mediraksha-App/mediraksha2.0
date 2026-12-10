@@ -1,0 +1,815 @@
+{
+ "slug": "endocarditis",
+ "name": "Endocarditis",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-05T09:00:21.342Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Endocarditis",
+   "url": "https://medlineplus.gov/endocarditis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 9427,
+   "content_hash": "6b619319633add1c",
+   "published": "2024-05-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Endocarditis",
+   "url": "https://www.nhs.uk/conditions/endocarditis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 6039,
+   "content_hash": "d10b9581547b2dc6",
+   "published": "2026-02-16",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Endocarditis is inflammation of the inner lining of the heart chambers and valves, usually caused by infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is rare but can be life-threatening.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It needs urgent treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is also called infective endocarditis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If not treated quickly, the infection can damage the heart and lead to serious health problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people recover fully, particularly if the infection is found and treated early.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Germs enter the bloodstream and travel to the heart.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Once in the heart, germs can attach to the lining or become trapped in the valves, then grow and cause infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bacteria or fungus can enter the blood through the mouth or skin, for example during a dental procedure or through a cut or graze.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In healthy people the immune system usually destroys germs in the blood before they cause harm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Germs in the heart can clump with blood cells, and the clumps can break off and travel in the blood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Damaged or abnormal heart tissue and heart devices can trap germs more easily than healthy tissue.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Most endocarditis is caused by bacterial infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some endocarditis is caused by fungal infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A non-infective form and a culture-negative form are listed among linked resources.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Bacteria that normally live in the mouth, on the skin or elsewhere can reach the blood through injuries such as cuts or scrapes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dental work and certain surgeries can let small amounts of bacteria into the bloodstream.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fungi such as yeast can cause endocarditis, generally in people whose weakened immune systems cannot stop their growth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unclean needles used to inject illegal drugs can carry bacteria into the blood.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Heart valve disease raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An artificial heart valve or heart valve replacement raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pacemaker or implantable defibrillator raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain congenital heart defects raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hypertrophic cardiomyopathy raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having had a heart transplant raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having had endocarditis before raises the risk of getting it again.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is more common in men and in people over 50.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Age-related valve changes, such as mitral valve prolapse or calcium deposits in the aortic valve, give germs places to attach.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Injecting illegal drugs raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, including from HIV, raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor dental health makes it easier for germs to enter the blood through the gums and mouth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A long-term central venous line raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Working closely with farm animals raises the risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms can be severe or very mild, start suddenly or slowly, and vary between people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms sometimes appear over a few days but often come on slowly over weeks or months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever and chills, or feeling hot, cold or shivery, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A new or worsening heart murmur can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest pain or back pain can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Muscle and joint pain can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Night sweats can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cough can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headaches can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very tired can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of appetite or unplanned weight loss can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin changes can include broken blood vessels, painful red or purple bumps, and painless flat red spots on palms or soles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Small dark spots on the skin or red spots on palms and soles can appear, and may be less obvious on brown or black skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small dark spots or lines under the fingernails can appear.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small painful lumps on fingers or toes can appear.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Face weakness, with one side of the face drooping, can signal a stroke, a complication of endocarditis needing immediate treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weakness or numbness in one arm or one side of the body can signal a stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speech problems such as slurring or confusion can signal a stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blurred vision or loss of sight in one or both eyes can signal a stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sepsis, an extreme body response to infection, is a medical emergency that endocarditis may sometimes lead to.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The provider asks about medical history, symptoms, recent illnesses and conditions that raise risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A physical exam is done, including listening to the chest.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor asks about recent dental treatment or other medical procedures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A heart specialist (cardiologist) is usually involved.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests check for signs of infection, bacteria or fungi.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urine samples may be tested.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chest X-rays are used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart tests such as an electrocardiogram and echocardiogram are used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An MRI scan may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests aim to find causative germs, see how the heart is working and look for heart damage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests usually happen in hospital.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Getting treatment quickly is important.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment usually involves medicine and sometimes surgery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics treat bacterial infection and are usually started through an intravenous line in hospital.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antifungal medicine treats fungal infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antifungal medicine may be suggested long term to prevent the infection from returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment may last weeks, and tests check that it is working.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If well enough and the infection is under control, intravenous treatment may be finished at home with help from a carer or nurse, or by the person themselves.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need tablets for a further period after intravenous treatment ends.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Around half of people with endocarditis need surgery to remove or repair damaged heart tissue or valves.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery may repair or replace damaged valves and remove infected tissue.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pacemaker may need to be fitted, or an existing one removed and replaced.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dental care, especially cleanings, helps reduce bacteria in the mouth.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "People at higher risk should take good care of teeth and gums every day.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular dental exams and cleanings, such as every 6 months, are advised for higher-risk people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart-healthy habits help prevent heart disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with the highest risk of bacterial endocarditis need antibiotics before dental visits or certain medical or surgical procedures.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People should ask their provider if they are in the highest-risk group and tell all providers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Higher-risk people may be advised to speak to a doctor before dental procedures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cuts and grazes should be cleaned and covered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular handwashing helps lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Piercings or tattoos should not be done without speaking to a doctor first.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Family, friends and carers should know the symptoms.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Clumps of germs and blood cells can block blood flow, spread infection or damage organs including the brain, lungs, kidneys and spleen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Endocarditis can lead to sepsis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can cause heart valve damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can cause heart failure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can cause arrhythmia, a problem with heart rate or rhythm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having endocarditis increases the chance of stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It raises the chance of getting endocarditis again.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery can take several months, especially after surgery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very tired for several weeks after treatment is normal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular check-ups and blood tests are needed during and after recovery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check-ups confirm the infection is gone and look for damage that could cause complications such as heart failure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Providers check for problems that could develop, such as heart failure or irregular heartbeat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors will discuss ways to lower stroke risk after endocarditis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is important to know the symptoms and seek help quickly in case it returns.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call your health care provider right away if you have symptoms that could be endocarditis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone with symptoms of endocarditis should seek urgent medical advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stroke signs need emergency help immediately.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is endocarditis?",
+   "claim": "It is inflammation of the inner lining of the heart, usually caused by infection, and it can be life-threatening.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How do germs reach the heart?",
+   "claim": "They enter the bloodstream, for example through the mouth, skin, cuts, dental work or unclean needles, and travel to the heart.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "People with heart valve disease, artificial valves, pacemakers, congenital heart defects, previous endocarditis or who inject illegal drugs.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the symptoms?",
+   "claim": "Fever or chills, night sweats, tiredness, breathlessness, joint and muscle pain, a new heart murmur and skin spots.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is endocarditis treated?",
+   "claim": "With antibiotics or antifungal medicine, often by drip in hospital, and sometimes heart surgery.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How common is surgery?",
+   "claim": "Around half of people with endocarditis need surgery to repair or remove damaged heart tissue or valves.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can endocarditis be prevented?",
+   "claim": "Risk can be lowered with good dental care, caring for cuts, and antibiotics before certain procedures for the highest-risk people.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "Yes, having had endocarditis raises the chance of getting it again.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the stroke link?",
+   "claim": "Stroke can be a complication, and having endocarditis raises stroke risk.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Is full recovery possible?",
+   "claim": "Many people recover fully, especially with early treatment, though recovery can take months.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Who is at higher risk by age or sex",
+   "detail": "One page lists older age generally as a risk and the other says it is more common in men and people over 50; these are broadly consistent but differ in detail.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India or South Asia specific information is not given",
+  "How many people get endocarditis is not given in numbers",
+  "Details of children's endocarditis are not covered in the page text"
+ ],
+ "aliases": [
+  "infective endocarditis"
+ ],
+ "stats": {
+  "claims": 104,
+  "multi_source": 24
+ }
+}

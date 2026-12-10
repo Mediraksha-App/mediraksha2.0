@@ -1,0 +1,781 @@
+{
+ "slug": "gastroenteritis",
+ "name": "Gastroenteritis (diarrhoea and vomiting)",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:04:05.336Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Diarrhoea and vomiting",
+   "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5672,
+   "content_hash": "61abd21528d35c75",
+   "published": "2023-12-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Gastroenteritis",
+   "url": "https://medlineplus.gov/gastroenteritis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9274,
+   "content_hash": "1e7584335aabe8c3",
+   "published": "2022-11-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Food poisoning",
+   "url": "https://www.nhs.uk/conditions/food-poisoning/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5125,
+   "content_hash": "be9e787c448d942a",
+   "published": "2024-12-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Foodborne Illness",
+   "url": "https://medlineplus.gov/foodborneillness.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6872,
+   "content_hash": "3017d36f6590f81f",
+   "published": "2025-03-20",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Gastroenteritis is inflammation of the lining of the stomach and intestines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Its main symptoms are vomiting and diarrhoea.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is also called stomach flu, though it is not caused by flu viruses.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diarrhoea and vomiting are common in adults, children and babies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They are often caused by a stomach bug and usually pass within a few days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In healthy people it is usually not serious, but it can sometimes lead to dehydration or severe symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food poisoning is rarely serious and usually gets better within about a week.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most foodborne illnesses start suddenly and last a short time.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Germs that cause the illness can pass from one person to another.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person can be infected by touching something with germs on it and then touching their eyes, mouth or nose.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food poisoning happens when food or drink has been contaminated with germs or chemicals.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food can become contaminated at many steps between the farm or fishery and the table, and also in the home kitchen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The flu is a respiratory infection of the nose, throat and lungs, which is why stomach flu is not a medically correct name.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Viral gastroenteritis is the most common type.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gastroenteritis can also be caused by bacteria, parasites, chemicals, or reactions to certain medicines and foods.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Norovirus and rotavirus are among the viruses that can cause it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food poisoning is the name used when contaminated food or drink causes the illness.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The most common causes of diarrhoea and vomiting are a stomach bug and food poisoning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Food poisoning bacteria include campylobacter, salmonella and E. coli, and norovirus is another cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food can cause illness if it is not cooked or reheated thoroughly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food can cause illness if it is not stored properly, or is left out for too long.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food handled by someone who is ill or has not washed their hands can cause illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food eaten after its use-by date can cause illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Any type of food can cause food poisoning.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common causes of foodborne illness are bacteria and viruses, and less often a parasite or a harmful chemical.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can also come from medicines, food intolerance or allergy, irritable bowel syndrome, anxiety, appendicitis, inflammatory bowel disease, coeliac disease and diverticular disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vomiting can also come from pregnancy, migraine, motion sickness, inner ear infections and other infections such as a urinary tract infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Pregnant women, older adults, infants and babies born early or with other health problems are at higher risk of dehydration or severe symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with weakened immune systems or other serious health conditions are also at higher risk of problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Even people who are not at high risk can become dehydrated.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms include diarrhoea, belly pain or cramps, nausea and vomiting.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fever can sometimes occur.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food poisoning can also bring a general feeling of being unwell.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food poisoning symptoms usually start within a few hours or days of eating the food.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sometimes food poisoning symptoms do not start for a few weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diarrhoea usually stops within about a week and vomiting usually stops within a day or two.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dehydration signs in adults include thirst, dry mouth, headache, dark urine and passing less urine than normal.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In young children, dehydration signs include fewer wet nappies, dry mouth and no tears when crying.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Vomiting blood, or vomit that looks like ground coffee, needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Green vomit in adults, or yellow-green or green vomit in children, needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Possibly having swallowed something poisonous needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stiff neck with pain when looking at bright lights needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sudden severe headache or sudden severe tummy ache needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blue, grey, pale or blotchy skin, lips or tongue needs emergency help, and on brown or black skin this may be easier to see on the palms or soles.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe difficulty breathing, or taking lots of quick, short breaths, needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being confused or not responding as usual needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive yourself; ask someone to take you or call an ambulance, and bring any medicines you take.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health provider will do a physical exam and ask about symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The provider may also test a stool sample.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finding the specific cause may allow targeted medicines such as antibiotics.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people get better on their own with rest and plenty of fluids.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Replacing lost fluids and electrolytes is important to prevent dehydration.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Small sips of fluid help if you feel sick.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating when you feel able is fine, and it may help to avoid fatty or spicy foods.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fruit juice and fizzy drinks can make diarrhoea worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies should carry on with breast or bottle feeds, and small feeds more often can help if they are being sick.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Baby formula should never be made weaker than usual.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Paracetamol can ease discomfort, and the leaflet should be checked before giving it to a child.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be given to children under sixteen.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine to stop diarrhoea should not be given to children under twelve.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist may suggest oral rehydration powder mixed with water.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist may suggest a medicine to stop diarrhoea for a few hours for adults who need that.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A provider may suggest a probiotic, and some studies suggest probiotics may shorten diarrhoea.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with more severe symptoms may need medicines to control nausea or vomiting.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be used for some bacterial types and antiparasitic medicines for some parasitic types.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "More serious foodborne illness may need treatment in hospital.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Gastroenteritis cannot always be prevented.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Washing hands well, cleaning surfaces and preparing food safely may help prevent some infections.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vaccines for infants protect against rotavirus infections.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "To avoid spreading it, wash hands often with soap and water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clothing and bedding soiled with poo or vomit should be washed separately on a hot wash.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Toilet seats, flush handles, taps, surfaces and door handles should be cleaned every day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person who is ill should avoid preparing food for others and avoid sharing towels, cutlery or utensils.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Leaving food out at room temperature for too long raises the chance of contamination.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Dehydration is the main possible complication.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The illness can sometimes cause severe symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies and older or frail people can become dehydrated more easily.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Stay at home and rest while unwell.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stay off school or work until at least two days after the last vomiting or diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid swimming pools until at least two days after symptoms stop.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone with a high temperature or who feels too unwell for normal activity should avoid contact with other people.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Speak to a pharmacist about signs of dehydration, or if you are an older person or have a weakened immune system or other conditions that raise dehydration risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you are worried about a baby under twelve months.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if a child stops feeding, or if a child under five has signs of dehydration.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you keep being sick and cannot keep fluid down.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for bloody diarrhoea or bleeding from the bottom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for diarrhoea beyond a week or vomiting beyond two days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact a provider promptly for black, tarry stools or stools with blood or pus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact a provider promptly for severe pain in the belly or rectum.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact a provider promptly for a change in mental state such as irritability or lack of energy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact a provider promptly for a high fever, or any fever in an infant.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact a provider promptly for frequent vomiting or six or more loose stools in a day.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People at higher risk should contact a provider right away if they have symptoms.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is stomach flu the same as influenza?",
+   "claim": "No. Stomach flu is a nickname for viral gastroenteritis and is not caused by flu viruses.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does diarrhoea and vomiting last?",
+   "claim": "Diarrhoea usually stops within about a week and vomiting usually within a day or two.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What is the most important part of treatment at home?",
+   "claim": "Having plenty of fluids to avoid dehydration, with rest.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "When can I go back to school or work?",
+   "claim": "Stay off until at least two days after the last vomiting or diarrhoea.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can gastroenteritis be prevented?",
+   "claim": "Not always, but hand washing, clean surfaces and safe food handling may help, and infants can be vaccinated against rotavirus.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long diarrhoea can last before getting medical advice",
+   "detail": "One NHS page gives diarrhoea beyond a week as the point for urgent advice, while MedlinePlus lists diarrhoea lasting more than two days in adults, and more than a day in children, among warning signs to contact a provider.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Probiotics",
+   "detail": "MedlinePlus says a provider may suggest probiotics that may shorten diarrhoea; the NHS pages do not mention them.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India or South Asia specific information",
+  "Exact oral rehydration drink amounts or schedules, which are not recorded here",
+  "Long-term outlook after repeated episodes",
+  "Rotavirus vaccine schedules",
+  "Diet advice beyond avoiding fatty or spicy foods, fruit juice and fizzy drinks"
+ ],
+ "aliases": [
+  "stomach flu",
+  "stomach bug",
+  "diarrhoea and vomiting",
+  "viral gastroenteritis",
+  "food poisoning",
+  "foodborne illness"
+ ],
+ "stats": {
+  "claims": 93,
+  "multi_source": 44
+ }
+}

@@ -1,0 +1,834 @@
+{
+ "slug": "mental-health",
+ "name": "Mental Health",
+ "category": "mental-health",
+ "researched_at": "2026-12-09T18:14:49.614Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mental Health",
+   "url": "https://medlineplus.gov/mentalhealth.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7586,
+   "content_hash": "6aaeefb2eb47d458",
+   "published": "2024-04-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Mental health",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12636,
+   "content_hash": "e4149a81720528aa",
+   "published": "2026-09-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Caring for your mental health",
+   "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nimh.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12966,
+   "content_hash": "644200b76efb004f",
+   "published": "April 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "About mental health",
+   "url": "https://www.cdc.gov/mental-health/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15536,
+   "content_hash": "ac73aa464c59eb4a",
+   "published": "2026-08-20",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mental health includes emotional, psychological and social well-being.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health affects how people think, feel and act.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mental health is a state of well-being that lets people cope with life's stresses, use their abilities, learn and work well, and contribute to their community.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health is more than the absence of a mental illness.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health is important at every stage of life, from childhood through older adulthood.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health helps determine how people handle stress, relate to others and make choices.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mental health is linked closely to physical health, and both are equally important parts of overall health.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health exists on a continuum that each person experiences differently.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mental health is described as a basic human right with value in itself.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mental health is essential to overall health and quality of life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Well-being can be present even in a person who lives with a mental health condition.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People without a mental health condition can still face mental health challenges.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health conditions include mental disorders, psychosocial disabilities and other states of significant distress, impairment or risk of self-harm.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mental disorders are serious conditions that can affect thinking, mood and behaviour.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental disorders may be occasional or long-lasting and can affect daily function and relationships.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental disorders are common.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Globally, more than a billion people live with a mental health condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Health systems are under-resourced and treatment gaps are wide all over the world.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Mental disorders can raise the risk of physical problems such as stroke, type two diabetes and heart disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Depression raises the risk of long-lasting physical conditions such as diabetes, heart disease and stroke.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having a chronic physical condition can raise the risk of developing a mental health condition.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health can change over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hard situation, such as managing a chronic illness, caring for an ill relative or money problems, can wear a person out and worsen mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Therapy may improve mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Addressing mental and physical health needs together can improve overall health.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Common mental health conditions include major depressive disorder, attention deficit hyperactivity disorder and panic disorder.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Serious mental health conditions include schizophrenia, bipolar disorder and major depression.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person can have more than one mental health condition at the same time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health conditions can last for a short time or a long time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Depression and anxiety are called common mental health conditions with a vast care gap.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mental distress is a general term for discomfort, mental anguish, anxiety or stress, and it is also called psychological distress.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "There is no single cause of a mental health condition.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "No single factor can reliably predict mental health outcomes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people exposed to risk factors never develop a mental health condition, while others are affected without a known risk.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Individual, family, community and structural factors combine to protect or harm mental health.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Biological factors such as genes or brain chemistry can affect mental health.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Life experiences such as trauma or abuse can affect mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A family history of mental health problems can affect mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lifestyle, such as diet, physical activity and substance use, can affect mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use of alcohol or drugs is listed as a risk factor.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poverty, violence and inequality increase the risk of mental health conditions.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Adverse childhood experiences and other interpersonal violence are risk factors.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Discrimination and lack of access to housing, healthcare, education or employment are risk factors.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Social isolation and poor emotional well-being or coping skills are risk factors.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ongoing medical conditions such as traumatic brain injury, cancer or diabetes are risk factors.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Risks in sensitive developmental periods, especially early childhood, are particularly harmful.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bullying is a leading risk factor for mental health conditions, and harsh parenting and physical punishment can harm child health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Global threats such as economic downturns, disease outbreaks and climate change can affect entire populations.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people are resilient, but those exposed to adverse circumstances are at higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Protective factors include social and emotional skills, positive relationships, quality education, decent work, safe neighbourhoods and strong community ties.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "It can be hard to know what is normal when it comes to emotions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A change in eating or sleeping habits can be a warning sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Withdrawing from people and activities once enjoyed can be a warning sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low or no energy can be a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling numb, helpless or hopeless can be a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unexplained aches and pains can be a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking, drinking or using drugs more than usual can be a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling unusually confused, forgetful, angry, upset, worried or scared can be a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe mood swings that cause problems in relationships can be a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Thoughts and memories that cannot be shaken can be a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hearing voices or believing things that are not true can be a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being unable to carry out daily tasks such as caring for children or going to work or school can be a warning sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty concentrating, irritability, frustration or restlessness can be signs of a problem.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of interest in usually enjoyable things can be a sign of a problem.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms that are serious, persistent and interfere with daily functioning may point to a mental health condition.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Thinking of harming yourself or others is listed as a warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Thoughts of suicide call for urgent help from a crisis service or emergency care.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Suicide is preventable, and warning signs and action steps can be learned.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Healthcare professionals use the diagnostic manual guidelines to diagnose mental health conditions.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mental health screening is one route to finding out about a problem.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A primary care provider is a good starting point for concerns, and can refer to a psychologist, psychiatrist or clinical social worker.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Talk therapy, medicines or both can treat mental disorders.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatments are available and can reduce the symptoms and severity of mental health conditions.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many mental health conditions can be effectively treated at relatively low cost.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Community-based care is more accessible and acceptable than institutional care and delivers better recovery outcomes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Good care combines mental health services within general health care, dedicated community services, and support in non-health settings such as schools.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Task-sharing with non-specialist providers in primary health care is part of good care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Non-specialist psychological interventions and digital self-help tools can expand care for depression and anxiety.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Self-care can help maintain mental health and support treatment and recovery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Effective treatment together with safe, stable and nurturing relationships helps people with a condition thrive.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Some mental health conditions can be prevented.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Public health aims to prevent mental health conditions before they develop or worsen.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Promotion and prevention need cooperation across sectors such as education, labour, housing and welfare.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Suicide prevention strategies include limiting access to means, responsible media reporting, social and emotional learning for adolescents and early intervention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Banning highly hazardous pesticides is a cost-effective way to reduce suicide.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "School-based social and emotional learning is especially effective for child and adolescent mental health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Workplace mental health can be supported through policies, manager training and targeted help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without good care, mental disorders can affect the ability to function each day and raise physical health risks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People with mental disorders can get better, and many recover completely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People living with a mental health condition can recover and thrive.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular exercise, healthy meals, enough water and good sleep are suggested self-care steps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reducing caffeine and alcohol may help some people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cutting blue light from screens before bed may help sleep.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Relaxation, meditation, breathing exercises and enjoyable hobbies are suggested.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Practising gratitude is suggested.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Setting goals and priorities, and learning to say no, may help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying connected with friends and family gives emotional and practical support.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Self-care looks different for everyone and may take trial and error.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "If you think you may have a mental health problem, get help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek professional help for severe or distressing symptoms lasting two weeks or more.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If unsure where to start, contact a primary care provider.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In a crisis or when having thoughts of suicide, urgent help is available.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is mental health?",
+   "claim": "It covers emotional, psychological and social well-being.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is mental health more than not having a mental illness?",
+   "claim": "Yes, it is also about well-being and the ability to thrive.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can people recover from mental disorders?",
+   "claim": "Many people get better, and many recover completely.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "When should I seek professional help?",
+   "claim": "When symptoms are severe or distressing and last two weeks or more.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Where should I start if I am worried about my mental health?",
+   "claim": "Talk to a primary care provider, who can refer you to a specialist.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can mental health affect the body?",
+   "claim": "Yes, mental disorders can raise the risk of conditions such as stroke, diabetes and heart disease.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can mental health conditions be prevented?",
+   "claim": "Some can be, through public health action.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "What helps look after mental health day to day?",
+   "claim": "Exercise, good sleep, healthy meals, relaxation and staying connected.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Who is called at risk",
+   "detail": "One page frames risk mostly as individual factors such as genes, life experience and lifestyle, while others stress social and structural drivers such as poverty, discrimination and violence.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives detailed symptoms or treatments for specific conditions.",
+  "No page mentions India or South Asia.",
+  "No page gives a diagnostic test or checklist for a mental health condition.",
+  "Prevalence figures are given only for adults and adolescents in the United States, and the global figure is only a rough statement.",
+  "Crisis phone lines on the NIH and CDC pages are US services and were not recorded.",
+  "Site navigation and boilerplate text on all four pages was ignored."
+ ],
+ "aliases": [
+  "psychological well-being",
+  "emotional well-being"
+ ],
+ "stats": {
+  "claims": 102,
+  "multi_source": 33
+ }
+}

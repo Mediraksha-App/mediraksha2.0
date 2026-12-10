@@ -1,0 +1,487 @@
+{
+ "slug": "sciatica",
+ "name": "Sciatica",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-10T07:03:04.778Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sciatica",
+   "url": "https://www.nhs.uk/conditions/sciatica/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5124,
+   "content_hash": "23809f668cc5460e",
+   "published": "2024-12-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Sciatica",
+   "url": "https://medlineplus.gov/sciatica.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4640,
+   "content_hash": "b9a9721b8200a643",
+   "published": "2024-09-16",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Sciatica comes from a problem affecting the sciatic nerve.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In sciatica the sciatic nerve is irritated or squeezed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The sciatic nerve runs from the lower back down to the feet.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The sciatic nerve is the largest nerve in the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sciatica usually improves within a few weeks to a few months, though it can last longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sciatica can settle by itself over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sciatica can come back after a person has had it once.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The sciatic nerve controls muscles at the back of the knee and in the lower leg.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The sciatic nerve gives feeling to the back of the thigh, part of the lower leg and the sole of the foot.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sciatica happens when something presses on or rubs against the sciatic nerve.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "A slipped or ruptured disc in the spine can cause sciatica.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In a slipped disc, a soft cushion of tissue between the bones of the spine pushes out.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A slipped disc is the most common cause of sciatica and becomes more likely with age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spinal stenosis, a narrowing of the part of the spine where nerves pass, can cause sciatica.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spondylolisthesis, where one bone of the spine slips out of place, can cause sciatica.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An injury, such as a back injury or a broken pelvis, can cause sciatica.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In many cases no cause for sciatica can be found.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking can raise the risk of getting sciatica.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having had sciatica before raises the chance of getting it again.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Getting older makes a slipped disc, the most common cause, more likely.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Sciatica can cause pain, numbness, tingling or weakness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms are usually on one side, affecting the buttock and the back of one leg.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain can run down the leg as far as the calf, foot or toes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can start in the lower back before spreading down the leg.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The leg pain may feel sharp or burning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tingling may feel like pins and needles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can start suddenly or come on slowly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Moving, sneezing or coughing can make the pain worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There may also be back pain, but it is usually milder than the leg pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Back pain on its own, without leg symptoms, is probably not sciatica.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sciatica on both sides of the body needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weakness or numbness in both legs that is severe or getting worse needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Numbness around or under the genitals or around the anus needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "New difficulty starting to pee, being unable to pee or losing control of peeing needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "New loss of bowel control, or not noticing the need to poo, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These signs can mean a serious back problem that needs hospital treatment as soon as possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with these signs should not drive themselves to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "Treatment, when needed, depends on what is causing the sciatica.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exercises, including stretches, are part of treatment for sciatica.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines such as painkillers can be part of treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can sometimes help relieve sciatica.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Physiotherapy, including exercise advice and massage, can be used to treat sciatica.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paracetamol is unlikely to help sciatica, and it is unclear how much anti-inflammatory painkillers such as ibuprofen help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If pain is severe and other treatments have not helped, a hospital specialist may be involved.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A specialist may offer a procedure that seals off some back nerves so they stop sending pain signals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A specialist may offer a painkilling injection such as an epidural.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An operation called decompression surgery is one specialist option.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Staying active with regular exercise lowers the chance of sciatica coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Using a safe technique when lifting heavy objects can help prevent sciatica returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Good posture when sitting, standing and using a computer can help prevent sciatica returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Losing weight if overweight can help prevent sciatica returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not smoking can help lower the risk of sciatica.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [],
+  "living_with": [
+   {
+    "claim": "Carrying on with normal activities as much as possible helps recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Starting gentle exercise as soon as possible can help, and any movement is useful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heat packs held on the painful areas may ease the pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid sitting or lying down for long periods; moving is not harmful even when it hurts.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if sciatica pain has not improved after a few weeks of home treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if sciatica pain is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if sciatica pain is stopping you doing your normal activities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can give advice about painkillers for sciatica.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes sciatica?",
+   "claim": "Something pressing on the sciatic nerve, such as a slipped disc, narrowing of the spine or an injury; sometimes no cause is found.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does sciatica last?",
+   "claim": "It usually gets better within a few weeks to a few months, though it can last longer and may come back.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Should I rest in bed with sciatica?",
+   "claim": "No. Keep doing normal activities and avoid sitting or lying for long periods; moving is not harmful.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "When is sciatica an emergency?",
+   "claim": "Symptoms in both legs, numbness around the genitals or anus, or new loss of bladder or bowel control need emergency care.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How often sciatica settles without treatment",
+   "detail": "S1 says sciatica usually gets better within weeks to months, while S2 says more cautiously that it sometimes goes away on its own.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes how sciatica is diagnosed; S2 only lists links to scan resources.",
+  "No page describes long-term complications of sciatica.",
+  "No page mentions India or South Asia.",
+  "No page gives figures on how common sciatica is.",
+  "S2 is mostly a list of links; its usable content is a short summary only, so most claims rest on S1 alone."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 60,
+  "multi_source": 11
+ }
+}

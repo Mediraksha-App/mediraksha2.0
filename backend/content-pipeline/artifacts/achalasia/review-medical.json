@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "\"Do not assume it is caused by achalasia\" is an added instruction the notes do not state.",
+   "fix": "Drop it, or keep only the notes' point that this chest pain could be a heart problem and needs help right away."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Is chest pain after treatment normal?\" answers yes without the heart-warning caveat given elsewhere, which could read as reassurance about any chest pain.",
+   "fix": "Add that chest pain with shortness of breath or jaw or arm pain still needs help right away."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Both earlier majors are fixed: the invented 'Signs of a problem after balloon stretching' bullet is gone (the tear/emergency surgery point now matches the notes) and chest pain appears as one heart warning; only minor wording points remain.",
+ "reviewed_at": "2026-12-10T07:23:02.788Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

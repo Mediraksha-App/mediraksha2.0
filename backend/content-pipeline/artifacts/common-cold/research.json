@@ -1,0 +1,662 @@
+{
+ "slug": "common-cold",
+ "name": "Common Cold",
+ "category": "ent",
+ "researched_at": "2026-12-04T17:54:47.203Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Common cold - NHS",
+   "url": "https://www.nhs.uk/conditions/common-cold/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 5844,
+   "content_hash": "42299ddfd773382e",
+   "published": "2024-03-22",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Common Cold - MedlinePlus",
+   "url": "https://medlineplus.gov/commoncold.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-04",
+   "chars": 8925,
+   "content_hash": "48073eba533ab72b",
+   "published": "2022-11-16",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "The common cold is a mild viral infection of the upper respiratory tract, meaning the nose and throat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Colds are probably the most common illness; adults average roughly two to three a year and children get more.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Colds are more common in winter and spring but can happen at any time of year.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most colds can be treated at home without seeing a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people feel better within about one to two weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Colds are caused by viruses that infect the nose and throat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start a few days after infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cold symptoms come on gradually over two to three days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person can pass on the cold from a few days before symptoms begin until symptoms are over.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "More than 200 different viruses can cause a cold, and rhinoviruses are the most common.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Colds are caused by viruses, not bacteria.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The viruses spread through the air and through close personal contact.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Germs from coughs and sneezes can live on hands and surfaces for about 24 hours.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Touching a contaminated object, such as a doorknob, and then touching the eyes, nose or mouth can lead to infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shaking hands with someone who has a cold is an example of how it can spread.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children get more colds than adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Complications such as bronchitis or pneumonia are more likely in people with weakened immune systems, asthma or other breathing conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking can make cold symptoms worse.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A blocked or runny nose is a main symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sneezing is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sore throat is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cough is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hoarse voice and feeling tired and unwell can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A headache can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people also get a high temperature, aching muscles, loss of taste and smell, or pressure in the ears and face.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some symptoms can last 10 to 14 days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can last longer in young children, who may also be irritable, feed and sleep poorly, breathe through the mouth, and be sick after coughing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A cold appears gradually, mainly affects the nose and throat, and usually lets you carry on as normal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Flu tends to be more severe than a cold, comes on within hours, affects more than the nose and throat, and leaves people exhausted.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Trouble breathing, fast breathing, shortness of breath or chest pain needs prompt medical attention.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Signs of dehydration need prompt attention.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The pages do not describe a specific test; a cold is recognised from its symptoms and told apart from flu by how severe and how sudden they are.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure for the common cold; treatment eases symptoms while the illness passes by itself.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Getting plenty of rest helps.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluids helps and avoids dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating healthy food is advised, though small children often lose their appetite for a few days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gargling with warm salt water can soothe a sore throat but is not suitable for children.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A warm lemon and honey drink can soothe a sore throat, but honey must not be given to babies under 12 months and hot drinks should not be given to small children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breathing in steam, for example sitting in a bathroom with a hot shower running, can ease a blocked nose; children should not breathe steam from a bowl of hot water because of scalding risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A clean humidifier or cool mist vaporiser can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Saline nose drops or sprays can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Over-the-counter pain relievers such as paracetamol or ibuprofen can ease aches or lower a temperature.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Decongestant nasal sprays, drops or tablets can unblock the nose but should not be used by children under 6.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nasal sprays bought without prescription should not be used for more than a week, as this can make symptoms worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vapour rubs can ease chesty coughs in babies and small children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be given to children and teens.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many cold and cough medicines already contain pain relievers, so taking a separate pain reliever as well can lead to taking too much; labels should be read carefully.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some cough and cold medicines are not suitable for babies, children or pregnant women, so ask a pharmacist or provider.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics do not help colds because colds are viral.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is little evidence that vitamin C, echinacea or garlic prevent colds or speed recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on the best cold medicine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no vaccine against the common cold, and the flu vaccine does not prevent colds.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash hands often with soap and water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid touching your eyes, nose or mouth with unwashed hands.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid sharing towels, cups, utensils and toys with someone who has a cold.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid close contact such as kissing or shaking hands when you or someone else is sick.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clean and disinfect frequently touched surfaces.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cover coughs and sneezes with a tissue, throw it away quickly and wash your hands.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staying home when sick helps stop the spread.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staying fit and healthy is listed as a way to avoid catching colds.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Some people who get a cold develop other illnesses such as bronchitis or pneumonia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These complications are more common in people with weakened immune systems, asthma or other breathing conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Colds can worsen existing long-term medical conditions.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "You remain infectious until all symptoms have gone, usually one to two weeks and sometimes longer in babies and young children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you have a high temperature or feel too unwell for normal activities, stay at home and avoid others until you feel better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people recover within a week or two.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a high temperature lasts more than three days, or if one source says fever lasting longer than four days.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek care if symptoms get worse, or improve and then return or worsen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek care if symptoms last more than 10 days without getting better.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek care if a cough lasts more than three weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek care if you feel very hot, cold or shivery, or have a very high temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek care if you are worried about a child's cold symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with long-term conditions such as diabetes, or heart, lung or kidney disease, or a weakened immune system, should seek advice when they get cold symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek care for trouble breathing, fast breathing or dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek care if a chronic medical condition gets worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the common cold?",
+   "claim": "A mild viral infection of the nose and throat.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does a cold last?",
+   "claim": "Most people feel better in about one to two weeks, and some symptoms can last 10 to 14 days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes a cold?",
+   "claim": "More than 200 viruses, most often rhinoviruses.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Do antibiotics help a cold?",
+   "claim": "No, because colds are caused by viruses and antibiotics only work on bacterial infections.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is there a vaccine for the common cold?",
+   "claim": "No, and the flu vaccine does not prevent colds.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is a cold different from flu?",
+   "claim": "A cold comes on gradually and mainly affects the nose and throat, while flu hits within hours, is more severe and leaves you exhausted.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How does a cold spread?",
+   "claim": "Through the air, close contact, and touching contaminated surfaces then the face.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I ease cold symptoms at home?",
+   "claim": "Rest, fluids, salt water gargles, steam, saline nose drops and a humidifier can help.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can children take aspirin for a cold?",
+   "claim": "No, aspirin should not be given to children and teens.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When should I see a doctor about a cold?",
+   "claim": "If symptoms last over 10 days, worsen, or you have breathing trouble, prolonged fever or dehydration.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I avoid spreading a cold?",
+   "claim": "Wash hands, use and bin tissues, avoid sharing items and stay home when unwell.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do vitamin C, echinacea or garlic help colds?",
+   "claim": "There is little evidence they prevent colds or speed recovery.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Fever duration that should prompt medical advice",
+   "detail": "One page advises seeing a doctor for a high temperature lasting more than 3 days; the other gives fever lasting longer than 4 days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No formal diagnostic tests are described",
+  "No India or South Asia specific information",
+  "Specific emergency warning signs are not separately listed",
+  "Recognised types of cold are not described beyond the causative viruses"
+ ],
+ "aliases": [
+  "cold",
+  "colds"
+ ],
+ "stats": {
+  "claims": 75,
+  "multi_source": 28
+ }
+}

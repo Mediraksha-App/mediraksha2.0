@@ -1,0 +1,626 @@
+{
+ "slug": "shingles",
+ "name": "Shingles",
+ "category": "skin",
+ "researched_at": "2026-12-09T17:51:32.654Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Shingles",
+   "url": "https://www.nhs.uk/conditions/shingles/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7832,
+   "content_hash": "c048cc123647305a",
+   "published": "2023-11-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Shingles",
+   "url": "https://medlineplus.gov/shingles.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9178,
+   "content_hash": "0ff53be91b809df2",
+   "published": "2024-04-20",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Shingles is an infection that causes a painful rash.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shingles is also called herpes zoster.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people recover from shingles without problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shingles can recur, though this is rare.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Shingles is caused by the chickenpox virus, called varicella-zoster virus.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "After chickenpox, the virus stays in the body and may not cause problems for many years.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The virus can become active again later and cause shingles.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reactivation is linked to a weakened immune system, which can follow stress, certain conditions or treatments like chemotherapy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The virus may become active again as people get older.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Shingles can affect the face and eye, and when it affects the facial nerve near the ear it is called Ramsay Hunt syndrome.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A person cannot catch shingles from someone else.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone who has had chickenpox can get shingles.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The risk of shingles goes up with age, and it is most common in people over fifty.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with weakened immune systems are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Immune system diseases such as HIV, certain cancers, and medicines such as steroids or transplant medicines weaken immunity.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infection or stress can weaken the immune system and raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy is named as a treatment that can weaken the immune system.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early signs include a tingling or painful feeling in an area of skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early pain can be burning or shooting, and can be mild to severe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A headache or feeling generally unwell can come first.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash usually appears a few days after the first signs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely, shingles can cause pain without a rash.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash shows up on one side of the body only, often as a single stripe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash on both the left and right sides is unlikely to be shingles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash is usually on the chest and tummy but can appear anywhere, including the face, eyes and genitals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash is blotches that turn into itchy blisters that ooze fluid, then dry out and scab.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash can look red, but this is harder to see on brown and black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The skin stays painful until after the rash has gone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other symptoms can include fever, chills and upset stomach.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In rare cases, mostly in people with weakened immune systems, the rash may be more widespread and look like chickenpox.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash near the eye can make it sore and red, affect sight or hearing and make it hard to move one side of the face.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Shingles with a rash on the eye or nose, or changes to vision, needs an urgent doctor appointment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shingles during pregnancy, or in a person with a severely weakened immune system, needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shingles in someone who is breastfeeding with the rash on the breasts needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shingles in a child or young person needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A provider can usually diagnose shingles from the medical history and a look at the rash.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes tissue is scraped or fluid is swabbed from the blisters and sent to a lab.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A mild rash may not need any treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no cure for shingles.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines can help make an attack shorter and less severe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines may also help prevent long-lasting nerve pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antivirals work best if started within a few days of the rash appearing, so seek advice quickly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antivirals may be offered if the immune system is weak, the pain or rash is moderate or severe, or the rash is beyond the chest, tummy and back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Painkillers, steroid tablets or nerve pain medicines can help relieve pain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Paracetamol can ease pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping the rash clean and dry lowers the risk of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Loose-fitting clothing and a cool compress used a few times a day can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A cool washcloth, calamine lotion and oatmeal baths may relieve itching.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not let dressings or plasters stick to the rash, and avoid rough clothing fibres.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can give antiviral medicines in adults.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A vaccine helps reduce the risk of shingles and its complications.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you get shingles after vaccination, symptoms can be much milder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is worth getting vaccinated even if you have had shingles before.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccination is recommended for healthy older adults, and may be recommended for adults with a weakened immune system.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "To avoid spreading the virus, keep the rash covered, do not touch or scratch it, and wash hands often.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stay away from people who are pregnant and have not had chickenpox, people with weakened immunity, and young babies.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Postherpetic neuralgia is pain that lasts after the rash has gone and is the most common complication.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Postherpetic neuralgia usually improves over weeks or months, but some people have pain for many years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash can become infected, which may need antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scarring or skin colour changes can follow after the rash heals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Muscle weakness can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye involvement can lead to sight loss, which may be temporary or permanent.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ramsay Hunt syndrome is rare and causes weakness on one side of the face and sometimes hearing problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shingles near the ear can cause hearing or balance problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Very rarely, shingles can lead to pneumonia, brain inflammation or death.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Getting treatment soon after symptoms start can reduce the risk of complications.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The shingles rash can take several weeks to heal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The skin can stay painful for weeks after the rash has gone but usually improves over time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stay off work or school while the rash is still oozing and cannot be covered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person can only spread the virus while the rash oozes fluid; the rash can be covered with loose clothing or a non-sticky dressing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with shingles cannot spread the virus before blisters appear or after the rash crusts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shingles itself is not contagious, but someone who has not had chickenpox or its vaccine can catch chickenpox from contact with the rash fluid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you are pregnant, shingles is mostly mild with usually no risk to you or the baby, but a doctor should arrange specialist advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get advice as soon as possible if you think you have shingles.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults should try to see a pharmacist within a few days of the rash appearing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact a provider quickly because medicine works best when started early.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes shingles?",
+   "claim": "Shingles is caused by the chickenpox virus becoming active again after lying inactive in the body.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is shingles contagious?",
+   "claim": "You cannot catch shingles from someone, but a person who has not had chickenpox can catch chickenpox from the rash fluid.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does the shingles rash last?",
+   "claim": "The rash can take several weeks to heal, and pain can last longer.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can shingles be prevented?",
+   "claim": "A vaccine helps reduce the risk of shingles and its complications.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can you get shingles more than once?",
+   "claim": "Yes, though it is rare.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is shingles treated?",
+   "claim": "Antiviral medicine started early may shorten the attack, and pain relief helps with symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Who should get the vaccine",
+   "detail": "S1 gives UK eligibility by age and immune status, while S2 describes US recommendations for older adults and some adults with weak immunity. The groups differ, so exact eligibility was not recorded.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "How likely shingles is to recur",
+   "detail": "S1 says people can get shingles more than once and stresses vaccination, while S2 calls a repeat attack rare but possible.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Neither page lists a clear emergency number instruction for shingles beyond UK services, so none was recorded.",
+  "No page says how many people get shingles.",
+  "No page mentions India or South Asia.",
+  "Vaccine schedules and doses were deliberately not recorded."
+ ],
+ "aliases": [
+  "herpes zoster"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 24
+ }
+}

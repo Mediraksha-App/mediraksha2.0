@@ -1,0 +1,643 @@
+{
+ "slug": "mrsa",
+ "name": "MRSA",
+ "category": "infectious",
+ "researched_at": "2026-12-10T07:03:03.716Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "MRSA",
+   "url": "https://medlineplus.gov/mrsa.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2025-12-07T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 5743,
+   "content_hash": "2871c29da79b539f",
+   "published": "2025-12-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "MRSA",
+   "url": "https://www.nhs.uk/conditions/mrsa/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-10-08T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 4630,
+   "content_hash": "ea3480fc2e5bbc3d",
+   "published": "2026-10-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "About MRSA",
+   "url": "https://www.cdc.gov/mrsa/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-11-23T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 7032,
+   "content_hash": "2f9e6eac5912b408",
+   "published": "2026-11-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Staph infection",
+   "url": "https://www.nhs.uk/conditions/staphylococcal-infections/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4006,
+   "content_hash": "7001ed2d45e4eead",
+   "published": "2025-02-11",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "MRSA stands for methicillin-resistant Staphylococcus aureus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "MRSA is a type of staph bacteria that resists several common antibiotics.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staph bacteria, including MRSA, often live harmlessly on the skin or in the nose.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people who carry these bacteria on their skin have no problems from them.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacteria usually only cause an infection when they get into the skin or body.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MRSA infections can be serious.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone can get an MRSA infection, though some groups are at higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people who carry MRSA go on to develop an MRSA infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [],
+  "types": [
+   {
+    "claim": "MRSA infections can happen both in healthcare settings and in the wider community.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hospital-associated MRSA affects people in healthcare settings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Community-associated MRSA affects people with close skin-to-skin contact, such as athletes in contact sports.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staph skin infections include boils, abscesses, cellulitis, impetigo and styes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "MRSA mainly spreads by touching an infected person or things that have touched infected skin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Close skin-to-skin contact with others can spread the bacteria.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact with infected wounds can spread MRSA.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staph bacteria can spread through shared items such as towels or toothbrushes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Spread through coughs and sneezes is possible but less common.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Broken skin, such as a cut, scrape, bite or wound, is a common place for infection to start.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Hospital stays or living in a care home raise the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having surgery or a medical device placed in the body raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Athletes who have close contact with others are at higher risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, for example from HIV or chemotherapy, raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious burns, wounds or other skin damage raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Daycare and school students and military personnel in barracks are at higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who inject drugs are at higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crowded and unhygienic places increase the risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A skin infection often shows up as a bump or infected area on the skin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The infected skin is often painful.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The infected area is often swollen.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may feel warm or hot to the touch.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may look red.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness may be harder to see on brown or black skin.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area may leak pus or other fluid.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fever can occur with the infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms depend on which part of the body is infected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If the infection spreads to the blood or lungs, it can cause breathing difficulty, dizziness and confusion.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An MRSA skin infection is sometimes mistaken for a spider bite.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Confusion, slurred speech or not making sense needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing, breathlessness or very fast breathing needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blue, grey, pale or blotchy skin, lips or tongue needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when a glass is pressed on it needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "You cannot tell by looking at the skin whether an infection is MRSA.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sample must be tested in a laboratory to confirm MRSA.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Before planned surgery, swabs from the nose, mouth, armpits, groin or broken skin may be used to screen for MRSA.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics are used to treat MRSA and other staph infections.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Although MRSA resists several antibiotics, some antibiotics still work against it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some infections need a procedure or surgery to drain pus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mild infections can be treated with antibiotic tablets.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "More serious infections may need antibiotics by injection or a drip in hospital.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "How long treatment lasts depends on how serious the infection is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A healthcare provider decides which treatment is best.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People found to carry MRSA before surgery are given a special nasal cream or spray, body wash and shampoo.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Good hygiene, including washing your hands often, lowers the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep cuts and scrapes clean and covered until they heal.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not share towels, washcloths, razors or similar personal items.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid contact with other people's wounds or bandages.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wash soiled sheets, towels and clothes in hot water with bleach and dry them on a hot setting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In hospitals and care homes, infection control and hand cleaning help stop MRSA spreading.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not pick at or pop a bump or sore.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bathing or showering daily and using disposable tissues can help lower spread.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The infection can spread into the bloodstream.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MRSA can cause lung infections such as pneumonia.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "MRSA can cause infections at surgical wounds.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated MRSA infections can lead to sepsis, the body's extreme reaction to infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated MRSA infections can cause death.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An abscess, or build-up of pus, may need surgery to drain it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staph bacteria can occasionally cause toxic shock syndrome.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "See a healthcare provider if a wound or skin area looks infected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact a healthcare provider promptly if there is fever or the area does not improve within about two days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cover the area with clean, dry bandages until you can be seen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A painful, swollen, red or warm cut that leaks pus needs an urgent appointment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice if a staph infection is getting worse, spreading fast, lasting over a week or keeps coming back.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with a weakened immune system should seek urgent advice for a suspected staph infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number if someone is confused, struggling to breathe, has discoloured skin or a rash that does not fade.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is MRSA?",
+   "claim": "MRSA is a type of staph bacteria that resists several common antibiotics.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How does MRSA spread?",
+   "claim": "It mainly spreads through touching an infected person, their wounds or things they have touched.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can MRSA be treated?",
+   "claim": "Yes, some antibiotics still work against MRSA, and some infections also need draining.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I tell by looking whether a skin infection is MRSA?",
+   "claim": "No, a laboratory test of a sample is needed to confirm MRSA.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Need for treatment",
+   "detail": "S4 (general staph page) says staph infections usually get better on their own, while S2 says an MRSA infection inside the body needs immediate antibiotic treatment; the pages cover different scopes rather than directly disagreeing.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives long-term outlook or daily living advice for people who have had MRSA.",
+  "No page describes how MRSA develops resistance to antibiotics.",
+  "No page mentions India or South Asia, so there is no India-specific context.",
+  "S1 is mostly a list of links; only its short summary was used. S4 covers staph infections in general, and its facts are used only where they apply to staph including MRSA.",
+  "Navigation, reference lists and contact boilerplate were ignored."
+ ],
+ "aliases": [
+  "methicillin-resistant Staphylococcus aureus",
+  "staph infection (MRSA is one type)"
+ ],
+ "stats": {
+  "claims": 74,
+  "multi_source": 32
+ }
+}

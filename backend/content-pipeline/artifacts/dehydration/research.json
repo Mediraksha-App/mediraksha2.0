@@ -1,0 +1,873 @@
+{
+ "slug": "dehydration",
+ "name": "Dehydration",
+ "category": "endocrine",
+ "researched_at": "2026-12-10T07:30:25.644Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Dehydration",
+   "url": "https://medlineplus.gov/dehydration.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2023-12-28T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 6660,
+   "content_hash": "eb543e84aa150c22",
+   "published": "2023-12-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Dehydration",
+   "url": "https://www.nhs.uk/conditions/dehydration/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-04-30T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 5381,
+   "content_hash": "71ce5d3d9d4a032b",
+   "published": "2026-05-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Diarrhoea and vomiting caused by gastroenteritis in under 5s: Recommendations (NICE CG84)",
+   "url": "https://www.nice.org.uk/guidance/cg84/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 18663,
+   "content_hash": "762336c768c4db78",
+   "published": "2009-04-22",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Diarrhoeal disease (WHO fact sheet)",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 13356,
+   "content_hash": "d9a33bf71b58cbc4",
+   "published": "2024-03-07",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Dehydration happens when the body loses more fluid than it takes in and the losses are not replaced.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Without enough fluid, the body cannot work properly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dehydration can worsen and become serious, and severe cases can threaten life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dehydration is the most serious danger that diarrhoea poses.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Body salts called electrolytes are lost along with water, so both need replacing.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "During diarrhoea, water and salts are lost through stools, vomit, sweat, urine and breathing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Electrolytes are charged minerals, such as sodium and potassium, that help keep the body's fluids in balance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people lose their sense of thirst as they get older and so drink too little.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Dehydration is graded from mild to severe depending on how many warning signs are present.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO sorts dehydration into three levels: no dehydration, some dehydration and severe dehydration.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "NICE uses three bands for young children: no detectable dehydration, clinical dehydration and clinical shock.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A form with a high blood sodium level can cause jittery movements, stiff muscles, fits or drowsiness in young children.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Diarrhoea and vomiting are common causes of dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sweating a lot, for example during exercise, can lead to dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fever or high temperature can cause dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Passing large amounts of urine, sometimes because of medicines or illness, can cause dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not drinking enough water or other fluids can cause dehydration.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spending too long in the sun or a hot place can cause dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol can cause dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diarrhoea is usually caused by bacteria, viruses or parasites spread through dirty water, unsafe food or poor hygiene.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies and young children are at higher risk of dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older adults are at higher risk of dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having diabetes makes dehydration more likely.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other long-term conditions, such as cystic fibrosis or kidney problems, raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking medicines that make you pee or sweat more raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exercising or working outdoors in hot weather raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who rely on others to give them drinks are more at risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young babies, especially the youngest infants and those born at a low weight, are at greater risk during stomach bugs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children who have had many bouts of diarrhoea or vomiting recently are at greater risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies who stop breastfeeding while ill, or children who cannot keep down extra fluids, are at greater risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Malnourished children face a higher risk from diarrhoeal illness and dehydration.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with weak immunity, including those living with HIV, are most at risk of life-threatening diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Feeling very thirsty is a common sign of dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A dry mouth, lips or tongue is a sign of dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Peeing less often than usual is a sign of dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dark, strong-smelling urine can be a sign of dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling tired is a sign of dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling dizzy or light-headed is a sign of dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache can occur with dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dry skin can occur in adults who are dehydrated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sunken eyes are a sign of dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies may cry with few or no tears.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies may have fewer wet nappies than usual.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A baby may have a sunken soft spot on the top of the head.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A dehydrated child may be drowsy, irritable or restless.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin that is slow to return after being pinched is a sign of dehydration.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In young children, pale or mottled skin and cold hands and feet may point to dehydration.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Confusion with signs of dehydration needs urgent help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fainting or not passing any urine needs medical help right away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A fast heartbeat or fast breathing can be a sign of serious dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being very sleepy, hard to wake or less responsive is a warning sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pale, blue, grey or blotchy skin, lips or tongue can signal shock.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin or hands and feet that feel cold can signal shock.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing with dehydration needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being unable to drink, or drinking poorly, is a sign of severe dehydration.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health professional will examine you, check vital signs and ask about symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests can check salt levels such as sodium and potassium and how the kidneys are working.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urine tests can check for dehydration and its cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In young children, dehydration is mainly judged from symptoms and signs, and blood tests are not done routinely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Health workers rate how dehydrated someone is by counting signs such as sunken eyes and slow skin pinch.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment means replacing the fluids and salts the body has lost.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mild dehydration can often be treated by drinking more fluids such as water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution is used to replace lost water and salts.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution is a powder mixed with clean water and contains salt and sugar.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution can be bought without a prescription, and a pharmacist can advise which one suits.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sports drinks may help replace lost electrolytes, but some contain a lot of sugar.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you feel sick, start with small, frequent sips and slowly drink more.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid drinks with caffeine while dehydrated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid alcohol because it makes dehydration worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe dehydration or shock is treated with fluids through a drip in hospital.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep breastfeeding or giving milk feeds to a baby during the illness.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not give young children fruit juice or fizzy drinks, as these can worsen diarrhoea.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not make baby formula weaker than usual.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Once rehydrated, children should go back to their usual food.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If a child cannot drink rehydration solution, it can be given through a tube in the nose.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Zinc supplements can shorten an episode of diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines to stop diarrhoea are not advised for young children with stomach bugs, and antibiotics are not routinely needed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Drinking fluids regularly through the day helps prevent dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drink more in hot weather or when exercising or working outside.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drink extra fluids when you are unwell, such as with vomiting or diarrhoea.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Water and drinks without added sugar are good choices.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking enough to keep your urine pale is a useful guide.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fluid needs differ between people, so ask a health professional how much you should drink.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Help someone you care for by offering drinks at meals and watery foods such as soup or melon, and keeping fluids within reach.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young children and older adults should be given plenty of fluids.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hand washing with soap helps stop the spread of diarrhoeal infections.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Safe drinking water, good sanitation, rotavirus vaccination and exclusive breastfeeding in early infancy help prevent diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with a stomach bug who are at higher risk may be offered rehydration solution as an extra drink.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Shock is a serious complication of dehydration.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diarrhoea and malnutrition feed each other, with each episode worsening a child's nutrition.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Once dehydration has been treated, keep a child's fluid levels up with small drinks given often.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most children with a stomach bug can be cared for safely at home.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If dehydration comes back after treatment, oral rehydration should be restarted.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Continuing nutritious food, including breast milk, during and after diarrhoea helps break the cycle of malnutrition.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help right away if dehydration comes with confusion, fainting, no urine or a fast heartbeat or breathing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor urgently if you feel unusually tired, stay dizzy when standing or are peeing much less than normal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact a health professional if a child shows signs of dehydration.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek advice if a child refuses rehydration solution or keeps vomiting.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood in the stool or long-lasting diarrhoea should be checked by a health professional.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs of shock, such as cold or blotchy skin, confusion or being very hard to wake, need emergency care via your local emergency number (112 in India).",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the best drink for dehydration?",
+   "claim": "Oral rehydration solution replaces both lost water and salts; for mild cases, drinking more water may be enough.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Who is most at risk of dehydration?",
+   "claim": "Babies, young children and older adults are at higher risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I keep breastfeeding a baby with diarrhoea?",
+   "claim": "Yes, keep breastfeeding or giving milk feeds during the illness.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What are early signs of dehydration?",
+   "claim": "Thirst, a dry mouth, dark urine, peeing less and feeling tired or dizzy.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Scope of pages",
+   "detail": "S3 (NICE CG84) covers only children under five with gastroenteritis and is aimed at clinicians; S4 (WHO) is about diarrhoeal disease and covers dehydration only as its main complication; S1 and S2 cover dehydration from any cause. Facts from S3 and S4 apply to those settings.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Severity grading",
+   "detail": "WHO grades dehydration as none, some or severe by counting signs, while NICE uses no detectable dehydration, clinical dehydration and clinical shock with red-flag signs.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Food during rehydration",
+   "detail": "NICE advises no solid food while a clinically dehydrated child is being rehydrated, while WHO advises continuing nutrient-rich food during an episode and NHS advises giving small children their usual diet once treated.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Other drinks during rehydration",
+   "detail": "NICE advises not routinely giving fluids other than rehydration solution during rehydration, while NHS suggests small sips of extra water for formula-fed or weaned babies when keeping a child hydrated.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Sports drinks",
+   "detail": "S1 says sports drinks may help replace electrolytes, while S2 and S3 advise against fizzy drinks and fruit juice for young children with diarrhoea.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Age of guidance",
+   "detail": "S3 was published in 2009, much older than the other pages.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India or South Asia directly; the WHO page has only a photo caption from Pakistan.",
+  "Long-term outlook after dehydration in adults is not described.",
+  "Adult-specific emergency criteria are given only by S1 and S2; S3 and S4 focus on children and diarrhoea.",
+  "Prescribing and fluid-volume details in NICE guidance were left out as clinician-level detail.",
+  "No page explains recovery time from dehydration itself."
+ ],
+ "aliases": [
+  "clinical dehydration",
+  "hypernatraemic dehydration",
+  "fluid loss"
+ ],
+ "stats": {
+  "claims": 100,
+  "multi_source": 55
+ }
+}

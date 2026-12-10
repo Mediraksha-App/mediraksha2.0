@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Most sudden back pain goes away by itself, though it may take a while.\" - the added \"may take a while\" is not in the notes.",
+   "fix": "Drop \"though it may take a while\" or say it usually lasts days to a few weeks."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The sentence \"Over-the-counter pain relievers and rest can help.\" is merged into the surgery bullet.",
+   "fix": "Put it on its own line or as a separate bullet."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"A nerve root is where a nerve leaves the spine\" is a gloss not in the notes (accurate, but check).",
+   "fix": "Keep if accurate or remove."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article follows the notes closely, states the chronic-pain definition difference honestly and lists only the injury sign as urgent; only minor wording issues.",
+ "reviewed_at": "2026-12-09T18:00:19.505Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

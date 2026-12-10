@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The risk list turns 'males are affected more often' and 'disasters can lead to a rise in injuries' into personal risk factors. This is acceptable but slightly reframes population statements.",
+   "fix": "Use 'Spinal cord injury is more common in males, and rises after disasters such as earthquakes and during conflicts.'"
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"No specific tests, such as scans, are described for confirming this injury\" (and the similar warning-signs line) reads as meta wording.",
+   "fix": "Drop the sentence and keep 'Anyone with a possible spine injury needs to be assessed by a doctor.' For the warning-signs line, keep only the emergency-number and regular-care advice."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"What a person notices depends on where the injury is and how severe it is\": the note says the amount of function lost depends on severity and location, not everything a person notices.",
+   "fix": "Use 'How much function is affected depends on...'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The claims are faithful to the notes (mostly a single WHO page), and the article invents no warning signs, tests or treatments. The emergency-call line for a possible spine injury is consistent with the notes on fast pre-hospital care, so only minor wording fixes are needed.",
+ "reviewed_at": "2026-12-10T06:04:49.683Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,960 @@
+{
+ "slug": "herpes-simplex",
+ "name": "Herpes simplex",
+ "category": "infectious",
+ "researched_at": "2026-12-09T17:51:21.305Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Herpes simplex virus",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 15491,
+   "content_hash": "a03e9a51862eb56c",
+   "published": "2025-05-30",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Cold sores",
+   "url": "https://www.nhs.uk/conditions/cold-sores/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4716,
+   "content_hash": "0fa3e68932c545d1",
+   "published": "2024-02-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Cold Sores",
+   "url": "https://medlineplus.gov/coldsores.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4429,
+   "content_hash": "b928e845e95f22c8",
+   "published": "2025-05-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Genital herpes",
+   "url": "https://www.nhs.uk/conditions/genital-herpes/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8409,
+   "content_hash": "6a64b76d96e7083d",
+   "published": "2023-06-27",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Herpes simplex is a common viral infection that can cause painful blisters or ulcers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There are two types of the virus, called type 1 and type 2.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Herpes can be treated but not cured.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people have no symptoms or only mild ones.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people do not know they carry the virus and can pass it on without realising.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The virus mainly spreads through skin-to-skin contact.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital herpes is a sexually transmitted infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most adults have been infected with type 1.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Recurring symptoms can be distressing, and genital herpes can be stigmatizing and affect sexual relationships.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cold sores are common and are also called fever blisters or oral herpes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "After infection the virus stays in the body for life.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus lives in nerve cells and switches between inactive and active states.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In genital herpes the virus stays in a nearby nerve and causes blisters in the same area, not elsewhere in the body.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Illness or fever can reactivate the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sun exposure or ultraviolet light can reactivate the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Menstrual periods can reactivate the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Emotional stress, injury and surgery can reactivate the virus.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A weakened immune system can trigger outbreaks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Friction, smoking and alcohol are also listed as triggers for genital outbreaks.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Type 1 mostly spreads by oral contact and causes cold sores in or around the mouth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Type 1 can also cause genital herpes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Type 2 spreads by sexual contact and mainly causes genital herpes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold sores are not the same as canker sores, which are not contagious.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neonatal herpes is herpes passed to a baby during delivery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Cold sores are caused by the herpes simplex virus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital herpes is caused by the herpes simplex virus.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people are first infected in childhood through close skin contact such as kissing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genital herpes passes on through vaginal, anal and oral sex.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus can pass on when skin looks normal and when there are no symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Risk of passing it on is greatest when sores are active.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cold sore touching the genitals can cause genital herpes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital herpes can also pass on through fingers or shared sex toys.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital herpes does not pass on through towels, swimming pools, saunas or toilet seats.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely, herpes passes from mother to baby during delivery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Someone who already has type 1 cannot be reinfected with type 1 but can still get type 2.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Type 2 infects women almost twice as often as men.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Sexual contact with an infected partner raises the risk of genital herpes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The risk of passing on genital herpes is higher in the early months of infection and rare after a couple of years.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A weakened immune system leads to more serious herpes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Type 2 infection raises the risk of catching HIV about three-fold.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genital herpes becomes more common with age, but most new infections are in adolescents and young adults.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Catching genital herpes for the first time late in pregnancy carries the highest risk for the baby.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people with herpes have no symptoms or only mild ones.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Typical symptoms are painful blisters or ulcers that can come back.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms often begin with tingling, itching or burning where sores will appear.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cold sores show as blisters or open sores in or around the mouth or lips.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold sore blisters are small, fluid-filled and painful, and they burst and crust over.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inside the mouth, cold sores usually appear on the gums or roof of the mouth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital herpes causes bumps, blisters or open sores around the genitals or anus.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital sores can also appear on the thighs or buttocks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital herpes can bring pain when passing urine and unusual discharge.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The first outbreak can bring fever, body aches, headache and swollen lymph nodes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oral herpes at first infection can also cause a sore throat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Repeat outbreaks are usually shorter and milder than the first.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cold sore usually clears on its own within about ten days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cold sores normally go away on their own in a few weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital herpes symptoms clear up by themselves but can come back.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital blisters can appear weeks, months or even years after infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Genital herpes is tested by taking fluid from a blister or sore with a small swab.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The swab test cannot be done without visible blisters or sores.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The test cannot tell how long someone has had herpes or who passed it on.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The clinician asks about symptoms and sexual partners.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with symptoms suggestive of genital herpes should be offered HIV testing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A spot or boil, a mouth ulcer, or impetigo can look like a cold sore.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Medicines can ease herpes symptoms but cannot cure the infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines can shorten outbreaks and make them less severe.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antivirals work best when started as soon as symptoms begin.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acyclovir, famciclovir and valacyclovir are commonly used antivirals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antiviral medicine taken regularly can reduce how often outbreaks happen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular antiviral treatment is often recommended for people with very painful or frequent outbreaks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular antiviral treatment can also lower the chance of giving herpes to a partner.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paracetamol (acetaminophen) or ibuprofen can ease the pain of sores.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Numbing creams or ointments can ease the pain of sores.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest creams for pain, antiviral creams, and patches that protect cold sores.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Electronic devices that use light or lasers for cold sores have little evidence that they work.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe antiviral tablets for cold sores that are very large, painful or keep coming back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cold drinks or frozen treats can soothe oral herpes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A cold pack wrapped in cloth can soothe genital pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sitting in a warm bath without soap can help genital herpes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Loose clothing is better than tight clothing for genital herpes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping the genital area clean with plain or salt water helps stop blisters becoming infected.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most genital outbreaks settle on their own, so treatment may not always be needed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be given to children for cold sore pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cold sores can be left alone and should not be touched, except to apply cream.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnant women with genital herpes may be offered antiviral treatment later in pregnancy to lower the risk to the baby.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A caesarean birth may be offered depending on circumstances.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Using a condom every time lowers the chance of spreading genital herpes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Condoms do not fully protect because the virus can pass through skin the condom does not cover.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid sex when there are sores or when an outbreak is coming.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell your partner that you have herpes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not share items that touched saliva during a cold sore.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid kissing and oral sex while a cold sore is present.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash hands with soap and water after touching a cold sore.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not share sex toys, or wash them and cover them with a condom.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sunblock lip balm and avoiding too much sun can lower the chance of cold sores returning.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding sunbeds can help avoid triggering a cold sore.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Male circumcision gives partial lifelong protection against type 2.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Neonatal herpes is rare but serious and can lead to lasting nerve damage or death.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Kissing a baby while you have a cold sore can lead to neonatal herpes, which is very dangerous for newborns.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most babies with neonatal herpes recover with treatment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with HIV or weakened immunity can get more severe symptoms and more frequent outbreaks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely, herpes can cause brain infection or eye infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Herpes can make sexual relationships harder because of stigma.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Over time outbreaks tend to become less frequent and less severe.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people with genital herpes never have outbreaks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Knowing and avoiding personal triggers helps lower recurrences.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnant women who had genital herpes before pregnancy can usually expect a healthy baby and a vaginal delivery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The herpes virus stays in the body for life even when there are no symptoms.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a cold sore has not begun to heal within about ten days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a cold sore is very large or painful, or you are unsure it is a cold sore.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if swollen, painful gums and mouth sores appear with the cold sore.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Newborns, pregnant women and people with weakened immunity may be sent to hospital for advice or treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go to a sexual health clinic as soon as possible if you have genital herpes symptoms, even if you have not had sex for a long time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnant women with genital herpes symptoms should tell their midwife or doctor.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who keep getting outbreaks despite treatment may be referred to a specialist.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can herpes be cured?",
+   "claim": "Herpes cannot be cured, but antiviral medicines can ease and shorten outbreaks.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is a cold sore the same as herpes?",
+   "claim": "Cold sores are caused by the herpes simplex virus, usually type 1.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How do you catch genital herpes?",
+   "claim": "It passes through skin-to-skin contact during vaginal, anal or oral sex, even when no sores are visible.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What triggers herpes outbreaks?",
+   "claim": "Illness, sun exposure, periods, stress, injury and surgery can reactivate the virus.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "When is herpes most contagious?",
+   "claim": "It is most contagious from the first tingling until sores have fully healed.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can you get genital herpes from toilet seats?",
+   "claim": "No, genital herpes does not pass on through toilet seats, towels, pools or saunas.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Can herpes affect a pregnancy?",
+   "claim": "Herpes can pass to a baby at delivery and cause serious neonatal herpes, so doctors should be told.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does a cold sore last?",
+   "claim": "A cold sore usually starts to heal within about ten days.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long a cold sore takes to clear",
+   "detail": "S2 says cold sores usually clear within about ten days, while S3 says they normally go away within a few weeks.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Where the virus stays in the body",
+   "detail": "S2 says the virus stays in the skin for life, while S1 and S4 say it lives in nerve cells.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs; only neonatal herpes and severe disease in weak immunity are described as serious.",
+  "No page names India or South Asia, and the WHO regional menu is navigation only.",
+  "No page covers testing for oral herpes in detail.",
+  "No page describes the long-term outlook beyond outbreaks becoming milder over time.",
+  "No page covers herpes in children beyond cold sore advice."
+ ],
+ "aliases": [
+  "herpes",
+  "HSV",
+  "cold sores",
+  "fever blisters",
+  "oral herpes",
+  "genital herpes",
+  "herpes labialis"
+ ],
+ "stats": {
+  "claims": 115,
+  "multi_source": 55
+ }
+}

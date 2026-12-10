@@ -1,0 +1,471 @@
+{
+ "slug": "peptic-ulcer",
+ "name": "Peptic Ulcer",
+ "category": "digestive",
+ "researched_at": "2026-12-09T17:51:31.267Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Stomach ulcer - NHS",
+   "url": "https://www.nhs.uk/conditions/stomach-ulcer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5188,
+   "content_hash": "11593c0878ef8ea2",
+   "published": "2025-08-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Peptic Ulcer - MedlinePlus",
+   "url": "https://medlineplus.gov/pepticulcer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6458,
+   "content_hash": "ec44ed0892e1b21a",
+   "published": "2024-01-25",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A peptic ulcer is a sore in the lining of the stomach or the first part of the small intestine, called the duodenum.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Peptic ulcers can be serious, but most people recover with treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Peptic ulcers get worse if they are not treated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tummy pain is the main symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Ulcers happen when the acids that help digest food damage the wall of the stomach or duodenum.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress and spicy foods do not cause ulcers but can make them worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Ulcers in the stomach are called gastric or stomach ulcers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ulcers in the first part of the small intestine are called duodenal ulcers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The most common cause is infection with Helicobacter pylori bacteria.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular or long-term use of anti-inflammatory painkillers such as ibuprofen is another cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aspirin is named among the anti-inflammatory medicines that can cause ulcers.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking makes stomach ulcers more common.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The risk of a stomach ulcer increases with age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "H pylori infection raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular use of anti-inflammatory painkillers raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is burning pain in the upper tummy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain is often worse at night, or starts between meals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain may briefly ease after eating or taking antacids.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain can last minutes to hours and may come and go for days or weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other symptoms include indigestion, heartburn, bloating and feeling or being sick.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Vomiting bright red blood or vomit that looks like ground coffee needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood in the poo, or black, sticky, very smelly poo, needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe tummy pain, or a tummy that is painful to touch, needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest pain that starts suddenly needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Worsening pain, lost appetite, feeling full after little food, unplanned weight loss, a lump in the tummy, painful or difficult swallowing, repeated vomiting or constant tiredness need an urgent doctor visit.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Tests for H pylori include a breath test, a stool test and a blood test.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may look inside the stomach with a camera tube (endoscopy or gastroscopy).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An x-ray can also be used to look at the stomach and duodenum.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor may weigh you and feel your tummy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests may be done after treatment to check it has worked.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on what is causing the ulcer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics are used to kill H pylori.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines that reduce stomach acid, such as proton pump inhibitors, are used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment usually lasts from about one week to two months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If symptoms come back, see a doctor, as a different medicine or a longer course may be needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines that may be making symptoms worse may be stopped or changed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antacids and milk cannot heal peptic ulcers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not smoking and avoiding alcohol can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Help with stress, anxiety and depression may be suggested because they can worsen symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed if ulcers do not heal.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Eating smaller meals and finishing the evening meal a few hours before bed can help ease symptoms and lower the chance of the ulcer returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping to a healthy weight and managing stress are advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not take anti-inflammatory painkillers without speaking to a doctor first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid foods and drinks that trigger symptoms, such as fatty or spicy foods, coffee and chocolate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not smoke and do not drink too much alcohol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "An untreated ulcer can lead to serious, possibly life-threatening problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ulcers can bleed from the stomach or intestine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bleeding can lead to a lack of iron, called iron deficiency anaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An ulcer can make a hole in the stomach, which can cause a serious tummy infection called peritonitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated H pylori infection raises the risk of stomach cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "After seeing a doctor, daily habits such as smaller meals, stress management and avoiding triggers can ease symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Free NHS tools exist to help with weight, activity, quitting smoking and drinking less.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if indigestion does not go away with treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if tummy pain keeps coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask for an urgent appointment if tummy pain is getting worse or does not go away, together with warning signs such as weight loss or repeated vomiting.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes a peptic ulcer?",
+   "claim": "Most are caused by H pylori infection or long-term use of anti-inflammatory painkillers.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does stress cause ulcers?",
+   "claim": "Stress and spicy foods do not cause ulcers but can make them worse.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can antacids or milk heal an ulcer?",
+   "claim": "No, antacids and milk cannot heal peptic ulcers.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is an ulcer diagnosed?",
+   "claim": "Breath, stool or blood tests for H pylori, and sometimes a camera test of the stomach.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the treatment?",
+   "claim": "Antibiotics for H pylori and medicines that reduce stomach acid.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "How H pylori spreads is not described.",
+  "How common peptic ulcers are is not stated.",
+  "Long-term outlook after healing is not described beyond tests and possible recurrence.",
+  "No India or South Asia context is named.",
+  "How to prevent a first ulcer is not described beyond lifestyle advice."
+ ],
+ "aliases": [
+  "stomach ulcer",
+  "gastric ulcer",
+  "duodenal ulcer",
+  "ulcer"
+ ],
+ "stats": {
+  "claims": 55,
+  "multi_source": 17
+ }
+}

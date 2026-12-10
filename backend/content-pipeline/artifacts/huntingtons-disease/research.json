@@ -1,0 +1,501 @@
+{
+ "slug": "huntingtons-disease",
+ "name": "Huntington's disease",
+ "category": "neurological",
+ "researched_at": "2026-12-05T09:00:22.432Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Huntington's Disease",
+   "url": "https://medlineplus.gov/huntingtonsdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 4903,
+   "content_hash": "8cdc7612bfd0e6a1",
+   "published": "2025-11-18",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Huntington's disease",
+   "url": "https://www.nhs.uk/conditions/huntingtons-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 6412,
+   "content_hash": "ec92a5eaa316d89f",
+   "published": "2025-03-13",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Huntington's disease (HD) is an inherited disease that causes certain nerve cells in the brain to waste away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It affects movement, thinking and mood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It gets worse over time and cannot currently be cured.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are treatments that help with symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It slowly worsens and affects how long a person will live.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people live for many years after symptoms start.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The altered gene damages certain areas of the brain, affecting movement, memory and thinking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People are born with the defective gene, but symptoms usually do not appear until middle age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with the altered gene may have no symptoms for many years but eventually develops the disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A juvenile onset form of HD exists.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start in adults aged 30 to 50 but can happen at any age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A related condition called Huntington's disease-like is listed separately.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "HD is caused by an altered gene passed from a parent to a child.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is an inherited genetic condition.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "If one parent has HD, a child has a 50% chance of getting it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It affects people who have a parent with the condition.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early symptoms may include uncontrolled movements, clumsiness and balance problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early symptoms can include difficulty concentrating and planning tasks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Memory problems can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low mood, depression and anxiety can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Behaviour and personality changes, such as becoming irritable or impulsive, can occur and are sometimes easier for others to notice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small twitching or jerking movements called chorea can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clumsiness and difficulty controlling muscles can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms develop slowly and get worse over several years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Later, HD can take away the ability to walk, talk and swallow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Later stages can include difficulty swallowing and speaking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight loss, muscle stiffness and slower, harder movement occur in later stages.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mood and personality changes may become more severe later.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people stop recognising family members, while others stay aware and can express emotions.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A blood test can show whether you have the HD gene and will develop the disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A GP refers people with symptoms to a neurologist for tests and treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A genetic test can be chosen if a parent has HD or you have symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "You usually need to be 18 or older for the genetic test.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having the test is a personal choice, and some people choose not to be tested, especially without symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic counselling helps weigh the risks and benefits of testing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can help manage some symptoms but cannot slow or stop the disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The aim of treatment is to help manage symptoms and stay comfortable and independent as long as possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A team of healthcare professionals creates a care plan.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antidepressants and talking therapies such as CBT may be offered for depression.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can help with mood and behaviour changes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can help with twitching and jerking (chorea).",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Physiotherapy helps with movement problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Occupational therapy helps with daily activities.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speech and language therapy may be offered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic counselling helps understand a diagnosis and how family may be affected.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "HD cannot currently be prevented.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Swallowing problems can develop.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eventually support with daily living is needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Depression and anxiety can develop.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "How HD affects a person depends on their symptoms and how quickly they worsen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people live many years after symptoms begin but eventually need daily living support.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "HD or having a parent with it can affect planning for the future and starting a family.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support for wellbeing, mental health and physical symptoms is offered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Social care and support options are available for daily living help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support groups, local or online, and national charities can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long term care is a topic of its own.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a GP if you think you could have HD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if a parent has HD and you want to know your risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If worried about someone else, encourage them to see a GP and offer to go along.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many symptoms are common and have other causes, so getting checked matters.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is Huntington's disease?",
+   "claim": "An inherited disease that wastes away certain brain nerve cells.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is Huntington's disease curable?",
+   "claim": "No, there is no cure.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the chance of inheriting it?",
+   "claim": "A 50% chance if one parent has it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When do symptoms start?",
+   "claim": "Usually between age 30 and 50.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "By a genetic blood test and specialist assessment.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "No, not currently.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "Urgent warning signs",
+  "Life expectancy figures"
+ ],
+ "aliases": [
+  "HD",
+  "Huntington's chorea",
+  "Huntington disease"
+ ],
+ "stats": {
+  "claims": 61,
+  "multi_source": 7
+ }
+}

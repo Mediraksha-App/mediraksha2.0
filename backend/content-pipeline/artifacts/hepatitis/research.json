@@ -1,0 +1,586 @@
+{
+ "slug": "hepatitis",
+ "name": "Hepatitis",
+ "category": "digestive",
+ "researched_at": "2026-12-05T09:00:22.003Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hepatitis",
+   "url": "https://medlineplus.gov/hepatitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 9058,
+   "content_hash": "310fce166889c3b4",
+   "published": "2023-10-20",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Hepatitis",
+   "url": "https://www.nhs.uk/conditions/hepatitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 5496,
+   "content_hash": "453f0f939c7374d7",
+   "published": "2025-12-31",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hepatitis is inflammation of the liver.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inflammation and damage can affect how well the liver works.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hepatitis can be acute (short-term) or chronic (long-term).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some types cause only acute infection while others cause both acute and chronic infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some types can lead to serious problems if not treated.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Viral hepatitis is the most common type.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Inflammation is swelling that occurs when tissues are injured or infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In autoimmune hepatitis the immune system attacks the liver.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-standing hepatitis can scar the liver, causing permanent damage.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Viral hepatitis is caused by hepatitis viruses A, B, C, D and E.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcoholic hepatitis is caused by heavy alcohol use over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Toxic hepatitis is caused by certain poisons, chemicals, medicines or supplements.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Autoimmune hepatitis is a chronic type where the immune system attacks the liver.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcoholic hepatitis is a stage of alcohol-related liver disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Only people who have hepatitis B can get hepatitis D.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Different types have different causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The most common cause is infection with a hepatitis virus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hepatitis A and E usually spread through food or water contaminated with an infected person's stool.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hepatitis E can also come from undercooked pork, deer or shellfish.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hepatitis B, C and D spread through contact with infected blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hepatitis B and D may also spread through other body fluids.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spread can happen via shared needles or unprotected sex.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infection can also pass during birth or via a blood transfusion.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sharing razor blades or toothbrushes or poorly cleaned tattoo or piercing equipment can spread infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other infections such as glandular fever and cytomegalovirus can cause hepatitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol, poisonous mushrooms and some medicines such as statins and NSAIDs can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Non-alcoholic fatty liver disease and haemochromatosis can cause hepatitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The cause of autoimmune hepatitis is not known, but genetics and environment may play a role.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Autoimmune hepatitis cannot be caught or spread.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Risks differ between types of hepatitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unprotected sex raises risk for most viral types.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sharing needles raises risk of blood-borne types.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking a lot over a long time raises risk of alcoholic hepatitis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Autoimmune hepatitis is more common in women and people with another autoimmune condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hepatitis E can make people seriously ill if they are pregnant or have a weakened immune system.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Some people have no symptoms and do not know they are infected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms may include fever, fatigue, loss of appetite, nausea or vomiting and abdominal pain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dark urine and pale or clay-coloured stools can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joint pain can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Jaundice, yellowing of skin and eyes, can occur and may be less noticeable on brown or black skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Itchy skin can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain in the upper tummy under the right ribs can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acute symptoms start between 2 weeks and 6 months after infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic infection may cause no symptoms until many years later.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually last 1 to 3 weeks but can last longer or return.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Flu-like symptoms, diarrhoea and sickness may occur for 5 to 7 days before main symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hepatitis C symptoms often appear only months or years after infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "The provider asks about symptoms and medical history and does a physical exam.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests, including tests for viral hepatitis, are likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Imaging such as ultrasound, CT or MRI might be done.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A liver biopsy may be needed for a clear diagnosis and to check damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Liver function and hepatitis panel blood tests are listed among tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type and whether it is acute or chronic.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acute viral hepatitis often goes away on its own with rest and fluids.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hepatitis A and E usually get better without treatment for the virus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some cases are more serious and need hospital treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Different medicines treat the different chronic types.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antiviral medicine can treat or control infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicine to calm the immune system is used for some types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes like drinking less alcohol or keeping a healthy weight can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with alcoholic hepatitis need to stop drinking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A liver transplant may be needed if the liver is seriously damaged, or if failure or cancer develops.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Prevention depends on the type of hepatitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccines exist for hepatitis A and B.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not drinking too much alcohol prevents alcoholic hepatitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Autoimmune hepatitis cannot be prevented.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Chronic hepatitis can lead to cirrhosis, liver failure and liver cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early diagnosis and treatment of chronic hepatitis may prevent these complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Short-term hepatitis usually has no serious complications but full recovery can take months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term or untreated hepatitis can cause serious problems, including other cancers.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery from acute hepatitis can take several months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resting and drinking enough fluids helps during acute illness.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek medical help if you think you have hepatitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An urgent GP appointment is advised if hepatitis is suspected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children under 5 with suspected hepatitis need urgent help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is hepatitis?",
+   "claim": "Hepatitis is inflammation of the liver, often due to a virus or heavy alcohol use.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can hepatitis be prevented?",
+   "claim": "Vaccines exist for hepatitis A and B and limiting alcohol prevents alcoholic hepatitis.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can you have hepatitis without symptoms?",
+   "claim": "Many people have no symptoms or only develop them long after infection.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How does hepatitis spread?",
+   "claim": "Types A and E spread through contaminated food or water, and B, C and D through blood or body fluids.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "Emergency warning signs beyond seeking urgent appointment",
+  "Hepatitis vaccine schedules"
+ ],
+ "aliases": [
+  "liver inflammation"
+ ],
+ "stats": {
+  "claims": 75,
+  "multi_source": 24
+ }
+}

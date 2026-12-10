@@ -1,0 +1,935 @@
+{
+ "slug": "schizophrenia",
+ "name": "Schizophrenia",
+ "category": "mental-health",
+ "researched_at": "2026-12-09T17:51:32.504Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Schizophrenia",
+   "url": "https://www.nhs.uk/mental-health/conditions/schizophrenia/overview/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 30000,
+   "content_hash": "7f405edc957f3bbf",
+   "published": "2023-04-13",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Schizophrenia",
+   "url": "https://medlineplus.gov/schizophrenia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5680,
+   "content_hash": "71ca0b1ae2640319",
+   "published": "2025-05-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Schizophrenia",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/schizophrenia",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13248,
+   "content_hash": "583d8a546f1106db",
+   "published": "2026-09-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Psychosis",
+   "url": "https://www.nhs.uk/mental-health/conditions/psychosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 29275,
+   "content_hash": "b8f2a50dce761357",
+   "published": "2023-09-05",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Schizophrenia is a long-term mental health condition that causes a range of psychological symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors often describe it as a type of psychosis, where a person may not tell their own thoughts from reality.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Psychosis means losing some contact with reality, such as hallucinations, delusions and confused thinking.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with schizophrenia do not have a split personality.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It does not usually make someone violent.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can cause major disruption to personal, family, social, school and work life.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It affects roughly one in three hundred people worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is less common than many other mental disorders.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people recover, although symptoms may return in relapses.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "At least one third of people achieve complete remission of symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have symptoms that worsen and ease through life, while others have gradual worsening over time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with schizophrenia die about nine years earlier than the general population, often from physical illnesses.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stigma and discrimination against people with schizophrenia are common.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stigma can limit access to health care, education, housing and work.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Brain scan studies show changes in the speech area when a person hears voices, as if the brain mistakes thoughts for real voices.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Subtle differences in brain structure have been seen, though not in everyone with the condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with schizophrenia may have different amounts of certain brain chemicals called neurotransmitters.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines that lower dopamine can help symptoms, which suggests neurotransmitters play a role.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Psychosis may be linked to increased neurotransmitter activity such as dopamine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Brain chemistry may play a role in schizophrenia.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Symptoms are grouped as positive, negative and cognitive.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Positive or psychotic symptoms are changes in thoughts or behaviour, such as hallucinations and delusions.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Negative symptoms involve withdrawing, showing little emotion and difficulty functioning normally.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cognitive symptoms affect thinking, such as attention, memory, decisions and using information.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute episodes with severe symptoms alternate with periods of few or no symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bipolar disorder and schizoaffective disorder are related illnesses that a psychiatrist may consider.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Schizoaffective disorder has symptoms similar to both schizophrenia and bipolar disorder.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is unknown.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genes and environment interact, and most experts think a mix of genetic and environmental factors is responsible.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stressful life events can trigger the condition in someone who is already vulnerable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Psychosocial factors may affect how it starts and how it progresses.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It tends to run in families, but no single gene is responsible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having these genes does not mean a person will develop it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Twin studies show that genes are not the only factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drug use, especially cannabis, can raise the risk of schizophrenia or psychosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Complications around pregnancy or birth have been linked to a higher chance later.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Complications before or during birth such as low birthweight, early labour or lack of oxygen are linked to higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular cannabis use in teenagers and young adults is linked to later schizophrenia, and stronger forms may raise risk more.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy cannabis use is linked to a higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A close family member with the condition raises the chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stressful life events such as bereavement, job or home loss, divorce or abuse can trigger it in vulnerable people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cocaine, LSD and amphetamines are also linked to higher risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Hallucinations mean hearing, seeing, smelling, tasting or feeling things that are not there.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing voices is the most common hallucination.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hallucinations feel very real to the person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Voices are more often rude, critical or abusive than friendly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Delusions are strong beliefs that are untrue, held despite evidence against them.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Delusions can include believing others are plotting against, following or poisoning the person.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Thoughts and speech can become jumbled or confused.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people feel their thoughts are controlled or planted by others.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Behaviour can become disorganised or unpredictable.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Negative symptoms include losing interest in daily life, neglecting self-care and avoiding people.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Emotions can seem flat or limited.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Negative symptoms can be mistaken for laziness or rudeness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early signs may appear slowly in the teenage years and be mistaken for an adolescent phase.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Negative symptoms can appear months or years before the first acute episode.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start between late teens and thirties.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Onset tends to be earlier in men than in women.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People may not realise their experiences are not real.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can cause severe distress and changes in behaviour.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "If symptoms are severe enough that the person may be at risk, take them to hospital or call emergency services.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Postnatal psychosis is a medical emergency needing immediate help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rapidly worsening episode may need emergency hospital care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Thoughts of ending your life or harming yourself need urgent help.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no single test for schizophrenia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is usually diagnosed after assessment by a mental health specialist such as a psychiatrist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The doctor asks about symptoms and checks they are not caused by other things, such as recreational drug use.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to a community mental health team for a detailed assessment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Professionals usually use a diagnostic checklist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors check symptoms are not caused by another condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children and young people with a first episode should be referred urgently to a specialist service.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People may be reluctant to seek help because they think nothing is wrong, so family may need to help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A diagnosis can be a positive step toward good information and treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure, but medicine can help control many symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment usually combines medicine and talking therapy tailored to the person.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antipsychotic medicines are usually the first treatment for an acute episode.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They work by blocking the effect of dopamine and other brain chemicals.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can ease anxiety quickly but may take days or weeks to ease hallucinations and delusions.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can be taken by mouth or given as slow-release injections.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Side effects include drowsiness, weight gain, blurred vision, constipation and dry mouth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some antipsychotics can raise blood cholesterol and change blood sugar, so these are monitored.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Different medicines may need to be tried to find the best one.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not stop antipsychotics suddenly because symptoms can return.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicine is often continued for a long period to prevent further episodes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Talking therapies, including cognitive behavioural therapy, can help people cope with hallucinations and delusions.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Family interventions are an effective form of therapy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Therapy, family education, rehabilitation and skills training help day-to-day.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment is mostly by community mental health teams.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People usually go to an early intervention team after a first episode.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A care plan covers healthy eating, physical activity and stopping smoking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe episodes may need hospital care, and rarely people can be admitted without consent under mental health law.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A crisis resolution team can treat people at home during a severe episode.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An advance statement can say how a person wants to be cared for in a future episode.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hospital care is not always effective, and community-based care is preferred.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care options include psychoeducation, supported housing and supported employment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "The condition can lead to relationship problems and social withdrawal.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with psychosis are more likely to misuse drugs or alcohol.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drug or alcohol use can make symptoms worse.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with psychosis have a higher than average risk of self-harm and suicide.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physical illnesses such as heart and metabolic diseases contribute to early death.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with schizophrenia may face human rights violations.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "During humanitarian emergencies, symptoms can worsen and people are more vulnerable.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recognising signs of an acute episode and taking medicine as prescribed can reduce severe relapses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking to others about the condition helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people find it comforting to talk to others with a similar condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Charities and support groups offer help and advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A recovery-oriented approach that gives people a say in treatment is essential.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine should be reviewed regularly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Annual physical health checks are available for people with severe mental illness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People should not drive during an episode of psychosis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor as soon as possible if you have symptoms of schizophrenia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The earlier it is treated, the better.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor immediately if you have symptoms of psychosis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "You can contact a doctor on behalf of someone else, or their mental health worker.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell a doctor if medicine side effects become troublesome.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A care co-ordinator can be contacted if concerned about a person who has had acute episodes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does schizophrenia mean split personality?",
+   "claim": "No, people with schizophrenia do not have a split personality.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Are people with schizophrenia violent?",
+   "claim": "It does not usually make someone violent.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can schizophrenia be cured?",
+   "claim": "There is no cure, but treatment helps and many people recover.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes schizophrenia?",
+   "claim": "The exact cause is unknown, with genes and environment both likely involved.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When does schizophrenia usually start?",
+   "claim": "Usually from the late teens to the thirties.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is schizophrenia diagnosed?",
+   "claim": "By specialist assessment, since there is no single test.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the difference between psychosis and schizophrenia?",
+   "claim": "Psychosis is a loss of contact with reality with many possible causes, and schizophrenia is one cause.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Chance of recovery",
+   "detail": "One page says many people recover with relapses possible, another says at least one in three fully recover, and a third calls it a condition needing long-term treatment.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Age range of onset",
+   "detail": "One page gives a narrower range of ages than another, which says late adolescence and the twenties.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India or South Asia.",
+  "No page covers how to prevent schizophrenia.",
+  "The treatment page of S1 is cut off partway through talking therapies, so later advice is missing.",
+  "No page describes the long-term outlook in detail.",
+  "The living-with advice in the supplied text is brief."
+ ],
+ "aliases": [
+  "psychotic disorder"
+ ],
+ "stats": {
+  "claims": 116,
+  "multi_source": 47
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "slug": "back-pain",
+ "name": "Back pain",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-10T06:57:02.890Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Back pain",
+   "url": "https://www.nhs.uk/conditions/back-pain/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5043,
+   "content_hash": "57e39a90415d9850",
+   "published": "2026-03-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Back pain",
+   "url": "https://medlineplus.gov/backpain.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 8170,
+   "content_hash": "c62fbd3734491b68",
+   "published": "2025-06-29",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Back pain, especially lower back pain, is very common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "About 8 out of 10 people have back pain at some point in their lives.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can range from a dull constant ache to a sudden sharp pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most back pain gets better within a few weeks, though it can last longer or keep coming back.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acute back pain comes on suddenly and usually lasts from a few days to a few weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Back pain is called chronic if it lasts more than three months.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It is not always obvious what causes back pain, and it often gets better on its own.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the type of pain and its cause.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Acute back pain lasts a few days to a few weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chronic back pain lasts more than three months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lower back pain is the most common form, but pain can also come from the upper back between the shoulders.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A common cause is a muscle injury such as a pulled muscle (strain).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medical conditions such as a slipped disc, sciatica (a trapped nerve) or ankylosing spondylitis can cause back pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very rarely, back pain is a sign of a serious problem such as a broken bone, cancer or an infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Related topics linked from MedlinePlus include herniated disk, spinal stenosis and spine injuries.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The reviewed pages do not set out a list of risk factors beyond injury and underlying conditions.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Back pain during pregnancy and foot problems are linked topics on MedlinePlus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Posture and office set-up are linked as things that can affect back health.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Back pain may be a dull constant ache or a sudden sharp pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain that is worse at night, does not ease with rest, or worsens with sneezing, coughing or straining on the toilet is a reason to get checked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weight loss without trying, a lump or swelling in the back, or a change in the shape of the back are warning signs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Back pain with pain, tingling, weakness or numbness in both legs needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Back pain with loss of feeling around the genitals or anus needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Back pain with bladder or bowel changes, such as difficulty passing urine or loss of control, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Back pain with changes in sexual function, such as difficulty getting or keeping an erection or reaching orgasm, or changed sensation, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Back pain with chest pain, or after a serious accident such as a car crash, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; ask someone else to drive you or call emergency services, and bring any medicines you take.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Back pain with feeling hot, cold, shivery or generally unwell, or severe pain that starts suddenly or worsens quickly, needs urgent medical advice the same day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medical attention is also needed for back pain following an injury.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The reviewed pages do not describe a routine diagnostic test for most back pain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "MedlinePlus links to information on imaging and tests such as discography, myelography, X-ray and MRI for back pain.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Stay active and continue daily activities as much as you can.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not stay in bed for long; more than 1 or 2 days in bed can make back pain worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory painkillers such as ibuprofen may be used but are not suitable for everyone, so check with a pharmacist or doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paracetamol on its own is not recommended for back pain, though it may be used with another painkiller.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Over-the-counter pain relievers and rest can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An ice pack wrapped in a cloth can reduce pain and swelling, and a heat pack can relieve stiffness or muscle spasm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exercises and stretches may help, but stop if pain gets worse and see a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Walking, swimming, yoga and Pilates may help ease back pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If pain is severe or not improving, stronger painkillers may be prescribed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other options after a few weeks include group exercise, physiotherapy, manual therapy and cognitive behavioural therapy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A procedure to seal off some back nerves is an option only for long-term lower back pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be an option if a condition such as a slipped disc has not responded to other treatments.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injections, complementary treatments and spinal manipulation are other options listed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Staying active helps recovery and may help prevent aches and pains.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Good posture and sensible office ergonomics are linked as ways to protect the back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strengthening exercises are linked as a prevention approach.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Back pain can last longer than a few weeks or keep coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staying in bed too long can make back pain worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely, serious spinal problems cause nerve symptoms affecting the legs, bladder, bowel or sexual function.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Staying active and continuing normal activities is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cognitive behavioural therapy can help people cope with pain that lasts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Retraining the brain is mentioned as a research approach for chronic back pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In many areas you can refer yourself to community musculoskeletal services for help such as physiotherapy without seeing a GP first.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if back pain does not improve after a few weeks of home treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if back pain stops you doing daily activities or you are worried or struggling to cope.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have unexplained weight loss, a lump or swelling, a change in back shape, pain that is worse at night or not eased by rest, or pain between the shoulder blades.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call a health care provider if pain is severe or has not improved after three days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number (112 in India) for back pain with numbness or weakness in both legs, loss of bladder or bowel control, numbness around the genitals or anus, chest pain, or after a serious accident.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How common is back pain?",
+   "claim": "Very common, affecting about 8 in 10 people at some point.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does back pain last?",
+   "claim": "Acute back pain usually lasts days to a few weeks, and it is called chronic if it lasts more than three months.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I rest in bed with back pain?",
+   "claim": "No. Stay active; staying in bed more than 1 or 2 days can make it worse.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What helps ease back pain at home?",
+   "claim": "Staying active, hot or cold packs, gentle exercises and stretches, and suitable pain relievers.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When is back pain an emergency?",
+   "claim": "When it comes with numbness or weakness in both legs, loss of bladder or bowel control, numbness around the genitals or anus, chest pain, or follows a serious accident.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What causes back pain?",
+   "claim": "Often a muscle strain, sometimes a slipped disc, sciatica or ankylosing spondylitis, and very rarely a serious problem such as fracture, cancer or infection.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What treatments are there if it does not improve?",
+   "claim": "Physiotherapy, group exercise, manual therapy, cognitive behavioural therapy, prescribed painkillers, and sometimes surgery.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "When to contact a provider for back pain not improving",
+   "detail": "NHS says to see a GP if pain has not improved after treating at home for a few weeks, while MedlinePlus says to call a provider if pain is severe or has not improved after three days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Detailed risk factors",
+  "India or South Asia specific information",
+  "Which imaging tests are needed and when",
+  "Evidence for complementary treatments",
+  "Back pain in children and older adults"
+ ],
+ "aliases": [
+  "backache",
+  "lumbago",
+  "lower back pain"
+ ],
+ "stats": {
+  "claims": 59,
+  "multi_source": 7
+ }
+}

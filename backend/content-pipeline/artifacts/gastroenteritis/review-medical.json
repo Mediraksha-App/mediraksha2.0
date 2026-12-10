@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "The list of types (viral most common, bacteria, chemicals, food poisoning definition) is repeated almost word for word in two places.",
+   "fix": "Keep one list and remove the repeat."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Stomach flu is a nickname for viral gastroenteritis\" narrows the note, which says gastroenteritis in general is also called stomach flu.",
+   "fix": "Say \"Stomach flu is another name for gastroenteritis\"."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "The line that \"some steps may help prevent some infections\" is fine, but the FAQ adds \"Infants can be vaccinated against rotavirus\" without noting this covers only rotavirus.",
+   "fix": "Optional wording tweak only."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, emergency signs and the diarrhoea-duration conflict match the notes; only minor repetition and wording issues.",
+ "reviewed_at": "2026-12-09T17:11:25.430Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

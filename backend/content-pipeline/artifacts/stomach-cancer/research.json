@@ -1,0 +1,768 @@
+{
+ "slug": "stomach-cancer",
+ "name": "Stomach cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-05T09:00:26.917Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Stomach Cancer",
+   "url": "https://medlineplus.gov/stomachcancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 7169,
+   "content_hash": "210f1a68ab40e18e",
+   "published": "2026-10-29",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Stomach cancer",
+   "url": "https://www.nhs.uk/conditions/stomach-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 15185,
+   "content_hash": "4c4acc4d409f8771",
+   "published": "2026-08-20",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Stomach cancer is cancer found anywhere in the stomach, an organ of the digestive system.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The stomach lies between the oesophagus and small intestine, mixes food with acid and helps digest protein.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is not very common in the UK.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It mostly affects older people, with two-thirds of those who have it over age 65.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is hard to diagnose in its early stages.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Because it is often found late, it can be hard to treat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on the size of the cancer, whether it has spread and general health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early detection makes it more treatable.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Cancer can form anywhere in the stomach.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer is staged by its size and how far it has spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced cancer may be very hard to treat and may not be curable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Helicobacter pylori infection and stomach inflammation are linked with higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Treatment depends on the type and size of the stomach cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hereditary diffuse gastric cancer is listed as a genetic form in linked resources.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Childhood stomach cancer is listed as a separate topic in linked resources.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It is not always clear what causes stomach cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many stomach cancers are linked to lifestyle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Helicobacter pylori infection is linked to stomach cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone can get stomach cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Risk is higher in older people, with one page citing over 65 and another over 50.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being a man raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A past Helicobacter pylori infection raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Past stomach inflammation, including gastritis, raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term severe acid reflux raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pernicious anaemia, a condition affecting the immune system, raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating lots of salted, smoked or pickled food raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history, such as a brother, sister or parent with stomach cancer, raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to harmful chemicals at work, such as in the rubber industry or coal mining, is linked to risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Indigestion and stomach discomfort can be symptoms of early cancer, but other problems cause the same symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heartburn or acid reflux can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Trouble swallowing can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling or being sick can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Indigestion symptoms such as frequent burping can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling full very quickly when eating can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of appetite or unplanned weight loss can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A lump or pain at the top of the tummy can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tiredness or lack of energy can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Darker than usual stools can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In advanced cases there may be blood in the stool, vomiting, jaundice or trouble swallowing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms are hard to spot and are very common, so having them does not definitely mean cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with another condition such as reflux may get used to similar symptoms.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Vomiting for more than 2 days needs urgent advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Worrying symptoms where you are unsure where to get help should prompt urgent advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood in the stool, vomiting and trouble swallowing can be signs of advanced disease.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors use a physical exam, blood and imaging tests, an endoscopy and a biopsy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A GP may feel the tummy and ask for a stool or urine sample or a blood test.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An urgent referral does not definitely mean cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gastroscopy is an endoscopy test that passes a thin flexible camera tube through the mouth into the stomach.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A small tissue sample (biopsy) may be taken for lab testing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The test takes around 10 to 15 minutes and should not be painful but may be uncomfortable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Throat numbing spray or sedation may be offered for comfort.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gastroscopy can also find problems in the food pipe and first part of the small intestine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Results of gastroscopy and biopsy should come within about 2 weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After diagnosis, more tests find the size and spread (stage) of the cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scans such as ultrasound, CT or PET may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A keyhole operation called laparoscopy may be used to look inside the stomach.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Upper GI series and tumour marker tests are listed among diagnostic resources.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Options include surgery, chemotherapy, radiation or a combination.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment usually includes surgery and chemotherapy and may also include radiotherapy and targeted medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment depends on type, size, location, spread and general health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can remove part or all of the stomach, and sometimes parts of nearby organs, when cancer is found early or has not spread far.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Recovery from surgery can take a long time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery may relieve a stomach blockage to help food pass and improve symptoms without curing the cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy may be given before and after surgery to shrink the cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy after surgery helps stop the cancer coming back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy can control symptoms of advanced cancer or cancer that cannot be removed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy may be given with chemotherapy to help stop recurrence or to control symptoms of advanced cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Targeted medicines aim to stop or slow cancer growth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Immunotherapy uses medicines to help the immune system kill cancer cells.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The care team explains treatments, helps manage side effects including diet changes and supports recovery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the cancer cannot be cured, treatment aims to limit it and its symptoms and help people live longer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A palliative care team helps manage symptoms and comfort.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Quitting smoking can lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Losing weight if overweight can lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutting down on salt can lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutting down on alcohol can lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating a variety of fruit and vegetables daily can lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wearing protective clothing and masks helps if exposed to harmful chemicals at work.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limiting salted, smoked or pickled foods is relevant because they are linked to higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stomach cancer screening and early detection resources are listed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Advanced stomach cancer can cause blood in the stool, vomiting, jaundice, weight loss and difficulty swallowing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer can block the stomach so food cannot pass easily.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer may come back after treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced disease may not be curable.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular check-ups and sometimes tests and scans take place during and after treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patients can contact specialists with worrying symptoms or side effects without waiting for the next check-up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A clinical nurse specialist is the main contact during and after treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bringing someone along to appointments can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diet may need to change during recovery, with help from the care team.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Care after stomach cancer treatment and coping resources are listed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer charities offer information and support.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Any symptoms of stomach cancer should be checked as soon as possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP for problems swallowing, a lump in the tummy or unexplained weight loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if symptoms get worse or do not improve after 3 weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if usual treatments for digestive conditions are not helping after 3 weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a GP if symptoms change or no longer feel normal for you.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get checked even if you do not fit a higher-risk group.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is stomach cancer?",
+   "claim": "Cancer that starts anywhere in the stomach, an organ of the digestive system.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is more likely to get stomach cancer?",
+   "claim": "Older people, men, people with past H. pylori infection or stomach inflammation, smokers and those with a family history.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the early symptoms?",
+   "claim": "Indigestion, heartburn, feeling full quickly, nausea and loss of appetite, which are easy to confuse with other problems.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why is it hard to diagnose early?",
+   "claim": "Early symptoms like indigestion and discomfort are common and caused by many other conditions.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is stomach cancer diagnosed?",
+   "claim": "By examination, blood and imaging tests, and a gastroscopy with biopsy.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does a gastroscopy take?",
+   "claim": "Around 10 to 15 minutes.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it treated?",
+   "claim": "With surgery, chemotherapy, radiotherapy, targeted medicines or immunotherapy depending on the case.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I lower my risk?",
+   "claim": "Quitting smoking, cutting down on salt and alcohol, keeping a healthy weight and eating fruit and vegetables may help.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "When should I see a doctor?",
+   "claim": "If you have trouble swallowing, a tummy lump, unexplained weight loss or symptoms that last or worsen after 3 weeks.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Is stomach cancer curable?",
+   "claim": "Early cancer may be removed by surgery, but advanced cancer may not be curable and treatment then aims to control symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age of higher risk",
+   "detail": "One page says two-thirds of people with stomach cancer are over 65, while the other lists being over 50 as raising the chance.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India or South Asia specific information is not given",
+  "Survival figures are not stated in the page text",
+  "Details of screening programmes are not given",
+  "Children's stomach cancer is only linked, not described"
+ ],
+ "aliases": [
+  "gastric cancer"
+ ],
+ "stats": {
+  "claims": 98,
+  "multi_source": 12
+ }
+}

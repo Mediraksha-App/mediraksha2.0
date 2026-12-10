@@ -1,0 +1,502 @@
+{
+ "slug": "diabetic-retinopathy",
+ "name": "Diabetic retinopathy",
+ "category": "eye",
+ "researched_at": "2026-12-09T17:45:32.263Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Diabetic retinopathy",
+   "url": "https://www.nhs.uk/conditions/diabetic-retinopathy/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6707,
+   "content_hash": "f8174f02bf06e644",
+   "published": "2025-07-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Diabetic Eye Problems",
+   "url": "https://medlineplus.gov/diabeticeyeproblems.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9879,
+   "content_hash": "b00ea5fda089d70f",
+   "published": "2024-11-13",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Diabetic retinopathy is an eye condition caused by diabetes that can lead to sight loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finding and treating it early lowers the risk of losing sight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is described as the leading cause of blindness in American adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes can harm the eyes in several ways, including retinopathy, macular oedema, glaucoma and cataract.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "High blood sugar damages the blood vessels in the retina, the layer at the back of the eye.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The damaged retinal vessels may swell and leak fluid into the eye.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without treatment this can cause vision loss and retinal detachment, where the retina is pulled away from its normal position.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In diabetic macular oedema, leaking vessels let fluid collect in the macula, the part of the retina needed for sharp central vision.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetic glaucoma occurs when new vessels grow near the iris and block fluid drainage, raising pressure inside the eye.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "High glucose is thought to cause deposits in the eye lens, leading to cataract.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Diabetic retinopathy develops in three stages, usually worsening gradually over several years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In background retinopathy there are some signs of damage to eye blood vessels but vision is not affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In pre-proliferative retinopathy there is more damage and a risk that vision will be affected in future.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In proliferative retinopathy there are serious changes to the vessels that could affect vision or cause sight loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetic maculopathy is a separate form that has no symptoms early on but in a very small number of people reaches an advanced stage affecting central vision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other diabetic eye problems include diabetic macular oedema, glaucoma and cataract.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is high blood glucose harming the small blood vessels of the retina.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes arises when blood glucose is too high because the body does not make or use insulin well.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having had diabetes for a long time raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High blood pressure raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High cholesterol raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor control of blood sugar raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnancy with diabetes raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking tobacco raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone with diabetes can develop diabetic eye disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early diabetic retinopathy usually causes no symptoms and is typically found at eye screening.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Later symptoms can include worsening eyesight, blurred vision, floaters and trouble seeing in low light.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms may get worse gradually and can affect one or both eyes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other warning symptoms include wavy vision, vision that changes a lot and trouble seeing colours.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced maculopathy can leave edge vision but make it hard to read clearly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with diabetes tend to get cataracts younger and faster than others.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A sudden worsening of eyesight or sudden blurred vision in someone with diabetes needs urgent medical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many new floaters, flashes of light, a dark curtain-like shadow over part of vision, vision loss, or eye pain or redness need immediate contact with an eye care professional.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Retinopathy is usually found at diabetic eye screening, which uses photographs of the back of the eye.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A dilated eye exam uses drops to widen the pupils so the eye professional can look for damage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vision and eye pressure are also tested during the exam.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular eye tests at an optician also check for other diabetes-linked eye problems such as glaucoma.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Sight loss already caused by diabetic retinopathy cannot be cured; treatment aims to stop vision getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Background and pre-proliferative stages need no treatment and are monitored at regular screening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Proliferative retinopathy needs referral to an eye specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Laser treatment to the vessels at the back of the eye is a main option, and lasers can stop vessels leaking.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular eye injections of anti-VEGF medicine reduce damage to blood vessels and stop new leaky vessels growing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An eye implant that slowly releases steroid medicine can reduce swelling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery can remove scar tissue or blood from the back of the eye, or replace a cloudy lens.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eye drops can lower fluid pressure in the eye in glaucoma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatments are not cures and eye problems can come back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Managing diabetes well helps stop retinopathy worsening.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keep blood glucose as well controlled as possible, for example by attending a diabetes education course.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lower high blood pressure and high cholesterol through healthy lifestyle changes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not smoke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Attend every diabetic eye screening appointment so problems are found and treated early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular dilated eye exams matter even when your eyes feel healthy.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated disease can lead to vision loss, blindness and retinal detachment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Related complications of diabetes in the eye include macular oedema, glaucoma and cataract.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Vision loss from diabetic retinopathy can be hard to live with, both practically and emotionally.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support from the diabetes team, local or online groups of people with diabetes or sight loss, and national charities can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The best defence against serious vision loss is taking control of diabetes and having regular eye exams.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact a GP, diabetes team or optician if you have diabetes and your eyesight worsens over time, you see floaters or you struggle in low light.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These symptoms do not always mean retinopathy but should be checked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to an eye care professional about spots or strings in vision, blurry or wavy vision, big changes in vision, or colour trouble, even if they come and go.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with diabetes aged 12 or over are invited for screening every one or two years, and should contact their GP surgery if an invitation does not arrive.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does diabetic retinopathy cause symptoms?",
+   "claim": "Not usually in the early stages; symptoms such as blurred vision or floaters appear later.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can diabetic retinopathy be cured?",
+   "claim": "Lost sight cannot be restored; treatment aims to stop it worsening, and treatments are not cures.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is diabetic retinopathy found?",
+   "claim": "Through eye screening photographs or a dilated eye exam.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I lower my risk?",
+   "claim": "Control blood sugar, blood pressure and cholesterol, avoid smoking and attend all eye screening.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What treatments are used?",
+   "claim": "Laser, anti-VEGF eye injections, steroid implants and eye surgery, depending on the stage.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific screening or prevalence information.",
+  "Neither page explains how often screening should occur outside the UK system, beyond a general call for regular dilated exams.",
+  "Neither page gives detail on recovery or outlook after treatment."
+ ],
+ "aliases": [
+  "diabetic eye problems",
+  "diabetic eye disease"
+ ],
+ "stats": {
+  "claims": 61,
+  "multi_source": 14
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "pass": true,
+ "flags": [],
+ "warnings": [
+  "Images: none used in this article, so no image licences are involved.",
+  "Clinical accuracy still requires sign-off by a qualified clinician (this check is not legal or medical certification).",
+  "2 source conflict(s) recorded; a reviewer should confirm how the article words them.",
+  "evidence gaps noted by research: S1 is a short summary page and mostly a list of links.; No page mentions India or South Asia.; No page gives ways to prevent diabetes insipidus; S3 says diet does not cause or prevent it.; S2 is dated 2022 and S3 2021, so newer guidance may not be reflected."
+ ],
+ "similarity": [
+  {
+   "source": "S1",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "overlap_6gram": 0.001,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 1
+  },
+  {
+   "source": "S2",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0.005,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 6
+  },
+  {
+   "source": "S3",
+   "org": "NIDDK (National Institutes of Health)",
+   "overlap_6gram": 0.002,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 3
+  }
+ ],
+ "max_overlap": 0.005,
+ "references_checked": 3,
+ "authoritative_references": 3,
+ "sources_cited": [
+  "S1",
+  "S2",
+  "S3"
+ ],
+ "orgs": [
+  "MedlinePlus (U.S. National Library of Medicine)",
+  "NHS (UK National Health Service)",
+  "NIDDK (National Institutes of Health)"
+ ],
+ "images": "none",
+ "disclaimer_note": "Automated similarity and compliance screening only. It is not a legal opinion or certification.",
+ "checked_at": "2026-12-10T07:18:53.687Z"
+}

@@ -1,0 +1,667 @@
+{
+ "slug": "mpox",
+ "name": "Mpox",
+ "category": "infectious",
+ "researched_at": "2026-12-10T05:53:32.433Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mpox",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/mpox",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 19461,
+   "content_hash": "ae05dd91ff482e09",
+   "published": "2024-08-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Mpox",
+   "url": "https://www.nhs.uk/conditions/mpox/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 6950,
+   "content_hash": "57710b0bb7f95089",
+   "published": "2026-04-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Mpox",
+   "url": "https://medlineplus.gov/mpox.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 9810,
+   "content_hash": "c018856305d8cdb2",
+   "published": "2024-11-22",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mpox, formerly called monkeypox, is an infection caused by the monkeypox virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus belongs to the same family as the smallpox virus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mpox usually causes a rash along with flu-like symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people recover fully, though some become very ill.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mpox is seen regularly in parts of central, east and west Africa.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outbreaks have spread to many countries around the world.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccines for mpox exist.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The natural animal source of the virus is not known, but small mammals such as rodents, squirrels and monkeys can carry it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can pass mpox on until all sores have healed, scabs have fallen off and new skin has formed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people are infected without showing symptoms, and how often they pass it on is unclear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two main groups of the virus, called clade I and clade II.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clade I is mostly found in central and east Africa.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clade I causes more severe illness and more deaths than clade II.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A clade II strain caused the global outbreak that began in recent years.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A newer offshoot called clade Ib has been spreading between people and has been found outside Africa.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Mpox spreads mainly through close contact with an infected person, including skin-to-skin contact, kissing and sex.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can spread through touching items an infected person used, such as clothing, bedding or towels.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being face to face and close to an infected person can spread it through breathing, coughs or sneezes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People can catch it from infected animals through bites or scratches.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Handling, preparing or eating meat from infected animals can spread the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus can pass from a pregnant person to the unborn baby, or to the baby around birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Needle injuries in health care and settings such as tattoo parlours can also spread it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with multiple sexual partners have a higher chance of catching mpox.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Household members and close contacts of someone with mpox are at higher risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Health and care workers who may be exposed are at higher risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young children, pregnant people and people with weak immune systems, including poorly controlled HIV, are more likely to become seriously ill.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older people have a higher chance of needing hospital care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with certain active skin conditions such as eczema may be at risk of severe disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms usually start within about three weeks of exposure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common symptoms are fever, headache, muscle aches, back pain, tiredness and swollen lymph nodes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people also get a sore throat or other breathing-related symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash can appear anywhere, including the face, mouth, palms, soles, genitals and anus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash begins as flat or raised spots that become fluid-filled blisters or sores, then crust and fall off.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people get the rash first, while others get fever or aches first.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually last a few weeks and may last longer in people with weak immunity.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have anal pain, rectal swelling or bleeding, or pain when passing urine or swallowing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The number of sores varies from one or a few to hundreds or more.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A rash with blisters or sores after recent travel to an area with mpox, or after close contact with someone who may have it, needs prompt medical advice.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Mpox can be hard to identify because other conditions such as chickenpox, measles, herpes, syphilis and scabies can look similar.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis involves a sample taken from a sore and tested for the virus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The preferred laboratory test looks for the virus's genetic material using PCR.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A health worker will also ask about symptoms and history and examine the rash.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults with mpox should be offered an HIV test.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Testing is important so people get care early and further spread is prevented.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Many people get better on their own within a few weeks without specific treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care focuses on easing the rash and pain, keeping up fluids and nutrition, and preventing complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with more severe illness may need hospital care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with both HIV and mpox should keep taking their HIV medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines developed for smallpox may be considered for people with or at risk of severe mpox.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is recommended for people at higher risk, such as close contacts, some health workers and men who have sex with men with multiple partners.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vaccine can also be given after contact with someone who has mpox.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands often with soap and water or using hand sanitiser helps prevent spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid touching the rash, bedding, towels or clothing of someone who has mpox.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with mpox should stay at home and keep apart from others until the rash has healed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Condoms lower the risk but do not stop spread through skin-to-skin contact.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contacts should watch for symptoms for about three weeks after exposure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Travellers to affected parts of Africa should avoid wild or stray animals and bushmeat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Health workers should use protective equipment such as gloves, gowns, eye protection and respirators.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Sores can become infected with bacteria, causing abscesses or serious skin damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other complications include pneumonia, eye infection with vision loss, dehydration, sepsis, and inflammation of the brain or heart.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection in pregnancy can lead to pregnancy loss, stillbirth or death of the newborn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mpox can be fatal in some cases.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Stay in a separate, well-ventilated room away from family and pets if possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not pop blisters, scratch sores or shave over sores, as this can spread the rash and cause infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Saltwater rinses can soothe mouth sores, and warm baths may ease body sores.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear a mask and cover sores when around other people until the rash heals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stigma and discrimination can stop people from seeking care and can prolong outbreaks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact a health care provider for advice if you think you may have mpox.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tell the health worker about recent travel and any close contact with someone who may have mpox.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stay at home and avoid close contact with others while waiting for advice.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How does mpox spread?",
+   "claim": "Mainly through close contact with an infected person, their rash or items they used, and sometimes from infected animals.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What does the mpox rash look like?",
+   "claim": "Spots turn into fluid-filled blisters or sores that later crust and fall off.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long is a person infectious?",
+   "claim": "Until all sores have healed, scabs have fallen off and new skin has formed.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "Yes, vaccines exist and are recommended for people at higher risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is more likely to get seriously ill?",
+   "claim": "Young children, pregnant people and people with weak immune systems.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Antiviral treatment",
+   "detail": "S1 says no antiviral has yet been proven effective and some are only being tested in trials, while S3 says smallpox antivirals may help and may be recommended for severe or high-risk cases.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Blood tests in diagnosis",
+   "detail": "S1 says testing blood is not recommended and antibody tests may not be useful, while S3 says a provider may do blood tests for the virus or for antibodies.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Spread before symptoms",
+   "detail": "S3 says some people can spread mpox in the days before symptoms appear, while S1 says spread from people without symptoms has been reported but information is limited.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Order of rash and other symptoms",
+   "detail": "S2 describes the rash appearing after the first flu-like symptoms, while S1 and S3 say the rash can be the first or only symptom.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Timing of first symptoms",
+   "detail": "S1 gives a range starting from the first day after exposure, usually within a week; S2 gives a range starting several days after exposure; S3 says within three weeks.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India or South Asia",
+  "No page gives a clear list of emergency warning signs that need hospital care straight away",
+  "Long-term outlook after recovery, such as scarring, is not described",
+  "Availability of the vaccine outside the UK and US is not described"
+ ],
+ "aliases": [
+  "monkeypox"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 44
+ }
+}

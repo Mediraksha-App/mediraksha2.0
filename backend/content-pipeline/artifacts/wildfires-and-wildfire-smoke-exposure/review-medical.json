@@ -1,0 +1,50 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"Managing the amount of dry fuel that can burn helps\" adds 'dry'; the notes only say managing fuel loads lowers community risk.",
+   "fix": "Write 'Managing the amount of fuel that can burn lowers the risk.'"
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"how to leave safely if told to\" adds a condition the notes do not state (notes: evacuate safely).",
+   "fix": "Write 'how to leave safely.'"
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Repetition: the advice for people with lung or heart disease to watch symptoms appears twice, and the dizziness/wheezing/chest pain line repeats the symptoms section verbatim.",
+   "fix": "Keep one instance of each statement."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Who is most at risk\" implies a ranking; the notes say these groups are at higher risk, and the answer omits diabetes and chronic kidney disease listed in the notes.",
+   "fix": "Ask 'Who is at higher risk from wildfire smoke?' and optionally add diabetes and long-term kidney disease."
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "\"two main ways\" slightly adds a ranking; the notes say harms come both from fire and from smoke.",
+   "fix": "Write 'Wildfires can harm health in two ways.'"
+  }
+ ],
+ "unsupported_claims": [
+  "'dry' fuel (notes say fuel loads)",
+  "'if told to' evacuate"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): 'dry' fuel (notes say fuel loads)",
+  "Remove or soften (not in the notes): 'if told to' evacuate"
+ ],
+ "summary": "Claims, risk groups, serious symptoms and complications match the notes, including the gap on emergency signs and mixed evidence on heart and lung deaths; only minor wording and repetition fixes are needed.",
+ "reviewed_at": "2026-12-10T06:13:07.131Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

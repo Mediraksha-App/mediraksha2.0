@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "Scorpion symptoms include \"Trouble breathing\", but the scorpion sections do not point to the emergency list. The notes do not mark any scorpion symptom as urgent specifically, but they do treat struggling to breathe as an emergency (S2, S3), and the emergency list is framed only as allergic reaction.",
+   "fix": "Optional: in the scorpion first-aid list, add \"If breathing becomes difficult, call your local emergency number (112 in India).\""
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"A cold pack and not scratching can help [an itchy bite]\": the notes say a cold pack reduces swelling, not itching.",
+   "fix": "\"Not scratching helps, and a cold pack can reduce swelling.\""
+  },
+  {
+   "severity": "minor",
+   "section": "structure",
+   "problem": "Two subheads are both \"### Scorpion stings\" (symptoms and first aid).",
+   "fix": "Rename to \"### Scorpion sting symptoms\" and \"### After a scorpion sting\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The previous major is fixed: all scorpion points in the notes are now present and accurate (symptoms, little swelling, a few kinds life-threatening, contact a health professional, ice without soaking, stay calm, avoid sedatives, shake out clothes and shoes and wear gloves); the notes list no scorpion-specific urgent sign, so none is missing, and only minor wording points remain.",
+ "reviewed_at": "2026-12-10T07:40:28.124Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

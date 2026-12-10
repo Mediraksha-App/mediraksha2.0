@@ -1,0 +1,595 @@
+{
+ "slug": "tonsillitis",
+ "name": "Tonsillitis",
+ "category": "ent",
+ "researched_at": "2026-12-09T17:51:33.258Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Tonsillitis",
+   "url": "https://www.nhs.uk/conditions/tonsillitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5165,
+   "content_hash": "65ad6ae9dd658097",
+   "published": "2024-03-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Tonsillitis",
+   "url": "https://medlineplus.gov/tonsillitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9040,
+   "content_hash": "63fd38208a47955c",
+   "published": "2025-08-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Sore Throat",
+   "url": "https://medlineplus.gov/sorethroat.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4783,
+   "content_hash": "cd150298ee753450",
+   "published": "2025-06-29",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Tonsillitis is swelling or infection of the tonsils.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a common childhood illness, and teenagers and adults can get it too.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tonsils are two lumps of tissue at the back or sides of the throat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tonsillitis can feel like a bad cold or flu.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The adenoids can also be swollen along with the tonsils.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tonsillitis is only one of several reasons for a sore throat.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Tonsils and adenoids are part of the lymphatic system, which clears away infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tonsils and adenoids trap germs that enter through the mouth and nose.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Viral tonsillitis is caused by a virus and is the usual kind.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacterial tonsillitis is caused by bacteria such as strep throat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Tonsillitis is usually caused by a virus, such as a cold.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacterial infection, such as strep throat, can also cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tonsillitis itself is not contagious, but the germs that cause it are.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Tonsillitis is most common in children over age two.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacterial tonsillitis is more common in school-age children and young teens.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Viral tonsillitis is more common in younger children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults can get tonsillitis, but it is not very common in them.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A sore throat is the main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The tonsils look red and swollen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swallowing can be difficult or painful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A high temperature or fever can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swollen, painful glands in the neck can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "White or yellow patches or pus-filled spots can appear on the tonsils.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bad breath can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cough, headache, feeling or being sick, earache and tiredness can also occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These symptoms are common and can have other causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually go away after a few days but can last longer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A severe sore throat that quickly gets worse, swelling inside the mouth and throat, trouble speaking, being unable to swallow, trouble breathing or trouble opening the mouth are signs of quinsy and need emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child with trouble breathing, drooling or a lot of trouble swallowing needs emergency care right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person who needs emergency help should not drive themselves; someone else should drive them or an ambulance should be called, and they should bring their medicines.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor can usually tell by asking about symptoms and looking in the throat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A throat swab can check whether bacteria such as strep are the cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rapid strep test gives results within minutes in the office.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A throat culture is done in a lab, takes longer, and is more reliable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A negative rapid test may be followed by a throat culture to be sure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood test for glandular fever may be done if symptoms are severe or will not go away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor will usually wait for test results to tell the type.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Viral tonsillitis clears up on its own, and there is no medicine for the virus.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacterial tonsillitis may be treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "When antibiotics are prescribed, the full course should be finished even if the child feels better.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rest and plenty of fluids help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cool drinks can soothe the throat, and cold foods or warm liquids can too.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Soft foods are easier to swallow when it hurts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Over-the-counter pain relievers can ease symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children and teenagers should not take aspirin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gargling with warm salty water can ease a sore throat.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lozenges can help, but they are not for young children because they can choke.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest lozenges, throat sprays and antiseptic solutions, though there is little proof sprays help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding cigarette smoke and using a humidifier in the bedroom may help comfort.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery to remove the tonsils is rarely needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tonsil removal is usually considered for tonsillitis that keeps coming back or does not get better with antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tonsil removal may also be considered when very large tonsils cause trouble breathing or swallowing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most children go home the same day after tonsil removal and take a week or two to recover.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Handwashing helps prevent spreading or catching the germs that cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Using tissues for coughs and sneezes and throwing them away helps stop spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with a high temperature or who feel unwell should stay home and avoid others.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Complications are very rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Quinsy is a pocket of pus between the tonsil and the throat wall.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated or stopped-early bacterial infection may let some bacteria survive and re-infect.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Symptoms usually pass within a few days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Repeated throat infections should be discussed with a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms do not go away within a week or throat infections keep coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if a child has a sore throat for more than two days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a child has trouble or pain swallowing or feels very sick or weak.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent help if there are pus-filled spots on the tonsils or a sore throat so painful that eating or drinking is hard.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help for quinsy signs such as trouble breathing, swallowing or opening the mouth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is tonsillitis contagious?",
+   "claim": "Tonsillitis itself is not contagious, but the viruses and bacteria that cause it are.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does tonsillitis last?",
+   "claim": "Symptoms usually go away after a few days but can last longer.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Do I need antibiotics for tonsillitis?",
+   "claim": "Viral tonsillitis clears on its own; antibiotics may be given for bacterial tonsillitis.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes tonsillitis?",
+   "claim": "Usually a virus such as a cold, sometimes bacteria such as strep throat.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When are tonsils removed?",
+   "claim": "Rarely, mainly for severe tonsillitis that keeps coming back.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What helps at home?",
+   "claim": "Rest, fluids, soft foods, pain relief and warm salty gargles in older people.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is quinsy?",
+   "claim": "A pocket of pus between the tonsil and throat wall that needs emergency help.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Gargling in children",
+   "detail": "One page says children should not gargle with salty water, while another lists gargling with salt water among comfort steps for a child.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives the share of tonsillitis cases that are bacterial.",
+  "Pages do not describe tonsillitis in India or South Asia.",
+  "Pages do not give a way to prevent tonsillitis beyond hygiene against the germs that cause it.",
+  "Page S3 is a general sore throat page and only briefly mentions tonsillitis.",
+  "UK-specific phone services and pharmacy details were not recorded."
+ ],
+ "aliases": [
+  "tonsil inflammation"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 29
+ }
+}

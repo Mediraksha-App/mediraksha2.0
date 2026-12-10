@@ -1,0 +1,653 @@
+{
+ "slug": "tetanus",
+ "name": "Tetanus",
+ "category": "infectious",
+ "researched_at": "2026-12-09T17:08:36.709Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Tetanus",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/tetanus",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11672,
+   "content_hash": "f62c04518e8e6d67",
+   "published": "2026-07-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Tetanus",
+   "url": "https://www.nhs.uk/conditions/tetanus/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4657,
+   "content_hash": "5a325402b8622a87",
+   "published": "2026-09-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Tetanus",
+   "url": "https://medlineplus.gov/tetanus.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4135,
+   "content_hash": "1e5ea5d47c792814",
+   "published": "2025-11-29",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Tetanus is a serious, life-threatening infection caused by bacteria.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacteria are called Clostridium tetani, and they enter the body through a cut or wound.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tetanus is a medical emergency that needs treatment in hospital.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tetanus cannot pass from one person to another.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone can get tetanus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The disease is rare in places with long-running routine vaccination.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It remains an important public health problem in many parts of the world, especially in low-income areas with low vaccination coverage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most reported cases are in newborn babies and mothers who were not adequately vaccinated.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The infection causes painful tightening of muscles, usually all over the body.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can lock the jaw, which makes it impossible to open the mouth or swallow.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacterial spores are very resistant to heat and most antiseptics and can survive for years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spores live in soil, ash, animal and human faeces, on skin and on rusty tools such as nails and needles.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Neonatal tetanus is tetanus in a baby within the first four weeks of life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Maternal tetanus is tetanus during pregnancy or in the weeks just after it ends.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Tetanus is caused by bacteria entering a wound.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Soil or manure containing the bacteria can get into a bite, burn or scratch.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A deep cut, such as from stepping on a nail, or a burn can let the bacteria in.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacteria live in soil, saliva, dust and manure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neonatal tetanus happens when non-sterile tools cut the umbilical cord or contaminated material covers the stump.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Not being fully vaccinated raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A large or deep wound raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A very dirty wound, or one with something stuck in it, raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Newborn babies and pregnant women who are not sufficiently vaccinated are at particular risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unclean birth practices, such as unwashed hands or a contaminated surface at delivery, raise the risk for newborns.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adolescent and adult males who have circumcision face higher risk because protection may have faded.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who recover from tetanus do not become naturally immune and can be infected again.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A stiff jaw, called lockjaw, can make opening the mouth hard.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painful muscle spasms often affect the back, belly and limbs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spasms can be set off by sudden noises.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swallowing problems can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seizures can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever and sweating can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fast heartbeat can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache and changes in blood pressure can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In newborns, spasms are often preceded by being unable to suck or feed and by excessive crying.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start within about three weeks after infection, and most cases begin within about two weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A wound with a stiff jaw or trouble swallowing needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A wound with painful muscle spasms or stiffness needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A wound with difficulty breathing needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A wound with a fast heartbeat needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A wound with seizures needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A large or deep wound needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive yourself; ask someone else to drive or call for an ambulance.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Tetanus is diagnosed from clinical features and does not need laboratory confirmation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A history of injury is expected, but tetanus can occur in people who cannot recall a wound.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A sustained facial spasm that looks like a grin, or painful muscle contractions, are signs used in the definition.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Tetanus needs hospital care.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment includes human tetanus immune globulin, an injection that gives quick protection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The wound is cleaned and any dirt, soil or dead tissue removed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics are part of treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drugs are used to control muscle spasms and stiffness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathing help with oxygen from a machine may be needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who recover still need to be vaccinated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A vaccine or booster may be needed if vaccination is incomplete or uncertain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Full recovery can take several weeks or sometimes months.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent tetanus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tetanus vaccine is part of routine childhood vaccination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tetanus vaccines come combined with vaccines for other diseases such as diphtheria and whooping cough.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults should have booster shots to stay protected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bad cut or burn may need a booster, so see a doctor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Quick and proper wound care can prevent tetanus infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccinating women of reproductive age prevents neonatal tetanus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clean delivery and cord care prevent tetanus in newborns.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Proper wound care for surgery and dental procedures helps prevent tetanus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travellers going far from quick medical help should check their vaccines are up to date.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Tetanus is life-threatening.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Newborn deaths from tetanus have fallen sharply because of wider vaccination.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tetanus in pregnancy is dangerous for the mother and baby, and mothers without enough vaccination are at risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery after tetanus can take weeks or months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surviving tetanus does not give immunity, so vaccination is still needed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Ask for an urgent appointment with a doctor if you have a wound and are not fully vaccinated or are unsure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urgent advice is also needed if dirt, soil or an object is still in the wound after cleaning.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urgent advice is needed if the wound is hot, swollen, painful or red or darker than the skin around it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urgent advice is needed if there is a high temperature or feeling hot, cold or shivery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor after a bad cut or burn, because a booster may be needed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can tetanus pass from person to person?",
+   "claim": "No, it cannot be passed from one person to another.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How do people get tetanus?",
+   "claim": "Through bacteria from soil, dust or manure entering a cut, bite, burn or other wound.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is lockjaw?",
+   "claim": "A stiff jaw that makes it hard to open the mouth, a common sign of tetanus.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is tetanus an emergency?",
+   "claim": "Yes, it needs urgent hospital treatment.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can you get tetanus again after recovering?",
+   "claim": "Yes, recovery does not give natural immunity, so vaccination is still needed.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can tetanus be prevented?",
+   "claim": "By vaccination and quick, proper wound care.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How soon do symptoms start?",
+   "claim": "Usually within about three weeks of infection, and most cases begin within about two weeks.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Total number of vaccine doses",
+   "detail": "One page recommends a fuller lifelong series of primary and booster doses, while another counts a different minimum for full vaccination and a third advises regular adult boosters; schedules differ by country.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Start of symptoms",
+   "detail": "The pages give slightly different ranges for when symptoms begin after infection.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information.",
+  "No page names a long-term outlook beyond recovery taking weeks or months.",
+  "No page explains how the toxin acts in the body in detail.",
+  "Vaccine schedules and doses were not recorded because they vary by country."
+ ],
+ "aliases": [
+  "lockjaw"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 20
+ }
+}

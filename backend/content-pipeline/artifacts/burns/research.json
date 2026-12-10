@@ -1,0 +1,655 @@
+{
+ "slug": "burns",
+ "name": "Burns",
+ "category": "skin",
+ "researched_at": "2026-12-09T18:15:37.052Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Burns",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14009,
+   "content_hash": "c30772f0c1d0c50f",
+   "published": "2026-10-21",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Burns",
+   "url": "https://medlineplus.gov/burns.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6120,
+   "content_hash": "207862642599d90d",
+   "published": "2024-10-10",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Burns and scalds",
+   "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3090,
+   "content_hash": "a5e7f6315505f187",
+   "published": "2026-03-31",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A burn is damage to skin or other tissue caused by heat, chemicals, electricity, radiation or similar sources.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scalds are burns caused by hot liquids or steam.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flames, fires and hot objects also cause burns.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing in smoke or hot gases can injure a person too.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small burns can often be treated at home, but severe ones may need hospital care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Burns cause many deaths around the world each year.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Non-fatal burns can still cause pain, long treatment, scarring and disability.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Burns can have psychological, social and financial effects on survivors and families.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Burns are preventable through safer products, policy, and prompt first aid and care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Burns damage the skin's protective barrier, so they can lead to infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Burns can cause swelling and blistering.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In serious cases, burns can cause shock.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dry heat such as fire or a hot iron causes burns when it touches the skin.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Burns are grouped into first-degree, second-degree and third-degree burns.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "First-degree burns affect only the outer layer of skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Second-degree burns affect the outer layer and the layer beneath.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Third-degree burns damage or destroy the deepest skin layer and tissue below.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Thermal, electrical, chemical, friction and radiation burns are all recognised kinds.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inhalation injury from smoke is a separate kind of burn injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Scalds from hot liquids and steam are among the most common causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Building fires and flammable liquids or gases are common causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Electricity and chemicals can cause burns.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sunlight can cause burns.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many burns happen in homes and workplaces.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Home hazards include hot drinks, cooking liquids, unguarded stoves, open fires and very hot tap water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Workplace hazards include heat, flames, chemicals and electricity.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children are at particular risk of scalds.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Older people may face risk from reduced mobility, sensation or thinking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poverty and crowded housing raise burn risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Open cooking fires, unstable stoves and unsafe fuels, gas or electrical set-ups raise risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lack of fire protection and limited access to first aid and medical care raise risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Work involving flames, electricity, chemicals or hot materials raises risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Burns can cause pain, swelling and blistering.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A healing burn can become itchy and dry.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Serious burns can lead to scarring.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A burn that is very large or deep needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Burns on the face, genitals or bottom need emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Burns on the hands or feet need urgent medical care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemical burns need emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Electrical burns need emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A possible inhalation injury needs urgent medical care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person should not drive themselves to hospital; someone else should drive or an ambulance should be called.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A burn is evaluated by looking at its cause, depth and the amount of body it covers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Deep, large or special-site burns need assessment by medical professionals.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause of the burn, its depth and how much of the body it covers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cool a burn straight away under cool running water.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cooling is advised for about twenty minutes, as soon as possible after the injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The best length of cooling is uncertain in the evidence, though running-water cooling is widely recommended.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If no running water is available, cool bottled water or a wet towel can be used.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Remove rings, watches, jewellery and clothing near the burn, but not anything stuck to it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After cooling, cover the burn with a clean, non-sticky dressing, cloth or cling film laid over it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not wrap cling film around a limb.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not put ice, oils, butter or creams on a burn.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not break blisters.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not use plasters or sticky dressings on a burn.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep the rest of the person warm to avoid getting too cold during cooling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For chemical burns, take off contaminated clothing safely and rinse with plenty of water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hospital treatment may include cleaning and dressing the wound.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hospital treatment may include fluids given through a vein.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hospital treatment may include medicines such as antibiotics or painkillers.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery or skin replacement may be needed for serious burns.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotic creams can prevent or treat burn infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painkillers such as paracetamol or ibuprofen can ease the pain of a healing burn.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An emollient ointment can help itchy, dry skin as a burn heals.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Prevention combines safer products and environments, regulation, education and access to care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Working smoke alarms and safer water temperatures are tested home safety measures.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Safeguards for young children and safer cooking and heating systems help prevent burns.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Evidence that child burn-prevention programmes work is limited and open to bias.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Burns can lead to infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe burns can need long hospital stays, repeated surgery and rehabilitation.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Survivors may have lasting physical disability, scarring, pain and limits on activity.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious burns can cause shock and even death.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Survivors can lose income and may have psychosocial effects.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Small burns and scalds can take around two weeks to heal.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Timely high-quality burn care and rehabilitation can reduce avoidable death and disability.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rehabilitation and long-term support are part of recovery from severe burns.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek medical help if you are unsure what to do about a burn or scald, including in a child.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent medical care for deep, large, electrical or chemical burns or burns on the face, hands, feet or genitals.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treat every burn straight away rather than waiting.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the first thing to do for a burn?",
+   "claim": "Cool it under cool running water for about twenty minutes as soon as possible.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I put butter or ice on a burn?",
+   "claim": "No, do not put ice, oils, butter or creams on a burn.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I pop blisters?",
+   "claim": "No, do not burst blisters.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "When is a burn an emergency?",
+   "claim": "When it is large, deep, chemical, electrical, or on the face or genitals.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long do small burns take to heal?",
+   "claim": "Small burns can take around two weeks.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Wording on cooling time",
+   "detail": "One page says twenty minutes is commonly advised for smaller burns and the best time is uncertain; another states twenty minutes plainly within three hours.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page names India or South Asia; the WHO page mentions the South-East Asia region only as a region.",
+  "Home care for first-degree burns is not described in detail.",
+  "Hands and feet are named as urgent by one page only."
+ ],
+ "aliases": [
+  "scalds",
+  "burns and scalds"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 33
+ }
+}

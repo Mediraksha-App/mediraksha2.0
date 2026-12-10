@@ -1,0 +1,668 @@
+{
+ "slug": "tinnitus",
+ "name": "Tinnitus",
+ "category": "ent",
+ "researched_at": "2026-12-10T07:03:05.359Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Tinnitus",
+   "url": "https://medlineplus.gov/tinnitus.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2025-11-17T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 4761,
+   "content_hash": "70b9c4a67e049502",
+   "published": "2025-11-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Tinnitus",
+   "url": "https://www.nhs.uk/conditions/tinnitus/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2024-01-11T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 4403,
+   "content_hash": "1f5637726d2de3f6",
+   "published": "2024-01-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Tinnitus",
+   "url": "https://www.nidcd.nih.gov/health/tinnitus",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcd.nih.gov",
+   "authoritative": true,
+   "publication_date": "2023-04-30T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 17125,
+   "content_hash": "bd5abd57f3737769",
+   "published": "2023-05-01",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Tinnitus means hearing sounds that do not come from outside the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tinnitus is often described as ringing in the ears.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tinnitus is common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children as well as adults can have tinnitus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tinnitus is usually not a sign of anything serious.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tinnitus may improve or go away over time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In some people, tinnitus gets worse with time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure for tinnitus, but there are ways to reduce symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "One leading theory is that inner ear damage changes the nerve signals sent to the brain's hearing areas.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Although tinnitus seems to be in the ear, the sounds are thought to be produced by the brain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changes in brain areas linked to attention and emotion have been seen in some people with tinnitus.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Tinnitus that lasts for a long time is called chronic tinnitus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most tinnitus is subjective, meaning only the person with it can hear the sound.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In rare cases a doctor can hear the sound with a stethoscope, which is called objective tinnitus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Objective tinnitus often has a cause that can be found and treated.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Somatosensory tinnitus is triggered or changed by moving the head, neck or eyes or touching parts of the body.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of tinnitus is often unclear.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss is strongly linked with tinnitus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exposure to loud noise can cause tinnitus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause tinnitus as a side effect.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines linked to tinnitus include anti-inflammatory painkillers, aspirin, some antibiotics and some cancer medicines.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ménière's disease, an inner ear disorder, can cause tinnitus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ear infections can trigger tinnitus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A build-up of earwax can cause tinnitus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thyroid problems are linked with tinnitus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Conditions such as diabetes and multiple sclerosis are linked with tinnitus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart or blood vessel problems, including high blood pressure, can cause tinnitus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain or nerve tumours can cause tinnitus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Head or neck injuries can cause tinnitus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jaw joint problems, such as jaw clenching or tooth grinding, can cause or worsen tinnitus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Migraine, anaemia and some autoimmune disorders such as lupus are linked with tinnitus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anxiety or depression are linked with tinnitus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormonal changes in women and sinus infections can be causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people develop tinnitus for no known reason.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Ageing-related hearing loss is linked with tinnitus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loud noise at work, concerts or sporting events can bring on tinnitus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not everyone with hearing loss develops tinnitus.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Tinnitus can sound like ringing, buzzing, hissing, roaring or humming.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people hear whooshing, whistling, clicking, throbbing or squealing sounds.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people hear music or singing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The sound may be heard in one ear, both ears or in the head.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The sound may be soft or loud and high or low pitched.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The sound may come and go or be there all the time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In rare cases the sound pulses in time with the heartbeat.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe tinnitus can affect sleep, hearing, work or concentration.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tinnitus can affect mood and may lead to anxiety or depression.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Tinnitus after a head injury needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tinnitus with sudden hearing loss, facial muscle weakness or a spinning feeling needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tinnitus that beats in time with your pulse needs an urgent doctor's appointment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor will look in your ears for earwax or an ear infection that could be causing tinnitus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Your hearing may be checked, sometimes by a hearing specialist.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may be referred to an ear, nose and throat specialist for further tests.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor will ask about your medical history and medicines.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scans such as MRI, CT or ultrasound may be used, especially if the tinnitus pulses.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treating an underlying cause such as earwax can remove or greatly reduce tinnitus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing aids may help people who have hearing loss.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sound therapy, including sound generators or masking devices, can make tinnitus less noticeable.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cognitive behavioural therapy can help change how you respond to tinnitus and reduce distress.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tinnitus counselling helps you learn about the condition and ways to cope.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tinnitus retraining therapy combines counselling and sound to help the brain tune out the noise.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is unclear whether tinnitus retraining therapy works for everyone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talking therapy is often offered first through an online programme or app.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are no medicines made specifically for tinnitus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe antidepressant or anti-anxiety medicines to help mood or sleep.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vitamins, herbal extracts and supplements sold as cures have not been proven to work.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Combination devices offer hearing amplification and sound generation in one.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Limiting exposure to loud noise can help avoid making tinnitus worse.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [],
+  "living_with": [
+   {
+    "claim": "Learning ways to cope with the noise is part of managing tinnitus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Playing soft music or pleasant sounds instead of total silence can help, including at bedtime.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Relaxation such as deep breathing or yoga may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A regular bedtime routine and cutting down on caffeine may improve sleep.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Try to avoid things that can make tinnitus worse, such as stress or loud background noise.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joining a support group and talking to others with tinnitus may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Focusing on the sound can make it worse, so hobbies and activities can help take your mind off it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For many people, tinnitus can persist for months or years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Learning that tinnitus is usually not serious can reduce anxiety.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have tinnitus regularly or all the time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if your tinnitus is getting worse or bothering you, such as affecting sleep, concentration or mood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get an urgent appointment if your tinnitus beats in time with your pulse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go to emergency care if tinnitus follows a head injury or comes with sudden hearing loss, face weakness or vertigo.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is tinnitus a sign of something serious?",
+   "claim": "Usually not; it is only rarely linked to a serious medical problem.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can tinnitus go away?",
+   "claim": "It may improve or go away over time, but in some people it gets worse.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a cure for tinnitus?",
+   "claim": "There is no cure, but sound therapy, hearing aids and talking therapies can reduce its impact.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Do supplements help tinnitus?",
+   "claim": "Vitamins, herbal extracts and supplements advertised as cures have not been proven to work.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Role of medicines in treatment",
+   "detail": "S1 lists medicines among tinnitus treatments, while S3 says there are no medicines specifically for tinnitus, though antidepressants or anti-anxiety medicines may be prescribed to help mood or sleep.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives specific prevention advice beyond limiting exposure to loud noise.",
+  "No page mentions India or South Asia, so there is no India-specific context.",
+  "S1 is mostly a list of links; only its short summary was used.",
+  "Research topics on S3 (brain stimulation, experimental drugs) were not recorded as treatments because they are still being studied.",
+  "Navigation, contact details and helpline boilerplate were ignored."
+ ],
+ "aliases": [
+  "ringing in the ears"
+ ],
+ "stats": {
+  "claims": 81,
+  "multi_source": 38
+ }
+}

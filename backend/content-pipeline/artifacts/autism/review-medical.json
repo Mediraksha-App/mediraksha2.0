@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk factors",
+   "problem": "The risk list has no heading before it.",
+   "fix": "Add a short plain heading."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Signs differ from person to person and change with age\" - 'change with age' is inferred from the age-group lists.",
+   "fix": "Say signs can look different in young children, older children and adults."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"It affects communication, behaviour and sensory experience\" and \"Support and therapies can help people manage daily life\" are slightly loose paraphrases.",
+   "fix": "Use the notes' wording (communication, understanding others, thinking, learning, attention, sensory responses; ways of managing and getting support)."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"One view ... Another view\" for the treatment-wording conflict is acceptable but could be plainer.",
+   "fix": "Optionally rephrase without 'view'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims are supported by the notes, the treatment conflict and the lack of emergency signs are handled honestly, and only minor wording points remain.",
+ "reviewed_at": "2026-12-09T17:57:15.898Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

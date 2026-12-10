@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Some situations can sometimes lead to dystonia.\" is a vague filler sentence that adds nothing the notes state.",
+   "fix": "Remove it or replace with a specific, note-supported statement."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Medicine advice (do not stop or change a medicine on your own) is repeated in both the causes and risk-factor sections, and 'Having another condition' is labelled a risk factor 'you cannot change', which the notes do not state.",
+   "fix": "Remove the duplicate and drop the 'cannot change' framing or label it simply as linked conditions."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article is faithful to the notes, honest about the missing emergency signs, and contains no doses or cure promises; only minor wording and duplication issues remain.",
+ "reviewed_at": "2026-12-06T05:00:54.778Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

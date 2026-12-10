@@ -1,0 +1,782 @@
+{
+ "slug": "parkinsons-disease",
+ "name": "Parkinson's disease",
+ "category": "neurological",
+ "researched_at": "2026-12-09T17:51:31.075Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Parkinson's disease",
+   "url": "https://www.nhs.uk/conditions/parkinsons-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 30000,
+   "content_hash": "7c82f1ff32dee1ad",
+   "published": "2022-11-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Parkinson's disease",
+   "url": "https://medlineplus.gov/parkinsonsdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7895,
+   "content_hash": "fd630d420893a67c",
+   "published": "2025-09-29",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Parkinson disease",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/parkinson-disease",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11520,
+   "content_hash": "e0da82cee408bf66",
+   "published": "2023-08-09",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Parkinson's disease is a condition in which parts of the brain become damaged slowly over many years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is a type of movement disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The condition gets worse over time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure, but treatments can reduce symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It often causes disability and a need for care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people with the condition also develop dementia over the course of the illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people start to have symptoms after the age of fifty, but some notice them before forty.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually begins around age sixty, though it can start earlier.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Men are affected somewhat more often than women.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Worldwide, the number of people with the condition has doubled in the past twenty-five years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people now have a normal or near-normal life expectancy thanks to advances in treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Symptoms arise from loss of nerve cells in a brain area called the substantia nigra.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These nerve cells make a chemical messenger called dopamine, which helps control and coordinate body movement.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Less dopamine means the movement-control part of the brain works less well, so movements become slow and abnormal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The condition develops when brain nerve cells do not make enough dopamine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nerve cell loss is slow, and symptoms usually appear only after a large share of nerve cell activity in that area has been lost.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Parkinsonism is the umbrella term for tremor, muscle rigidity and slow movement.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parkinson's disease is the most common type of parkinsonism.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rarer forms have an identifiable cause, such as certain medicines, other progressive brain conditions, or a series of small strokes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicine-related parkinsonism usually improves once the medicine is stopped.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other movement disorders can look similar, including multiple system atrophy and progressive supranuclear palsy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people develop symptoms at a younger age than usual, which is called young-onset Parkinson's.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of the nerve cell loss is unknown.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Experts think a mix of genetic and environmental factors is responsible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can run in families through faulty genes, but this is rare.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most cases do not seem to run in families.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pesticides, herbicides and pollution have been suggested as contributors, but the evidence is inconclusive.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exposure to chemicals in the environment might play a role.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of the disease raises risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being older raises the chance of developing it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being male is linked to a somewhat higher chance.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exposure to air pollution, pesticides and solvents may increase risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Several genetic factors have been shown to raise risk, though how they do so is unclear.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Main symptoms are tremor, slow movement and stiff, inflexible muscles.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tremor often starts in a hand or arm and is more likely when the limb is resting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Slow movement can cause a shuffling walk with very small steps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stiffness can make it hard to move around and to make facial expressions, and can cause painful cramps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin gradually and are mild at first.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms often start on one side of the body and later affect both sides.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor balance and coordination can occur, which can raise the chance of falls.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The order and severity of symptoms differs from person to person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Loss of sense of smell can appear several years before other symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other possible symptoms include constipation, bladder problems, nerve pain, sweating and dizziness on standing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sleep problems can occur and may cause sleepiness during the day.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression and anxiety are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swallowing problems and drooling can occur, and swallowing problems can lead to poor nutrition and dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Memory and thinking problems can occur, from mild changes to dementia with hallucinations and false beliefs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Involuntary movements and painful muscle contractions can make speaking and moving harder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "No test can conclusively show that a person has Parkinson's disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors diagnose it from symptoms, medical history and a physical or neurological examination.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can be hard to be certain in early stages because symptoms are mild.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may refer the person to a neurologist or a geriatrician.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Brain scans such as SPECT may be used in some cases to rule out other causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diagnosis is clinical and can be made by trained non-specialist health workers as well as neurologists.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being told the diagnosis can be emotionally distressing, so family and care team support matters.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatments aim to relieve symptoms and keep quality of life as good as possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Options include supportive therapies, medicines and, for some people, brain surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early on, treatment may not be needed, but regular specialist appointments allow monitoring.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can ease stiffness and improve walking and flexibility.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Occupational therapy helps with daily tasks and making the home safe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speech and language therapy can help with speech and swallowing problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diet changes can help some symptoms, such as constipation and low blood pressure on standing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Levodopa is the most commonly used and most effective medicine, and it works by raising dopamine in the brain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people eventually need levodopa.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Levodopa can cause nausea, tiredness and dizziness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Over years levodopa wears off sooner and can cause jerky involuntary movements and on-off swings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dopamine agonists and MAO-B inhibitors are other medicine types, and COMT inhibitors are used in later stages.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dopamine agonists can cause hallucinations, confusion, sudden sleep onset and compulsive behaviours such as gambling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Family and carers should watch for behaviour changes because the person may not notice them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When tablets are not enough, options include apomorphine and medicines delivered by a continuous pump.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Deep brain stimulation uses an implanted device to stimulate brain areas and can ease symptoms, but it is not a cure and not suitable for everyone.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Complementary therapies have no clinical evidence of controlling symptoms, and some herbal remedies such as St John's wort can interact with Parkinson's medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check with the care team before using any alternative treatment alongside prescribed medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other symptoms such as depression and sleep problems may need their own treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Falls and injury can result from balance problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swallowing difficulty can lead to poor nutrition and dehydration.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dementia is common in the course of the disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The condition does not directly cause death, but it strains the body and can make serious infections more likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Disability and deaths from the condition are rising worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people respond well and have mild to moderate disability, while a minority may become severely disabled.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "It is a life-changing diagnosis that needs long-term treatment, and people may need to adapt everyday tasks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Experiences vary from person to person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular exercise helps relieve stiffness, improve mood and reduce stress.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Milder symptoms allow vigorous exercise, while more advanced symptoms suit gentler activity like walking and stretching.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A balanced diet is encouraged.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A yearly flu vaccine is encouraged for people with long-term conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A care plan should be agreed with the healthcare team and family or carers and reviewed regularly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The condition can strain relationships, and support groups and charities can help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Family carers often spend many hours daily on care, which can be overwhelming and need wider support.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rehabilitation such as strength, gait and balance training and hydrotherapy can improve functioning and ease the load on carers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with the condition often face stigma and discrimination, including at work.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Myths exist that it is contagious or a normal part of ageing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Levodopa/carbidopa is not accessible or affordable everywhere, especially in low- and middle-income countries.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you are worried you may have symptoms of Parkinson's disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor will ask about symptoms and history and may refer you to a specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell a specialist or doctor if you or a family member notice compulsive behaviours or hallucinations on medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check with the care team before trying alternative treatments.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is there a cure for Parkinson's disease?",
+   "claim": "There is no cure, but medicines, therapy and sometimes surgery can reduce symptoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes Parkinson's disease?",
+   "claim": "It comes from loss of dopamine-making nerve cells in the brain; the reason for the loss is unknown, and genes and environment may both play a part.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is Parkinson's disease diagnosed?",
+   "claim": "There is no single test, so doctors use symptoms, history and an examination.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the first signs?",
+   "claim": "Symptoms start gradually, often with tremor, slow movement or stiffness, sometimes on one side.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does Parkinson's disease run in families?",
+   "claim": "It can, but this is rare, and most cases do not seem to run in families.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does Parkinson's disease shorten life?",
+   "claim": "It does not directly cause death, and most people now have a normal or near-normal life expectancy.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Who gets Parkinson's disease?",
+   "claim": "It mostly affects older people and is somewhat more common in men.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Typical age of onset",
+   "detail": "One page says most people start to have symptoms after fifty, another says it usually begins around sixty; both agree it can start earlier.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs.",
+  "No page describes ways to prevent the condition.",
+  "No page mentions India or South Asia.",
+  "Disease stages are not described in the supplied text.",
+  "The living-with page of S1 is cut off, so some advice may be missing."
+ ],
+ "aliases": [
+  "paralysis agitans",
+  "shaking palsy",
+  "PD",
+  "parkinson disease"
+ ],
+ "stats": {
+  "claims": 97,
+  "multi_source": 25
+ }
+}

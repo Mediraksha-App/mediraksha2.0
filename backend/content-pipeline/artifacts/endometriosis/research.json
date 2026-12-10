@@ -1,0 +1,706 @@
+{
+ "slug": "endometriosis",
+ "name": "Endometriosis",
+ "category": "reproductive",
+ "researched_at": "2026-12-09T17:51:17.997Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Endometriosis",
+   "url": "https://www.nhs.uk/conditions/endometriosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6444,
+   "content_hash": "1f5cfe67cf2b2920",
+   "published": "2024-08-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Endometriosis",
+   "url": "https://medlineplus.gov/endometriosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8922,
+   "content_hash": "5c2de2f5fd84961b",
+   "published": "2025-03-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Endometriosis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13384,
+   "content_hash": "756c44159fe5287a",
+   "published": "2025-10-15",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Endometriosis is a condition where tissue like the womb lining grows in other parts of the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can have a big effect on daily life, but treatments can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Endometriosis is a chronic disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect anyone who menstruates, including transgender men and non-binary people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is commonly diagnosed from the start of periods through to menopause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It affects many women worldwide, regardless of ethnic origin or social status.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The condition has health, social and economic effects.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Patches of this tissue are called implants, nodules or lesions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms happen when the patches break down and bleed but the blood cannot leave the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The tissue outside the womb causes inflammation and scar tissue.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scarring from the condition or from surgery can make organs stick together, called adhesions.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Problems with pelvic floor muscles can add to long-lasting pelvic pain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Patches are most often found on or under the ovaries, on the fallopian tubes, behind the womb, on tissues holding the womb in place, and on the bowel or bladder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely, patches grow outside the pelvis, such as in the chest or on the lungs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The cause of endometriosis is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Emerging research links endometriosis with immune system dysregulation.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with endometriosis have higher rates of other immune-mediated conditions such as lupus, multiple sclerosis and inflammatory bowel disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a mother, sister or daughter with endometriosis raises risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Periods starting at a young age raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Short monthly cycles raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heavy, long periods raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having been pregnant before is linked with lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Periods starting late in adolescence is linked with lower risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breastfeeding is linked with lower risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Severe period pain that stops normal activities is a symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy periods are a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pelvic pain, often during periods, is a main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain when pooping or peeing can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain during or after sex can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extreme tiredness or fatigue is a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty getting pregnant can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low mood or anxiety can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Spotting or bleeding between periods can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Digestive symptoms, bloating and nausea can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cramps may get worse over time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patches in the chest may cause shortness of breath and coughing up blood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people with endometriosis have no symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms vary widely, which makes the condition hard to spot.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis can take a long time and may need several tests.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can resemble other conditions such as adenomyosis, fibroids, pelvic inflammatory disease and irritable bowel syndrome.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor asks about symptoms, medical history and any relatives with endometriosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A physical or pelvic examination is done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Imaging such as ultrasound or MRI may be used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laparoscopy, using a camera through a small cut in the tummy, can confirm the diagnosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Areas of endometriosis may be removed during laparoscopy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A tissue sample may be taken for testing during surgery.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "One page says surgery is the only way to be sure, while another says diagnosis can be made from symptoms and imaging and surgery is not required before treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A careful history of pain, bleeding and related symptoms helps diagnosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "New tests under development include symptom checklists, blood tests and saliva or menstrual blood self-tests.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laparoscopy is not accessible to many women.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure for endometriosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment aims to manage symptoms such as pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painkillers such as ibuprofen are used for pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormone treatments, including the combined pill, progestins and GnRH medicines, can ease pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormones are not given to someone trying to get pregnant, and some hormone methods may not suit women who want a pregnancy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "GnRH medicines cause a temporary menopause, after which periods restart and pregnancy is possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can remove endometriosis patches, cysts, adhesions and scar tissue.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be offered if other treatments fail, disease is extensive, or fertility is affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hysterectomy may be considered for people who do not respond to other treatment and do not plan a child, but it is not a cure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can return after surgery, and more surgery may be needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fertility treatments such as IVF may be recommended when endometriosis causes difficulty conceiving.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Physiotherapy and cognitive behavioural therapy can help reduce pain and improve quality of life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment choice depends on severity, personal preference, side effects, long-term safety, cost, availability and whether pregnancy is wanted.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Opioids may sometimes be prescribed for severe pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People may be referred to a specialist endometriosis service if treatment is not working.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no known way to prevent endometriosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early diagnosis and good care may slow the disease and reduce long-term symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Endometriosis is associated with infertility.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy bleeding can contribute to iron deficiency and fatigue.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painful sex can lead to avoiding intercourse and affect partners.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety and social isolation can reduce quality of life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people miss work or school because of debilitating symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Out-of-pocket treatment costs add financial strain.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Endometriosis is different for everyone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can last for many years and affect work and relationships.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually stop after menopause, though they can continue.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms may reappear after treatment ends.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Support can include pain and fatigue management advice, fertility referral and mental health help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Patient support groups and online communities can offer advice and emotional support.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stigma and the belief that period pain is normal can delay care and harm wellbeing.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you might have endometriosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms affect everyday life, work or relationships.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor again if treatment has not helped or symptoms get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Give the doctor as much detail about symptoms as you can.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can endometriosis be cured?",
+   "claim": "No. There is no cure, but treatments can manage symptoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes endometriosis?",
+   "claim": "The cause is not known.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is endometriosis diagnosed?",
+   "claim": "Doctors use symptom history, an examination, imaging and sometimes laparoscopy.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can endometriosis affect fertility?",
+   "claim": "It is associated with infertility, and fertility treatments may help.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do symptoms stop at menopause?",
+   "claim": "They usually stop after menopause, though they can continue.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Whether surgery is needed to diagnose",
+   "detail": "One page says surgery is the only sure way to diagnose; another says diagnosis can be made clinically with imaging and surgery is not necessarily required before treatment.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs or says when to call emergency services.",
+  "No page mentions India or South Asia specifically.",
+  "Types or stages of endometriosis are not described.",
+  "Day-to-day self-care steps beyond support and therapy are not covered."
+ ],
+ "aliases": [
+  "endo"
+ ],
+ "stats": {
+  "claims": 84,
+  "multi_source": 40
+ }
+}

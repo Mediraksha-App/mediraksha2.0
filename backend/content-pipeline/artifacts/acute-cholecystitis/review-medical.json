@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Some surgical experts say\" and \"In that view\" are source-attribution wording standing in for the S2 surgical guideline rather than a plain statement of the disagreement.",
+   "fix": "State it plainly, e.g. 'Advice differs: drainage is used when surgery is not an option, but early keyhole surgery is also advised for many higher-risk people, such as older adults and people with heart, kidney or liver disease, keeping drainage for those who truly cannot have surgery.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Can it come back? ... further attacks are likely\" applies the notes' gallbladder-attack point to acute cholecystitis recurrence in general.",
+   "fix": "Retitle or say 'After one gallbladder attack from gallstones, more attacks are likely.'"
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"presses just below your ribs on the right\" adds a side the notes do not give.",
+   "fix": "Say 'presses below your ribs'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Urgent signs and their urgency match the notes exactly (prompt help for pain lasting hours, jaundice with pain, fever with pain; right away for chills, tea-coloured urine or pale stools), and no doses or figures appear; only minor wording points remain, including the attribution 'Some surgical experts say'.",
+ "reviewed_at": "2026-12-10T07:23:03.335Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

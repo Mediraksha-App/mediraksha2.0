@@ -1,0 +1,578 @@
+{
+ "slug": "influenza",
+ "name": "Influenza (Flu)",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:50:06.054Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "NCDC: Seasonal Influenza (National Centre for Disease Control)",
+   "url": "https://ncdc.mohfw.gov.in/includes/Health_Information/seasonalinfluenza.php",
+   "org": "Ministry of Health and Family Welfare, India (MoHFW)",
+   "host": "ncdc.mohfw.gov.in",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 3777,
+   "content_hash": "8bb18a5ed817d58a",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Flu - NHS",
+   "url": "https://www.nhs.uk/conditions/flu/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4902,
+   "content_hash": "b2a518fd85481c23",
+   "published": "2026-02-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Flu - MedlinePlus",
+   "url": "https://medlineplus.gov/flu.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11016,
+   "content_hash": "17615554bbfd3320",
+   "published": "2024-02-28",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Flu, also called influenza, is a respiratory infection caused by viruses.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seasonal flu and grippe are other names used for the same illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu often gets better without treatment, but it can make some people seriously ill.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some cases are mild, while others can be serious or even deadly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older people, newborn babies and people with certain long-term illnesses face the most danger from severe flu.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu spreads very easily between people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A vaccine is the main way to protect against flu, and it is advised for people at higher risk of becoming seriously ill.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People sometimes call other illnesses flu; stomach flu is actually gastroenteritis and not influenza.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Flu is caused by flu viruses that pass from one person to another.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ill person releases tiny droplets when coughing, sneezing or talking, and these can land in the mouth or nose of people nearby.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Germs from coughs and sneezes can survive on hands and surfaces for about a day.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Less often, a person catches flu by touching a contaminated surface and then touching the mouth, nose or possibly the eyes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person is more likely to pass flu on in the first few days after becoming infected.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Flu can also be called seasonal flu, and the pages treat it as a single illness with varying severity.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu is different from a cold, even though their symptoms overlap.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Flu viruses are the cause of the illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Spread happens mainly through droplets from coughs, sneezes and talking.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Adults aged sixty-five and over face a higher chance of complications.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant women are more likely to have complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being pregnant or having recently given birth is a reason to seek prompt advice if flu symptoms appear.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children younger than five are more likely to have complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term conditions such as asthma, diabetes and heart disease raise the chance of complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term conditions affecting the lungs, liver, kidneys, brain or nerves also call for early advice when flu symptoms appear.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, for example from chemotherapy or HIV, raises the need for prompt medical advice.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Flu symptoms come on suddenly, often within hours.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Typical symptoms include fever or chills, an aching body, tiredness, a dry cough, a sore throat and headache.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty sleeping and loss of appetite can also occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A runny or stuffy nose may be present.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children get similar symptoms but may also have ear pain, sore eyes, swollen glands and seem less active.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vomiting and diarrhoea can occur, and are more common in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cold starts slowly and mainly affects the nose and throat, while flu starts quickly and affects the whole body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu tends to be more severe than a cold and leaves people too unwell to carry on as normal.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever, aches, fatigue and headache are usual in flu but rare or slight in a cold.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden chest pain with flu needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe difficulty breathing, such as gasping, choking or being unable to get words out, needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coughing up blood needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling short of breath with flu symptoms calls for urgent medical advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very unwell, or symptoms that do not improve after about a week, call for urgent medical advice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive yourself; ask someone to take you or call for an ambulance, and bring your medicines.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health care provider starts with a medical history and questions about symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Testing uses a swab from the inside of the nose or back of the throat, which is checked for flu virus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some tests give quick results but are less accurate than other tests, which take longer.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people with flu recover on their own without medical care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rest, sleep and drinking plenty of fluids help recovery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Paracetamol or ibuprofen can ease fever, aches and pains, and the packaging should be checked for suitability.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be given to children under sixteen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Combining paracetamol with flu remedies that already contain it is risky because it is easy to take too much.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pharmacist can give advice on flu remedies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics do not work against viral infections like flu, and doctors do not advise them for it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines may be offered to people in high-risk groups or those who are very sick.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines can make the illness milder, shorten it and help prevent serious complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antivirals usually work best when started early in the illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with mild flu should stay home and avoid contact with others except to get medical care.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A yearly flu vaccine is the best way to prevent flu.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vaccine is offered every year in autumn or early winter to some adults and children at higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Washing hands often with soap and warm water helps stop germs spreading.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Covering coughs and sneezes with a tissue or the bend of the elbow helps, and used tissues should be binned quickly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying at home and away from others while unwell limits spread.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Complications include bronchitis, ear infection, sinus infection and pneumonia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu can inflame the heart, brain or muscle tissue.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some complications can be serious or life-threatening.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu can make existing health problems worse, for example causing asthma attacks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people get better at home with rest, fluids and symptom relief.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who are in a high-risk group, very sick or worried should contact a health care provider.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek prompt advice if you are worried about a baby or child with flu symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek prompt advice if you are aged sixty-five or over, pregnant, have a long-term condition or a weakened immune system.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek advice if you feel very unwell, are short of breath, or are not improving after about a week.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number (112 in India) for sudden chest pain, severe difficulty breathing or coughing up blood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the difference between a cold and flu?",
+   "claim": "Flu starts suddenly and affects the whole body, while a cold starts slowly and mainly affects the nose and throat.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do antibiotics work for flu?",
+   "claim": "No, because flu is caused by a virus and antibiotics do not work on viruses.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How does flu spread?",
+   "claim": "It spreads through droplets from coughs, sneezes and talking, and less often through touching contaminated surfaces.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is stomach flu the same as flu?",
+   "claim": "No, stomach flu is gastroenteritis, not influenza.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is at higher risk of complications?",
+   "claim": "Older adults, young children, pregnant women and people with long-term conditions such as asthma, diabetes or heart disease.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the best way to prevent flu?",
+   "claim": "A yearly flu vaccine, along with hand washing and covering coughs.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age for older-adult risk",
+   "detail": "Both pages name sixty-five and over, but only one page lists children younger than five and only the other lists a weakened immune system in its advice, so risk lists differ in detail rather than clashing.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "The Indian national disease control centre page (S1) contains only site navigation and resource titles, with no usable flu facts, so it was ignored.",
+  "No India or South Asia specific facts could be extracted.",
+  "Medicine doses and schedules (not recorded).",
+  "How long flu usually lasts is not clearly stated.",
+  "How common flu is in numbers outside the United States is not given.",
+  "Details on who exactly should receive the vaccine and vaccine safety are not given.",
+  "Flu in children, including treatment, is covered only briefly."
+ ],
+ "aliases": [
+  "influenza",
+  "seasonal flu",
+  "grippe"
+ ],
+ "stats": {
+  "claims": 68,
+  "multi_source": 14
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'Vets and others who handle sick animals' widens the notes' risk group (herders, farmers, slaughterhouse workers and vets) to an unnamed wider group.",
+   "fix": "Say 'Vets' or 'people doing veterinary work', matching the notes."
+  },
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "The list of illness forms (mild, eye, brain, bleeding) is given twice, once in the overview and again before diagnosis.",
+   "fix": "Keep one list to avoid repetition."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'See a doctor if you develop a fever after contact with livestock or animal products, or after travel' is a reasonable inference from the risk factors but not a stated instruction in the notes.",
+   "fix": "Acceptable as general see-a-doctor advice; optionally soften to 'If you feel unwell after possible exposure, see a doctor and mention it.'"
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "The gap that there is no guidance on risk in pregnancy is not mentioned, though the article describes pregnancy loss in animals.",
+   "fix": "Optionally add that pregnant people should ask a doctor, without stating any risk the notes do not give."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, numbers, urgent signs and the severity-estimate conflict match the notes; only minor wording and repetition fixes are suggested.",
+ "reviewed_at": "2026-12-10T06:13:06.367Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "gum disease types",
+   "problem": "'Gum disease has two main forms' is slightly firmer than the notes, which name gingivitis (mild) and periodontitis (more serious).",
+   "fix": "Say 'Gum disease ranges from a mild form, gingivitis, to a more serious form, periodontitis.'"
+  },
+  {
+   "severity": "minor",
+   "section": "FAQ what causes tooth decay",
+   "problem": "'Bacteria in plaque turn sugars into acid' merges two notes; the notes say plaque turns sugars into acids and bacteria build the plaque.",
+   "fix": "Say 'Plaque turns sugars from food and drink into acids that damage teeth.'"
+  },
+  {
+   "severity": "minor",
+   "section": "gaps wording",
+   "problem": "'We have no information on...' is reader-facing gap wording.",
+   "fix": "Optionally rephrase, e.g. 'Tests for tooth decay are not described here.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Article is well supported by the notes, with no unsafe advice and urgent dentist signs reflected; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T18:00:26.705Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

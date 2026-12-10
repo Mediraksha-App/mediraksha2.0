@@ -1,0 +1,617 @@
+{
+ "slug": "snakebite",
+ "name": "Snakebite",
+ "category": "infectious",
+ "researched_at": "2026-12-10T07:03:05.002Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Snakebite envenoming",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 17458,
+   "content_hash": "5ac91bf697a94ec8",
+   "published": "2026-09-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Venomous snakes (CDC NIOSH)",
+   "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 9650,
+   "content_hash": "0915fbd2def98cd6",
+   "published": "2026-09-23",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Snake bites (NHS)",
+   "url": "https://www.nhs.uk/conditions/snake-bites/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 3505,
+   "content_hash": "4cb6cc34d0d9b21c",
+   "published": "2026-07-17",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bites from venomous snakes can cause serious injury, lasting harm or death.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Snakebite is a neglected public health problem in many tropical and subtropical countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most snakebites occur in Africa, Asia and Latin America.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Snakebite mostly affects women, children and farmers in poor rural communities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The heaviest burden falls where health systems are weakest.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Prompt and effective treatment can prevent most deaths and serious harm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not all snakes are venomous, but every snake bite should be checked by a doctor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Snakebite is officially listed as a high-priority neglected tropical disease.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Venom can cause paralysis that may stop a person breathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Venom can cause bleeding problems that may lead to fatal blood loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Venom can cause kidney failure that cannot be reversed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Venom can destroy tissue around the bite.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A venomous snake is one that releases a harmful toxin through its bite.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs of a bite can differ depending on the type of snake.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Trying to touch, catch or handle a snake can lead to a bite.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who work outdoors, such as farm workers, are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children are among the most affected groups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children may have more severe effects, and faster, than adults because of their smaller bodies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Living in remote areas with poor access to health services makes treatment harder to get.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Snakes tend to be most active at dawn and dusk and in warm weather.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tall grass, leaf piles, rocks and woodpiles are places where snakes may hide.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Puncture marks may be seen at the bite.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding can occur, at the wound or more widely.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Redness, swelling, bruising or blistering may develop around the bite.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe pain and tenderness may occur at the bite.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nausea, vomiting or diarrhoea may occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathing can become difficult and may even stop in severe cases.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vision problems can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fast heart rate, weak pulse or low blood pressure can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A metallic, minty or rubbery taste in the mouth can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Extra saliva and sweating can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Numbness or tingling in the face or limbs and muscle twitching can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A snakebite can make you dizzy or cause you to pass out.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Any snake bite should be treated as an emergency needing immediate medical help.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trouble breathing after a bite is a life-threatening sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Worsening tissue injury or whole-body symptoms are signs that venom is spreading.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Taking a photo of the snake from a safe distance, or noting its colour and pattern, can help doctors treat you.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Marking the edge of swelling or tenderness on the skin, with the time, helps track changes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antivenom is the main treatment for bites from venomous snakes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Good-quality antivenoms are the most effective way to prevent or reverse most effects of venom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Getting antivenom early can help limbs recover faster and lower the chance of disability.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antivenom is given through a drip into a vein.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In hospital, the bite is cleaned and bandaged.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An injection to protect against tetanus may be given.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People bitten by a snake are usually kept in hospital for observation.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antivenoms are on the essential medicines list and should be available wherever snakebites happen.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not touch, catch, kill or handle any snake, even a dead one.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid tall grass and piles of leaves where possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid climbing on rocks or woodpiles where snakes may hide.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wear boots and long trousers when working outdoors.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wear leather gloves when handling brush and debris.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Employers should train outdoor workers to recognise venomous snakes and know what to do after a bite.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Knowing which venomous snakes live in your area can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Snakebites can cause lasting disability, such as losing part of a finger or limb.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe bites can need amputation or leave a limb that does not work well.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Snakebites cause many deaths worldwide each year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney failure caused by venom may be permanent.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Some people live with lasting injuries or disability after a bite.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get emergency medical help straight away after any snake bite.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not wait for symptoms to appear before getting help.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; ask someone else to take you or call for an ambulance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stay calm while waiting for help.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep the bitten part still and lie or sit down while waiting for help.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Remove rings, watches or jewellery and loosen clothing near the bite before swelling starts.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash the bite with soap and water and cover it with a clean, dry dressing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not cut the bite or try to suck out the venom.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not tie anything tightly around the bitten limb.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not take aspirin or ibuprofen, as they can worsen bleeding.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not use ice, electric shock, folk remedies or alcohol.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many bitten people turn to traditional practices instead of hospital care, which delays proper treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "A large study in India found snakebite deaths were far higher than official government figures.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Snakebite deaths in India and nearby countries such as Sri Lanka and Nepal are often under-reported.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Asia has a very large number of people affected by snake venom each year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antivenom supply shortages are a risk in some Asian countries.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What should I do right after a snake bite?",
+   "claim": "Stay calm, keep the bitten part still, remove rings or tight items, and get emergency medical help straight away.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I suck out the venom or tie the limb?",
+   "claim": "No. Do not cut or suck the bite and do not tie anything tightly around it.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the main treatment for venomous bites?",
+   "claim": "Antivenom, a medicine that fights the venom, is the most effective treatment.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is snakebite a problem in India?",
+   "claim": "Yes; a large study in India found far more snakebite deaths than official figures showed.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How serious bites usually are",
+   "detail": "S3 says most snake bites in the UK are not serious, while S1 and S2 stress that venomous bites can cause death and lasting disability; the difference reflects the snakes found in each region.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Position while waiting for help",
+   "detail": "S3 advises lying in the recovery position if possible, while S2 advises lying or sitting with the bite in a neutral, comfortable position.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page explains how doctors diagnose envenoming or decide when antivenom is needed, beyond S2 mentioning worsening signs.",
+  "No page gives detailed long-term living-with advice after a bite.",
+  "Snake species described on S2 and S3 are specific to the US and UK and were not recorded in detail.",
+  "Large parts of S1 discuss antivenom manufacturing and policy, which were summarised only briefly.",
+  "Navigation, reference lists and contact boilerplate were ignored."
+ ],
+ "aliases": [
+  "snake bite",
+  "snakebite envenoming",
+  "envenomation"
+ ],
+ "stats": {
+  "claims": 74,
+  "multi_source": 23
+ }
+}

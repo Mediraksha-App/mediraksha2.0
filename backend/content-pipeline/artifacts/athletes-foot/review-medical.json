@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "FAQ",
+   "problem": "FAQ 'Who should see a doctor?' still omits a lot of pain and a hot, painful, red foot or leg, which the notes list (the body covers them).",
+   "fix": "Add 'anyone with a lot of pain or a hot, painful, red foot or leg'."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'It usually starts in the gaps between the toes' changes 'most often affects' into a claim about where it starts.",
+   "fix": "'It most often affects the gaps between the toes.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Earlier majors are fixed (single risk list, no invented prevention limit, no meta wording, 'two or three days' in words); only minor FAQ completeness and wording points remain.",
+ "reviewed_at": "2026-12-10T07:07:17.399Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment/risk_factors",
+   "problem": "Phrases like \"are named as options\" and \"named as a possible risk\" read as meta wording about sources.",
+   "fix": "Use plain wording such as \"are also options\" and \"may raise the risk\"."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"Self-diagnosis is not reliable, because other conditions can look similar\" - the reason is not stated in the notes for gout.",
+   "fix": "Keep the safety line but drop the \"because\" clause."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"Some people may even become free of gout\" is close to the notes' \"sometimes\"; keep hedged and avoid any cure implication.",
+   "fix": "Use \"sometimes become free of gout\" as in the notes."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Urgent signs, medicine cautions and tophi/kidney claims all match the notes with no doses or start/stop instructions; only minor wording points.",
+ "reviewed_at": "2026-12-09T18:00:18.244Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

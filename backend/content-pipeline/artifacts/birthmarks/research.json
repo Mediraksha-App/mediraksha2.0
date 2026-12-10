@@ -1,0 +1,607 @@
+{
+ "slug": "birthmarks",
+ "name": "Birthmarks",
+ "category": "skin",
+ "researched_at": "2026-12-05T09:00:19.995Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Birthmarks",
+   "url": "https://medlineplus.gov/birthmarks.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 5761,
+   "content_hash": "234cf713fb619c65",
+   "published": "2024-10-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Birthmarks",
+   "url": "https://www.nhs.uk/conditions/birthmarks/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 6986,
+   "content_hash": "4c63f2468c1b17b9",
+   "published": "2023-04-28",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Birthmarks are skin abnormalities or coloured marks that are present at birth or appear soon afterwards.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are many different types of birthmark.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most birthmarks are harmless and not serious.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many birthmarks disappear without treatment, while some stay the same or get worse with age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Usually birthmarks are only a concern for appearance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some types can raise the risk of skin cancer, so some need checking or treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A baby's doctor examines a birthmark to decide whether it needs treatment or just watching.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Vascular birthmarks are made of blood vessels that have not formed correctly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Strawberry marks are blood vessels forming a raised red lump on the skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pigmented birthmarks are made of a cluster of pigment cells that give colour to the skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Congenital moles are caused by an overgrowth of pigment cells in the skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "No one knows what causes many types of birthmarks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The two main groups are vascular birthmarks and pigmented birthmarks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vascular birthmarks are usually red and include haemangiomas and port-wine stains.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pigmented birthmarks can be tan, brown, gray, black or even blue, and moles can be birthmarks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Salmon patches (stork marks) are flat red or pink areas, often on the eyelids, head or neck.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strawberry marks (haemangiomas) are raised red lumps that appear soon after birth.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Port wine stains are red, purple or dark marks, usually on the face and neck, present from birth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cafe-au-lait spots are flat light or dark brown patches that can be anywhere on the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blue-grey spots look like a bruise, often on the lower back, bottom, arms or legs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital moles (congenital melanocytic naevi) are brown or black moles.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause of many birthmarks is unknown.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some types of birthmark run in families.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Congenital moles come from overgrowth of pigment cells.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Strawberry marks are more common in girls.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strawberry marks are more common in premature babies born before 37 weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strawberry marks are more common in low birthweight babies and multiple births such as twins.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blue-grey spots are most common in babies with brown or black skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Larger congenital moles carry a higher chance of becoming skin cancer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Salmon patches look red or pink and are easier to see when a baby cries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strawberry marks look red on white, brown and black skin and sometimes lie under the skin, looking blue or purple.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Port wine stains look like very dark patches on brown or black skin and usually affect one side of the body but can affect both.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cafe-au-lait spots look darker on brown or black skin and come in different sizes and shapes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital moles can become darker, raised and hairy, particularly during puberty.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A birthmark that bleeds, hurts, itches or becomes infected needs attention.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A birthmark that bleeds, hurts, itches or becomes infected should prompt a call to a health provider.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A strawberry mark that affects vision, breathing or feeding may need treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A birthmark that gets bigger, darker, lumpier, sore or painful should be checked.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A baby's doctor looks at the birthmark to judge whether it needs treatment or monitoring.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A GP may ask the family to check a birthmark for changes over time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A GP may refer the person to a skin specialist (dermatologist).",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Six or more cafe-au-lait spots in a child can be a sign of neurofibromatosis type 1.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blue-grey spot present at birth should be recorded in the baby's medical record.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most birthmarks need no treatment, but some do.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pigmented birthmarks are not usually treated, except for moles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Laser surgery is a treatment for vascular birthmarks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Laser therapy uses heat and light to make a birthmark smaller and lighter, and works best if started between 6 months and 1 year of age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Port wine stains can sometimes be lightened with laser treatment, which is most effective in young children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can reduce blood flow to a birthmark, slowing growth and making it lighter.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery can remove a birthmark but may leave scarring.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital moles are not treated unless there is a risk of skin cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strawberry marks may need treatment if they affect vision, breathing or feeding.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Removal for cosmetic reasons may have to be paid for privately.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "No page describes a way to prevent birthmarks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early checking of a worrying birthmark helps ensure those needing treatment are found.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Large congenital moles may develop into skin cancer, with risk increasing with size.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated port wine stains can become darker and lumpier.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Port wine stains can rarely be a sign of Sturge-Weber syndrome, Klippel-Trenaunay syndrome or macrocephaly-capillary malformation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strawberry marks can affect vision, breathing or feeding.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgical removal can leave scarring.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most birthmarks are only a cosmetic concern.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some birthmarks fade or vanish on their own over childhood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Salmon patches usually fade by age 2, though those on the back of the head or neck can take longer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strawberry marks grow for the first 6 to 12 months, then shrink and disappear by about age 7.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blue-grey spots usually go away by age 4 and are not a sign of a health condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Port wine stains stay and may darken without treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A birthmark support group is available for help and support.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you are worried about a birthmark.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a birthmark is close to the eye, nose or mouth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a birthmark gets bigger, darker, lumpier, sore or painful.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a child has 6 or more cafe-au-lait spots.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you or your child has a large congenital mole.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call a provider if a birthmark bleeds, hurts, itches or becomes infected.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is a birthmark?",
+   "claim": "A skin mark present at birth or soon after.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do birthmarks go away?",
+   "claim": "Many do, such as salmon patches, strawberry marks and blue-grey spots, but port wine stains stay.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Are birthmarks dangerous?",
+   "claim": "Most are harmless, but large congenital moles can raise skin cancer risk.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes birthmarks?",
+   "claim": "The cause is often unknown, though some run in families.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "When does a birthmark need treatment?",
+   "claim": "When it affects vision, breathing or feeding, or carries a risk of skin cancer.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can laser treat birthmarks?",
+   "claim": "Yes, laser can lighten some vascular birthmarks and works best if started early.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are cafe-au-lait spots?",
+   "claim": "Flat light or dark brown patches; six or more in a child should be checked.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What is a strawberry mark?",
+   "claim": "A raised red lump made of blood vessels that grows then shrinks by about age 7.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Will the NHS-type service remove my child's birthmark?",
+   "claim": "Removal is covered when it affects health; cosmetic removal may be paid for privately.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Exact causes of most birthmarks",
+  "Genetic inheritance details",
+  "India-specific information",
+  "Prevention"
+ ],
+ "aliases": [
+  "congenital nevus",
+  "salmon patch",
+  "stork mark",
+  "stork bite",
+  "strawberry mark",
+  "haemangioma",
+  "hemangioma",
+  "port-wine stain",
+  "cafe-au-lait spot",
+  "congenital mole",
+  "congenital melanocytic naevus"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 10
+ }
+}

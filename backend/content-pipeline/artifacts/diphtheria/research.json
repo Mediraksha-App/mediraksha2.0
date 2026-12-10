@@ -1,0 +1,505 @@
+{
+ "slug": "diphtheria",
+ "name": "Diphtheria",
+ "category": "infectious",
+ "researched_at": "2026-12-10T05:41:55.574Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Diphtheria",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/diphtheria",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 12692,
+   "content_hash": "67e903e6153f836b",
+   "published": "2026-07-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Diphtheria",
+   "url": "https://www.nhs.uk/conditions/diphtheria/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 4092,
+   "content_hash": "71ba4827a31ea0e9",
+   "published": "2025-07-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Diphtheria",
+   "url": "https://medlineplus.gov/diphtheria.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 3720,
+   "content_hash": "942fefd4bfed0773",
+   "published": "2024-10-17",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Diphtheria is a contagious disease caused by toxin-producing bacteria that mainly affect the upper airway and sometimes the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacteria produce a toxin that can damage the heart and nerves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is a vaccine-preventable disease, but several doses and boosters are needed to build and keep immunity.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Before widespread vaccination began in the 1930s, cases occurred throughout the world.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Outbreaks are happening more often because of under-vaccination, even though a safe, effective vaccine exists.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "No WHO region is completely free from diphtheria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diphtheria is very rare in countries with high vaccine coverage.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be serious and sometimes fatal, especially in children, if not treated quickly.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The diphtheria toxin damages the respiratory tract and can spread through the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Within 2 to 3 days of infection, dead tissue in the airway forms a thick grey coating over the nose, tonsils and throat, making breathing and swallowing hard.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most severe disease and deaths result from the toxin and its effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some infected people have no symptoms but can still pass the bacteria on.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Respiratory diphtheria affects the nose, throat and tonsils.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutaneous (skin) diphtheria is more common in places with poor hygiene.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is toxin-producing bacteria.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It spreads through coughs and sneezes from an infected person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can also spread through close contact and by sharing items such as cups, cutlery, clothing, bedding or toys.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone who is unvaccinated or under-vaccinated is at risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Young children, especially those under 5, are at greater risk of dying.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Outbreaks occur when population vaccination coverage falls.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Damage to health services from disasters or conflict interrupts routine immunisation and raises risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Overcrowding and poor hygiene raise the risk of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travel to places where diphtheria occurs and close contact with a case raise risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Typical symptoms are sore throat, fever, swollen neck glands and weakness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A thick grey-white coating may cover the back of the throat, nose and tongue.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing and swallowing can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin 2 to 5 days after exposure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin diphtheria can cause pus-filled blisters on the legs, feet and hands, and large ulcers with red, sore skin around them.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Difficulty breathing or swallowing with a thick grey throat coating is dangerous and needs urgent care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek urgent medical help if you have diphtheria symptoms after travelling to a country where it occurs or after close contact with a case.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diphtheria spreads easily, so phone ahead before visiting a clinic, and do not wait to get home if symptoms start while travelling.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors diagnose it from signs and symptoms plus a laboratory test.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If diphtheria is suspected, testing should be done promptly and treatment started right away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment starts before laboratory results return when the doctor suspects it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Early treatment greatly lowers the risk of complications and death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cases are usually treated with diphtheria antitoxin and antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antitoxin neutralises toxin circulating in the blood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics stop the bacteria multiplying, clear them faster and prevent spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many current strains resist some commonly used antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infected skin wounds need thorough cleaning.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin ulcers usually heal within two to three months but may leave scars.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who recovered should be vaccinated after the acute illness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Close contacts are given preventive antibiotics, have their vaccination status checked and are offered vaccine if not fully vaccinated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent diphtheria and its spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diphtheria vaccine is usually combined with vaccines for tetanus, whooping cough, Hib, hepatitis B and polio.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "WHO recommends a full primary series in infancy plus three boosters in childhood and adolescence.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Protection from the vaccine does not last forever, so boosters are needed through childhood and adult life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Travellers to risk areas may need a booster if their last vaccination was long ago.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "High community vaccination coverage within routine primary care is the most effective prevention.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Strong surveillance helps find cases and close immunity gaps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In 2025 about 85% of infants received the 3-dose primary series, leaving nearly 20 million with no or incomplete coverage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Only 83 countries include all three recommended boosters, and 42 countries have no boosters.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Complications include inflammation of the heart and nerves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Without proper treatment, about 30% of unvaccinated people can die.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if you have symptoms after travel to an affected area or after contact with a case.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check vaccine status before travel to risk areas.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "India is listed among the parts of the world where diphtheria risk may exist for travellers.",
+    "src": [
+     "S2"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "How does diphtheria spread?",
+   "claim": "Through coughs and sneezes, close contact, and shared items.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the symptoms of diphtheria?",
+   "claim": "Sore throat, fever, swollen neck glands, weakness and a thick grey throat coating.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can diphtheria be prevented?",
+   "claim": "Yes, with the vaccine, including boosters.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is diphtheria treated?",
+   "claim": "With antitoxin and antibiotics, started early, plus wound care for skin infection.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why do outbreaks still occur?",
+   "claim": "Because not enough people are fully vaccinated in some places.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Booster schedule",
+   "detail": "WHO recommends three childhood boosters, the NHS lists specific boosters at pre-school and age 14, and MedlinePlus describes one booster in early adolescence then regular adult boosters, reflecting different national schedules.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives current Indian vaccination schedules or case counts.",
+  "Detailed home isolation guidance is not covered."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 57,
+  "multi_source": 14
+ }
+}

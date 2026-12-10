@@ -1,0 +1,42 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Pain or discomfort in the chest is uncommon\" comes from S2 only, while S1 lists chest pain among lung symptoms; the article does not mention this difference and could slightly reassure.",
+   "fix": "Say that chest pain is listed as a possible lung symptom by one source and described as uncommon by the other, and that any chest pain should be checked by a doctor."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Living or working near insecticides, mould or other inflammatory substances is placed under \"Risk factors you can change\". The notes list it as a risk factor but do not say it can be modified, though the article adds a hedge that it is not always in a person's control.",
+   "fix": "Rephrase to say these exposures may be avoidable for some people, or list the exposures without a changeable label."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The steroid pattern (\"higher starting level for a short period, followed by a lower level that continues for months or years\") is accurate to the notes but could be read as a dosing schedule.",
+   "fix": "Add that the treating doctor decides the plan and that medicines should not be started, stopped or changed without them."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "The sentence \"For most people, symptoms fade within a few years after diagnosis\" is from one page only, and the other page says some people have chronic, worsening disease.",
+   "fix": "Word it as \"one source says\" and keep the following statement about worsening disease next to it."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The notes list no specific emergency signs; the article says so and names palpitations and seizures as needing medical review, which matches the sources."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The notes list no specific emergency signs; the article says so and names palpitations and seizures as needing medical review, which matches the sources."
+ ],
+ "summary": "The article follows the notes closely, reports the family-history and age conflicts honestly, avoids doses and cure promises, and has only minor wording and attribution points.",
+ "reviewed_at": "2026-12-06T05:00:58.730Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

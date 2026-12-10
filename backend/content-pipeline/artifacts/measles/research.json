@@ -1,0 +1,708 @@
+{
+ "slug": "measles",
+ "name": "Measles",
+ "category": "infectious",
+ "researched_at": "2026-12-09T17:08:36.350Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Measles",
+   "url": "https://www.nhs.uk/conditions/measles/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8525,
+   "content_hash": "2d99b350cf6f82b8",
+   "published": "2025-07-31",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Measles",
+   "url": "https://medlineplus.gov/measles.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5916,
+   "content_hash": "82e1dd72dbebcbc2",
+   "published": "2025-12-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Measles",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 14672,
+   "content_hash": "104c464024a54e5d",
+   "published": "2026-11-27",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Measles is an infection caused by a virus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It spreads very easily from person to person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause serious problems in some people.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone who is not immune can catch it, but it is most common in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most deaths from measles come from complications of the illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Measles is also called rubeola.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "German measles, also called rubella, is a completely different illness.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The virus infects the airways first and then spreads through the body.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Measles can weaken the immune system and leave the body less able to defend itself against other infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus can stay active in the air or on surfaces for up to two hours.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "A virus causes measles.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It spreads when an infected person breathes, coughs or sneezes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can also catch it by breathing air that an infected person has breathed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person with measles is infectious from about four days before the rash appears until about four days after it appears.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone who is not immune, because they were not vaccinated or the vaccine did not give protection, can become infected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unvaccinated young children and pregnant people have the highest risk of severe complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies and people with weakened immune systems are more at risk of serious problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children who are malnourished, including those low in vitamin A, are more likely to have complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Complications are most common in children under five years and in adults over thirty.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Overcrowded residential camps raise the chance of infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Disrupted health services after conflict or natural disaster interrupt routine vaccination and raise the risk of outbreaks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Measles usually starts with cold-like symptoms, then a rash appears a few days later.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early symptoms include fever, runny nose, cough and red, watery eyes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small white spots may appear inside the mouth or cheeks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sneezing and sore eyes are also early symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people also feel achy and run down.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash starts on the face and behind the ears, then spreads to the rest of the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash spots can be raised and may join into blotchy patches.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash is not usually itchy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash looks brown or red on white skin and may be harder to see on brown and black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin one to two weeks after contact with the virus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The early symptoms last about a few days before the rash arrives.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash usually fades after several days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Measles usually starts to improve in about a week.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A seizure in someone with measles is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe trouble breathing, such as gasping, choking or being unable to speak, is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being unable to stay awake is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, or a child who is very unsettled or crying non-stop, is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child who is limp, floppy or not responding normally needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when a glass is pressed against it is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A stiff neck or pain from light is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Laboratory tests for measles exist, and a nasal swab is one test listed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A laboratory network helps confirm measles quickly and track the spread of the virus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Measles is unlikely if a person has had both vaccine doses or has had measles before.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no specific treatment for measles.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care focuses on easing symptoms, keeping the person comfortable and preventing complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Resting and drinking plenty of fluids helps avoid dehydration.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Paracetamol or ibuprofen can ease discomfort or a high temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Crusts around the eyes can be gently wiped with cooled boiled water on cotton wool.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eating a healthy diet is also important during illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors may use antibiotics to treat pneumonia, ear infections and eye infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vitamin A is recommended for suspected measles in young children, as directed by a health practitioner.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vitamin A can help prevent complications such as eye damage and blindness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent measles.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The measles vaccine is often combined with vaccines for mumps and rubella, and sometimes chickenpox.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Two doses of the vaccine are recommended, because not every child becomes immune after the first.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults and older children who missed vaccination earlier are advised to get the vaccine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In places where measles is still spreading, the first dose is given earlier in infancy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vaccine is also used in emergencies to stop outbreaks from spreading.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Community-wide vaccination is the most effective way to prevent measles.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccination prevented more than sixty million deaths between 2000 and 2025.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands often with soap and warm water reduces the risk of spreading infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Using tissues for coughs and sneezes and throwing them away at once reduces spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Opening windows and doors helps reduce spread indoors.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People should not share cutlery, cups, towels, clothes or bedding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone with measles should stay off nursery, school or work for at least four days after the rash first appears.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with measles should avoid close contact with babies, pregnant people and anyone with a weakened immune system.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Measles can spread to the lungs or brain and cause serious problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Complications include pneumonia, brain swelling (encephalitis) or meningitis, seizures and blindness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe diarrhoea with dehydration and ear infections can also occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "These serious problems are described as rare, but some people are more at risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Measles in pregnancy can harm the baby and may cause miscarriage, stillbirth, premature birth or low birthweight.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Measles in pregnancy can also be dangerous for the mother.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rare late brain condition called subacute sclerosing panencephalitis is linked to measles on one page.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People with measles should rest and keep up fluids at home.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Telephoning the surgery before going in lets staff keep the person away from others.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Measles deaths fell sharply worldwide as vaccination spread.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek urgent advice if you think you or your child may have measles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice if a baby under one year has been near someone with measles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice after close contact with measles if you are pregnant or have a weakened immune system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice after close contact if you or your child has not had two vaccine doses and has not had measles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A high temperature that does not come down with usual fever medicine needs urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing needs urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby or young child feeding less than usual needs urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Passing less urine than usual, or fewer wet nappies, needs urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling very unwell or worried that something is seriously wrong also needs urgent advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital in an emergency; ask someone else to drive or call for an ambulance.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How does measles spread?",
+   "claim": "It spreads when an infected person breathes, coughs or sneezes, and the virus can linger in the air or on surfaces for up to two hours.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long is a person with measles infectious?",
+   "claim": "From about four days before the rash appears until about four days after.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a treatment for measles?",
+   "claim": "There is no specific treatment; care aims to ease symptoms and prevent complications.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the best protection against measles?",
+   "claim": "Vaccination is the best way to prevent it.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Where does the measles rash start?",
+   "claim": "It starts on the face and behind the ears and then spreads down the body.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can measles be dangerous in pregnancy?",
+   "claim": "Yes, it can harm the baby and cause miscarriage, stillbirth or premature birth.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is German measles the same as measles?",
+   "claim": "No, rubella is a completely different illness.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How common serious complications are",
+   "detail": "One page calls the serious problems rare, while another says most deaths come from complications and stresses that they are common in young children and some adults.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page explains how doctors confirm measles in detail beyond naming a nasal swab test.",
+  "No page names India or South Asia specifically, so no India-specific notes were recorded.",
+  "No page gives a long-term outlook for people who recover, other than a rare late brain condition mentioned by one page.",
+  "Page S3 is mostly global statistics and policy; only its clinical parts were used."
+ ],
+ "aliases": [
+  "rubeola"
+ ],
+ "stats": {
+  "claims": 87,
+  "multi_source": 19
+ }
+}

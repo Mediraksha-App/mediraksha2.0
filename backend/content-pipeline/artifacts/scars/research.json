@@ -1,0 +1,637 @@
+{
+ "slug": "scars",
+ "name": "Scars",
+ "category": "skin",
+ "researched_at": "2026-12-10T07:57:18.635Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Scars",
+   "url": "https://medlineplus.gov/scars.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2026-08-22T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 5093,
+   "content_hash": "7db2087782f3358d",
+   "published": "2026-08-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Scars",
+   "url": "https://www.nhs.uk/conditions/scars/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-09-17T18:30:00.000Z",
+   "accessed": "2026-12-10",
+   "chars": 4484,
+   "content_hash": "5b745792b9172aaa",
+   "published": "2023-09-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Scar (Wikipedia, CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/wiki/Scar",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 30000,
+   "content_hash": "bef63975b1917c55",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A scar is a mark left on the skin after a wound or injury has healed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scarring is a natural part of how the body heals.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A scar cannot be fully removed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most scars fade over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fading can take up to two years or longer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Apart from very minor wounds, nearly every wound leaves some scarring.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scars can also form inside the body, in organs and tissues other than the skin.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Scar tissue is made of the same protein as normal skin, collagen, but the fibres are lined up differently.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scar tissue is less stretchy than normal skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sweat glands and hair follicles do not grow back in scar tissue.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scar tissue is less able to withstand ultraviolet light than normal skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin scars form when the deeper layer of the skin, the dermis, is damaged.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The redness seen after a skin injury is not itself a scar and usually does not last.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "How a scar looks depends on things like the size and depth of the wound, where it is and the person's age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "How long a wound takes to heal also affects how the scar looks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wounds that heal over quickly tend to leave little or no scar.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Atrophic scars are sunken or pitted marks in the skin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keloid scars are raised and grow bigger than the original wound.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hypertrophic scars are raised and firm but do not spread beyond the original wound.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fine-line scars may be slightly raised at first but usually flatten and fade without treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keloid scars do not usually flatten or fade without treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hypertrophic scars usually fade and flatten over time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contracture scars feel tight and usually happen after a burn.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hypertrophic and keloid scars are two of the most common forms of excess scarring.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some regard stretch marks as a form of scarring.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Acne can leave scars.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections such as chickenpox can leave scars.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Burns can leave scars.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery that cuts through the skin can leave a scar.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cuts and other injuries can leave scars.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Atrophic scars form when tissue under the skin, such as fat or muscle, is lost.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keloids can follow surgery, cuts, acne or body piercings, and sometimes appear without any injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stretch marks form when the skin stretches quickly, such as in pregnancy, weight gain or growth spurts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wounds left to heal open tend to scar more than wounds that are closed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Age affects how a scar forms and looks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people inherit a tendency to scar.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keloids are most common in people with dark skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keloids are most common on the shoulders and chest.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Scars often look pinker or redder than the surrounding skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some scars can be itchy or painful.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scars are often thicker than the skin around them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scars can look shinier than the surrounding skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scars can be pink, red, purple, white, brown, skin-coloured or darker than nearby skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scars can feel uncomfortable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hypertrophic scars look red on lighter skin and dark brown on darker skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most skin scars are flat.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "Treatment aims to improve how a scar looks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Laser treatment is one option for scars.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Injections into the scar, such as steroid injections, are one treatment option.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Silicone dressings or gels are used to improve how scars look.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Special creams, powders or make-up can cover a scar so it is less noticeable.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery to revise a scar is one option.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dermabrasion, which removes the surface of the skin, is one option.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chemical peels are one option.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Creams are among the options used for scars.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Freezing the scar, called cryotherapy, may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The treatment offered depends on the type of scar.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest silicone dressings or gels and creams for massaging a scar.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Massaging a fully healed scar with a water-based cream may help it heal and look better; do not massage a wound that has not fully healed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For a severe scar a doctor may refer you to a specialist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor can refer you for talking therapy if a scar is affecting your mental health.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keep a scar covered in the sun, with clothing or a dressing, for at least a year.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Use a high-protection sunscreen on a scar.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Keloid, hypertrophic and contracture scars can make the affected area hard or painful to move.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A scar can affect a person's mental health.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "At a skin camouflage appointment, a trained professional matches creams and powders to your skin colour and shows you how to apply them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin camouflage products can be bought or prescribed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "If the look of a scar bothers you, ask a doctor about treatments that may help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a scar is painful or bothering you.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get an urgent appointment if a scar is swollen or painful.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get an urgent appointment if a scar feels warm to the touch.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get an urgent appointment if pus is coming out of a scar.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Will my scar go away?",
+   "claim": "A scar cannot be fully removed, but most fade over time.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the difference between a keloid and a hypertrophic scar?",
+   "claim": "Both are raised, but a keloid grows beyond the original wound while a hypertrophic scar does not.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What can make a scar less noticeable?",
+   "claim": "Options include silicone gels, injections, laser treatment and camouflage make-up.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When should I see a doctor about a scar?",
+   "claim": "See a doctor urgently if a scar is swollen, painful, warm or leaking pus.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Steroid creams",
+   "detail": "The NHS lists steroid cream among scar treatments, while Wikipedia says topical steroids are ineffective (it supports steroid injections). Wikipedia-only treatment views were not used as claims.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Keloid used as a synonym",
+   "detail": "MedlinePlus lists 'keloid scar' as another name for scars in general, while the NHS and Wikipedia treat keloid as one specific type of raised scar.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Keloid versus hypertrophic definition",
+   "detail": "The NHS separates keloids (grow beyond the wound, rarely fade untreated) from hypertrophic scars (stay within the wound, usually fade); Wikipedia uses the same distinction but says it can be confusing and adds that keloids can keep growing.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Scope of the term scar",
+   "detail": "Wikipedia covers scarring of internal organs and counts stretch marks as scars for some; the NHS and MedlinePlus cover only skin scars and do not list stretch marks.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Strength of evidence for self-care",
+   "detail": "The NHS recommends scar massage and silicone products; Wikipedia says evidence for massage and silicone sheeting is weak.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes how scars are diagnosed or assessed.",
+  "No page names emergency warning signs; the NHS urgent-appointment signs (swelling, warmth, pus) were placed under when_to_seek_care.",
+  "Wikipedia-only treatment and safety material was excluded: fillers, radiotherapy, verapamil gel, vitamin E and onion extract, the warning that keloid surgery can worsen keloids, the statement that keloids are harmless, early acne treatment, specific laser wavelengths, and its research, etymology and culture sections.",
+  "No page gives patient advice on caring for a fresh wound to limit scarring.",
+  "NHS page last reviewed 2023-09-18 with review due 2026-09-18, so it is past its review date.",
+  "MedlinePlus S1 is a short summary page; most of its text is link lists.",
+  "No page mentions India or South Asia."
+ ],
+ "aliases": [
+  "cicatrix",
+  "scar tissue"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 26
+ }
+}

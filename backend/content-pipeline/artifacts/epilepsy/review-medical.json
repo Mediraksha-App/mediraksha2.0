@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The risk list repeats causes (genes, brain damage) already given in the causes section.",
+   "fix": "Trim the repeated bullets."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "\"No clear trigger at the time\" as a gloss for unprovoked sits oddly beside the later list of triggers.",
+   "fix": "Use \"not caused by an obvious short-term cause\" or similar."
+  },
+  {
+   "severity": "minor",
+   "section": "urgent_signs",
+   "problem": "\"Three or more seizures in a day\" where the note says 24 hours.",
+   "fix": "Say \"in 24 hours\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Emergency signs, treatment cautions and the seizure-length conflict all match the notes; only minor wording points remain.",
+ "reviewed_at": "2026-12-09T17:11:25.278Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

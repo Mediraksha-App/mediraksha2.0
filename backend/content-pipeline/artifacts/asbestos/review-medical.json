@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "Reader-facing text says \"The notes do not describe...\" (refers to internal notes).",
+   "fix": "Say \"the sources we used do not describe...\"."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"vehicle brake linings\" differs from the notes' \"brake shoes, brake pads\"; \"doctors and nurses\" differs from \"medical staff\".",
+   "fix": "Use the notes' terms."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Does smoking make it worse?\" frames the risk as worsening disease; notes say smoking increases the risk.",
+   "fix": "Rephrase as \"Does smoking raise the risk?\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Statistics, WHO claims and uncertainty about missing symptoms, tests and emergency signs are faithfully reflected; only minor wording issues.",
+ "reviewed_at": "2026-12-06T05:00:52.382Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

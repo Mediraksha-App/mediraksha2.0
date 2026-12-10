@@ -1,0 +1,763 @@
+{
+ "slug": "pneumonia",
+ "name": "Pneumonia",
+ "category": "respiratory",
+ "researched_at": "2026-12-09T16:58:30.951Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Pneumonia - NHS",
+   "url": "https://www.nhs.uk/conditions/pneumonia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 4944,
+   "content_hash": "2b67482aacc085e4",
+   "published": "2026-07-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Pneumonia - MedlinePlus",
+   "url": "https://medlineplus.gov/pneumonia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12338,
+   "content_hash": "97d8d40c95192e25",
+   "published": "2023-12-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Pneumonia in children",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12407,
+   "content_hash": "1c8c71c0af5b8ad6",
+   "published": "2022-11-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Chest infection",
+   "url": "https://www.nhs.uk/conditions/chest-infection/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5513,
+   "content_hash": "5ffecc7eb1d8480e",
+   "published": "2026-11-24",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Pneumonia is an infection and inflammation of one or both lungs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can range from mild to severe, depending on the cause, the person's age and their overall health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need antibiotics, and babies, older people and people with heart or lung conditions can become seriously ill and may need hospital care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pneumonia is the single largest infectious cause of death in children worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pneumonia affects children and families everywhere, but child deaths are highest in southern Asia and sub-Saharan Africa.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A chest infection can be mild and clear up alone, or severe and life-threatening, and pneumonia is one kind.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition is also called bronchopneumonia.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In pneumonia the tiny air sacs in the lungs fill with fluid or pus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "This makes breathing painful and limits how much oxygen gets in.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial pneumonia can occur on its own or follow a viral illness such as a cold or flu.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Someone with viral pneumonia is at risk of also developing bacterial pneumonia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Germs in a child's nose or throat can reach the lungs if they are breathed in.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The germs can also spread through droplets from a cough or sneeze, and through blood around the time of birth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "More research is needed on which germs cause pneumonia and how they spread.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Pneumonia can be bacterial, viral or fungal.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aspiration pneumonia happens when food, fluid or water gets into the lungs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Legionnaires' disease is a type of bacterial pneumonia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fungal pneumonia is more common in people with long-term health problems or weak immune systems, and is rare in healthy people in the UK.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pneumocystis pneumonia is one fungal type.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In infants with HIV, pneumocystis is one of the most common causes of pneumonia.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Bacteria are the most common cause of pneumonia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Streptococcus pneumoniae is the most common bacterial cause in children, followed by Haemophilus influenzae type b.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Respiratory syncytial virus is the most common viral cause in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu, respiratory syncytial virus and COVID-19 can lead to pneumonia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Viral pneumonia is often mild and goes away on its own within a few weeks, but can sometimes be serious enough to need hospital care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone can develop pneumonia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young children and older adults are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart disease, long-term lung conditions, diabetes, kidney disease, liver disease and sickle cell disease raise risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system raises risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking, heavy alcohol use and poor nutrition raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being in hospital, especially intensive care or on a ventilator, raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Trouble coughing or swallowing, for example after a stroke, raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to chemicals, pollution or toxic fumes raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A recent cold or flu raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In children, malnutrition, HIV, measles, indoor smoke from cooking fuel, crowded homes and parental smoking raise risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not being exclusively breastfed as an infant is linked to a weaker immune system.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms are cough, shortness of breath, fever or high temperature, and chest pain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cough may bring up thick mucus, and chest pain can happen when breathing or coughing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chills, aching body, tiredness, loss of appetite, nausea, vomiting and diarrhoea can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wheezing can occur, and babies may also make grunting sounds.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can start suddenly or build up over a few days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Newborns and infants may show no signs, or may seem sick, restless or low in energy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Older adults and people with weak immune systems may have fewer, milder symptoms, even a low temperature.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Older adults may feel weak or suddenly become confused.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pneumonia can look like a cold or flu, so it can be hard to diagnose.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In young children, fast breathing or the lower chest pulling in when breathing in marks pneumonia.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Struggling to breathe, gasping or being unable to speak needs immediate emergency help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pale, blue or blotchy skin, lips or tongue needs immediate emergency help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coughing up blood is an emergency sign, especially with hard breathing, a very fast heartbeat or chest or upper back pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, such as not knowing where you are, is an emergency sign.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A baby who cannot be woken or feels floppy needs emergency help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very severely ill infants may be unable to feed or drink, or may be unconscious, have a low body temperature or have convulsions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ask for urgent medical advice for yellow or green mucus, chest pain that comes and goes, or shortness of breath.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and medical history and listens to the lungs with a stethoscope.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests may include a chest X-ray and blood tests.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood culture can show whether bacteria have spread to the blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who are in hospital, seriously ill, older or have other health problems may have extra tests such as a sputum test, a chest scan, a check of blood oxygen or a look inside the airways.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood test or mucus sample may be needed to find the cause of a chest infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of pneumonia, the germ and how severe it is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics treat bacterial pneumonia and some fungal types, but do not work against viral pneumonia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines may be used for some viral pneumonia, and antifungal medicines for other fungal types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If given antibiotics, people should finish the whole course even after feeling better.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People should contact a doctor if they feel no better after taking antibiotics for a few days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hospital care may be needed for severe symptoms, being over sixty-five, heart or long-term lung disease, a baby or young child with pneumonia, or no improvement on antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In hospital, people usually get antibiotics, sometimes steroids, and oxygen if blood oxygen is low.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most children with pneumonia can be treated with oral antibiotics at a health centre or by trained community health workers, and hospital is recommended only for severe cases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rest, plenty of fluids and pain or fever relief if a doctor has said it is safe can help recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cough medicine is not advised, because coughing helps clear the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Recovery varies, with some people better within a week and others needing a month or more.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stopping smoking is advised.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccines can prevent pneumonia caused by pneumococcus, flu virus and some other germs.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vaccines are advised for babies, older adults, pregnant women and people with certain long-term conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccination against Hib, pneumococcus, measles and whooping cough is the most effective way to prevent pneumonia in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Good nutrition and exclusive breastfeeding in early infancy protect children and may shorten illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cutting indoor air pollution and crowding reduces illness in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Handwashing, not smoking and a healthy lifestyle may help prevent pneumonia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Covering coughs and sneezes, binning used tissues and staying home when unwell help stop spread.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with HIV may be given a preventive antibiotic to lower their risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bacteria can enter the bloodstream, which is serious and can lead to septic shock.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lung abscesses, pleural disorders, kidney failure and respiratory failure can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pneumonia can be fatal, especially in young children.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Rest until you feel better and stay home if you have a high temperature.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drink plenty of fluids.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not smoke, because it worsens symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raising the head with extra pillows can ease breathing in a chest infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cough and mucus from a chest infection can last a few weeks, longer in some people.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a cough has lasted several weeks, or if you have a long-term illness or weak immune system.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for short breath, yellow or green mucus, or chest pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number (112 in India) for struggling to breathe, blue or blotchy skin, coughing blood or sudden confusion.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get care quickly for a baby or young child who may have pneumonia.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "WHO reports that child pneumonia deaths are highest in southern Asia and sub-Saharan Africa.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "India is among countries that have made district, state and national plans to step up pneumonia and diarrhoea control.",
+    "src": [
+     "S3"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes pneumonia?",
+   "claim": "Bacteria, viruses or fungi, with bacteria the most common cause.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do antibiotics always work for pneumonia?",
+   "claim": "No, they treat bacterial and some fungal pneumonia but not viral pneumonia.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Who is most at risk of serious pneumonia?",
+   "claim": "Babies, young children, older adults and people with heart, lung or immune problems.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can pneumonia be prevented?",
+   "claim": "Vaccines, handwashing, not smoking and good nutrition help lower risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I take cough medicine for pneumonia?",
+   "claim": "One page advises against it because coughing helps clear the infection.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Cough medicine",
+   "detail": "One page advises against cough medicine for pneumonia, while another page on chest infection says a pharmacist can recommend cough medicines to loosen mucus.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Recovery time",
+   "detail": "One page says most people recover in a few weeks, another says some people feel better within a week and others take a month or more.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Medicine doses and schedules are not recorded.",
+  "India-specific case numbers and adult treatment guidance are not given.",
+  "Detailed adult mortality information is not given.",
+  "Pneumonia in newborns is covered only briefly.",
+  "Walking pneumonia and hospital-acquired pneumonia are named but not explained."
+ ],
+ "aliases": [
+  "bronchopneumonia",
+  "chest infection"
+ ],
+ "stats": {
+  "claims": 92,
+  "multi_source": 34
+ }
+}

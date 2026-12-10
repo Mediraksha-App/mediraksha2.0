@@ -1,0 +1,878 @@
+{
+ "slug": "glaucoma",
+ "name": "Glaucoma",
+ "category": "eye",
+ "researched_at": "2026-12-09T18:12:41.966Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Glaucoma - NHS",
+   "url": "https://www.nhs.uk/conditions/glaucoma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6125,
+   "content_hash": "2e5e218e8a39f53a",
+   "published": "2025-06-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Glaucoma - MedlinePlus",
+   "url": "https://medlineplus.gov/glaucoma.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 9366,
+   "content_hash": "cc4c2f11f63a1286",
+   "published": "2025-01-13",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Glaucoma",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/glaucoma",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 8079,
+   "content_hash": "9ad61d8487bf4adc",
+   "published": "2026-08-19",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Glaucoma damages the optic nerve, the nerve that connects the eye to the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Glaucoma is described as a group of eye diseases rather than a single condition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damage from glaucoma can lead to loss of vision.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without treatment, glaucoma can eventually lead to blindness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Glaucoma is most common in adults aged fifty and over.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Glaucoma can affect one eye or both eyes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure for glaucoma.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment can slow the damage, and glaucoma can usually be controlled.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early treatment can often stop the damage and protect vision.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment cannot undo damage to vision that has already happened.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Glaucoma is called a serious disease, but treatment works well.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "About half of people with glaucoma do not know they have it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In most cases glaucoma comes with a build-up of fluid pressure inside the eye.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The pressure rises when fluid in the eye cannot drain as it should.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Raised pressure damages the optic nerve.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eye pressure usually rises slowly in the common types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Damage to the optic nerve can happen even when eye pressure is in the normal range.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not everyone with high eye pressure develops glaucoma.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The amount of pressure the optic nerve can handle differs from person to person.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatments that lower eye pressure help to slow the disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are several different types of glaucoma.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Open-angle glaucoma is the most common type.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The most common primary type usually develops slowly over many years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Angle-closure glaucoma is a less common type.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In angle-closure glaucoma, fluid builds up quickly in the eye.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital glaucoma is a less common type, and a baby may be born with it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Childhood glaucoma is a rare type that affects young children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Secondary glaucoma is usually caused by another condition or an eye injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "One type of glaucoma happens in people whose eye pressure is normal.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of glaucoma is not always known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medical experts are not sure what causes the most common types.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some types of glaucoma may be caused by other medical conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Another condition or an eye injury usually causes secondary glaucoma.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a parent, brother or sister with glaucoma raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being over fifty raises the risk, according to one page.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being over sixty raises the risk, especially for people who are Hispanic or Latino.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Black or African American people over forty are at higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "One page lists a black African, Caribbean or Asian background as a risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetes is linked with a higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High blood pressure is linked with a higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Short-sightedness and long-sightedness are listed as other conditions that may raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone can get glaucoma, but some people are at higher risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Glaucoma usually has no symptoms at first.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It develops slowly, so many people do not notice changes in their vision.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Over time, side vision is usually lost first.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vision loss may feel like looking through a tunnel.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Straight-ahead vision may fade over time until no vision is left.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blind spots can appear as the disease gets worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden glaucoma can cause intense eye pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden glaucoma can cause a red eye.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden glaucoma can cause blurred vision.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden glaucoma can cause nausea.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden glaucoma may also cause vomiting, a headache and tenderness around the eyes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seeing rainbow-coloured circles around bright lights can be a sudden symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Uveitis and an eye injury can cause similar symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden intense eye pain, a red eye, blurred vision or nausea needs urgent care.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These sudden symptoms may point to angle-closure glaucoma.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden glaucoma symptoms are a medical emergency that may need immediate treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with these symptoms should go to an eye care provider or an emergency room right away.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person with sudden symptoms should not drive themselves and should ask someone to drive them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person going for emergency care should bring the medicines they take.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Glaucoma is often found during a routine eye test, before any symptoms start.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A comprehensive dilated eye exam is the way to find out if you have glaucoma.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dilating drops widen the pupils so the eye care provider can see the back of the eye.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The exam includes a visual field test that checks side vision.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tonometry measures the pressure inside the eye.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The exam is described as simple and painless.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After dilating drops, vision may be blurry and sensitive to light for a few hours, so someone should take you home.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular exams help the provider work out what eye pressure is normal for a person.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People told they have glaucoma should be referred to a specialist eye doctor for further tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye tests are done by an optometrist, for example at a local optician.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Everyone should have regular eye tests, at least every two years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People at higher risk should have a dilated exam every one to two years.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with diabetes or high blood pressure should have a dilated exam at least once a year.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Higher-risk people, such as those with a close relative who has glaucoma, may be advised to have tests more often.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on how sight is affected and on the type of glaucoma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Prescription eye drops are the most common treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye drops lower eye pressure and help prevent damage to the optic nerve.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laser treatment helps lower eye pressure by helping fluid drain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laser treatment is a simple procedure that a doctor can do in the office.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is another option, and there are several types of operation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be suggested if medicines and laser treatment do not work.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oral medicines may also be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A combination of treatments may be used to lower pressure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Follow-up appointments check that treatment is working, and they should not be missed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Prescribed medicine should be taken as directed every day.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Patients should tell their doctor if treatment causes side effects.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vision rehabilitation services or devices can help with everyday problems caused by vision loss.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no way to prevent glaucoma.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye exams can find glaucoma before it affects vision.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with glaucoma should keep up their treatment so vision does not get worse.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Family members should be encouraged to get checked, since glaucoma can run in families.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment glaucoma can slowly cause permanent loss of side vision and eventually blindness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In rare cases, people lose their sight even with diagnosis and treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "It is normal to worry about how much vision might change.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If glaucoma is found and treated early, vision may not change much.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people need to use eye drops daily and attend regular eye clinic visits.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A specialist eye doctor can advise on how to live as independently as possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups and charities can help people with glaucoma or sight loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There are practical ways to adapt daily life to keep doing enjoyable things safely.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Sudden eye pain, a red eye, blurred vision or nausea needs urgent medical care.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor or optician if you have any concerns about your vision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask a doctor how often you should be checked, based on your own risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can glaucoma be cured?",
+   "claim": "There is no cure, but treatment can slow or stop further damage.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does glaucoma cause symptoms?",
+   "claim": "Usually not at first, so many people do not know they have it.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can glaucoma be prevented?",
+   "claim": "There is no way to prevent it, but eye exams can find it early.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is glaucoma diagnosed?",
+   "claim": "A comprehensive dilated eye exam with a visual field test checks for it.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Who is at higher risk of glaucoma?",
+   "claim": "People with a family history, older adults and some ethnic groups are at higher risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What should I do if I suddenly get eye pain with a red eye?",
+   "claim": "Seek urgent medical care at once, as it may be angle-closure glaucoma.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can glaucoma happen with normal eye pressure?",
+   "claim": "Yes, some people get glaucoma with normal pressure.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age and group thresholds for higher risk",
+   "detail": "One page names being over fifty and a black African, Caribbean or Asian background, while the other pages name over sixty (especially Hispanic or Latino) and black or African American people over forty.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "How often to have eye tests",
+   "detail": "One page says everyone should have an eye test at least every two years, while two pages say higher-risk people need a dilated exam every one to two years and those with diabetes or high blood pressure at least yearly.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Whether treatment stops or only slows damage",
+   "detail": "One page says treatment can slow the damage, another says glaucoma can usually be controlled, and another says early treatment can often stop damage.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page says how many people have glaucoma.",
+  "No page mentions India or South Asia.",
+  "No page gives a general prevention plan, as they say glaucoma cannot be prevented.",
+  "No page lists complications beyond vision loss and blindness.",
+  "No page explains how long treatment lasts or what outlook to expect for each type.",
+  "Helpline and support-service details on the NHS page are UK-specific and were not recorded.",
+  "Site navigation and boilerplate text on all three pages was ignored."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 103,
+  "multi_source": 51
+ }
+}

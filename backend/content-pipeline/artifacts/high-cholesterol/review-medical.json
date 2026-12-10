@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Heart attack, which can happen if plaque breaks open and a clot blocks blood flow in a heart artery' links two separate notes; the notes do not explicitly name this as how a heart attack happens.",
+   "fix": "List heart attack separately and say plaque can break open and a clot can block blood flow in a heart artery."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'Asian American and white groups for some cholesterol measures' simplifies the notes (non-Hispanic white people for total cholesterol).",
+   "fix": "Say 'Asian American people for LDL and non-Hispanic white people for total cholesterol', or keep it general."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'Close family members' narrows the notes' 'family members'.",
+   "fix": "Say 'family members'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Testing from childhood with more frequent checks in older adults reflects a US schedule; it is stated generally without a fixed interval, which is acceptable."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Facts, conflicts and safety wording match the notes with no doses or invented emergency signs; only minor linking and wording points.",
+ "reviewed_at": "2026-12-10T07:11:43.095Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

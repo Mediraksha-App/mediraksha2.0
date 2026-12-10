@@ -1,0 +1,50 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "understanding / causes",
+   "problem": "'It is not fully known why some moles become cancerous' and 'A more detailed cause of why moles form is not known' turn gaps into scientific statements. The notes only record that the pages do not explain why some moles become cancerous, and they say nothing about the cause of mole formation being unknown.",
+   "fix": "Drop the line about mole formation. Say the cause of cancerous change is not explained here, or remove it."
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "'These cells give skin its colour' adds a mechanism the notes do not state. The notes only call melanocytes pigment cells.",
+   "fix": "Remove the sentence or keep only 'pigment cells called melanocytes'."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Bleeding, itching or crusting are also warning signs' is firmer than the note, which says such a mole 'may be a concern'.",
+   "fix": "Say these changes 'may be a concern and should be checked'."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Harmless moles are not usually removed for medical reasons' rewords a note about removal on a national health service into a general medical rule.",
+   "fix": "Say harmless moles do not usually need removing, and that private removal can be costly."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'Detailed tests for melanoma are not covered in this article' is meta wording aimed at the reader.",
+   "fix": "Remove the sentence or reword it as a plain statement that a specialist decides on further checks."
+  }
+ ],
+ "unsupported_claims": [
+  "A more detailed cause of why moles form is not known",
+  "Melanocytes give skin its colour"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): A more detailed cause of why moles form is not known",
+  "Remove or soften (not in the notes): Melanocytes give skin its colour"
+ ],
+ "summary": "Claims, warning signs, see-a-doctor triggers and sun-protection advice match the notes, with no doses, numbers beside units, invented emergency signs or risk-factor split; only minor wording issues remain.",
+ "reviewed_at": "2026-12-10T07:07:23.787Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

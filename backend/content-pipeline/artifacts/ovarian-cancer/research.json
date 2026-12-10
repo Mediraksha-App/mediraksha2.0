@@ -1,0 +1,583 @@
+{
+ "slug": "ovarian-cancer",
+ "name": "Ovarian cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-09T16:58:30.821Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ovarian cancer",
+   "url": "https://www.nhs.uk/conditions/ovarian-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 19099,
+   "content_hash": "b86bbf98dbc5df0e",
+   "published": "2025-11-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Ovarian cancer",
+   "url": "https://medlineplus.gov/ovariancancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11094,
+   "content_hash": "b9cda560eab7d706",
+   "published": "2026-08-03",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Ovarian cancer is a cancer that forms in the tissues of an ovary, the organs that make eggs and female hormones.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone who has ovaries can get ovarian cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It mostly affects older women.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early symptoms can be easy to miss, so the cancer is often found late.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finding the cancer early can make it more treatable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer can still develop after the ovaries are removed, because the fallopian tubes and the lining of the belly can also be affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancers of the ovary, fallopian tube and belly lining are often grouped together because they are alike and are treated in the same way.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Cancer is a disease in which abnormal cells grow out of control and form a tumour.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ovarian cancer happens when changes occur in the genetic material (DNA) of cells.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The exact reason for these genetic changes is often unknown.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most of these genetic changes arise during a person's lifetime, but some are inherited from birth.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The most common type is epithelial cancer, which starts in the cells covering the ovary.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fallopian tube cancer and primary peritoneal cancer are closely related to ovarian cancer and are treated the same way.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarer types include germ cell tumours and stromal tumours.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Ovarian cancer sometimes runs in families.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inherited changes in the BRCA genes raise the chance of ovarian cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifestyle and the environment can also affect the risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The risk goes up with age, especially after the menopause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inherited gene changes linked to Lynch syndrome raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having endometriosis is linked to a higher chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking hormone therapy for the menopause is linked to a higher chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being overweight is linked to a higher chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Never having been pregnant, or not having had a baby, is linked to a higher chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A close relative with ovarian cancer raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having had breast cancer or bowel cancer in the past is linked to a higher chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Earlier radiotherapy for another cancer is linked to a higher chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having diabetes is linked to a higher chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Starting periods young or reaching the menopause late is linked to a higher chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Never having used hormonal contraception is linked to a higher chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking is linked to a higher chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being tall is listed as a risk factor.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Bloating or a swollen belly is a main symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain, tenderness or pressure in the belly or pelvis is a main symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling full quickly or having trouble eating is a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Needing to pass urine urgently or more often is a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Constipation can occur as a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The main symptoms are the ones that happen frequently.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other symptoms include indigestion, diarrhoea, back pain, constant tiredness and weight loss without trying.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unusual vaginal bleeding, such as between periods, heavier periods or bleeding after the menopause, can be a symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A lump in the pelvic area can be a symptom.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ovarian cancer may cause no early symptoms, so it is often advanced by the time symptoms appear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "These symptoms are very common and have many other causes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms, health history and family history of ovarian or breast cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor may examine the belly and do a pelvic examination.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood test for a protein called CA125 may be done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Imaging such as an ultrasound scan of the belly and pelvis is commonly used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A normal scan does not always settle things, because ovaries can be too small to show up, especially after the menopause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If a normal scan finds no cause, the doctor should advise coming back if symptoms continue or become more frequent.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A specialist may arrange a CT scan, a needle biopsy, a camera examination (laparoscopy) or surgery to confirm the diagnosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking a tissue sample (biopsy) is often the only sure way to know it is ovarian cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "More tests find how big the cancer is and how far it has spread, which is called staging.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic testing may be suggested to look for gene changes, and the result may help guide treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An urgent referral for tests does not definitely mean a person has cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Surgery and chemotherapy are the main treatments.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Targeted therapy, which attacks specific cancer cells, is another option.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiotherapy and hormone treatments are also used in some cases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The choice of treatment depends on the size and type of cancer, where it is, whether it has spread and the person's general health.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In early stages, surgery may remove one or both ovaries and the fallopian tubes, and sometimes the womb.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If the cancer has spread, surgery aims to remove as much of it as possible.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy may be given before and after surgery, on its own, or if the cancer comes back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone treatment is rarely used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment in younger women can affect periods and fertility, and the team can discuss ways to protect fertility.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Advanced ovarian cancer may not be curable, and treatment then aims to limit the cancer and its symptoms and help the person live longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular check-ups continue during and after treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Ovarian cancer cannot always be prevented, but some steps may lower the chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Quitting smoking and keeping a healthy weight may help lower the chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with a family history should talk to a doctor, who may refer them for genetic testing.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [],
+  "living_with": [
+   {
+    "claim": "A team of specialists cares for the person, and a clinical nurse specialist is the main point of contact.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bringing someone along to appointments can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Side effects or worrying symptoms can be raised with the specialists without waiting for the next check-up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A palliative or symptom control team can help manage symptoms and give support to the person and loved ones.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Any symptoms of ovarian cancer should be checked by a doctor as soon as possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor again if symptoms have not gone away, are worse or happen more often.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell the doctor if relatives have had ovarian or breast cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Who gets ovarian cancer?",
+   "claim": "It mostly affects older women, but anyone who has ovaries can get it.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can ovarian cancer happen after the ovaries are removed?",
+   "claim": "Yes, because the fallopian tubes and the lining of the belly can also be affected.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is ovarian cancer diagnosed?",
+   "claim": "Doctors use an examination, a CA125 blood test and imaging, and a biopsy is often the only sure way to confirm it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the main treatments?",
+   "claim": "Surgery and chemotherapy are the main treatments, and targeted therapy is another option.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page lists emergency warning signs for ovarian cancer.",
+  "Complications are not described beyond effects on fertility.",
+  "Outlook and survival figures are not given.",
+  "Screening for people with no symptoms is not covered in the supplied text.",
+  "No page names India or South Asia.",
+  "Day-to-day self-care after treatment is not described."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 74,
+  "multi_source": 29
+ }
+}

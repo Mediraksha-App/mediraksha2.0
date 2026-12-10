@@ -1,0 +1,580 @@
+{
+ "slug": "falls",
+ "name": "Falls",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-10T05:56:58.439Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Falls",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/falls",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 13648,
+   "content_hash": "b6a476d5dcdb9327",
+   "published": "2026-10-21",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Falls",
+   "url": "https://www.nhs.uk/conditions/falls/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5431,
+   "content_hash": "37c6fd94efc2d290",
+   "published": "2025-03-06",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A fall happens when a person unintentionally ends up on the ground, the floor or another lower surface.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Falls can happen on level ground or from a height.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone can fall, but falls are more common in older people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most falls do not cause death, but the injuries can have lasting effects on body, mind and finances.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Falls are the second leading cause of deaths from unintentional injury worldwide, after road injuries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Preventing falls can help people avoid injury and keep their confidence and independence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most deaths from falls happen in adults aged sixty or older.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Weaker muscles, poor balance and problems with walking or movement make a fall more likely.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not eating or drinking enough can make a person feel lightheaded or faint.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ear problems can affect balance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a fall, injuries can lead to lost confidence and less activity, which can feed a cycle of growing frailty.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Falls differ by setting, including homes, hospitals, residential care, playgrounds and workplaces, and each needs its own prevention approach.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "At work, falls from height as well as slips and trips are serious risks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Muscles that weaken with age can cause falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Conditions that affect mobility or balance, such as arthritis, stroke or Parkinson's disease, can lead to falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low blood pressure can contribute to falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Side effects of some medicines can contribute to falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems with eyesight can contribute to falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing problems and dementia are listed among causes of falls.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Impaired thinking or memory is listed as raising fall risk in older people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older age and mobility problems raise the chance of falling.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol and substance use raise the risk of falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unsafe stairs, poor lighting and unsafe walking surfaces raise fall risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clutter, loose wires and rugs at home are trip hazards.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poverty and poor-quality housing are linked to a higher risk of falls.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children face fall hazards such as unprotected windows, stairs and balconies, unsafe playgrounds and too little supervision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Workers in construction, farming, transport and maintenance face serious fall risks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Neurological or heart and blood vessel conditions add to fall risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "These risks often combine with one another and with a person's surroundings.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "After a fall a person may have pain or an injury and should check for these before trying to get up.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Falls can cause broken bones and head injuries.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fall can injure the head, back, neck or hip.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people who fall are unable to get up again by themselves.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person may feel unwell after a fall.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a fall some people lose confidence and become less active.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Emergency help is needed if someone has fallen and may have hurt their head, back, neck or hip.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Emergency help is needed if someone has fallen and cannot get up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prompt recognition and care of broken bones and head injuries after a fall is important.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may check balance by asking the person to stand up and move around.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A falls service may check for muscle weakness, weak bones and eyesight problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with repeated falls or high risk benefit from an individual assessment covering several factors.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Care after a fall can include first aid, emergency care, rehabilitation and support to regain function.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may refer a person to a specialist falls service.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strength and balance training is part of help after falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reviewing medicines that may affect balance is part of falls care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Conditions affecting balance or strength may need their own treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a fall, risk should be reassessed to prevent further falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Exercise that challenges balance and builds strength helps prevent falls in older people, and tai chi is one option.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Checking a home for hazards and making changes helps prevent falls, especially in people already at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Well-fitting shoes or slippers with good grip help reduce falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A non-slip mat in the bath or shower, safety rails on steps and grab rails in the bathroom can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular eye tests and hearing checks are advised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating well, staying hydrated and looking after bone health with calcium and vitamin D in food are advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Routine vitamin D supplements should not be presented as a general way to prevent falls in all older adults.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For children, safer windows, stairs, balconies and playground surfaces help prevent falls.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For workers, reducing work at height and using guardrails, scaffolding and fall-protection systems helps prevent falls.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Asking for help with hard tasks such as lifting or reaching can prevent falls.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Information alone is not the same as proven measures that reduce falls.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Non-fatal falls can lead to loss of independence, disability and a need for long-term care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lying on the floor for a long time after a fall can cause pressure sores.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Falls are a major cause of years of healthy life lost worldwide.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People at risk of falls should make a plan for what to do if they fall.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wearing a personal alarm or carrying a mobile phone helps get help after a fall.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you fall, stay calm and take a few minutes to check for pain or injury before trying to get up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "To get up, roll onto your side, get onto hands and knees, hold something stable and stand slowly, then sit and rest.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you cannot get up, call for help, keep warm with whatever is in reach and keep changing position.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If someone else falls, keep them warm and comfortable and do not try to lift them yourself.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A walking aid may help some people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staying active every day helps keep strength and balance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have had a fall or are worried about your balance or mobility.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if someone has fallen and may be in pain, injured or unwell.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor or pharmacist if you think your medicines affect your balance.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "The WHO South-East Asia region accounts for a large share of fall deaths worldwide.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What should I do if I fall?",
+   "claim": "Stay calm, check for pain or injury, and only get up slowly if you feel able; otherwise call for help and keep warm.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is most at risk of falling?",
+   "claim": "Older people and people with mobility or balance problems are at higher risk, and children and some workers face their own hazards.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can exercise prevent falls?",
+   "claim": "Exercise that builds strength and challenges balance helps prevent falls in older people.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "When is a fall an emergency?",
+   "claim": "It is an emergency if the person may have hurt their head, back, neck or hip or cannot get up.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "The South-East Asia note does not name India specifically; it is a WHO region figure.",
+  "S2 lists UK-specific services and a UK advice line, which were not recorded.",
+  "Neither page describes how fractures or head injuries are diagnosed or treated in detail.",
+  "No page describes symptoms beyond pain, injury, feeling unwell and being unable to get up."
+ ],
+ "aliases": [
+  "fall",
+  "fall-related injury"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 28
+ }
+}

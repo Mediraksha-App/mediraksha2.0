@@ -1,0 +1,596 @@
+{
+ "slug": "acne",
+ "name": "Acne",
+ "category": "skin",
+ "researched_at": "2026-12-09T17:45:29.246Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Acne",
+   "url": "https://www.nhs.uk/conditions/acne/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 6094,
+   "content_hash": "759fdc777db528fc",
+   "published": "2026-09-22",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Acne",
+   "url": "https://medlineplus.gov/acne.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5321,
+   "content_hash": "95cc97f978c623fa",
+   "published": "2024-10-12",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Acne is a common skin condition that causes spots, ranging from mild to severe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anyone can get acne, but it is especially common in teenagers and young adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acne is not serious in itself but can cause scars.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There are many treatment options and ways to manage acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acne can affect mental health, causing anxiety, depression and low self-esteem.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acne usually affects the face, chest and back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most pimples form on the face, neck, back, chest and shoulders.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Acne happens when hair follicles, where hair grows from the skin, become blocked with excess oil and dead skin cells.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pimples form when hair follicles under the skin clog up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacteria can grow in blocked follicles and cause inflammation and pus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "No one knows exactly what causes acne.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Whiteheads are small bumps the same colour as the skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blackheads are black or brown spots that are usually flat but may be raised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Papules are raised bumps, pink or red on white skin, and brown or purple on brown and black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pustules are raised bumps filled with pus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nodules and cysts are larger lumps under the skin that may join together and can be painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person may have more than one type of spot at once.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acne can leave scars, such as shallow holes in the skin (ice-pick or boxcar scars).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Baby acne (neonatal acne) and acne in women or teenagers are listed in linked resources but not described.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Hormone changes, such as during the teenage years and pregnancy, probably play a role.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone changes can also occur around periods and menopause and can trigger acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Conditions such as polyendocrine metabolic ovarian syndrome (PMOS) and rosacea can be linked to acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking certain medicines can cause acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin or hair products that make the skin greasy can contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chocolate and greasy foods are often blamed, but there is little evidence that food has much effect on acne in most people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dirty skin does not cause blackheads or pimples.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress does not cause acne but can make it worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Teenagers and young adults are most often affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone changes in puberty, periods, menopause and pregnancy raise the chance of acne.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having certain conditions such as PMOS or rosacea is linked with acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Certain medicines and greasy skin or hair products can make acne more likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stress can make existing acne worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Acne can range from a few spots to deep, painful lumps under the skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin may be oily or greasy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spots appear on the skin, along with larger lumps under the skin that can be painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin colour and texture may change, and scars may remain where spots were.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin may feel hot or painful to touch.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acne can lead to anxiety, depression and low self-esteem.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "The pages do not list emergency warning signs for acne.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Signs of a skin infection such as hot, swollen, red skin need a doctor's review.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The pages do not describe tests for diagnosing acne.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor can offer treatment and advice and may refer to a skin specialist (dermatologist).",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A pharmacist can recommend treatments to put on the skin, such as salicylic acid or benzoyl peroxide.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can also recommend tablet supplements such as zinc, niacinamide and vitamin A.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Over-the-counter acne products exist, and products differ in how well they work.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prescription treatments from a doctor or dermatologist are stronger than shop products and can be very effective for more severe acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Prescription skin treatments usually come as a cream, gel or lotion.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Retinoids put on the skin reduce inflammation and oiliness and prevent spots.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics put on the skin kill bacteria that cause inflammation and pus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tablets include antibiotics that control the bacteria involved in acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The combined pill can be used to manage hormone levels that contribute to acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A retinoid tablet, isotretinoin, reduces inflammation and oiliness and prevents spots.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Laser acne treatment is listed as a resource.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Isotretinoin and other retinoids during pregnancy and topical acne treatments in pregnancy have their own advice pages.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wash skin twice a day with a gentle cleanser.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Remove make-up at the end of the day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use skincare and make-up products labelled non-comedogenic, meaning they will not clog pores.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear loose, breathable clothing, especially when exercising or sweating, if you have acne on your body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not pick or squeeze spots, as this can cause scars.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not scrub the skin, as this can irritate it and make acne worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clean skin gently, try not to touch the skin, and avoid the sun.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pages do not say acne can be fully prevented.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Acne can leave scars, including shallow ice-pick or boxcar scars.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acne can change skin colour and texture.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acne can harm mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acne can become infected, with hot, swollen, red skin.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Daily gentle skin care, avoiding picking and scrubbing, can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acne is not serious in itself.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People should tell a doctor if acne is affecting their mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tips for managing acne are listed in a linked resource.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if self-treatment is not helping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have lots of spots, or spots that are deep, painful or causing scars.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for signs of skin infection such as hot, swollen and red skin; redness can be harder to see on brown and black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if acne is affecting mental health.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes acne?",
+   "claim": "Blocked hair follicles with oil and dead skin, bacteria, and hormone changes; the exact cause is not known.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does chocolate or greasy food cause acne?",
+   "claim": "There is little evidence that food has much effect on acne in most people.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Does dirty skin cause acne?",
+   "claim": "No, blackheads and pimples are not caused by dirt.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can stress cause acne?",
+   "claim": "Stress does not cause acne but can make it worse.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I squeeze my spots?",
+   "claim": "No, picking or squeezing can cause scars.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What can I do at home?",
+   "claim": "Wash gently twice a day, remove make-up, choose non-comedogenic products and avoid scrubbing.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "When should I see a doctor about acne?",
+   "claim": "When self-treatment fails, there are many deep or painful spots or scarring, signs of infection, or it affects mental health.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What treatments can a doctor offer?",
+   "claim": "Prescription creams, gels, antibiotics, hormone-managing pills or retinoids, and referral to a dermatologist.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India or South Asia specific information",
+  "How acne is formally diagnosed or graded",
+  "How long treatments take to work",
+  "Long-term outlook and when acne usually clears",
+  "Evidence for diet changes beyond little evidence of effect",
+  "Management of acne scars"
+ ],
+ "aliases": [
+  "acne vulgaris",
+  "pimples",
+  "zits",
+  "spots"
+ ],
+ "stats": {
+  "claims": 74,
+  "multi_source": 8
+ }
+}

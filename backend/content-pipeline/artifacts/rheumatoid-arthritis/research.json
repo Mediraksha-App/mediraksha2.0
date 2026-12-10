@@ -1,0 +1,869 @@
+{
+ "slug": "rheumatoid-arthritis",
+ "name": "Rheumatoid Arthritis",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-09T17:51:31.912Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Rheumatoid arthritis - NHS",
+   "url": "https://www.nhs.uk/conditions/rheumatoid-arthritis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 30000,
+   "content_hash": "7f497eaf94d7060e",
+   "published": "2023-03-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Rheumatoid Arthritis - MedlinePlus",
+   "url": "https://medlineplus.gov/rheumatoidarthritis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12135,
+   "content_hash": "4b18ce18cf0cef03",
+   "published": "2025-09-13",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Rheumatoid arthritis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 12230,
+   "content_hash": "9108bfefade95d3a",
+   "published": "2023-06-28",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Rheumatoid arthritis is a long-term (chronic) condition that causes pain, swelling and stiffness in the joints.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rheumatoid arthritis is an autoimmune disease, meaning the immune system attacks the body's own tissue by mistake.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It most often affects the small joints of the hands, wrists and feet.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflammation from rheumatoid arthritis can also affect other parts of the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rheumatoid arthritis is different from osteoarthritis, a common arthritis that often comes with age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no cure for rheumatoid arthritis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early diagnosis and treatment help many people lead full, productive lives.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can come and go, with periods of worse symptoms called flares.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rheumatoid arthritis is found worldwide, and most people affected are women and older adults.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The immune system mistakenly attacks the lining of the joints, which makes the joints swollen, stiff and painful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The inflamed joint lining (synovium) releases chemicals that damage nearby bone, cartilage, tendons and ligaments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Without treatment, the joint can gradually lose its shape and alignment and may eventually be destroyed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The immune system may begin turning against the joints years before symptoms are noticed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rheumatoid arthritis can damage the tissue that covers the ends of the bones in a joint, so the joints may stop working as well.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a systemic disease that affects several body systems, not only the joints.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Rheumatoid arthritis can be short-lived or come and go, while the severe form can be long-lasting and may last a lifetime.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of rheumatoid arthritis is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Several theories exist for why the immune system attacks the joints, such as an infection acting as a trigger, but none has been proven.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Certain genes may raise the risk, but not everyone with these genes gets the disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormones, especially sex hormones, might play a role, though the link has not been proven.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Things in the environment, such as cigarette smoke, sometimes trigger symptoms.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Women are more likely than men to develop rheumatoid arthritis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a family member with rheumatoid arthritis raises the risk, although genes play only a small part.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking increases the risk of developing rheumatoid arthritis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term smoking can also make the disease more serious.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Risk rises with older age, and the disease usually starts in adults.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Obesity raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gum disease and lung disease are listed as other conditions that may raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to air pollution is listed as a risk factor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking and obesity are described as modifiable risk factors, while genetics, female sex and age are not modifiable.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptoms are joint pain, swelling and stiffness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Joint pain and stiffness are usually worse in the morning or after inactivity.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joints often become warm, red and tender.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Joints are usually affected on both sides of the body at the same time.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Morning stiffness in rheumatoid arthritis often lasts longer than in osteoarthritis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people develop firm lumps called rheumatoid nodules under the skin near the joints.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "General symptoms include tiredness, fever and a poor appetite.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms often build up over several weeks, but in some people they progress quickly over days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swollen joints can make daily tasks such as dressing, writing or walking hard.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can spread to more joints over time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dry eyes can occur if the eyes are affected, and chest pain if the heart or lungs are affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People may also feel low in mood and sleep poorly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sweating and weight loss can also occur.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Rheumatoid arthritis can be hard to diagnose because many conditions cause joint stiffness and inflammation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no single test that can prove or rule out rheumatoid arthritis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor examines the joints and asks about symptoms and family history.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests and imaging help confirm the diagnosis and rule out other causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests such as ESR and CRP measure inflammation, and a full blood count helps rule out other causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rheumatoid factor and anti-CCP blood tests can give clues, but they are not definitive.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with both rheumatoid factor and anti-CCP may be more likely to have severe disease needing more treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "X-rays and MRI scans check for joint inflammation and damage and help monitor progress.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person may be referred to a rheumatologist, a doctor who specialises in arthritis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anaemia is common in people with rheumatoid arthritis but does not prove they have it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment aims to reduce inflammation, relieve pain, slow joint damage and keep people active.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early treatment can reduce the risk of joint damage and slow the condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment can include medicine, lifestyle changes, supportive care and surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Disease-modifying anti-rheumatic drugs (DMARDs) are a main medicine type that eases symptoms and slows the condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Biological treatments are another main medicine type and are given by injection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Methotrexate is usually the first DMARD given, and regular blood tests monitor its effects on blood cells and the liver.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can take a few months to notice a DMARD working, so people should keep taking it as instructed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "JAK inhibitors are a newer medicine type for adults with moderate to severe disease who cannot take, or did not benefit from, DMARDs or biologicals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Painkillers and non-steroidal anti-inflammatory drugs (NSAIDs) help relieve pain, and NSAIDs also reduce inflammation.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "NSAIDs can sometimes cause serious stomach problems such as bleeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Steroids are used for short-term relief, such as during a flare or while waiting for DMARDs to work, because long-term use can cause serious side effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Physiotherapy, occupational therapy and podiatry can help with mobility, joint protection and daily tasks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Assistive products such as splints or devices for self-care help people protect joints and stay independent.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed if joints become damaged despite medicines, to reduce pain, fix deformities or restore movement.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Joint replacement is a major operation followed by months of rehabilitation, and some function may not be restored.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rehabilitation is essential for the best results after surgery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is little evidence that complementary therapies such as acupuncture or massage work in the long term.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no strong evidence that specific diets or supplements improve rheumatoid arthritis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A Mediterranean-style diet is recommended.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "DMARDs are usually the first medicines offered after diagnosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Biological treatments are usually used only if DMARDs alone have not worked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Painkillers and NSAIDs will not stop the disease getting worse over time.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not smoking and stopping smoking are advised for reducing risk and helping control the disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Healthy nutrition, regular physical activity and a normal body weight are advised.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reducing exposure to inhaled silica, dusts and occupational risks is proposed as a prevention strategy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Good dental hygiene is listed as helpful.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some evidence suggests breastfeeding may protect the mother.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Rheumatoid arthritis can lead to heart and lung problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflammation can affect the eyes, skin, nerves and blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Complications include carpal tunnel syndrome and a higher risk of heart attack and stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Complications can sometimes be life threatening, and good control of the disease helps lower the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated disease can severely damage the joints and surrounding tissue.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reduced mobility can lower fitness and lead to loss of independence, inability to work and mental health problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain and trouble moving can affect sexual function and relationships.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Rheumatoid arthritis can be life changing and may need long-term treatment, and everyday tasks may need to be adapted.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Self-care, education and support help people cope with the disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine should be taken as instructed, even when feeling better, because it helps prevent flares and joint damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person should check with their healthcare team before taking over-the-counter remedies or supplements, as they may interfere with medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular reviews check that the condition is well controlled and the treatment is right.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If symptoms stay better for a long time without steroids, a doctor may review treatment and monitor any reduction in medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A yearly flu vaccination and a pneumococcal vaccination may be advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular exercise keeps joints mobile and muscles strong, and a balance between rest and exercise is important.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low-impact activities such as swimming, cycling and walking are gentler on the joints than high-impact sports.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rest is helpful during a flare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight and avoiding joint injuries and repetitive joint movements can help manage symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In some cases the disease can go into remission.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people have periods of months or even years between flares with treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "A person who thinks they have symptoms of rheumatoid arthritis should see a doctor.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Quick diagnosis matters because early treatment can prevent the condition getting worse and reduce joint damage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person should tell the doctor about all their symptoms, not only those they think are important.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person should see their doctor if they have side effects from medicine.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [],
+  "conflicts": [
+   {
+    "topic": "Whether the cause and prevention are known",
+    "detail": "Two pages say the cause is unknown or not clear, while the WHO page lists lifestyle and workplace steps proposed to prevent the disease and slow its progress.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What is rheumatoid arthritis?",
+   "claim": "It is a long-term autoimmune disease in which the immune system attacks the joint lining, causing pain, swelling and stiffness.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can rheumatoid arthritis be cured?",
+   "claim": "There is no cure, but early treatment can reduce symptoms and joint damage.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes rheumatoid arthritis?",
+   "claim": "The cause is unknown, though genes, hormones and smoking are linked to it.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is rheumatoid arthritis diagnosed?",
+   "claim": "There is no single test, so doctors combine an exam, symptoms, blood tests and scans.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the difference between rheumatoid arthritis and osteoarthritis?",
+   "claim": "Rheumatoid arthritis is autoimmune and its morning stiffness often lasts longer, while osteoarthritis often comes with age.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which medicines are used?",
+   "claim": "DMARDs, biological treatments, painkillers, NSAIDs and short-term steroids are used.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can lifestyle changes help?",
+   "claim": "Staying active, keeping a healthy weight and not smoking can help manage symptoms.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Role of diet",
+   "detail": "One page says there is no strong evidence that specific diets help but recommends a Mediterranean-style diet, while another only advises a healthy, nutritious diet.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Whether rheumatoid arthritis can be prevented",
+   "detail": "One page lists prevention strategies and says some evidence suggests the disease may be preventable by lowering risk, whereas the other pages describe risk factors without saying it can be prevented.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists specific emergency warning signs.",
+  "None of the pages mentions India or South Asia in its health content.",
+  "The pages do not say how common rheumatoid arthritis is in children.",
+  "The page on living with the condition was cut short, so mental health and work advice may be incomplete.",
+  "The pages do not explain how long people usually need medicine."
+ ],
+ "aliases": [
+  "RA"
+ ],
+ "stats": {
+  "claims": 104,
+  "multi_source": 46
+ }
+}

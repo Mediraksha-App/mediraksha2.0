@@ -26,3 +26,10 @@ dist-ssr
 venv
 
 Other
+
+# Health Hub content pipeline: local page cache (third-party text, never committed) and process lock
+backend/content-pipeline/.cache/
+backend/content-pipeline/.pipeline.lock
+backend/content-pipeline/*.tmp
+# Health Hub content pipeline: AI request/response queue (working files, regenerated on demand)
+backend/content-pipeline/llm-queue/

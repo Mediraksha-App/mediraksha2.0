@@ -1,0 +1,473 @@
+{
+ "slug": "acute-kidney-injury-aki",
+ "name": "Acute kidney injury (AKI)",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-10T07:02:47.033Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Acute kidney injury (AKI)",
+   "url": "https://www.nhs.uk/conditions/acute-kidney-injury/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 5506,
+   "content_hash": "e7512e031bc0d4b8",
+   "published": "2026-03-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Acute kidney injury: prevention, detection and management",
+   "url": "https://www.nice.org.uk/guidance/ng148",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-10",
+   "chars": 3792,
+   "content_hash": "12e3ce7621898234",
+   "published": "2024-10-16",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Acute kidney injury (AKI) is when the kidneys suddenly stop working as well as they should.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "AKI can be very serious for some people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "AKI can affect children, young people and adults, and anyone can get it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The chance of getting AKI can be lowered, especially in people at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Recognising and treating AKI early lowers the risk of complications.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "AKI is often picked up when someone is having tests or is in hospital for another reason.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The problem behind AKI may lie in the kidneys themselves or elsewhere in the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Creatinine is a waste product made by muscles that the kidneys normally remove from the blood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A higher than usual creatinine level shows the kidneys are not working as well as they should.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Infections or sepsis can cause AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dehydration, low blood pressure or blood loss can cause AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Conditions that cause swelling or a blockage, such as kidney stones, an inflamed prostate, tumours or inflamed blood vessels, can cause AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term conditions affecting the kidneys, heart or liver can lead to AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term use of some medicines, such as ACE inhibitors, anti-inflammatory painkillers (NSAIDs) or water tablets (diuretics), can cause AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contrast dye injected for some scans, such as CT scans or angiography, can be linked to AKI.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "AKI is more common in people aged sixty-five or older.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having had AKI before raises the chance of getting it again.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Recent surgery raises the chance of AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking illegal drugs raises the chance of AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some medicines a person takes can put them at higher risk of AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors are advised to assess the risk of AKI in adults who are having iodine-based contrast for scans.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people with AKI have no symptoms, especially when it is mild.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can include passing much less urine than usual.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling very thirsty can be a symptom of AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nausea or vomiting can occur with AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swelling of the feet or legs can occur with AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People may feel tired, dizzy, confused or sleepy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breathlessness, especially when lying down, can be a symptom of AKI.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Anyone who thinks they may have symptoms of AKI should get urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "AKI is diagnosed with a blood test that checks the level of creatinine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may also ask for a urine sample and ask how often you have been passing urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may check your pulse and blood pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other tests can include an ECG and scans such as an X-ray, CT scan or ultrasound, depending on the suspected cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with severe AKI or an unclear cause may be referred to a kidney specialist or admitted to hospital.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Identifying the cause of AKI is part of assessing it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on how severe the AKI is and what is causing it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people need treatment in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines may be used to treat infection, raise blood pressure, reduce swelling or calm the immune system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Any medicine that could be harming the kidneys may be stopped or changed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fluids may be given through a drip into a vein.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A thin tube (catheter) may be placed in the bladder to drain urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed to remove a blockage in the kidneys or bladder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In severe AKI, dialysis may be used to clean the blood for a short time until the kidneys recover.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "People at higher risk should stay well hydrated, especially in hot weather or when vomiting or having diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People at higher risk should speak to a doctor before starting any new medicines or supplements.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Knowing the symptoms of AKI and when to get help is part of lowering the risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "AKI can lead to complications.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated AKI can be life-threatening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people are left with permanent kidney damage, known as chronic kidney disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease after AKI is more likely if the AKI was severe or the person already has other long-term health problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease raises the risk of heart attack and stroke and may mean regular dialysis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Many people recover fully within a few weeks with no lasting effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "More serious AKI can take several months to recover from.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After recovery, regular blood tests and check-ups are used to make sure the kidneys are working properly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease is lifelong but can often be managed with lifestyle changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with or at risk of AKI and their carers should be given information and support.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help if you think you have AKI.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask a doctor if you are unsure about any warning signs of AKI.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is acute kidney injury?",
+   "claim": "A sudden drop in how well the kidneys work, which can be very serious for some people.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What causes AKI?",
+   "claim": "Causes include infection or sepsis, dehydration, low blood pressure, blockages, some medicines and scan contrast dye.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is AKI diagnosed?",
+   "claim": "Mainly with a blood test for creatinine, sometimes with urine tests, an ECG or scans.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Will my kidneys recover?",
+   "claim": "Many people recover fully within weeks, but some are left with chronic kidney disease.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can I lower my risk?",
+   "claim": "Stay hydrated, check with a doctor before new medicines or supplements, and know the warning symptoms.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "S2 is mainly a guideline overview and about page with little clinical detail, so few claims are confirmed by a second page.",
+  "No page describes distinct types or stages of AKI.",
+  "No page lists specific emergency warning signs beyond advising urgent help for suspected symptoms.",
+  "No page describes AKI in children in any detail, although S2 says its guidance covers children.",
+  "No page mentions India or South Asia."
+ ],
+ "aliases": [
+  "AKI",
+  "acute kidney injury"
+ ],
+ "stats": {
+  "claims": 58,
+  "multi_source": 6
+ }
+}

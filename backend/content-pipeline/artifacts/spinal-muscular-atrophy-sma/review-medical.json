@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The subheading \"Risk factors you cannot change\" is a classification not in the notes.",
+   "fix": "Use a plain \"Risk factors\" heading."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "The vaccine advice and the national rare disease register come from a UK source, but the article does not say so, and it never states that India-specific information (a listed gap) is missing.",
+   "fix": "Say that these details come from one UK source and that the sources do not cover India."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the notes closely, flags the differing age ranges between sources, gives the inheritance odds correctly, and contains no doses or stop-medicine instructions.",
+ "reviewed_at": "2026-12-06T05:27:51.617Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

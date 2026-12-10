@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "\"It can upset blood clotting and cause bleeding\" adds a clotting mechanism; the notes say only that venom can cause bleeding problems.",
+   "fix": "Say 'It can cause bleeding problems, which may lead to deadly blood loss.'"
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"It works best when given early\" generalises the notes, which say early antivenom can help limbs recover faster and lower the chance of disability.",
+   "fix": "Use the notes' specific benefit."
+  },
+  {
+   "severity": "minor",
+   "section": "india_context",
+   "problem": "\"Deaths ... often go unreported\" is firmer than the notes' 'under-reported'.",
+   "fix": "Say deaths are often under-reported."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"People in places where snakes hide\" and \"People outdoors at dawn, at dusk and in warm weather\" turn notes about snake habits into risk groups.",
+   "fix": "Say snakes may hide in long grass, leaf piles, rocks and woodpiles and are most active at dawn, dusk and in warm weather."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "All urgent signs, first-aid dos and don'ts and the position conflict are covered faithfully with no doses; only minor glosses and generalisations remain.",
+ "reviewed_at": "2026-12-10T07:11:47.255Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

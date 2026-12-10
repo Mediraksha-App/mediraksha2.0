@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "\"vulnerable to bronchitis,, though this comes from a single report\" has a doubled comma and reader-facing meta wording.",
+   "fix": "Fix the punctuation and say plainly that this is mentioned in only one place."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "\"Acute bronchitis caused by infection can spread through coughs and sneezes\" slightly goes beyond the notes, which say covering coughs reduces spread of the infections that cause bronchitis.",
+   "fix": "Reword to say the infections that cause acute bronchitis can spread, and covering coughs and washing hands reduce this."
+  },
+  {
+   "severity": "minor",
+   "section": "emergency",
+   "problem": "\"if there is:\" followed by noun bullets reads awkwardly.",
+   "fix": "Reword the lead-in to \"Call ... if you or someone else has:\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, emergency signs, conflicts and gaps match the notes, with only minor wording issues.",
+ "reviewed_at": "2026-12-09T18:21:00.718Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

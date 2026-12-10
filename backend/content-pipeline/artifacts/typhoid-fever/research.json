@@ -1,0 +1,559 @@
+{
+ "slug": "typhoid-fever",
+ "name": "Typhoid Fever",
+ "category": "infectious",
+ "researched_at": "2026-12-09T16:50:07.947Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Typhoid - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 11712,
+   "content_hash": "d207745864c9f3ed",
+   "published": "2023-03-30",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Typhoid fever - NHS",
+   "url": "https://www.nhs.uk/conditions/typhoid-fever/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 5701,
+   "content_hash": "a1e91fa5783ad112",
+   "published": "2025-07-02",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Typhoid fever is a life-threatening infection caused by the bacterium Salmonella Typhi.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It spreads mainly through contaminated food or water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can cause serious problems if it is not treated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Around the year 2019, about nine million people a year fell ill and about one hundred ten thousand died.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It remains a public health problem in parts of the African, Eastern Mediterranean, South-East Asia and Western Pacific regions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Better living conditions and antibiotics sharply cut typhoid illness and deaths in industrialised countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Urbanisation and climate change could raise the global burden of typhoid.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "After the bacteria are swallowed, they multiply and spread into the bloodstream.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The bacteria live only in humans, and an infected person carries them in the blood and gut.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infected people can shed the bacteria in their stool, which is how spread continues.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Strains of the bacteria resistant to several antibiotics are increasingly common.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Drinking unclean water can cause typhoid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating food that is undercooked or washed with unclean water can cause typhoid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor sanitation and lack of safe drinking water allow the infection to spread in communities.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food handlers who carry the bacteria can pass the infection on through food.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Typhoid risk is higher where safe water and good sanitation are missing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children are at the highest risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travellers to areas where typhoid is found are at risk, although risk is generally low in tourist and business centres with high hygiene standards.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Typhoid is found in parts of Asia, Africa, and Central and South America.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotic resistance makes spread easier in communities without safe water or sanitation.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A prolonged high fever that may slowly worsen over several days is typical.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tiredness, headache and nausea are common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stomach pain is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Constipation or diarrhoea can occur, and belly pain and diarrhoea often come after the first symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people get a rash of light-pink spots, mostly on the upper body, which can be hard to see on dark skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cough, chills, aches and loss of appetite can also occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start within a few weeks of infection, but can take longer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden belly pain that keeps getting worse needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Black or dark red stool needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vomiting blood, or vomit that looks like ground coffee, needs emergency care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms that worsen, do not improve or return after treatment need urgent medical advice.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Blood tests can confirm typhoid fever.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stool and urine samples may also be tested.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need to go to hospital for these tests.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Typhoid fever is treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotic resistance is common in the most affected regions and can make treatment more complicated and costly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicine to bring down fever may also be given.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever may last for several days after treatment starts even as the person improves.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Patients must finish the full course of antibiotics even if they feel better.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People can still carry the bacteria after symptoms end, so a doctor should test that no bacteria remain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People being treated should wash hands with soap and water after using the toilet and avoid preparing food for others.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People in food, health care or childcare jobs may need to stay off work until stool tests are clear.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Safe water, proper sanitation, hygiene among food handlers and vaccination all help prevent typhoid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Typhoid conjugate vaccine has longer-lasting protection than older vaccines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "WHO has prequalified two typhoid conjugate vaccines, and they are being added to childhood programmes in countries where typhoid is common.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Older typhoid vaccines exist as an injection or an oral capsule and need repeat doses.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Travellers to high-risk places should be offered typhoid vaccination.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vaccinated people can still catch typhoid, so hygiene remains important.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eat food that is well cooked and still hot.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid raw or unpasteurised milk and dairy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid ice unless it is made from safe water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Boil water or disinfect it if its safety is in doubt, and drink bottled drinks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash hands often with soap, especially after using the toilet.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash fruit and vegetables well, and peel them where possible.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wider use of the conjugate vaccine is expected to cut antibiotic use and slow resistance.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe cases can lead to serious complications or death.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated typhoid can cause internal bleeding or an infection of the belly lining.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can come back after treatment, usually within a few weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A small number of people become long-term carriers who can spread the bacteria for months or years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most treated people recover fully.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keep taking antibiotics as prescribed and follow-up testing as advised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Good handwashing and not preparing food for others lower the chance of passing on the infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children may need to stay off school or nursery until tests show they are clear.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek medical help if you feel unwell after travelling to an area where typhoid is found, even if vaccinated.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you are still abroad, get care where you are rather than waiting to get home.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tell health workers about any recent travel.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "India is named as one of the countries where most UK typhoid cases had recently travelled, along with Pakistan and Bangladesh.",
+    "src": [
+     "S2"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes typhoid fever?",
+   "claim": "It is caused by the bacterium Salmonella Typhi, usually spread through contaminated food or water.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the symptoms of typhoid fever?",
+   "claim": "Prolonged high fever, tiredness, headache, stomach pain and constipation or diarrhoea are typical.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is typhoid fever treated?",
+   "claim": "It is treated with antibiotics, which must be finished even if you feel better.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can typhoid be prevented?",
+   "claim": "Safe water, sanitation, food hygiene and vaccination help prevent it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I still spread typhoid after I feel better?",
+   "claim": "Yes, some people keep carrying the bacteria after symptoms end, so follow-up tests matter.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does the typhoid vaccine give full protection?",
+   "claim": "No, vaccinated people can still catch typhoid, so hygiene still matters.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives symptom-onset timing beyond a rough range.",
+  "No page describes the typhoid situation within India beyond naming it as a travel source country.",
+  "The pages do not describe how often complications occur.",
+  "No page covers pregnancy or other special groups in detail."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 67,
+  "multi_source": 29
+ }
+}

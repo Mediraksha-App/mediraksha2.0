@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "The subheading \"Other symptoms, which can occur with advanced disease\" groups back pain, weight loss, cough, and difficulty swallowing under advanced disease. The notes only link back, chest and breathing symptoms to advanced disease and list weight loss and swallowing difficulty simply as symptoms.",
+   "fix": "Rename the subheading to \"Other symptoms\" or say only that back, chest and breathing symptoms can occur in advanced disease."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The subheading \"Risk factors you cannot change\" is not in the notes, and the line \"No risk factors that a person can change are described\" is phrased as a classification.",
+   "fix": "Consider a plain list of risk factors without the can/cannot-change label."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "The outlook conflict (\"usually be cured\" in one page versus \"often treatable\" and may not be curable when advanced in the other) is only partly reflected, and the FAQ repeats \"usually be cured\".",
+   "fix": "State that the sources word the outlook differently and keep the caveat that advanced disease may not be curable."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article is faithful to the notes, flags the age-range conflict, avoids self-diagnosis and gives honest wording on missing emergency signs, with only minor wording points.",
+ "reviewed_at": "2026-12-06T05:00:59.494Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

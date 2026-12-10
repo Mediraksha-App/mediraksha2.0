@@ -1,0 +1,30 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Like any hormone treatment, it can cause side effects\" generalises beyond the notes, which only say testosterone therapy can cause side effects and is monitored.",
+   "fix": "Reword to \"It can cause side effects, so the care team monitors it.\""
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"tire easily\" restates \"low energy\" with slightly different meaning.",
+   "fix": "Use \"have low energy\"."
+  }
+ ],
+ "unsupported_claims": [
+  "\"Like any hormone treatment\" (general claim not in notes)"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): \"Like any hormone treatment\" (general claim not in notes)"
+ ],
+ "summary": "The article is well supported by the notes, gives no doses or cure claims, notes single-source details and the missing emergency signs honestly, with only minor wording points.",
+ "reviewed_at": "2026-12-06T05:00:56.503Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

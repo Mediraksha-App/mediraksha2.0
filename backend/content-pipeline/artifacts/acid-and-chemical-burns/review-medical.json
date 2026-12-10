@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "\"A chemical burn can lead to problems... Infection, Scarring, Shock, and in serious cases death\" attributes general-burn facts (from a general burns page) specifically to chemical burns.",
+   "fix": "Say 'Burns, including chemical burns, can lead to...' to match the general scope."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "\"Further treatment to help deeper wounds heal\" changes 'more serious burns' to 'deeper wounds'.",
+   "fix": "Use 'more serious burns'."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "\"Many chemicals found at home or at work can burn the skin or eyes\" slightly extends the cause list to eye burns for each product.",
+   "fix": "Say these chemicals can cause burns."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "First-aid steps, hospital care, causes and the emergency line all match the notes, with no invented signs or doses; only minor scope wording remains.",
+ "reviewed_at": "2026-12-10T07:11:36.334Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

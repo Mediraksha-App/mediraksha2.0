@@ -1,0 +1,708 @@
+{
+ "slug": "atherosclerosis",
+ "name": "Atherosclerosis",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-05T09:00:19.822Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Atherosclerosis",
+   "url": "https://medlineplus.gov/atherosclerosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 11045,
+   "content_hash": "c0b823e210ddd450",
+   "published": "2025-11-23",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Atherosclerosis",
+   "url": "https://www.nhs.uk/conditions/atherosclerosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-05",
+   "chars": 3871,
+   "content_hash": "da7bca236deb8354",
+   "published": "2026-07-29",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Atherosclerosis is a condition in which plaque builds up inside the arteries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is where the arteries become narrowed, making it harder for blood to flow.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It raises the risk of heart attack and stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes can help stop it getting worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can affect most arteries in the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is also called arteriosclerosis in some sources, though the two are not exactly the same.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Plaque is a sticky substance made of cholesterol, fat, blood cells, calcium and other blood substances.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Over time plaque hardens and narrows the arteries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Narrowing limits the flow of oxygen-rich blood to the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fatty deposits build up in the arteries and narrow them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If a plaque bursts, a blood clot may form, which can block the artery or travel elsewhere.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Arteriosclerosis is hardening of the arteries, where they thicken and become less flexible, and atherosclerosis is a common type of it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Coronary artery disease is plaque buildup in the heart's arteries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Peripheral artery disease is plaque in arteries carrying blood from the heart to other parts, most often the legs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Carotid artery disease is plaque in the neck arteries and reduces blood flow to the brain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Renal artery stenosis is plaque in the arteries supplying the kidneys.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vertebral artery disease is plaque in the arteries supplying the back of the brain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mesenteric artery ischemia is plaque in the arteries supplying the intestines.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is unknown.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Researchers believe buildup occurs when the arteries are damaged.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Damage may come from unhealthy lifestyle habits, medical conditions and genes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Plaque often starts building in childhood and worsens with age.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "High blood pressure raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High cholesterol raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Metabolic syndrome raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inflammatory diseases such as rheumatoid arthritis and psoriasis raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney disease raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Family history of high cholesterol raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Close relatives with cardiovascular disease raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating a lot of saturated fat raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking or chewing tobacco raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Overweight and obesity raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Black African, African Caribbean or South Asian origin raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Older age raises the risk, with increases after age 45 in men and 55 in women.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being over 50 is listed as a risk factor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For men, erectile dysfunction is an early warning sign of higher risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "In early stages it often causes no symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms may first appear when the body needs more oxygen, such as under physical or emotional stress.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms depend on which arteries are affected and how much blood flow is blocked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coronary disease may cause angina, palpitations and shortness of breath.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Carotid disease may cause a whooshing sound (bruit) heard by a provider, or a transient ischemic attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Peripheral artery disease may cause pain, aching, heaviness or cramping in the legs when walking or climbing stairs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vertebral artery disease may cause thinking and memory problems, one-sided weakness or numbness, vision trouble and TIA.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mesenteric artery ischemia may cause severe pain after meals, weight loss and diarrhea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "General symptoms can include chest pain, pain in arms and legs when exercising, shortness of breath, tiredness, weakness and confusion.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Chest pain like a tight band or heavy weight signals a possible heart attack and needs emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Face dropping on one side, inability to hold both arms up, or difficulty speaking are stroke signs needing emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing, such as gasping or choking, is an emergency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, unable to think or speak clearly, is an emergency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; call your local emergency number (112 in India).",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The provider asks about medical and family history.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The provider asks about lifestyle and risk factors.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A physical exam includes listening to the heart and the blood flow in the arteries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests and heart health tests are likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A health check for adults aged 40 to 74 can spot early signs of heart disease and stroke.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment plans depend on which arteries are affected, how much blood flow is blocked and other conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart-healthy lifestyle changes are part of treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines can manage risk factors, treat atherosclerosis or complications, and treat conditions that worsen plaque.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Procedures or surgery may treat complications, depending on the arteries affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cardiac rehabilitation may follow certain complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Currently no treatments reverse atherosclerosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines may lower cholesterol, usually statins.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines may lower blood pressure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines may lower the risk of blood clots.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines may lower blood sugar in people with diabetes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery may help improve blood flow through affected arteries.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Choose heart-healthy foods such as fruits, vegetables and whole grains.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limit foods high in saturated fat, salt and added sugars.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do regular physical activity after asking your provider what level suits you.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aim for a healthy weight.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limit alcohol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Manage stress.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Quit smoking and avoid secondhand smoke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get enough good-quality sleep.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Take prescribed medicines for other conditions and keep blood sugar controlled if diabetic.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Attend health checks when invited.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Heart attack can result.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stroke can result.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vascular dementia can result.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limb loss can result.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Peripheral arterial disease and other cardiovascular disease can result.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without lifestyle changes and treatment it may worsen over time.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Lifestyle changes help stop the condition getting worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healthy eating, exercise, weight control and not smoking are central.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A treatment plan is tailored to the person with their provider.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cardiac rehabilitation supports recovery after some complications.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek urgent medical advice for chest pain that comes and goes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice for shortness of breath.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice for pain in arms or legs when walking or exercising.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek advice for any other worrying symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Men with erectile dysfunction should talk to their provider about plaque buildup risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is atherosclerosis?",
+   "claim": "A condition where plaque builds up inside the arteries and narrows them.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does atherosclerosis cause symptoms?",
+   "claim": "Often none in early stages.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the risk factors?",
+   "claim": "High blood pressure, high cholesterol, diabetes, smoking, obesity, family history and older age.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can atherosclerosis be reversed?",
+   "claim": "There are currently no treatments to reverse it, but medicines lower the risk of heart attack and stroke.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "What problems can it cause?",
+   "claim": "Heart attack, stroke, vascular dementia and limb loss.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I prevent it?",
+   "claim": "Heart-healthy eating, activity, healthy weight, no smoking and limited alcohol.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What is the difference from arteriosclerosis?",
+   "claim": "Arteriosclerosis is hardening of the arteries; atherosclerosis is a common type from plaque.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age at which risk rises",
+   "detail": "One page says risk rises after age 45 in men and 55 in women; the other lists being over 50 as a risk factor.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page covers India-specific information",
+  "No page names specific tests in detail",
+  "No page gives numbers on how common atherosclerosis is",
+  "No page describes recovery after procedures"
+ ],
+ "aliases": [
+  "arteriosclerosis",
+  "hardening of the arteries"
+ ],
+ "stats": {
+  "claims": 92,
+  "multi_source": 10
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "Risk factors you can change",
+   "problem": "Air pollution and harmful alcohol use are listed as changeable although the notes only say they contribute; only stress is described as manageable.",
+   "fix": "Rename the heading (for example \"Other risk factors\") or move these items to a neutral list."
+  },
+  {
+   "severity": "minor",
+   "section": "Emergency warning signs",
+   "problem": "The aspirin instruction rests on one source (NHS) and is an instruction to take a medicine.",
+   "fix": "Keep the hedge (\"may be taken\") and consider adding \"if advised by emergency services\" only if the editor accepts that addition; otherwise leave as is."
+  },
+  {
+   "severity": "minor",
+   "section": "Diagnosis",
+   "problem": "\"Symptoms overlap with many other problems\" is not stated in the notes.",
+   "fix": "Keep only \"some heart attacks cause little pain\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, numbers and emergency signs match the notes, with only minor wording points on risk-factor headings and a single-source aspirin line.",
+ "reviewed_at": "2026-12-09T16:53:35.460Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

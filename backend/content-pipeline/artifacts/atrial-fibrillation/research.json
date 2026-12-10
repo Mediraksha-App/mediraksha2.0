@@ -1,0 +1,656 @@
+{
+ "slug": "atrial-fibrillation",
+ "name": "Atrial fibrillation",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-09T16:41:20.939Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Atrial fibrillation",
+   "url": "https://www.nhs.uk/conditions/atrial-fibrillation/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 7055,
+   "content_hash": "7d7769670fa01c2f",
+   "published": "2025-01-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Atrial fibrillation",
+   "url": "https://medlineplus.gov/atrialfibrillation.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 10821,
+   "content_hash": "a514737453385e8f",
+   "published": "2024-05-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Arrhythmia",
+   "url": "https://medlineplus.gov/arrhythmia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-09",
+   "chars": 13075,
+   "content_hash": "0451db01c8c6aa8d",
+   "published": "2025-06-19",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Atrial fibrillation (AF or afib) is a heart rhythm problem in which the heartbeat is irregular and not steady.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is one of the most common types of arrhythmia, and the pages call it the most common type.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In AF the heart beats irregularly and sometimes much faster than normal, and the upper and lower chambers do not work together properly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can come in brief episodes or be permanent.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating AF is important because it raises the risk of stroke and other heart conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An arrhythmia is a problem with the rate or rhythm of the heartbeat: too fast, too slow, or irregular.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some arrhythmias are harmless, such as heart rate rising during exercise and falling during sleep.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "AF is caused by a problem with the heart's electrical system.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is most often caused by changes to the heart tissue or the electrical signalling that drives the heartbeat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Because of the poor coordination, the lower chambers may not fill completely or pump enough blood to the lungs and body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A frequent irregular rhythm may mean the heart is not pumping enough blood around the body.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Paroxysmal AF is when symptoms start and stop on their own.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Persistent AF is when symptoms stop after treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Permanent AF is when symptoms are always present over time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other arrhythmia types include a fast heartbeat (tachycardia), a slow heartbeat (bradycardia), and early or extra beats.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Conditions that can lead to AF include high blood pressure, coronary artery disease, congenital heart defects, infections, and ageing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other heart conditions such as heart failure, mitral valve problems, Wolff-Parkinson-White syndrome and a past heart attack can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease, an overactive thyroid, diabetes and sleep apnoea can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes the cause is unknown.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "AF can sometimes be caused by another health condition or a medicine, and treating the condition or stopping the medicine under medical advice can improve symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone can get AF, but risk rises with age: over 55 in one source and especially over 65 in another.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being male raises the likelihood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "AF can run in families, and family heart disease raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking, heavy alcohol use, and illegal drugs such as cocaine and methamphetamines raise risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Obesity or being overweight raises risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain medicines, including some thyroid, mood and asthma medicines, can raise risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Endurance sports such as long-distance running, cycling or skiing are listed as a risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Health conditions that raise risk include high blood pressure, diabetes, heart failure, valve disease, hyperthyroidism, chronic kidney disease, COPD and other lung diseases, and sleep apnoea.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "AF is more common in people of European ancestry.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Risk is higher in the days and weeks after surgery on the heart, lungs or oesophagus.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Common symptoms are an irregular pulse and palpitations, meaning the heart feels like it is pounding, racing, fluttering or skipping.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Palpitations may last from seconds to minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A heart rate faster than 100 beats per minute can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Extreme tiredness is the most common symptom, and exercise may become harder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chest pain or tightness, shortness of breath (especially lying down or exercising), dizziness, light-headedness or fainting can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low blood pressure can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have no symptoms and AF is found at a routine check or during tests for something else.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with heart disease are more likely to notice symptoms, which may worsen if the heart disease worsens.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A fast or irregular heartbeat together with chest pain, shortness of breath, sweating, feeling or being sick, or fainting needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fast or irregular heartbeat with severe headache, weakness or numbness on one side of the face or body, blurred vision or loss of sight, or confusion or difficulty speaking needs emergency help, as these can be stroke signs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; the emergency call handler will advise what to do.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek emergency care for chest pain, shortness of breath, or a suspected heart attack.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor who suspects AF refers the person to a heart specialist (cardiologist).",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The provider asks about symptoms, medical and family history, and lifestyle, and does a physical exam including heart rate.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests may include an electrocardiogram (ECG), an echocardiogram, a chest X-ray and blood tests.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A heart monitor worn for a period can record the heart's electrical activity.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An ECG is the most common test for finding an arrhythmia, and providers also look for other conditions such as thyroid disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "People with AF have regular check-ups to make sure symptoms are controlled.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines include those that control heart rate and rhythm, such as beta blockers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood thinners (anticoagulants) lower the risk of blood clots and stroke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Electrical cardioversion uses electricity to reset the heart rhythm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Catheter ablation scars or destroys the tissue causing the abnormal signals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pacemaker or implantable cardioverter defibrillator may be fitted, and a maze procedure is another surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Left atrial appendage closure is a surgery that lowers stroke risk for people who cannot take blood thinners.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The goal of arrhythmia treatment is to restore a normal heart rhythm.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart-healthy lifestyle changes are part of treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Following a heart-healthy eating plan, such as one that limits saturated fat, salt and cholesterol, helps.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limiting or avoiding alcohol helps because it can raise heart rate.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight, regular physical activity, managing stress, and not smoking all help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding triggers such as caffeine, spicy food, stress, dehydration and lack of sleep may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding illegal drugs such as cocaine and methamphetamines lowers risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating conditions that raise AF risk helps lower risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People having heart surgery may be given antiarrhythmic medicine to help prevent AF.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated AF can lead to stroke, heart failure and blood clots.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden cardiac arrest and cognitive impairment or dementia are also listed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated arrhythmias can damage the heart, brain and other organs and can be life-threatening.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "There is currently no cure for AF, but treatment helps manage symptoms and lowers the risk of complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People can usually carry on most things as usual, including exercise.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid intense exercise and avoid exercising while having AF symptoms; check with a doctor if unsure what is safe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aim for at least 150 minutes of moderate exercise a week, such as walking, cycling or gardening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exercising too much or too hard can trigger AF.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Driving rules may require you to tell the licensing authority, and travel and insurance may be affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Living with a heart condition can be worrying, and support groups, charities and online communities can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you may have symptoms of AF.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if palpitations keep happening or are getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if diagnosed AF treatment is not helping your symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact your provider if you have symptoms; the sooner AF is diagnosed and treated, the better.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number (112 in India) for a fast or irregular heartbeat with chest pain, breathlessness, fainting or stroke-like signs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is atrial fibrillation?",
+   "claim": "A heart rhythm problem where the heartbeat is irregular and often fast because the upper and lower heart chambers do not work together properly.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the symptoms of AF?",
+   "claim": "Palpitations, extreme tiredness, shortness of breath, dizziness, chest pain or fainting, although some people have none.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is atrial fibrillation dangerous?",
+   "claim": "It can lead to stroke, heart failure and blood clots if untreated, so treatment is important.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is AF diagnosed?",
+   "claim": "With an ECG, echocardiogram, blood tests, a chest X-ray and sometimes a worn heart monitor.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can AF be cured?",
+   "claim": "There is no cure, but treatment manages symptoms and lowers complications.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can I exercise with AF?",
+   "claim": "Usually yes, but avoid intense exercise and exercise during symptoms, and check with your doctor.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "When is AF an emergency?",
+   "claim": "When a fast or irregular heartbeat comes with chest pain, breathlessness, fainting or signs of stroke such as weakness on one side or trouble speaking.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age at which AF risk rises",
+   "detail": "NHS lists age 55 or older as a risk factor, while MedlinePlus says risk increases with age, especially over 65.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Medicine doses and schedules (not recorded)",
+  "India or South Asia specific information",
+  "How common AF is in numbers",
+  "AF in children",
+  "Long-term survival outlook"
+ ],
+ "aliases": [
+  "afib",
+  "AF",
+  "irregular heartbeat"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 25
+ }
+}
