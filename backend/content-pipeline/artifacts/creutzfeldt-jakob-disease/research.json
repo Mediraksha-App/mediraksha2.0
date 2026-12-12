@@ -1,0 +1,691 @@
+{
+ "slug": "creutzfeldt-jakob-disease",
+ "name": "Creutzfeldt-Jakob disease",
+ "category": "neurological",
+ "researched_at": "2026-12-12T04:20:44.207Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "CJD, see Creutzfeldt-Jakob disease",
+   "url": "https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 27202,
+   "content_hash": "be9e7e18282bf208",
+   "published": "07 September 2021",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Creutzfeldt-Jakob Disease",
+   "url": "https://medlineplus.gov/creutzfeldtjakobdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4884,
+   "content_hash": "f6bae57b7118edd1",
+   "published": "9 December 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "About CJD - CDC",
+   "url": "https://www.cdc.gov/creutzfeldt-jakob/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6018,
+   "content_hash": "66514104f2201783",
+   "published": "Jan. 21, 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Creutzfeldt-Jakob disease - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Creutzfeldt%E2%80%93Jakob_disease",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "a2547fcb0db45c81",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Creutzfeldt-Jakob disease is a rare brain disorder that gets worse quickly and leads to death.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects about one to two people per million each year.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people die within about a year of the first symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The disease occurs all over the world.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A faulty folded protein called a prion is thought to cause the disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Prions make other normal proteins misfold in the same way.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The build-up of prions damages and kills brain nerve cells.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The damage leaves tiny holes so the brain looks like a sponge.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Normal prion protein is found in most body tissues, most of all in brain and nerve cells.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ordinary heat and disinfection methods may fail to destroy prions.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Sporadic disease is the most common type and happens for no known reason.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An inherited type comes from a change in the prion protein gene.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A type passed on through medical treatment or contaminated tissue is called iatrogenic or acquired.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Variant disease is a related form linked to eating beef from cattle with mad cow disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About 85 in every 100 cases are sporadic.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inherited cases make up roughly 5 to 15 in every 100.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "No clear trigger is known for the sporadic type.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In variant disease, prions from cattle with bovine spongiform encephalopathy enter the body through food.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Growth hormone taken from human donors in the past passed the disease to some people.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Grafts of brain covering or eye cornea from donors have passed on the disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contaminated surgical instruments have spread the disease, though very rarely.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person needs only one changed copy of the gene from a parent to be at risk of the inherited type.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no evidence that sporadic disease spreads through normal daily contact.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Variant disease has spread through blood transfusion in rare cases.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Variant disease is caused by the same prion strain as bovine spongiform encephalopathy, mainly through eating meat from infected cattle.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The sporadic type mostly affects older adults, usually in their sixties.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A parent, sibling or child with the disease suggests an inherited form.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Certain versions of the prion protein gene affect who is more likely to get the disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very few cases occur in people younger than thirty.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Memory loss and problems with thinking are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Personality and behaviour may change.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor balance and coordination affect walking.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vision problems can occur and may lead to blindness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden jerky movements are common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speech becomes slurred or is lost.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hallucinations, meaning seeing or hearing things that are not there, can happen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety, agitation and paranoia can develop.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Numbness, tingling or dizziness may be early symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Variant disease often starts with mood and behaviour changes, with nerve symptoms following later.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Late symptoms include loss of bladder and bowel control and trouble swallowing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the final stages people may fall into a coma or become unaware of their surroundings.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Doctors use the symptoms and their course along with tests to suspect the disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A neurologist rules out other conditions such as Alzheimer's disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A magnetic resonance brain scan can show typical changes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An EEG records the electrical activity of the brain and may show an unusual pattern.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture collects spinal fluid to be tested for marker proteins.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A newer spinal fluid test called RT-QuIC is very accurate for the sporadic type.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Only examining brain tissue, from a biopsy or after death, can confirm the diagnosis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tonsil biopsy can help with variant disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A genetic blood test can look for the inherited form.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "No treatment can slow or stop the disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Care focuses on easing symptoms and keeping the person comfortable.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines such as antidepressants or sedatives may help anxiety and low mood.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines such as clonazepam or sodium valproate may ease jerks and tremors.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Strong painkillers may be used for pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people need nursing care, help with feeding and sometimes a feeding tube.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A catheter tube may be needed to drain urine.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Better cleaning and disposal rules for surgical equipment have made spread through medical care very rare.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food controls stop cattle parts that could carry mad cow disease from reaching people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Human donor growth hormone has been replaced by a laboratory made version.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who may be at risk are not allowed to donate blood, tissue or organs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most cases cannot be prevented because they arise for unknown reasons or are inherited.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Infections such as pneumonia are a frequent cause of death.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lungs that stop working can also cause death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being unable to move or swallow raises the risk of chest infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Writing an advance statement of care wishes early helps when the person can no longer speak for themselves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A care team may include doctors, nurses, therapists, dietitians and social workers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Care may be given at home, in a hospice or in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Caring for someone with the disease can be very hard, and carers may need support and breaks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "When the disease is suspected, the person is referred to a specialist team for diagnosis and care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it contagious?",
+   "claim": "It does not spread through normal daily contact.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is there a cure?",
+   "claim": "There is no cure and care focuses on comfort.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is it the same as mad cow disease?",
+   "claim": "Variant disease is linked to mad cow disease but classic disease is different.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is it confirmed?",
+   "claim": "Only brain tissue testing can confirm it.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Link between beef and variant disease",
+   "detail": "The NHS and CDC pages state the link with infected beef as established. A short MedlinePlus summary says there is no direct proof. Follow the NHS and CDC position.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Survival",
+   "detail": "Pages give different typical survival, from a few months to about a year.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Growth hormone cut off year",
+   "detail": "Pages give different years after which donor growth hormone no longer carried risk.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives a clear list of signs that need emergency care.",
+  "No page gives specific advice on when to first see a doctor.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "CJD"
+ ],
+ "stats": {
+  "claims": 71,
+  "multi_source": 56
+ }
+}

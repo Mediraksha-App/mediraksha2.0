@@ -1,0 +1,562 @@
+{
+  "slug": "thrush",
+  "name": "Thrush",
+  "category": "infectious",
+  "researched_at": "2026-12-12T06:03:10.551Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Thrush in men and women",
+      "url": "https://www.nhs.uk/conditions/thrush-in-men-and-women/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5387,
+      "content_hash": "3c8b6209083a80e1",
+      "published": "2023-07-28",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Yeast Infections",
+      "url": "https://medlineplus.gov/yeastinfections.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 6159,
+      "content_hash": "36280e17fab41734",
+      "published": "2025-11-17",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Symptoms of Candidiasis (CDC)",
+      "url": "https://www.cdc.gov/candidiasis/signs-symptoms/index.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5111,
+      "content_hash": "1c1e50b648fdac6d",
+      "published": "2026-10-23",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S4",
+      "title": "Treatment of Candidiasis (CDC)",
+      "url": "https://www.cdc.gov/candidiasis/treatment/index.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5934,
+      "content_hash": "c40b0df913e132b2",
+      "published": "2026-10-23",
+      "evidence_level": "public health agency"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Thrush is a common yeast infection that affects men and women.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Thrush is caused by Candida, a fungus that normally lives in the body without harm.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Thrush is usually harmless but can be uncomfortable and keep coming back.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Thrush is not classed as a sexually transmitted infection.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Vaginal yeast infections are among the most common fungal infections.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "The immune system usually keeps yeast under control.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "When yeast grows out of control it causes an infection.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Yeast tends to grow in warm, moist places and when the balance of bacteria changes.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Vaginal thrush is a yeast infection of the vagina and area around it.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Thrush can affect the penis.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Thrush can affect skin folds such as the armpits, groin and between the fingers.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A yeast infection in the mouth and throat is also called thrush.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Yeast can infect the food pipe, making swallowing painful or hard.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A yeast infection in the blood or organs, called invasive candidiasis, can be life threatening.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Taking antibiotics can let yeast multiply and cause thrush.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Skin that is irritated or damaged can develop thrush.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Thrush can be triggered by sex and, less often, passed on during sex.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "A weakened immune system, for example from HIV or chemotherapy, raises the risk.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Poorly controlled diabetes raises the risk of thrush.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Pregnancy raises the risk of thrush.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Hormone replacement therapy can make thrush more likely.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Vaginal thrush can cause itching, irritation or soreness.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Vaginal thrush can cause stinging or pain when passing urine.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Vaginal thrush can cause pain during sex.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Vaginal thrush can cause unusual discharge, often white, like cottage cheese and usually without smell.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Severe vaginal infections can cause redness, swelling and cracks in the vaginal wall.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Vaginal thrush is often mild.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "In men, thrush can cause burning, irritation and redness around the head of the penis and under the foreskin.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Men may have a white discharge, an unpleasant smell or trouble pulling back the foreskin.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Skin thrush usually causes a red, itchy or painful rash, which may be harder to see on brown or black skin.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Mouth thrush can cause white patches on the cheeks, tongue, roof of the mouth and throat.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Mouth thrush can cause soreness, a cottony feeling, loss of taste and cracks at the corners of the mouth.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Thrush sometimes causes no symptoms.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Different infections can cause similar symptoms, so testing helps confirm thrush.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Invasive yeast infection mostly affects people already sick and can cause fever and chills that do not improve with antibiotics.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Yeast infections in the bloodstream can be life threatening.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A doctor asks about symptoms to confirm thrush and rule out other infections.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "If the cause is unclear or thrush keeps returning, a doctor may examine the area or take a swab.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Testing is recommended before starting treatment for vaginal thrush.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Thrush is usually treated with antifungal medicine.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Antifungal medicine can be a tablet, a vaginal pessary or a cream.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Antifungal medicines clear yeast infections in most people.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Treatment may be harder if the immune system is weak.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "The type and length of treatment depend on where the infection is, how severe it is and overall health.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Mild mouth thrush is usually treated with an antifungal gel in the mouth, and severe cases with tablets or a drip.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Invasive yeast infection needs stronger treatment, usually given into a vein.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Thrush that keeps returning may need longer treatment.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "If symptoms return or get worse after treatment, a doctor may change the treatment.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sexual partners do not need treatment unless they have symptoms.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Take antifungal medicine as instructed and for as long as directed.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A pharmacist can help if thrush was diagnosed before and you recognise the symptoms.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Do not use pharmacy antifungal medicine more than twice in 6 months without advice.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Thrush should clear up within 7 to 14 days of starting treatment.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Wash with water and an emollient instead of soap, and dry well.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Wear cotton underwear and avoid tight underwear or tights.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Do not use douches, deodorants, soaps or shower gels on the vagina or penis.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "complications": [],
+    "living_with": [
+      {
+        "claim": "Avoid sex until thrush has cleared up.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Antifungal creams can damage condoms and diaphragms, so contraception may not work.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A doctor can help find triggers for repeated thrush, such as periods or sex.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if you have thrush symptoms for the first time.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if you have thrush and are under 16 or over 60.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if thrush comes back more than 4 times in 12 months.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if treatment has not worked.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "See a doctor if you have thrush and are pregnant or breastfeeding.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if you have thrush and a weakened immune system, for example from diabetes, HIV or chemotherapy.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is thrush a sexually transmitted infection?",
+      "claim": "No. It is not classed as one, although sex can trigger it.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Does my partner need treatment?",
+      "claim": "Partners need treatment only if they have symptoms.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Can antibiotics cause thrush?",
+      "claim": "Antibiotics can let yeast multiply.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "When should I see a doctor?",
+      "claim": "See a doctor the first time, if it keeps returning, if treatment fails, or if pregnant or immunocompromised.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Can thrush affect the mouth?",
+      "claim": "Yes. It can cause white patches in the mouth.",
+      "src": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No India-specific information."
+  ],
+  "aliases": [
+    "candidiasis",
+    "yeast infection",
+    "moniliasis"
+  ],
+  "stats": {
+    "claims": 64,
+    "multi_source": 23
+  }
+}

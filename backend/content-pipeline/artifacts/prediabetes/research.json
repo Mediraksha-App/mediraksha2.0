@@ -1,0 +1,652 @@
+{
+ "slug": "prediabetes",
+ "name": "Prediabetes",
+ "category": "endocrine",
+ "researched_at": "2026-12-12T05:27:59.382Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Prediabetes - MedlinePlus",
+   "url": "https://medlineplus.gov/prediabetes.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8265,
+   "content_hash": "171916c523df5eaf",
+   "published": "2025-09-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Insulin Resistance and Prediabetes - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17268,
+   "content_hash": "d0e6b07c4dd2e79e",
+   "published": "2025-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Prediabetes: Could It Be You? (CDC)",
+   "url": "https://www.cdc.gov/diabetes/prevention-type-2/prediabetes-prevent-type-2.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7094,
+   "content_hash": "81ef0e50d84c6266",
+   "published": "2024-12-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Prediabetes (American Diabetes Association)",
+   "url": "https://diabetes.org/about-diabetes/prediabetes",
+   "org": "diabetes.org",
+   "host": "diabetes.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7984,
+   "content_hash": "7ab89dae1dc5364d",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Prediabetes means blood sugar is above the normal range but not yet high enough to count as diabetes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Prediabetes raises the chance of getting type 2 diabetes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with prediabetes have a higher risk of heart disease and stroke.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes made at this stage can delay or prevent type 2 diabetes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Prediabetes is very common among adults in the United States.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people with prediabetes do not know they have it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not every person with prediabetes goes on to get type 2 diabetes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Insulin is a hormone that helps sugar move from the blood into cells to be used for energy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In insulin resistance, the body's cells do not respond properly to insulin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The pancreas makes insulin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Over time the pancreas may not make enough insulin to keep up, so blood sugar rises.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The muscle, fat and liver cells are the ones that respond poorly in insulin resistance.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Prediabetes usually comes from a problem with insulin, either resistance to it or too little of it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Researchers do not fully understand what causes insulin resistance and prediabetes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Excess weight and too little physical activity are thought to be major causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Being overweight or having obesity raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older age raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a parent, brother or sister with diabetes raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not being physically active raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A past history of diabetes during pregnancy (gestational diabetes) raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having given birth to a baby weighing more than about 4 kg (9 pounds) raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polycystic ovary syndrome (PCOS) raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People of Asian American background are among the groups with higher risk in United States data.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure and high cholesterol are linked with a higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A history of heart disease or stroke, or having metabolic syndrome, is linked with a higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A large waist size raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking or breathing second-hand smoke raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sleep apnea and some hormone conditions such as Cushing's syndrome and acromegaly can raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term use of some medicines, such as glucocorticoids (steroids), some antipsychotics and some HIV medicines, can raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children and teenagers can also get prediabetes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Prediabetes usually causes no symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person can have prediabetes for years without knowing it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people develop darkened skin in the armpits or on the back and sides of the neck.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people get many small skin growths in the armpit or neck areas.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people may notice symptoms like those of diabetes, which is a reason to see a doctor and get tested.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Prediabetes is found with blood tests.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The fasting plasma glucose test measures blood sugar after a period without food.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fasting blood sugar of 100 to 125 on the lab report is in the prediabetes range.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The A1C test reflects average blood sugar over about the past three months.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An A1C result of 5.7% to 6.4% is in the prediabetes range.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An oral glucose tolerance test result of 140 to 199 on the lab report points to prediabetes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In some health conditions the A1C test can miss prediabetes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors may also check cholesterol and triglyceride levels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults who are 35 or older, or overweight with other risk factors, may be offered testing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If risk factors are present but the result is not in the prediabetes range, testing may be repeated at least every three years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People known to have prediabetes should be tested for type 2 diabetes every year.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatment is a healthy lifestyle: better eating, regular activity and weight control.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing weight if you are overweight lowers the chance of type 2 diabetes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing about 5% to 7% of starting body weight has been shown to lower the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular physical activity is a key part of lowering the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "At least 150 minutes a week of brisk walking or similar activity is a recommended target.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A healthy eating plan with fewer calories helps.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Getting enough sleep is part of a healthy lifestyle for prediabetes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may in some cases prescribe a medicine such as metformin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifestyle change worked better than metformin in a large prevention study.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors may also treat related problems such as high blood pressure or high triglycerides with medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In some cases weight-loss medicines or weight-loss surgery may help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Healthy weight, regular activity and healthy food may stop prediabetes from developing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stopping smoking is one risk factor a person can change.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Age, family history and ethnic background cannot be changed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without action, prediabetes can progress to type 2 diabetes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Type 2 diabetes can damage the heart, eyes, kidneys and nerves.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people with prediabetes already have changes in their blood vessels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prediabetes and insulin resistance are linked with high blood pressure, fatty liver disease and unhealthy blood fat levels.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Starting with small changes can make a new lifestyle easier.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Family, friends and health professionals can help you keep up changes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Planning and keeping track of progress can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Structured lifestyle change programmes can help people lower their risk.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For some people, early treatment and moderate lifestyle changes bring blood sugar back to the normal range.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Ask a doctor about a blood sugar test if you have risk factors for prediabetes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor and get tested if you think you might have diabetes or prediabetes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parents should talk with a health professional before starting a child with prediabetes on a weight-loss plan.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "types": [],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can prediabetes be reversed?",
+   "claim": "For some people, early treatment and moderate lifestyle changes return blood sugar to normal.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does prediabetes always become diabetes?",
+   "claim": "No, not everyone with prediabetes develops type 2 diabetes.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "How would I know I have it?",
+   "claim": "There are usually no symptoms, so a blood test is needed.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How much weight loss helps?",
+   "claim": "About 5% to 7% of body weight lowers the risk.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age at which risk rises or testing is advised",
+   "detail": "MedlinePlus and CDC list age 45 or older as a risk factor, while NIDDK uses 35 or older.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information",
+  "No emergency warning signs for prediabetes are given"
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 72,
+  "multi_source": 42
+ }
+}

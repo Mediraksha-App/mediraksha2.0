@@ -1,0 +1,722 @@
+{
+ "slug": "laryngeal-cancer",
+ "name": "Laryngeal cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-12T05:20:31.428Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Laryngeal cancer",
+   "url": "https://www.nhs.uk/conditions/laryngeal-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16307,
+   "content_hash": "c9c5a91688019da9",
+   "published": "2025-09-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Throat Cancer",
+   "url": "https://medlineplus.gov/throatcancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7222,
+   "content_hash": "7fbdb20aa87b787b",
+   "published": "2025-12-01",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Laryngeal Cancer Treatment (PDQ) - Patient Version",
+   "url": "https://www.cancer.gov/types/head-and-neck/patient/adult/laryngeal-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "0ab428afb573bb87",
+   "published": null,
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Head and Neck Cancers Fact Sheet - National Cancer Institute",
+   "url": "https://www.cancer.gov/types/head-and-neck/head-neck-fact-sheet",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 26567,
+   "content_hash": "683137b7d951dcb5",
+   "published": "2021-05-25",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Laryngeal cancer is cancer that forms in the voice box, or larynx.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is one of the cancers of the head and neck.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The voice box sits in the throat near the top of the windpipe and holds the vocal cords.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most head and neck cancers, including most in the voice box, start in the thin flat cells that line these surfaces.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on its place, size, spread and your general health.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often treatable.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The voice box has three parts: above the vocal cords, the vocal cords themselves, and below them.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cancer can spread to nearby tissue and neck lymph nodes, and later to other parts of the body.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cancer spreads through nearby tissue, the lymph system or the blood.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "It is named by the part of the voice box where it starts: above, at or below the vocal cords.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stages run from 0 to IV and describe how far the cancer has grown and spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not always clear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tobacco and alcohol cause most cancers of the voice box and mouth.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking or using tobacco raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking a lot of alcohol raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Using both tobacco and alcohol raises the risk more than using one alone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is more common in men.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is more common over about the age of 40, and head and neck cancers are seen more after 50.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The risk is higher for black men.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having a close relative with this cancer can raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acid reflux from the stomach can raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Past radiotherapy to the neck can raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some workplace exposures, such as asbestos and certain industry jobs, may be linked to it, though the evidence is debated.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anyone can get it, including people with no known risk factor.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A hoarse or changed voice that does not go away is a key sign.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain or difficulty when swallowing can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lump or swelling in the neck or throat can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sore throat that does not go away can be a sign.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cough that does not go away can be a sign.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ear pain that does not go away can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shortness of breath or trouble breathing can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bad breath is a less common sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Losing weight without trying is a less common sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms vary with where in the voice box the cancer is.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These symptoms often have other causes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe difficulty breathing, such as gasping, choking or being unable to get words out, is an emergency: get emergency help at once.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital in this emergency; have someone take you or call an ambulance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Any difficulty breathing needs urgent medical advice; you may be more short of breath than usual.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor examines the mouth and throat and feels the neck for lumps.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor asks about personal and family health history.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A thin tube with a light and camera is used to look at the voice box.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy, a small tissue sample checked in a lab, confirms the diagnosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A needle may be used to sample a lump in the neck.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scans such as CT, MRI or PET help show the size and spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan, bone scan or barium swallow X-ray may also be used.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A camera check of how the vocal cords move may be done.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests or a chest X-ray may be arranged first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be referred to an ear, nose and throat specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Test results can take several weeks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the stage, place and size of the cancer and your general health.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors try to protect the ability to talk, eat and breathe.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is a common treatment and may be the main one, especially when found early.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Radiotherapy uses high energy rays to kill cancer cells and is often used for early cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chemotherapy medicines kill cancer cells or stop them dividing.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chemotherapy may be given with radiotherapy, or before or after surgery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may remove only the vocal cords, part of the voice box, or the whole voice box.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laser surgery can remove some tumours.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some lymph nodes in the neck may also be removed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Targeted medicines and immunotherapy may be used for some people, especially if the cancer has spread or returned.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For cancer that cannot be cured, treatment aims to slow it, ease symptoms and help you live longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Palliative care teams help manage symptoms and support families.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking part in a clinical trial may be an option.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Stopping tobacco use lowers the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cutting down on alcohol lowers the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It cannot always be prevented.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "After total removal of the voice box, you breathe through an opening in the neck called a stoma.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery can affect the ability to speak, chew or swallow, and recovery can take a long time.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Radiation can cause sore mouth, dry mouth, taste changes, swallowing trouble and skin changes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Radiation near the thyroid may change how the thyroid gland works.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Removing neck lymph nodes can cause swelling from fluid build up, and a stiff or weak shoulder and neck.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The cancer can come back, so follow up is important.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A new second cancer is more likely, especially in people who keep smoking and drinking.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Stopping smoking and drinking matters, as carrying on makes treatment less likely to work.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular check-ups with exams and scans continue after treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speech therapy and other ways of speaking can help after surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people need a feeding tube for a while until they can eat again.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rehabilitation can include diet advice, physical therapy and learning to care for a stoma.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell your care team about side effects or worrying symptoms without waiting for the next visit.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for a hoarse or changed voice that does not go away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor for a lump in the neck or throat, including one checked before that is now getting bigger.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor for pain or trouble swallowing.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for a sore throat or cough that does not go away, or for ear pain.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Finding cancer early may make it easier to treat.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "Using betel quid (paan), common in Southeast Asia, is strongly linked to mouth cancers.",
+    "src": [
+     "S4"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Does a hoarse voice mean I have cancer?",
+   "claim": "No, it is often due to other causes, but a lasting change should be checked.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will I lose my voice?",
+   "claim": "Some surgery keeps the voice; removing the whole voice box needs new ways to speak.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What raises the risk most?",
+   "claim": "Tobacco and alcohol are the main risk factors.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific figures for laryngeal cancer"
+ ],
+ "aliases": [
+  "larynx cancer",
+  "voice box cancer"
+ ],
+ "stats": {
+  "claims": 84,
+  "multi_source": 50
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "slug": "phlebitis",
+ "name": "Phlebitis",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T05:41:36.715Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Phlebitis (superficial thrombophlebitis)",
+   "url": "https://www.nhs.uk/conditions/phlebitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3675,
+   "content_hash": "c2babd144ec7623d",
+   "published": "2026-03-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Deep Vein Thrombosis",
+   "url": "https://medlineplus.gov/deepveinthrombosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7009,
+   "content_hash": "8ce7757cacc4b29e",
+   "published": "2025-11-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Thrombophlebitis - MedlinePlus",
+   "url": "https://medlineplus.gov/thrombophlebitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7009,
+   "content_hash": "8ce7757cacc4b29e",
+   "published": "2025-11-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Ultrasound proven superficial thrombophlebitis - Cambridge University Hospitals NHS",
+   "url": "https://www.cuh.nhs.uk/patient-information/ultrasound-proven-superficial-thrombophlebitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15091,
+   "content_hash": "0a44414a078adbfa",
+   "published": "2025-05-20",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Phlebitis is inflammation of a vein just under the skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is also called superficial thrombophlebitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Another name for it is superficial vein thrombosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is usually not serious and often settles on its own.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Thrombophlebitis is the name used when an inflamed vein is linked with a clot.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is different from deep vein thrombosis, a clot in a deep vein that needs to be ruled out.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A small clot commonly forms inside the inflamed part of the vein.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Deep vein thrombosis is a blood clot in a vein deep in the body, mostly in the lower leg or thigh.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The legs are the usual site.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also affect veins in the arms or neck.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is often not clear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Even a slight injury to a vein can set off the inflammation.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Varicose veins make it more likely.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Injections or a small tube (cannula or drip) in a vein can trigger it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who inject street drugs can damage veins in this way.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Conditions that make blood clot more easily raise the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Autoimmune conditions such as Behçet's disease can be linked to it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnancy raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cancer raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Living with obesity raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having had it before raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hormone medicines, such as hormone replacement therapy or the contraceptive pill, can raise the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Getting older raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long periods of being still, such as long journeys, make blood clots more likely.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A previous deep vein thrombosis, major surgery and inherited clotting disorders also raise the risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms can include pain or tenderness along the affected vein.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling in the affected area is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin over the area may be warm and itchy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The skin may look red.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The vein or skin may feel hard or knobbly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness can be harder to see on brown and black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can develop within hours or over a few days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people get a fever.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get medical help urgently if redness, hardness or inflammation spreads up the inner thigh towards the groin.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get medical help urgently if inflammation reaches the back of the knee or calf.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get medical help urgently if the whole leg swells.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get medical help urgently if the pain suddenly gets worse.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get medical help urgently for any new breathing problem or chest pain, as a clot can travel to the lung.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A deep clot can break loose and cause a serious lung problem called pulmonary embolism.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Ultrasound can be used to confirm the condition.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scans and a blood test called D-dimer are used to check for a deep vein clot.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Mild cases may need no treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment depends on how severe it is and how far it extends.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory creams or gels can be used when only a small area is affected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Compression stockings may ease it, but they suit only some people and should be advised by a health professional.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood-thinning medicine may be used to lower the risk of a deep clot.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep using the affected leg or arm and keep up normal activity if pain allows.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raising the affected limb while resting helps.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A warm, moist cloth over the area can ease pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Paracetamol or anti-inflammatory painkillers may ease pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People on blood thinners should not take ibuprofen unless a doctor advises it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory painkillers are not advised in pregnancy, and some people cannot take them.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be needed if the vein becomes infected.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people are referred to a blood vessel clinic for more treatment.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "On long car or plane journeys, take breaks, walk or stretch your legs and drink plenty of fluids.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The clot can sometimes extend up the vein and lead to a deep vein thrombosis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "This is more likely near the groin or behind the knee, in a normal (not varicose) vein, after a past DVT or when immobile.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The vein can sometimes become infected, with worse pain, spreading redness and feeling unwell.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "It usually gets better within weeks, with NHS guidance saying 1 to 2 weeks and a hospital leaflet saying 2 to 6 weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A darker patch of skin or a small firm lump may remain for some time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often comes back in people with varicose veins.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repeated episodes with no clear reason may need tests, as they can rarely be the first sign of something more serious.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Ask for an urgent doctor's appointment if you have throbbing or cramping pain in a leg, arm or neck.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask for an urgent appointment for sudden swelling in a leg, arm or neck.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask for an urgent appointment if the skin around the painful area is warm, red or darkened.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask for an urgent appointment if veins are swollen, hard or sore to touch.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These signs need checking because something more serious, such as a deep clot, may be present.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor as soon as possible if you think a complication is developing.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is phlebitis the same as DVT?",
+   "claim": "No, phlebitis affects a surface vein and is usually much less serious than a deep vein clot.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does phlebitis last?",
+   "claim": "It often settles within a few weeks.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I keep moving?",
+   "claim": "Yes, keep using the limb if pain allows.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can phlebitis come back?",
+   "claim": "It often returns in people with varicose veins.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long it lasts",
+   "detail": "NHS says 1 to 2 weeks; the hospital leaflet says 2 to 6 weeks, or 3 to 4 weeks for most.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Superficial thrombophlebitis",
+  "Superficial vein thrombosis"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 32
+ }
+}

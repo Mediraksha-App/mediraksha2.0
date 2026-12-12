@@ -1,0 +1,907 @@
+{
+  "slug": "compartment-syndrome",
+  "name": "Compartment syndrome",
+  "category": "musculoskeletal",
+  "researched_at": "2026-12-12T06:34:13.273Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Compartment syndrome",
+      "url": "https://www.nhs.uk/conditions/compartment-syndrome/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": "2026-09-03T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 3562,
+      "content_hash": "9a2d8f46fd4920e3",
+      "published": "2026-09-04",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Compartment syndrome",
+      "url": "https://rarediseases.info.nih.gov/diseases/6141/compartment-syndrome",
+      "org": "National Institutes of Health (NIH)",
+      "host": "rarediseases.info.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 12670,
+      "content_hash": "ade7c8b25a8b7d99",
+      "published": "December 2026",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Compartment syndrome",
+      "url": "https://en.wikipedia.org/wiki/Compartment_syndrome",
+      "org": "Wikipedia",
+      "host": "en.wikipedia.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "f913dafefc83d9d3",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "A Patient's Guide to Acute Compartment Syndrome",
+      "url": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/acute-compartment-syndrome",
+      "org": "NHS (UK National Health Service)",
+      "host": "rnoh.nhs.uk",
+      "authoritative": true,
+      "publication_date": "2025-11-11T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 10539,
+      "content_hash": "13835e4142357c08",
+      "published": "2025-11-12",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S5",
+      "title": "Fasciotomy: surgery for compartment syndrome (Guy's and St Thomas' NHS)",
+      "url": "https://www.guysandstthomas.nhs.uk/health-information/fasciotomy-surgery-compartment-syndrome",
+      "org": "NHS (UK National Health Service)",
+      "host": "guysandstthomas.nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 8251,
+      "content_hash": "b8c3d19a8743b794",
+      "published": "February 2024",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S6",
+      "title": "Compartment syndrome (NHS Scotland Right Decisions)",
+      "url": "https://www.rightdecisions.scot.nhs.uk/south-east-scotland-major-trauma-guidelines/orthopaedicsplastics/compartment-syndrome/",
+      "org": "NHS (UK National Health Service)",
+      "host": "rightdecisions.scot.nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 6090,
+      "content_hash": "bfae3174dd83becf",
+      "published": "2025-01-04",
+      "evidence_level": "clinical guidance"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Compartment syndrome is a rise in pressure in a closed space around muscles that reduces blood flow.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "A sudden attack is serious and needs treatment as soon as possible.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Without prompt treatment it can cause lasting damage to muscles and nerves.",
+        "src": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "It can affect both adults and children.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Muscles in the arms and legs sit in compartments wrapped by a layer of tissue called fascia.",
+        "src": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Nerves and blood vessels are also found in or beside these compartments.",
+        "src": [
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "The fascia does not stretch, so swelling or bleeding raises the pressure inside.",
+        "src": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "High pressure stops oxygen and nutrients reaching nerve and muscle cells.",
+        "src": [
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Tissue starved of oxygen can die.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Damaged muscle releases chemicals that can make swelling and pressure worse.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "The acute form starts suddenly, for example after an injury.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The chronic form comes on gradually with exercise and eases with rest.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The lower leg is a very common place.",
+        "src": [
+          "S1",
+          "S3",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "The forearm and thigh are also places where it happens.",
+        "src": [
+          "S3",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "It can happen in any muscle compartment, including arm, buttock, hand, foot or tummy.",
+        "src": [
+          "S3",
+          "S5",
+          "S6"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "A broken bone is a common trigger for the sudden form.",
+        "src": [
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "A crush injury can cause it.",
+        "src": [
+          "S3",
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Burns can lead to it.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A plaster cast or dressing that is too tight can cause it.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Bleeding into the compartment can raise the pressure.",
+        "src": [
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "It can follow an operation on a limb, sometimes several days later and after going home.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Intense or repeated exercise can cause it.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It can happen when blood flow returns after a period of poor circulation, including after blood vessel surgery.",
+        "src": [
+          "S3",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Lying or pressing on a limb for a long time can cause it.",
+        "src": [
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Injecting drugs, anabolic steroids and, rarely, snake bite are other causes.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Vigorous exercise or intense sport can also cause the sudden form.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "A recent fracture, burn or crush injury to a limb raises the risk.",
+        "src": [
+          "S3",
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Having a cast, bandage or traction on a limb raises the risk.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Blood-thinning medicines raise the risk of bleeding into a compartment.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Haemophilia and other bleeding disorders raise the risk.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A low platelet count, high blood pressure, and severe liver or kidney disease can raise the bleeding risk after surgery.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sports with repetitive movements, such as running and cycling, are linked to the chronic form.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A broken shin bone where the skin is also broken carries a higher risk than one with unbroken skin.",
+        "src": [
+          "S6"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Severe pain is the main symptom.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "The pain may get worse when the muscle is stretched.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "claim": "The pain can be much worse than the injury seems to explain.",
+        "src": [
+          "S3",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Strong painkillers may not relieve the pain of the sudden form.",
+        "src": [
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Numbness, tingling, pins and needles or reduced feeling can occur.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "The area may burn.",
+        "src": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Weakness or difficulty moving the part can occur.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "The area may feel tight, tense or hard.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "A compartment that does not feel tense does not rule out compartment syndrome.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Swelling can occur.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The skin may look pale and feel cold.",
+        "src": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Pulses are normally still present in compartment syndrome, so being able to feel a pulse does not rule it out.",
+        "src": [
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Loss of pulse and paralysis are rare or late signs.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A missing pulse usually points to another serious problem, such as very low blood pressure or a blocked or injured artery.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "The chronic form causes pain, tightness, cramps, weakness or numbness during exercise.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Young children may not describe pain well, and growing restlessness or anxiety can be a clue.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "In children, a growing need for pain relief, along with anxiety and agitation, can be a clue.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Sudden severe pain in any part of the body needs emergency care straight away.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Constant severe pain, tingling or burning, pale cold tense skin, or reduced strength and movement after injury or surgery need immediate emergency care.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Pain far beyond what the injury would cause, or pain on moving the muscles, is a key warning sign.",
+        "src": [
+          "S3",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Do not drive yourself; have someone take you or call an ambulance.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Tell your care team at once if a cast or bandage feels tight.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Tell a doctor or nurse about any pain that keeps getting worse after surgery.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Pain of the sudden form is not relieved by rest, while pain of the exercise-related chronic form goes away with rest.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "After surgery, pain that is severe or other warning signs need the care team or an emergency department immediately.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "Doctors judge it mainly from the symptoms, history and examination.",
+        "src": [
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "claim": "A needle connected to a pressure monitor can measure the pressure inside the muscle.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A pressure monitor is especially useful when a person is not fully alert, has had a nerve block or the signs are unclear.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "For the chronic form, pressure may be measured before and after exercise.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "X-ray or MRI may be used to check for broken bones or other problems.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pain can be hard to judge when there is a fracture.",
+        "src": [
+          "S6"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "The sudden form needs surgery as soon as possible to release the pressure.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "The operation is called a fasciotomy and cuts open the tight tissue around the muscle.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Tight dressings or casts around the limb are removed.",
+        "src": [
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Any dead muscle is removed during the operation.",
+        "src": [
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "The wound may be left open for some days.",
+        "src": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "The wound may later be stitched or left to heal by itself.",
+        "src": [
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "A skin graft may be needed to cover the wound, though it does not suit everyone.",
+        "src": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "A special vacuum dressing may be used on the wound.",
+        "src": [
+          "S3",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Wound healing can take several weeks.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Scarring is left after the operation.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Medicines ease pain after the operation.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Physiotherapy may help restore movement.",
+        "src": [
+          "S1",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Some people at high risk have a fasciotomy to stop the condition from developing.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "The chronic form often improves by avoiding the activity that triggers it.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Anti-inflammatory painkillers may ease the chronic form.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Physiotherapy may be used for the chronic form.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Surgery may be an option if the chronic form does not improve.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Raising the injured limb helps reduce swelling.",
+        "src": [
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Report a tight cast or bandage quickly.",
+        "src": [
+          "S4",
+          "S1"
+        ]
+      },
+      {
+        "claim": "Stopping smoking, regular exercise, a balanced diet and a healthy weight may lower the risk.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Taking blood pressure and cholesterol medicines as prescribed may lower the risk.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "When compartment syndrome is suspected, hospital staff keep the limb level with the heart rather than higher.",
+        "src": [
+          "S6"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Permanent nerve and muscle damage can result.",
+        "src": [
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Muscle can shorten and stiffen permanently, causing a fixed deformity.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Paralysis or loss of movement can follow.",
+        "src": [
+          "S2",
+          "S3",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Tissue death or severe muscle damage can lead to loss of the limb.",
+        "src": [
+          "S3",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Muscle breakdown and kidney failure are possible.",
+        "src": [
+          "S3",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Infection can occur.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "The outcome of the sudden form depends heavily on how quickly it is found and operated on.",
+        "src": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Some symptoms may remain after surgery.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Nerves and muscles can recover with quick treatment, but this may take weeks or months.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "After surgery, doing the exercises given by the physiotherapist helps recovery.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Drinking plenty of fluids, eating a balanced diet and not smoking help recovery.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Tell a doctor or nurse about a high temperature after surgery.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "The chronic form usually does not cause lasting damage and symptoms settle with rest.",
+        "src": [
+          "S3",
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if exercise keeps bringing on pain, numbness, swelling or trouble moving a body part.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A doctor may refer you to a specialist for tests.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Can a tight plaster cause it?",
+      "claim": "Yes, a tight cast or bandage can cause the sudden form.",
+      "src": [
+        "S1",
+        "S4",
+        "S6"
+      ]
+    },
+    {
+      "question": "If I can feel a pulse, is the limb safe?",
+      "claim": "No, pulses are normally still present in this condition.",
+      "src": [
+        "S3",
+        "S6"
+      ]
+    },
+    {
+      "question": "Is it an emergency?",
+      "claim": "The sudden form is an emergency; the gradual form usually is not.",
+      "src": [
+        "S1",
+        "S3",
+        "S4",
+        "S6"
+      ]
+    },
+    {
+      "question": "Can it happen after going home from surgery?",
+      "claim": "It can appear days after an operation, even after discharge.",
+      "src": [
+        "S4"
+      ]
+    },
+    {
+      "question": "Does the exercise type need surgery?",
+      "claim": "Often not; surgery is considered if other steps fail.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "The pages do not give one agreed time limit before damage becomes permanent.",
+    "No India-specific information."
+  ],
+  "aliases": [
+    "compartmental syndrome",
+    "acute compartment syndrome",
+    "chronic exertional compartment syndrome"
+  ],
+  "stats": {
+    "claims": 96,
+    "multi_source": 63
+  }
+}

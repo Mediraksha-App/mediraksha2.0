@@ -1,0 +1,821 @@
+{
+ "slug": "spinal-stenosis",
+ "name": "Spinal stenosis",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T06:07:17.314Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Spinal Stenosis - MedlinePlus",
+   "url": "https://medlineplus.gov/spinalstenosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6082,
+   "content_hash": "9b75ab10b0f0b7ed",
+   "published": "September 24, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Spinal Stenosis - NIAMS",
+   "url": "https://www.niams.nih.gov/health-topics/spinal-stenosis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9476,
+   "content_hash": "b1328890bb6edd88",
+   "published": "November 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Back and leg pain: spinal stenosis (MSK Dorset, NHS)",
+   "url": "https://www.mskdorset.nhs.uk/back-pain_1/back-pain-leg-pain-spinal-stenosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "mskdorset.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16194,
+   "content_hash": "77220f278fc08acd",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Spinal stenosis: diagnosis, treatment and steps to take (NIAMS)",
+   "url": "https://www.niams.nih.gov/health-topics/spinal-stenosis/diagnosis-treatment-and-steps-to-take",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10064,
+   "content_hash": "c7e462cebc3fe646",
+   "published": "November 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Lumbar spine stenosis (Sherwood Forest Hospitals NHS)",
+   "url": "https://www.sfh-tr.nhs.uk/patients-and-visiting/patient-information-leaflets/musculoskeletal-msk/lumbar-spine-stenosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "sfh-tr.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11857,
+   "content_hash": "3d55ff94adb7c718",
+   "published": "October 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Sciatica (NHS)",
+   "url": "https://www.nhs.uk/conditions/sciatica/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5124,
+   "content_hash": "23809f668cc5460e",
+   "published": "03 December 2024",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Spinal stenosis is narrowing inside the spine that can put pressure on nerves.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It can cause pain in the back, neck or legs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It is much more common in older people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Narrowing usually develops slowly over time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It most often affects the lower back and the neck.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Lower back stenosis is very uncommon under age 50.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not all narrowing causes symptoms.",
+    "src": [
+     "S2",
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The narrowing can be in the central canal, at nerve roots or in the openings where nerves leave the spine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bending forward opens up the spaces and can ease symptoms, while standing or leaning back can worsen them.",
+    "src": [
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some narrowing of the canal is a normal part of ageing.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Lumbar stenosis affects the lower back and cervical stenosis affects the neck.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Congenital stenosis means a person is born with a narrow canal.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Age related changes in the spine are the most common cause.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Thickened ligaments, bone spurs, bulging discs and a slipped vertebra can narrow the space.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Arthritis can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injuries to the spine can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scoliosis, a sideways curve of the spine, can contribute.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tumours, Paget disease of bone, fractures, fat deposits around the spinal lining and hardened ligaments can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inherited conditions such as achondroplasia can cause narrowing.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Getting older raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Being born with a narrow spinal canal raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A spine injury puts younger people at risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain in the neck or back is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Pain can travel into the buttocks and legs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Numbness, tingling or cramping can affect the legs and feet.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Weakness or heaviness in the legs can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Some people feel unsteady on one or both legs.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Leg pain often builds with standing or walking and eases with sitting or bending forward.",
+    "src": [
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some people have cramps in the legs at night.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Foot problems can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Neck narrowing can cause neck pain and numbness or tingling down the arms into the hands.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Neck narrowing can cause weakness in a hand, arm or fingers.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe stenosis can cause bowel, bladder or sexual problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms often come on gradually and some people have none.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe pressure on the spinal cord or the nerves is rare but needs urgent care at an emergency department.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Go to emergency care at once for numbness or tingling around or under the genitals, around the bottom or anus, or on the upper inner thighs.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Go to emergency care at once if it is newly hard to start passing urine, you cannot pass urine or you cannot control it.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Feeling a new need to empty the bladder but being unable to, or passing more urine after thinking you had finished, needs emergency care.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Not noticing the need to pass stool, or losing bowel control, needs emergency care.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "New erection problems need urgent care at an emergency department.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A large loss of strength or coordination in the arms, hands or legs needs urgent care at an emergency department.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Unexplained balance problems or unsteady legs need urgent care at an emergency department.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Sciatica, meaning nerve pain down the leg, on both sides needs emergency care at once.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Weakness or numbness in both legs that is severe or getting worse needs emergency care at once.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "For these signs, do not drive yourself to hospital; get someone to take you or call an ambulance.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Take any medicines you use with you to hospital.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and history and examines you.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The examination may check movement, strength, feeling, reflexes, balance and walking.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Diagnosis can often be made from history and examination without a scan.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "An MRI scan may be arranged if the diagnosis is unclear or surgery or injections are being considered.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "X-rays show bones, MRI shows soft tissues such as discs and nerves and CT shows bone detail.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A scan alone does not decide whether treatment is needed.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Other problems such as poor blood flow to the legs can cause similar pain.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on symptoms, general health and preference.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exercise and other non-surgical care usually come first.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Physiotherapy helps keep the spine moving and strengthens back and tummy muscles.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Cycling, swimming or water exercise and an adjusted walking plan can help.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Strength and balance exercises can help.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A brace or walking aid can give support.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some people try spinal manipulation or acupuncture.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain relievers and anti-inflammatory medicines may help.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Injections are sometimes used for pain that runs into the leg.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "One hospital guide says injections are not usually recommended.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be considered if symptoms stay severe despite other care.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Surgery may be advised sooner if weakness or numbness affects walking or bladder or bowel function is affected.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laminectomy removes bone to make room for the nerves.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Discectomy removes part of a bulging disc, facetectomy removes part or all of a small spine joint and fusion joins slipped bones.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some operations use smaller cuts, which may mean quicker recovery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people have less leg pain and walk better after surgery, though pain or numbness can remain or return.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery tends to help leg pain more than back pain and may not remove all symptoms.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "There is no certain proof or prediction that surgery will help a particular person.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "There is no cure, but function and symptoms can improve.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keeping a healthy weight and not smoking are healthy habits that help with spine health.",
+    "src": [
+     "S4",
+     "S6"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Pain, numbness or weakness can persist.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Walking can become harder.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Bowel, bladder or sexual problems can occur in severe cases.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Moving less leads to loss of fitness and strength, which can make pain worse.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The outlook is hard to predict; about one in five improve, three in five stay the same and one in five worsen.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Getting worse usually happens slowly.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Stay active with regular exercise after checking with a doctor.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Pace activity with rest.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Lean forward, bend or sit briefly when pain builds.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A walking aid can help you feel steady.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Change daily routines that trigger pain.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Walking with some leg pain is safe if it is tolerable, and pain does not mean damage.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Poor sleep and stress can make pain feel worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long standing, overhead work and heavy backpacks may be avoided for a while at the start.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for back or leg pain that does not improve, is getting worse or stops normal activities.",
+    "src": [
+     "S3",
+     "S6"
+    ]
+   },
+   {
+    "claim": "See a doctor if walking or standing is becoming harder or you notice numbness or tingling.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lower back and leg pain from stenosis is not usually an emergency unless warning signs appear.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is surgery always needed?",
+   "claim": "No, many people manage without an operation.",
+   "src": [
+    "S5",
+    "S3"
+   ]
+  },
+  {
+   "question": "Why does leaning forward help?",
+   "claim": "It widens the spinal canal and gives nerves more space.",
+   "src": [
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "question": "Do I need a scan?",
+   "claim": "Not always.",
+   "src": [
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "question": "Is it safe to walk?",
+   "claim": "Generally yes, within what you can tolerate.",
+   "src": [
+    "S3",
+    "S5"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "injections",
+   "detail": "One page says injections are not usually recommended; others say they can be used.",
+   "src": [
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "topic": "surgery benefit",
+   "detail": "One page says benefit of laminectomy is unproven; others report improvement for many.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives specific steps to prevent spinal stenosis."
+ ],
+ "aliases": [
+  "lumbar spinal stenosis",
+  "cervical spinal stenosis"
+ ],
+ "stats": {
+  "claims": 90,
+  "multi_source": 55
+ }
+}

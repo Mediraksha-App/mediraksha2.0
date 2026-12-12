@@ -1,0 +1,611 @@
+{
+ "slug": "multiple-system-atrophy",
+ "name": "Multiple system atrophy",
+ "category": "neurological",
+ "researched_at": "2026-12-12T05:34:30.478Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Multiple system atrophy (MSA)",
+   "url": "https://www.nhs.uk/conditions/multiple-system-atrophy/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5184,
+   "content_hash": "8655d71c06a5f44e",
+   "published": "2025-02-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Autonomic Nervous &lt;span class=\"qt1\"&gt;System&lt;/span&gt; Disorders",
+   "url": "https://medlineplus.gov/autonomicnervoussystemdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6883,
+   "content_hash": "a732a95d59ed030b",
+   "published": "2024-08-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Multiple system atrophy (GARD, NIH)",
+   "url": "https://rarediseases.info.nih.gov/diseases/7079/multiple-system-atrophy",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17340,
+   "content_hash": "14524988c9676f24",
+   "published": "2026-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Multiple system atrophy (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Multiple_system_atrophy",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "3ea09d0026bbab66",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Multiple system atrophy is a rare condition caused by loss of nerve cells in the brain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects muscle control, movement and balance.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It also disrupts the autonomic nervous system, which runs automatic functions such as blood pressure.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It gets worse over time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure and no treatment that stops it getting worse, but symptoms can be managed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Nerve cells in brain areas that control balance and movement are damaged and gradually lost.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A protein called alpha-synuclein builds up in brain support cells.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The autonomic nervous system controls involuntary actions such as heartbeat and blood vessel width.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two main types, named by the symptoms that are strongest at diagnosis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MSA-P mainly causes Parkinson-like slowness, stiffness, tremor and poor balance.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MSA-C mainly causes poor coordination and balance from cerebellum damage.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MSA-C can also cause speech difficulty and problems controlling eye movement.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is not known.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no evidence that parents pass it on to their children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Researchers are studying whether genes or environmental factors play a part.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It usually starts in adults over about 50, often in their 50s.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It does not usually affect people under 30.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main problem is losing control of muscles, which may happen slowly or quickly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bladder problems such as frequent urination, leaking or being unable to pass urine are common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dizziness or fainting on standing happens because blood pressure drops.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men may have erectile dysfunction.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Movement can become slow, clumsy or unsteady.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speech may become slurred.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Muscles can become stiff and may be painful.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tremor can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling too hot or cold, or trouble controlling body temperature, can happen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleep problems are common, including breathing pauses during sleep.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Noisy breathing, snoring, sighing or a harsh breathing sound called stridor may occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chewing or swallowing may become difficult.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Constipation can happen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have sudden unplanned laughing or crying.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Falls are common as balance worsens.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "There is no single specific test for it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early on it can look very like Parkinson's disease, which makes diagnosis hard.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A GP usually refers the person to a neurologist, a brain and nerve specialist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The neurologist looks at the symptoms, how long they have lasted and how fast they are worsening.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests such as brain scans may be done to check for causes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A brain scan can be normal, especially early in the illness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can take time and visits to several specialists to get an accurate rare disease diagnosis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment aims to ease symptoms because there is no cure.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A team of healthcare professionals makes a care plan.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines may be offered for dizziness and low blood pressure on standing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines may be offered for sleep problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speech therapy helps with speech and swallowing problems.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy helps keep strength, fitness and mobility.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Occupational therapy can make daily tasks easier.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Care from a neurologist with experience in movement disorders is helpful.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parkinson medicines such as levodopa usually help only a little and for a short time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raising the head of the bed, more fluids and salt, and compression stockings may be advised for blood pressure drops.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "High blood pressure when lying down can also occur, so blood pressure care needs medical supervision.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding dehydration, hot weather and alcohol can reduce blood pressure drops.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Standing up slowly from sitting can lower the risk of falls.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Falls and injuries can result from balance problems and fainting.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Autonomic problems that affect breathing or the heart can be life-threatening.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food or liquid going into the lungs can cause pneumonia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections, including urine and feeding tube infections, are a common cause of death.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "It affects how long someone lives and can sometimes worsen quickly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People live about 6 to 10 years on average after symptoms begin, and estimates differ.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people eventually need help with daily living.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people need a wheelchair within about five years of movement symptoms starting.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Walking aids such as a stick or frame can improve safety.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Communication aids can help when speech is hard.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food and drink may need changing, and tube feeding may be discussed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support for carers, social care and patient groups can help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have symptoms of multiple system atrophy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many of these symptoms are common and have other causes, but they should still be checked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A second opinion or a specialist centre may help if the diagnosis stays unclear.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it inherited?",
+   "claim": "There is no evidence that it passes from parents to children.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is it the same as Parkinson's disease?",
+   "claim": "No, though early symptoms can be very similar.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "No, but symptoms can be managed.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How quickly does it progress?",
+   "claim": "It varies, and it tends to shorten life.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is there a test for it?",
+   "claim": "There is no single test.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Survival after symptoms begin",
+   "detail": "One page gives an average of 10 years, the other 6 to 10 years.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists specific emergency warning signs or India-specific information."
+ ],
+ "aliases": [
+  "MSA",
+  "Shy-Drager syndrome",
+  "Multisystem atrophy"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 41
+ }
+}

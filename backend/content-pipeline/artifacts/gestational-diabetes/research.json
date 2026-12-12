@@ -1,0 +1,958 @@
+{
+ "slug": "gestational-diabetes",
+ "name": "Gestational diabetes",
+ "category": "endocrine",
+ "researched_at": "2026-12-12T06:08:33.089Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Gestational diabetes - NHS",
+   "url": "https://www.nhs.uk/conditions/gestational-diabetes/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2022-12-07T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 17051,
+   "content_hash": "3571b0c44d09a9bd",
+   "published": "2022-12-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Gestational Diabetes - CDC",
+   "url": "https://www.cdc.gov/diabetes/about/gestational-diabetes.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2024-05-14T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7668,
+   "content_hash": "fa6b18106f66e48b",
+   "published": "2024-05-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Symptoms and Causes of Gestational Diabetes (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/symptoms-causes",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4479,
+   "content_hash": "c2480e917ba2664a",
+   "published": "May 2017",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Diabetes and Pregnancy",
+   "url": "https://medlineplus.gov/diabetesandpregnancy.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2024-10-28T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9832,
+   "content_hash": "228c5fe3206e7def",
+   "published": "2024-10-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "What Should Pregnant Women Know? (NHLBI, NIH)",
+   "url": "https://www.nhlbi.nih.gov/health/maternal-health/what-should-pregnant-women-know",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6171,
+   "content_hash": "5a37767d9dbf9c08",
+   "published": "2025-12-16",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S6",
+   "title": "Managing and Treating Gestational Diabetes (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/management-treatment",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7517,
+   "content_hash": "99b43565f619fb1e",
+   "published": "May 2017",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S7",
+   "title": "Urgent Maternal Warning Signs and Symptoms (CDC Hear Her)",
+   "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10184,
+   "content_hash": "dba684ef271c25eb",
+   "published": "2024-05-15",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Gestational diabetes is high blood sugar that starts in pregnancy in someone who did not have diabetes before.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually goes away after the baby is born.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Managing it well helps keep both mother and baby healthy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most women with it have otherwise normal pregnancies and healthy babies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually develops around the 24th week.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can start at any stage but is more common in the middle or later months.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It happens when the body cannot make the extra insulin that pregnancy needs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Insulin is a hormone from the pancreas that helps the body use sugar for energy.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnancy hormones and weight gain make cells respond less well to insulin, called insulin resistance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "All pregnant women have some insulin resistance late in pregnancy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some women already have insulin resistance before pregnancy and are more likely to develop it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Hormone changes of pregnancy are thought to be a cause, along with genes and lifestyle.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gaining too much weight in pregnancy may play a part.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone who is pregnant can develop it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having had it in an earlier pregnancy raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having had a large baby before raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being overweight or having obesity raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A family history of diabetes raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Polycystic ovary syndrome raises the risk.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "South Asian, Black, African-Caribbean or Middle Eastern origin raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "African American, Hispanic or Latino, American Indian, Alaska Native, Native Hawaiian and Pacific Islander people are at higher risk.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being over 40 raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Past weight-loss surgery such as a gastric bypass raises the risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "It usually causes no symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms, if any, can include more thirst than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Passing urine more often can be a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dry mouth, tiredness, blurred eyesight and genital itching or thrush can occur if sugar gets too high.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some of these symptoms are common in pregnancy and do not always mean diabetes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blurred vision during pregnancy or in the year after birth is an urgent warning sign needing immediate medical care, even though one page also lists blurred eyesight as a high blood sugar symptom.",
+    "src": [
+     "S7",
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A blood sugar test is needed to know whether you have it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Screening is usually done between 24 and 28 weeks of pregnancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People at higher risk may be tested earlier.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The oral glucose tolerance test involves a sugary drink and blood samples.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In UK guidance you fast for 8 to 10 hours, can usually drink water, and give a second sample 2 hours after the drink.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some services use a glucose challenge test instead or as well.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "High sugar early in pregnancy may point to type 1 or type 2 diabetes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Healthy eating is a main part of treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being physically active helps lower blood sugar.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood sugar is checked regularly to keep it in a healthy range.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If eating changes and activity are not enough, medicine is needed.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The medicine may be insulin or tablets such as metformin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A home finger-prick kit is used to check blood sugar.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A dietitian can advise on planning meals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eat regularly without skipping meals and choose foods that release sugar slowly, such as brown rice, pulses, beans and lentils.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eat plenty of fruit and vegetables and avoid sugary foods and drinks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gentle activities such as walking, swimming and prenatal yoga can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell your midwife or doctor before starting an activity you have not done before.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A common goal is at least 150 minutes of moderate activity a week.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines can usually be stopped after the birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Insulin can make blood sugar fall too low, with shakiness, sweating, hunger, paleness or trouble concentrating.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Extra antenatal visits and scans are offered to watch the baby.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The ideal time to give birth is usually around weeks 38 to 40.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is best to give birth before 41 weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Induction or caesarean is usually offered if birth has not happened by 40 weeks and 6 days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Earlier birth may be advised if there are health concerns or sugar has not been well controlled.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Give birth in a hospital with staff able to care for the baby.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The baby should be fed soon after birth and often, and its blood sugar is tested.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you eat too little or blood sugar is too high, the body may make ketones, meaning it is burning fat instead of sugar.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Burning large amounts of fat in place of sugar can harm both your health and the baby.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A doctor may advise testing urine or blood for ketones daily or when blood sugar is above a certain level.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "If ketones are high, the doctor may suggest changing the food type or amount, or meal and snack times.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Food choices, amounts and timing all matter for keeping blood sugar in target range.",
+    "src": [
+     "S6",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Insulin does not harm the baby and is usually the first choice of medicine in US advice.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Long-term safety of metformin and glyburide tablets in pregnancy is still being studied.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Losing extra weight before pregnancy may help prevent it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healthy eating and regular activity before pregnancy may lower the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not try to lose weight once pregnant; ask how much gain is healthy.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The baby is more likely to be bigger than average, which raises the chance of a caesarean.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pre-eclampsia, a serious rise in blood pressure, is more likely.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The baby may be born early.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The newborn may have low blood sugar.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stillbirth is a possible but rare risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The newborn may have jaundice needing hospital treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The newborn may have breathing problems.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Too much fluid around the baby can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetes in pregnancy raises the risk of miscarriage.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The mother has a higher chance of type 2 diabetes later.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The child may have a higher risk of obesity or diabetes later.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gestational diabetes can return in a later pregnancy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keep your antenatal check-ups and follow your treatment plan.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get tested for diabetes after the birth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Timing differs: UK advice is 6 to 13 weeks after birth, a US page says 4 to 12 weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep being tested later even if results are normal, yearly in UK advice and every 1 to 3 years in US advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A healthy weight, balanced food and exercise can lower the later risk of diabetes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not use alcohol, tobacco or illegal drugs in pregnancy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Before another pregnancy, ask to be checked for diabetes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell long-term care providers that you had gestational diabetes or pre-eclampsia.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Speak to your midwife or doctor about any symptom that worries you.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After birth, see a doctor about thirst, frequent urination or dry mouth without waiting for the next test.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If signs of low blood sugar occur on insulin, test and treat it straight away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek care immediately for urgent maternal warning signs, during pregnancy and for a year after birth.",
+    "src": [
+     "S7",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Warning signs needing medical attention include worsening headache, dizziness, trouble breathing, a spike in blood pressure, chest or belly pain, swelling, nausea and overwhelming tiredness.",
+    "src": [
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "If something feels wrong or you are unsure how serious it is, get medical care without waiting.",
+    "src": [
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Tell the care provider that you are pregnant or were pregnant in the past year.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Feeling sad after having the baby is also listed as a concern to raise.",
+    "src": [
+     "S7"
+    ]
+   }
+  ],
+  "types": [],
+  "urgent_signs": [
+   {
+    "claim": "Get medical care immediately for any urgent warning sign during pregnancy or in the year after birth, because it can mean a life-threatening problem.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "A headache that will not go away or worsens, is the worst ever, starts suddenly with severe pain, lasts despite medicine and fluids, throbs on one side above the ear, or comes with blurred vision or dizziness is an urgent sign.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Fainting, passing out, dizziness or lightheadedness that continues or comes and goes over days, or a gap in memory are urgent signs.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Flashes of light, bright spots, blind spots, brief loss of sight, or blurred or double vision are urgent signs.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "A temperature of 38 C (100.4 F) or higher is an urgent sign.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Extreme swelling of the hands or face, such as trouble bending fingers, wearing rings or fully opening the eyes, or swollen or numb lips and mouth, is an urgent sign and differs from the slight swelling common in pregnancy.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Thoughts of harming yourself or the baby, including with feeling very sad or hopeless, not in control, extremely worried, or unwanted scary thoughts, are urgent signs.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Sudden or gradual shortness of breath, a tight throat or chest, or needing to prop up the head to breathe when lying down is an urgent sign.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Chest pain or pressure, pain spreading to the back, neck or arm, a fast, pounding or irregular heartbeat, skipped beats, feeling faint or confused, or trouble breathing and talking are urgent signs.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Severe nausea and vomiting beyond usual, not being able to drink for over 8 hours or eat for over 24 hours, or not keeping fluids down, is an urgent sign, and may come with dry mouth, headache, confusion, fever or dizziness.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Severe belly pain that does not go away, is sharp, stabbing or cramping, starts suddenly or gets worse, or severe chest, shoulder or back pain, is an urgent sign.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "A baby that has stopped moving or is moving less than before is an urgent sign; no set number of movements is normal, and the change is what matters.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Bleeding from the vagina more than spotting, fluid leaking from the vagina, or bad-smelling discharge during pregnancy are urgent signs.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "After birth, soaking one or more pads in an hour, passing clots bigger than an egg or passing tissue, or bad-smelling discharge are urgent signs.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Swelling, pain or tenderness in a leg, often one calf, which may be red and warm, or in one arm, during pregnancy or up to 6 weeks after birth, is an urgent sign.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Sudden overwhelming tiredness and weakness that sleep does not relieve, or being too tired to care for the baby, is an urgent sign.",
+    "src": [
+     "S7"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Will it go away after delivery?",
+   "claim": "It usually does, but the later risk of type 2 diabetes is higher.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "When is the test done?",
+   "claim": "Usually between 24 and 28 weeks, earlier if at higher risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will I need medicine?",
+   "claim": "Only if eating changes and activity do not control blood sugar.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I lose weight while pregnant?",
+   "claim": "Do not try to lose weight during pregnancy.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Which signs in pregnancy need care straight away?",
+   "claim": "Signs such as severe headache, vision changes, severe belly pain, reduced baby movements, bleeding or leaking fluid need immediate care.",
+   "src": [
+    "S7"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Test after birth",
+   "detail": "NHS says 6 to 13 weeks then yearly; MedlinePlus says 4 to 12 weeks then every 1 to 3 years.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Large baby threshold",
+   "detail": "NHS uses 4.5 kg or more; CDC says over 9 pounds and MedlinePlus 9 pounds or more.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "topic": "First medicine",
+   "detail": "NIDDK says insulin is usually first choice; NHS says tablets, usually metformin, or insulin, with insulin used if metformin is unsuitable or not enough.",
+   "src": [
+    "S1",
+    "S6"
+   ]
+  },
+  {
+   "topic": "Activity goal",
+   "detail": "NHS suggests at least 150 minutes a week plus strength exercise; NIDDK suggests 30 minutes on 5 days.",
+   "src": [
+    "S1",
+    "S6"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific screening guidance"
+ ],
+ "aliases": [
+  "GDM",
+  "diabetes in pregnancy"
+ ],
+ "stats": {
+  "claims": 110,
+  "multi_source": 45
+ }
+}

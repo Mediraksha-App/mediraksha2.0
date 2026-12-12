@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "That anti-inflammatory painkillers clash with blood pressure medicines is not in the notes, although it is on the NHS page.",
+   "fix": "Add it to the research notes, or leave as is."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "That most women with the disease have normal pregnancies and that doctors may offer a scan of the brain's blood vessels are not in the notes, although the source pages say both.",
+   "fix": "Add them to the research notes, or leave as is."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NIDDK page dates from 2017."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Infection warning signs and the full list of brain bleeding signs are present and match the notes; only minor gaps between notes and text remain.",
+ "reviewed_at": "2026-12-12T05:05:33.082Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

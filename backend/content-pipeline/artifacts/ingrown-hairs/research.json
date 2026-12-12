@@ -1,0 +1,644 @@
+{
+ "slug": "ingrown-hairs",
+ "name": "Ingrown Hairs",
+ "category": "skin",
+ "researched_at": "2026-12-12T03:57:58.464Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ingrown hairs",
+   "url": "https://www.nhs.uk/conditions/ingrown-hairs/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4498,
+   "content_hash": "8f250184c4c3b825",
+   "published": "01 September 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Pseudofolliculitis (Primary Care Dermatology Society patient leaflet)",
+   "url": "https://www.pcds.org.uk/patient-info-leaflets/psuedofolliculitis",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12434,
+   "content_hash": "c3aa0e0844e4301a",
+   "published": "Jun 02, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Ingrown hair (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ingrown_hair",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7070,
+   "content_hash": "c7f958f142f4feb3",
+   "published": "5 July 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Pseudofolliculitis barbae (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pseudofolliculitis_barbae",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 22186,
+   "content_hash": "a8de771e162b14e8",
+   "published": "14 July 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "An ingrown hair is a hair that has curled or grown back into the skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause bumps in the skin that are often itchy.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repeated inflammation around trapped hairs after shaving is called pseudofolliculitis, razor bumps or shaving bumps.",
+    "src": [
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most ingrown hairs do not need medical treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pseudofolliculitis is usually not caused by an infection.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A cut hair with a sharp tip can grow downwards or back into the skin as it regrows.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The trapped hair causes the skin around it to become inflamed.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Curly hair tends to curve back towards the skin instead of growing straight out.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shaving very close can leave the hair tip below the skin surface.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "In some cases the hair leaves the skin and then pierces it again; in others it curls inside the follicle without coming out.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A related form affects the back of the neck.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Shaving is a common cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Plucking can lead to ingrown hairs.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Waxing can lead to ingrown hairs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Threading can lead to ingrown hairs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with coarse or curly hair are more likely to get ingrown hairs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men of African ancestry are especially affected by pseudofolliculitis.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Women who shave, pluck or wax can also get it.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people may carry a gene change that raises the risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Ingrown hairs look like raised bumps, a bit like pimples.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The bumps may be red, or darker than the surrounding skin; colour change can be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Itching is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A burning feeling may start a day or two after shaving.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A trapped hair may be visible under the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some bumps may contain pus.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infected ingrown hairs can be painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The face, beard and neck are common sites.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The legs, armpits and pubic area are often affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The chest, back and scalp can also be affected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A very painful, hot or swollen area around an ingrown hair can be a sign of infection that needs a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A high temperature, shivering or feeling very unwell along with an ingrown hair needs a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health professional may take a swab from an active spot if it is not improving.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Stopping shaving for a few weeks often lets the skin settle.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may free or remove the trapped hair with a sterile needle or blade.",
+    "src": [
+     "S1",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe a steroid cream to calm swelling and irritation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotic creams or tablets may be prescribed.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Benzoyl peroxide may be used on the skin.",
+    "src": [
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A retinoid cream may be prescribed.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Thick scars may be treated with a steroid injection by a specialist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A warm damp cloth can help before shaving or over a trapped hair.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on creams for itching and products to reduce irritation.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not shaving, or growing a beard, is the best way to prevent ingrown hairs.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wet the skin with warm water and use a shaving gel or cream before shaving.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shave in the direction the hair grows.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use as few razor strokes as possible, ideally one pass over each area.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rinse the razor after every stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not use a blunt razor.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid shaving too close and leave a little stubble.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shave less often instead of every day.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An electric razor or clippers may help.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not stretch or pull the skin while shaving.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cool wet cloth after shaving can reduce irritation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gentle exfoliation can help release trapped hairs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not scratch, pick, squeeze or pluck ingrown hairs, as this can damage the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Laser hair removal can reduce hair growth over the long term.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hair removal creams are another option, though they can irritate the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Electrolysis is another way of removing hair, but it is slow and can sometimes make bumps worse.",
+    "src": [
+     "S2",
+     "S4",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Scratching or picking can lead to infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inflamed skin may stay darker afterwards.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raised thick scars, called keloids, can form.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hair loss can occur in affected areas.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Deeper pockets of pus can sometimes form and may need treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Pseudofolliculitis can affect mental wellbeing and daily life, including work.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor's letter may help if a job requires being clean shaven.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hair removal methods other than permanent follicle destruction usually need repeating.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if there are signs of infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if the problem does not improve with self-care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I squeeze or pluck an ingrown hair?",
+   "claim": "No, picking, squeezing or plucking can damage the skin and lead to infection.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How can I shave without getting bumps?",
+   "claim": "Soften hair with warm water, use gel, shave with the grain and do not shave too close.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Are razor bumps an infection?",
+   "claim": "They are usually not caused by infection, though infection can develop.",
+   "src": [
+    "S2",
+    "S1"
+   ]
+  },
+  {
+   "question": "Can laser treatment help?",
+   "claim": "It reduces hair growth and may help prevent ingrown hairs.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "stubble length",
+   "detail": "Pages give slightly different suggested stubble lengths.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "laser permanence",
+   "detail": "Wikipedia describes permanent removal; PCDS says these hair removal options are not permanent and need repeating.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "razor bumps",
+  "shaving bumps",
+  "shave bumps",
+  "barber's itch",
+  "pseudofolliculitis barbae"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 46
+ }
+}

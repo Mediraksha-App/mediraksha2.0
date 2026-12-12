@@ -1,0 +1,497 @@
+{
+ "slug": "alcohol-poisoning",
+ "name": "Alcohol poisoning",
+ "category": "digestive",
+ "researched_at": "2026-12-12T04:08:10.235Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Alcohol poisoning",
+   "url": "https://www.nhs.uk/conditions/alcohol-poisoning/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3258,
+   "content_hash": "3b6c0072f576c82a",
+   "published": "2026-06-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Alcohol intoxication - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alcohol_intoxication",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "fad123458c4956c9",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Alcohol poisoning - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/alcoholpoisoning/?locale=en",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3572,
+   "content_hash": "870a6d3be7760003",
+   "published": "2025-05-13",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Alcohol poisoning can occur when someone drinks faster than the body can process the alcohol.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can make a person seriously ill and may need hospital treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is an alcohol overdose and counts as a medical emergency.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Too much alcohol in the blood stops the body working properly and can threaten life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Very high alcohol levels slow the breathing system and breathing may stop.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person who is deeply unresponsive can breathe vomit into the lungs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol can cause low blood sugar, especially in children.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "It is usually caused by binge drinking, meaning a lot of alcohol in one session.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It happens when alcohol enters faster than the body can clear it from the blood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People differ in how much alcohol affects them.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Social settings where heavy drinking is common raise the chance of intoxication.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An impulsive personality is a risk factor for intoxication.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Confusion can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speech may be slurred or the person may be unable to speak.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The person may be unable to stand, walk or pick things up because coordination is lost.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vomiting can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The person may lose control of their bladder or bowels.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin may look pale or blue; on darker skin check inside the lips, gums and under nails.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin may look pale, grey or blue.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing may become slow or irregular.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The person may lose consciousness or fall into a coma.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Body temperature may drop.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The person may become very sleepy and hard to keep awake.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Suspected alcohol poisoning needs an emergency call at once.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A seizure or fit needs an emergency call.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of consciousness needs an emergency call.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If breathing has stopped, call for emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to the emergency department.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors usually judge it from the history of drinking and a physical examination.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood or breath test can measure the alcohol level.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other causes such as low blood sugar, stroke or other drugs need to be ruled out.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Stay with the person because they could choke on vomit or stop breathing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sit an awake person up.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Put a person who has passed out in the recovery position and check they are breathing properly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Offer sips of water only if they are awake and able to swallow.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep the person warm with a jacket or blanket.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not let them drink more alcohol.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not give coffee or caffeine drinks, which can dehydrate them.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not put them in a cold shower or bath.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not try to make them vomit.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not offer food because they could choke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In hospital the person is monitored until the alcohol wears off.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluids may be given through a drip.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Help with breathing may be needed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hospital care mainly supports the body while it clears the alcohol.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding drinking large amounts in one session lowers the chance, since binge drinking is the usual cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Liver and heart failure can follow and can be fatal.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol intoxication can lead to injuries and accidents.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vomit breathed into the lungs can cause pneumonia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low blood sugar and seizures are possible complications.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Support is available for people who struggle with alcohol.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeat assessments may be needed to rule out other causes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call emergency services if you think someone has alcohol poisoning, without waiting for all the signs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can someone just sleep it off?",
+   "claim": "No. Stay with them and call for help as they could choke or stop breathing.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I give coffee?",
+   "claim": "No, caffeine can dehydrate them.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I make them vomit?",
+   "claim": "No.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "food and water",
+   "detail": "NHS England says not to offer food and give water only if not vomiting; NHS Wales wording does not mention food.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information",
+  "Long-term outlook not described"
+ ],
+ "aliases": [
+  "Alcohol overdose"
+ ],
+ "stats": {
+  "claims": 54,
+  "multi_source": 37
+ }
+}

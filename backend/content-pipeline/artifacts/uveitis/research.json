@@ -1,0 +1,737 @@
+{
+ "slug": "uveitis",
+ "name": "Uveitis",
+ "category": "eye",
+ "researched_at": "2026-12-12T06:03:10.770Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Uveitis",
+   "url": "https://www.nhs.uk/conditions/uveitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3295,
+   "content_hash": "fc8128443cfb408f",
+   "published": "20 March 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Uveitis",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/uveitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7135,
+   "content_hash": "4c5d926289556215",
+   "published": "December 4, 2024",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Uveitis",
+   "url": "https://en.wikipedia.org/wiki/Uveitis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "29fde73a6f0a729f",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Uveitis - Moorfields Eye Hospital",
+   "url": "https://www.moorfields.nhs.uk/eye-conditions/uveitis",
+   "org": "NHS (UK National Health Service)",
+   "host": "moorfields.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21482,
+   "content_hash": "4155800d1420a94a",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Uveitis is inflammation inside the eye.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects the uvea, the middle layer of the eye, and often nearby parts too.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The uvea is made up of the iris, the ciliary body and the choroid.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Uveitis is uncommon.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Uveitis can cause vision loss if it is not treated.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Uveitis can affect one eye or both.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anyone can get uveitis, and it is most common between the ages of 20 and about 60.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also happen in children.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Inflammation happens when the immune system reacts, either to an infection or by attacking healthy eye tissue.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Uveitis can go away quickly, come back again, or become long-lasting.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Anterior uveitis affects the front of the eye, mainly the iris, and is the most common type.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anterior uveitis is also called iritis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Intermediate uveitis mainly affects the gel-like fluid in the middle of the eye and the area around it.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Posterior uveitis affects the retina and choroid at the back of the eye.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Panuveitis affects all parts of the uvea, front to back.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anterior uveitis is usually less serious, while posterior uveitis can be more damaging to sight.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors also describe uveitis as sudden, long-lasting (more than three months) or repeating.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Often no cause can be found.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Autoimmune conditions such as multiple sclerosis and ankylosing spondylitis can cause uveitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other linked conditions include Behçet's disease, sarcoidosis, psoriasis and inflammatory bowel disease.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Juvenile idiopathic arthritis is a known cause, especially in children.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections such as herpes simplex, shingles and toxoplasmosis can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Syphilis, tuberculosis and Lyme disease can also cause uveitis.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An injury to the eye can lead to uveitis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely, a cancer or growth affecting the eye is the cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A gene marker called HLA-B27 is linked to a higher chance of anterior uveitis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines can set off uveitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye surgery can rarely be followed by uveitis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking raises the risk of uveitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having an immune system condition or a weakened immune system raises the risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Eye pain is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A red eye is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vision may be blurred or reduced.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eye may be sensitive to light.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Floaters, which are dark spots or squiggly lines drifting across vision, can appear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eye may be watery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people see flashes of light.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye pain may be worse when reading.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The pupil may look small or oddly shaped.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache can happen with anterior uveitis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Intermediate and posterior uveitis are often painless, with floaters or blurred vision instead.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can come on over hours or days, or slowly over weeks and months.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes uveitis causes no symptoms at all.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Losing your vision is an emergency and needs immediate hospital care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden or marked blurring of vision along with uveitis signs needs urgent care from an eye specialist.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eye pain, light sensitivity, very red eyes or changes such as flashing or blurred vision need an urgent doctor's appointment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An eye specialist checks for uveitis with a dilated eye exam, using drops to widen the pupil.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor asks about your medical history.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done to look for an infection or linked illness.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scans or photographs of the eye may be taken.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A chest X-ray may be done, for example to look for sarcoidosis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests may not always find a cause.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "If a doctor suspects uveitis, you are referred to an eye specialist so treatment can start quickly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment aims to reduce inflammation, ease symptoms and protect sight.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroid medicines are the most common treatment.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroids can be given as eye drops, tablets, or injections in or around the eye.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A small implant placed in the eye can release steroid slowly when other treatments do not work.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drops that widen the pupil and relax the eye can help relieve pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Any infection causing uveitis is treated with medicines against that germ.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines that calm the immune system may be used for severe or repeated uveitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Biologic medicines that block a protein called TNF can be used when other treatments are not enough.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is needed only sometimes, for example if cataract or glaucoma develops.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laser treatment or freezing part of the eye may occasionally be offered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The treatment plan depends on the type of uveitis, its cause and your other health conditions.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not smoking may lower the risk, as smoking is linked to uveitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Cataract can result from uveitis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glaucoma, which is raised pressure that damages the eye, can develop.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling of the macula, the central part of the retina, can happen.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The retina can be damaged or detach.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Permanent loss of vision is possible.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-term steroid use can itself raise the risk of cataract and glaucoma.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most cases improve quickly with treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Uveitis can come back after getting better.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Follow-up eye visits check that treatment is working and look for side effects and complications.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The risk of complications is higher with intermediate or posterior uveitis, or repeated attacks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping a record of past events and letters from doctors can help the specialist.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See an eye doctor right away if you notice symptoms of uveitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Getting treatment early gives a better result.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If you have had uveitis before and symptoms flare up, get checked promptly.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can uveitis cause blindness?",
+   "claim": "Yes, it can cause lasting vision loss if it is not treated, so early care matters.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is uveitis the same as conjunctivitis?",
+   "claim": "No, uveitis is inflammation inside the eye, and conjunctivitis is a different condition that can look similar.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can uveitis come back?",
+   "claim": "Yes, it can return after getting better, and some people have it long term.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does uveitis always have a known cause?",
+   "claim": "No, often no cause is found.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Seriousness",
+   "detail": "One page calls all uveitis an eye emergency, while others advise urgent appointments and reserve emergency care for vision loss.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "iritis"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 62
+ }
+}

@@ -1,0 +1,734 @@
+{
+  "slug": "thrombophilia",
+  "name": "Thrombophilia",
+  "category": "blood",
+  "researched_at": "2026-12-12T06:02:15.499Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Thrombophilia",
+      "url": "https://www.nhs.uk/conditions/thrombophilia/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 4731,
+      "content_hash": "032cec84934a2335",
+      "published": "2025-01-08",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Blood Clots",
+      "url": "https://medlineplus.gov/bloodclots.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 10871,
+      "content_hash": "15ebc6ab04d89517",
+      "published": "2023-12-29",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "About Blood Clots (CDC)",
+      "url": "https://www.cdc.gov/blood-clots/about/index.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 10213,
+      "content_hash": "589c2f1934deaa00",
+      "published": "2025-03-05",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S4",
+      "title": "Factor V Leiden thrombophilia (MedlinePlus Genetics)",
+      "url": "https://medlineplus.gov/genetics/condition/factor-v-leiden-thrombophilia/",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 9436,
+      "content_hash": "c6305264e9bb203e",
+      "published": "2023-08-10",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Thrombophilia is a condition in which blood clots more easily than normal.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A blood clot is a clump made when blood cells and proteins stick together.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Clotting after an injury is normal and helps stop bleeding.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Clots that form where they should not can be dangerous.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Factor V Leiden is the most common inherited form of thrombophilia.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Blood clots in veins are serious but can often be prevented and treated.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Normally the body breaks down and removes a clot after healing.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A deep vein thrombosis is a clot in a deep vein, often in the lower leg, thigh or pelvis.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A pulmonary embolism happens when part of a clot breaks off and travels to the lungs.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "In factor V Leiden, a clotting protein called factor V cannot be switched off normally, so clotting carries on longer.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Clots from thrombophilia can also form in veins of the brain, eyes, liver or kidneys.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "There are two main types of thrombophilia, inherited and acquired.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Inherited thrombophilia is present from birth because of altered genes.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Acquired thrombophilia develops later in life, often because of another condition.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Inherited thrombophilia is caused by changes in genes that affect clotting.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Factor V Leiden is caused by a particular change in the F5 gene.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Acquired thrombophilia can be due to antiphospholipid syndrome or liver or kidney problems.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "People with inherited thrombophilia may pass it on to their children.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Having two copies of the factor V Leiden change, one from each parent, gives a higher clot risk than one copy.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Staying still for a long time, such as in hospital or on a long journey, raises the risk of clots.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Being overweight or obese raises the risk of clots.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Smoking raises the risk of clots.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Surgery and serious injury raise the risk of clots.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Pregnancy and giving birth raise the risk of clots.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Medicines containing oestrogen, including some birth control pills, raise the risk of clots.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Older age raises the risk of clots.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A family history of blood clots raises the risk.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Cancer, cancer treatment, diabetes, COVID-19 and atrial fibrillation can raise the risk of clots.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Dehydration makes a clot more likely.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Many people do not know they have thrombophilia until they get a blood clot.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A clot in a leg or arm can cause pain, swelling and warmth.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The skin over a clot may look red or darker than usual.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "About half of people with a deep vein thrombosis have no symptoms.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A clot in the tummy can cause abdominal pain, nausea and vomiting.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Repeated miscarriages can be a sign of thrombophilia.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Sudden difficulty breathing or shortness of breath can mean a clot in the lungs and needs help immediately.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Severe difficulty breathing is an emergency.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Chest pain or upper back pain, often worse with a deep breath or cough, is an emergency sign.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Coughing up blood needs urgent medical help.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A very fast or irregular heartbeat or fast breathing can be a sign of a clot in the lungs.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Fainting, passing out, light headedness or very low blood pressure are emergency signs.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A clot in the brain can cause trouble speaking, vision problems, seizures, weakness on one side or a sudden severe headache.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A clot in the heart can cause chest pain, sweating, shortness of breath and pain in the left arm.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A pulmonary embolism can happen without any signs of a clot in the leg.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A blood test for thrombophilia may be offered after a clot with no obvious cause.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Testing may also be offered if a parent, brother or sister has inherited thrombophilia, or after three or more miscarriages.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Blood tests can look for altered genes or changes in the blood linked to clotting.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Ultrasound and CT scans can look for problems in blood vessels.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "To find a clot, a doctor examines you and asks about symptoms and medical history.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A D-dimer blood test may be used when a clot is suspected.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Special X-rays with injected dye can show how blood flows through vessels.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Inherited thrombophilia cannot currently be cured.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Acquired thrombophilia can sometimes improve if the underlying cause is treated.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "People at low overall risk of a clot may need no treatment.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Anticoagulant medicines, often called blood thinners, make clots less likely.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Thrombolytic medicines can dissolve clots in severe cases.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some severe clots are removed with surgery or other procedures.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some people need blood thinners for a long time to stop further clots.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Compression stockings are sometimes used after a leg clot to ease pain and swelling.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A clot in the lungs needs immediate medical attention.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Staying physically active helps lower the risk of clots.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Keeping a healthy weight helps lower the risk.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Not smoking helps lower the risk.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Drinking enough water helps avoid dehydration.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Avoid drinking a lot of alcohol because it can cause dehydration.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "On long journeys, get up and move around regularly.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Flight socks or compression stockings can help blood flow on long flights.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Moving as soon as possible after surgery, illness or injury helps prevent clots.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "While seated, raising heels and toes and tightening leg muscles helps blood flow.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some high risk people take blood thinners to prevent clots.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "A large clot in the lungs can damage them and stop organs getting enough oxygen.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A pulmonary embolism can be life threatening.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Clots in arteries can cause stroke or heart attack.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Post-thrombotic syndrome after a leg clot can cause lasting swelling, pain, skin colour change and sometimes ulcers.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A large lung clot can lead to long-term high blood pressure in the lung vessels, which can be fatal.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "About 3 in 10 people who have had a clot in the leg or lung are at risk of another.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Factor V Leiden slightly raises the risk of pregnancy loss.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "For many people, thrombophilia does not greatly affect daily life.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Only about 1 in 10 people with the factor V Leiden change ever get an abnormal clot.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Most women with factor V Leiden have normal pregnancies.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Tell healthcare professionals about thrombophilia before any procedure or new medicine, including contraception.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Extra treatment or monitoring may be needed during medical procedures.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Pregnancy may need extra treatment and monitoring.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Throbbing or cramping pain in one leg, usually the calf or thigh, needs urgent medical advice.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Swelling in one leg or warm, red or darkened skin needs urgent medical advice.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Anyone with signs of a deep vein thrombosis or pulmonary embolism should seek care at once.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Contact a doctor if you have thrombophilia and are pregnant or planning a pregnancy.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Pain and swelling may be in the arm or tummy instead of the leg if the clot is there, and need urgent medical advice.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Pain, tenderness, swelling, warmth or colour change in an affected arm or leg are signs of deep vein thrombosis to show a doctor as soon as possible.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Can thrombophilia be cured?",
+      "claim": "Inherited thrombophilia cannot be cured, but the acquired type can sometimes improve when its cause is treated.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Will I definitely get a clot?",
+      "claim": "No. Only about 1 in 10 people with factor V Leiden ever develop an abnormal clot.",
+      "src": [
+        "S4"
+      ]
+    },
+    {
+      "question": "Can I pass it to my children?",
+      "claim": "Inherited thrombophilia can be passed to children.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "question": "Can I have a normal pregnancy?",
+      "claim": "Most women with factor V Leiden have normal pregnancies, but extra monitoring may be needed.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "question": "Who should be tested?",
+      "claim": "Testing may be offered after an unexplained clot, with a close relative who has it, or after three or more miscarriages.",
+      "src": [
+        "S1"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No India-specific information.",
+    "Little detail on the other inherited types."
+  ],
+  "aliases": [
+    "hypercoagulability",
+    "excessive blood clotting"
+  ],
+  "stats": {
+    "claims": 87,
+    "multi_source": 39
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "\"Some people with kidney disease must limit fluids\" is firmer than the note, which says people with swelling may be advised to limit fluid.",
+   "fix": "Say some people may be advised to limit fluids."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "\"Do not take potassium supplements\" has no exception for a doctor who prescribes them.",
+   "fix": "Consider adding unless your doctor has told you to."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The painkiller, potassium and fluid cautions are supported by the notes; only small wording points remain.",
+ "reviewed_at": "2026-12-12T05:11:11.731Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

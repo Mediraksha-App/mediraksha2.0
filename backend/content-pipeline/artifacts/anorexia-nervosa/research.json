@@ -1,0 +1,793 @@
+{
+ "slug": "anorexia-nervosa",
+ "name": "Anorexia nervosa",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T05:20:30.578Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Anorexia nervosa",
+   "url": "https://www.nhs.uk/mental-health/conditions/anorexia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19007,
+   "content_hash": "eb726c10d36b5e42",
+   "published": "2024-01-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Eating Disorders",
+   "url": "https://medlineplus.gov/eatingdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12327,
+   "content_hash": "93a9642e3ce2bbf8",
+   "published": "2024-05-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "NIMH - Eating disorders",
+   "url": "https://www.nimh.nih.gov/health/publications/eating-disorders",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nimh.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16965,
+   "content_hash": "23af5b578d9845d4",
+   "published": "2024",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "NICE - Anorexia nervosa (information for the public)",
+   "url": "https://www.nice.org.uk/guidance/ng69/ifp/chapter/Anorexia-nervosa",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6531,
+   "content_hash": "301afabfeab0f58d",
+   "published": "2020-12-16",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Anorexia nervosa is a serious eating disorder and mental health condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with it severely limit food and keep their body weight very low.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many see themselves as overweight even when dangerously thin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating disorders are illnesses, not a lifestyle choice.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be life-threatening.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It has a very high death rate compared with other mental disorders.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "With treatment, people can recover.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The body becomes starved, which harms many organs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating disorders stop the body getting proper nutrition, which can affect the heart and kidneys.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some people with anorexia also binge and then purge.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other eating disorders include bulimia nervosa and binge-eating disorder.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoidant restrictive food intake disorder is another, separate eating disorder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetic, biological, behavioural, psychological and social factors seem to act together.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A personal or family history of eating disorders, depression or addiction raises the chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being criticised about eating, body shape or weight can raise the chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Strong concern about being slim, including pressure from work or society, can contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anxiety, low self-esteem, obsessive traits or perfectionism can contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Emotional, physical or sexual abuse can contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is more common in women, though men can have it too.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It often starts in the teenage years.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People of any age and sex can be affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Deliberately losing a lot of weight or staying much thinner than is healthy is the main sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating very little or missing meals is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exercising too much is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An intense fear of gaining weight is typical.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The person may not accept that the weight loss is serious.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some make themselves vomit or use laxatives, water tablets or appetite suppressants.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lying about food, and avoiding eating with others, can be signs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wearing baggy clothes to hide thinness can be a sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Strict food rituals, thinking about food a lot and weighing often can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cutting food small or eating very slowly may be a warning sign others notice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Periods may stop, or may not start in younger girls.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling cold, dizzy, faint or very tired can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dry skin and hair loss can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fine downy hair may grow on the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe constipation can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bloating, tummy pain, headaches and sleep problems may occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor circulation in the hands and feet can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children may have delayed puberty and grow less than other children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sex drive may be reduced.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin may look blotchy or yellowish and nails may be brittle.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "If life is at risk, get emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thoughts of suicide or self-harm need urgent help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being very underweight and still losing weight can need hospital care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Serious health complications can need hospital admission.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eating disorders can make people extremely ill at any body weight, even if they appear healthy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antidepressants are very rarely prescribed for children or young people under 18.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about eating habits and feelings and does a physical check.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight, heart rate, blood pressure and temperature may be checked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood or urine tests may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A heart tracing (ECG) and kidney tests may check for complications.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A referral to an eating disorder specialist or team usually follows.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being honest with the doctor, perhaps with a friend for support, can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Talking therapy is the main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Adults may be offered cognitive behavioural therapy (CBT), MANTRA or specialist supportive clinical management.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CBT helps with feelings, understanding nutrition and starvation, and healthy food choices.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MANTRA helps people understand what drives the illness and change when ready.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Specialist supportive clinical management teaches about nutrition and sets a target weight.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Focal psychodynamic therapy may be offered if other therapies do not suit or work.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If one therapy does not help, you can ask to try another.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Family therapy is usually offered to children and young people.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young people may also be offered adolescent-focused psychotherapy or CBT.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diet advice alone does not treat anorexia; therapy is needed as well.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vitamin and mineral supplements are usually advised during recovery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nutrition counselling and a meal plan help reach a healthy weight gradually.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medical care and monitoring treat the health effects of the illness.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "No medicine is approved to treat the core symptoms of anorexia.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antidepressants may be used for other problems such as depression or anxiety.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people with severe illness need hospital or residential care.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people can stay at home and attend clinic appointments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In rare cases, a seriously ill person who refuses treatment may be admitted under mental health law.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Family can encourage the person to seek help and support them during treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Bones can become weak and thin (osteoporosis).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mild anaemia and muscle wasting can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart damage and low blood pressure can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart rhythm problems, heart failure and swollen legs are possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fertility problems can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain effects can include damage, poor memory and concentration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures can occasionally occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney or bowel problems and a weaker immune system can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Slowed breathing and pulse and multiple organ failure can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Death can result from the physical effects of starvation or from suicide.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety and substance use often occur alongside eating disorders.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Many health problems improve once eating improves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After treatment, weight and physical and mental health should be checked at least once a year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A bone density scan may be offered, especially after long periods of low weight.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "With weak bones, avoid high-impact exercise such as running.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A medicine to protect bones may be offered to some women after discussing side effects.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups and charities can help the person and family.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you or someone close may have an eating disorder, even if you are not sure.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Getting help early gives the best chance of recovery.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you are worried about someone, tell them and encourage them to see a doctor, perhaps going with them.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can people recover from anorexia?",
+   "claim": "Yes, with treatment, though it can take time and differs for each person.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does it only affect young women?",
+   "claim": "No, anyone can have it, though it is more common in young women.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is it a choice?",
+   "claim": "No, it is a serious illness.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can medicine cure it?",
+   "claim": "No medicine treats the core symptoms; therapy and nutrition are central.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I be treated at home?",
+   "claim": "Most people can, with clinic visits, but some need hospital care.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Antidepressant use",
+   "detail": "NHS says antidepressants do not treat anorexia but may help other conditions; NIMH says similar.",
+   "src": [
+    "S3",
+    "S1"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information.",
+  "No refeeding warning signs are described."
+ ],
+ "aliases": [
+  "anorexia"
+ ],
+ "stats": {
+  "claims": 91,
+  "multi_source": 55
+ }
+}

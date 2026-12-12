@@ -1,0 +1,669 @@
+{
+ "slug": "acute-myeloid-leukaemia",
+ "name": "Acute myeloid leukaemia",
+ "category": "cancer",
+ "researched_at": "2026-12-12T05:20:29.599Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Acute myeloid leukaemia",
+   "url": "https://www.nhs.uk/conditions/acute-myeloid-leukaemia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13439,
+   "content_hash": "bfe9c42264c83125",
+   "published": "2026-09-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Acute Myeloid Leukemia",
+   "url": "https://medlineplus.gov/acutemyeloidleukemia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10242,
+   "content_hash": "81580ac0c51e023b",
+   "published": "2023-11-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Acute Myeloid Leukemia Treatment, adult (NCI)",
+   "url": "https://www.cancer.gov/types/leukemia/patient/adult-aml-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "e16bcff46f44e1c3",
+   "published": null,
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Childhood Acute Myeloid Leukemia Treatment (NCI)",
+   "url": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "11301fec899ebf3e",
+   "published": null,
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Acute myeloid leukaemia (AML) is a cancer of the blood and bone marrow.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "AML usually develops quickly and gets worse if not treated promptly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be diagnosed at any age, but the risk rises as people get older.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "AML is the most common acute leukaemia in adults.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "AML can also occur in children.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "AML is often treatable.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bone marrow makes large numbers of abnormal blood cells, often immature white cells called myeloblasts.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The abnormal cells crowd out healthy cells, which can cause infection, anaemia and easy bleeding.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leukaemia cells can spread to other parts of the body, including the brain, spinal cord, skin and gums.",
+    "src": [
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes leukaemia cells form a solid lump called a myeloid sarcoma.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are several subtypes of AML, based largely on how mature the cancer cells are and how they differ from normal cells.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute promyelocytic leukaemia is a subtype that can cause serious bleeding and clotting and needs very urgent treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Therapy-related AML can follow earlier chemotherapy or radiotherapy.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "AML happens when changes in bone marrow cells affect how they grow and divide.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cause of these changes is often not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older age raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Past chemotherapy or radiotherapy raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exposure to the chemical benzene raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having another blood disorder, such as myelodysplastic syndrome, raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genetic or inherited conditions such as Down syndrome raise the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being male is linked with a higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Autoimmune conditions such as rheumatoid arthritis may raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For children, having a brother or sister, especially a twin, with leukaemia raises the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people with a risk factor never get AML, and some without any do.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Feeling very tired or weak is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Looking pale can occur; on darker skin it may be easier to see on the palms or inside the eyelids.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bruising or bleeding easily can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiny red spots under the skin from bleeding can appear.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Getting infections often or taking longer to recover can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bone or joint pain can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of appetite or weight loss can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A swollen or uncomfortable tummy, or fullness below the ribs, can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swollen glands or painless lumps may appear in the neck, armpits or groin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children may have night sweats, an eczema-like rash, headache, trouble seeing or confusion.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms often appear over a few weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical advice if you have symptoms of AML, such as unusual tiredness, fever, bruising or bleeding.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about health history and examines the body.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests, including a full blood count, are done, often urgently.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sample of bone marrow is taken with a needle and checked in a laboratory.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area is numbed for the bone marrow test, and sometimes medicine to relax is given.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genetic and molecular tests look for changes in the cells to identify the subtype and plan treatment.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture may check the spinal fluid for leukaemia cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scans such as X-ray, CT or ultrasound may be used to check for spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment usually needs to start quickly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chemotherapy, usually a combination of medicines, is the main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Intensive treatment aims to cure the leukaemia and is usually given in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Less intensive treatment aims to control the leukaemia and is gentler for people who cannot have intensive treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Targeted medicines may be used for some people, especially with certain gene changes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiotherapy may be used, for example before a transplant or if the cancer has spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stem cell or bone marrow transplant may be used, especially if the cancer returns or is likely to.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The first phase of treatment aims to clear leukaemia cells and reach remission.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A second phase aims to destroy remaining cells so the leukaemia does not come back.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute promyelocytic leukaemia is treated with its own medicines, such as all-trans retinoic acid and arsenic trioxide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics help prevent or treat infections during treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood and platelet transfusions replace lost blood cells.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The plan depends on the subtype, age and general health.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clinical trials may be an option for some people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If AML cannot be cured, palliative care helps control symptoms and improve comfort.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "AML and its treatment can lower red cells, white cells and platelets, so close monitoring is needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "AML can fail to go into remission or can return after treatment.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Older age can be linked with more complications and lower chance of remission.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular check-ups and tests continue during and after treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell the care team about worrying symptoms or side effects without waiting for the next check-up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A specialist team, often including a key nurse, supports patients through treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people ask for a second opinion.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms of AML.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early symptoms can look like flu or other common illnesses, so they should be checked.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is AML only a disease of older people?",
+   "claim": "No, it can happen at any age, though risk rises with age.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can AML be treated?",
+   "claim": "It is often treatable, and treatment usually starts quickly.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What causes AML?",
+   "claim": "Often no cause is found, though some factors raise the risk.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can smoking cause AML?",
+   "claim": "Smoking is a known risk factor.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How is AML diagnosed?",
+   "claim": "With blood tests and a bone marrow sample.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Ways to prevent AML",
+  "Emergency warning signs needing an ambulance are not listed",
+  "India-specific information"
+ ],
+ "aliases": [
+  "acute myelogenous leukaemia",
+  "acute nonlymphocytic leukaemia",
+  "AML"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 55
+ }
+}

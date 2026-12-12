@@ -1,0 +1,676 @@
+{
+ "slug": "haemophilus-influenzae-type-b",
+ "name": "Haemophilus influenzae type b",
+ "category": "infectious",
+ "researched_at": "2026-12-12T04:16:09.067Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Haemophilus influenzae type b (Hib)",
+   "url": "https://www.nhs.uk/conditions/hib/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4848,
+   "content_hash": "9fc8a2d0a0e25474",
+   "published": "2026-11-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;Haemophilus&lt;/span&gt; Infections",
+   "url": "https://medlineplus.gov/haemophilusinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5168,
+   "content_hash": "6d967aa93b49d0d9",
+   "published": "2025-03-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Haemophilus influenzae - CDC Pink Book",
+   "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-8-haemophilus-influenzae.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "4515c5288c7c4bf4",
+   "published": "2024-05-21",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "About Haemophilus influenzae Disease - CDC",
+   "url": "https://www.cdc.gov/hi-disease/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6920,
+   "content_hash": "5fb6cc8f76c2d888",
+   "published": "2025-09-22",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hib is a type of bacteria that can cause severe, even life-threatening, infections.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies and young children, mainly those under 5, are most at risk of serious illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Despite the name, Haemophilus influenzae does not cause flu.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is a vaccine that prevents Hib disease.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Before vaccines, Hib was the leading cause of bacterial meningitis in young children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hib disease is found all over the world, and humans are the only known carriers.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bacteria can live in the nose and throat without causing any illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Illness happens when the germs move from the nose and throat into the blood, lungs or other parts of the body.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Once in the blood, the bacteria can reach distant sites, especially the lining around the brain.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are six capsule types of H. influenzae, named a to f, plus strains with no type.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The Hib vaccine protects only against type b, not other types.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most ear infections and bronchitis from H. influenzae are caused by strains other than type b.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Hib spreads through droplets when an infected person or carrier coughs or sneezes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Healthy carriers can pass the germ to others without knowing it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Close or long contact with someone who has the disease can spread it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A newborn can pick up the infection around the time of birth.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Young children are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older people are also at higher risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A weakened immune system raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having no spleen, or one that does not work, raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "HIV infection and cancer chemotherapy raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crowded or large households and child care attendance increase exposure.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms depend on which part of the body is infected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever can be a symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing may be difficult, and babies may grunt.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child may be unusually sleepy or hard to wake, with reduced alertness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headache and sore throat can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Joints can become painful or swollen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stiff neck is a sign of meningitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rash like small bruises that does not fade when pressed with a glass can occur.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Very fast or difficult breathing needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pale, blue, grey or blotchy skin, lips or tongue is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when pressed is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A seizure needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A temperature of 38C or more in a baby under 3 months old, or 39C or more in a baby 3 to 6 months old, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A very low temperature (below 36C), feeling cold to the touch or being shivery needs emergency care at any age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In a baby or child under 5, breathing difficulty may show as grunting noises or the tummy sucking in under the rib cage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "On brown or black skin, colour changes may be easier to see on the palms of the hands or soles of the feet.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby or child who is not responding normally, not feeding or hard to wake needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swelling of the flap in the throat (epiglottitis) can block the airway and be life-threatening.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors usually confirm the infection with laboratory tests on blood or spinal fluid.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Growing the bacteria from a sample of body fluid confirms the diagnosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Further laboratory typing shows whether the germ is type b.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Joint or chest fluid may also be tested.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics are the main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Serious Hib infection usually needs hospital care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics should be started without delay for serious disease.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oxygen or other breathing support may be needed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other medicines, such as steroids or medicines for low blood pressure, may be used depending on the illness.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery or wound care may sometimes be needed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Close contacts may be given preventive antibiotics, as decided by health staff.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some strains resist certain antibiotics, so doctors choose the medicine carefully.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccination is the best way to prevent serious Hib infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The vaccine is given to infants as a series, often as part of a combined vaccine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A booster after the first series is part of protection.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "All children under 5 are advised to have Hib vaccine.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some older children and adults at high risk, such as those without a working spleen, may need the vaccine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child who had Hib disease before age two should still be vaccinated.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hib vaccine is not given to babies younger than 6 weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child who missed doses can catch up.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands often and avoiding close contact with sick people help.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Hib can cause meningitis, an infection around the brain and spinal cord.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hib can cause pneumonia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause epiglottitis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can infect the blood and lead to a severe body-wide reaction (sepsis).",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can infect joints and skin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone and heart-covering infections are less common forms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Survivors can be left with hearing loss or other nervous system problems.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lasting effects can include seizures, loss of limbs or learning disabilities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Meningitis from Hib can be fatal even with treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Lasting effects can remain even after successful treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person can get H. influenzae disease, including Hib, more than once.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help straight away if you think you or your child may have a Hib infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dark urine, passing less urine or fewer wet nappies needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Repeated vomiting with nothing staying down needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trust your instincts and seek help if someone seems seriously ill, even without every listed sign.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is Hib the same as flu?",
+   "claim": "No; Hib is a bacterium and does not cause flu.",
+   "src": [
+    "S4",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can healthy people spread Hib?",
+   "claim": "Yes, carriers without symptoms can pass it on.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is Hib prevented?",
+   "claim": "Vaccination in infancy is the best protection.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is Hib treatable?",
+   "claim": "Yes, with antibiotics, usually in hospital, though some people have lasting effects.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Vaccine timing",
+   "detail": "NHS and CDC describe different national schedules; follow the local national schedule.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes India's immunisation schedule or Hib burden in India.",
+  "Little on home recovery."
+ ],
+ "aliases": [
+  "Hib",
+  "Haemophilus influenzae type b",
+  "Hib disease"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 43
+ }
+}

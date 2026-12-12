@@ -1,0 +1,40 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'If your adrenal glands have been removed' could be read to include removal of one gland; the notes give lifelong replacement only when both are removed.",
+   "fix": "Say 'If both adrenal glands have been removed'."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "'upper back' and 'upper arms and thighs' are details not present in the notes.",
+   "fix": "Keep to neck, chest and tummy, and weak muscles."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'tiredness' is named as a symptom although the notes do not list it; 'steroid tablet' and 'cortisol should be low' go slightly beyond the notes.",
+   "fix": "Drop tiredness; word the test description more generally."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "Some phrases follow source wording closely.",
+   "fix": "Rephrase in plainer original words."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NIDDK source was last reviewed in May 2018; newer cortisol-lowering medicines may not be reflected."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Accurate and cautious overall with only minor wording points.",
+ "reviewed_at": "2026-12-12T04:22:30.372Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

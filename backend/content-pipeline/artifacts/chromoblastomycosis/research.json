@@ -1,0 +1,610 @@
+{
+ "slug": "chromoblastomycosis",
+ "name": "Chromoblastomycosis",
+ "category": "infectious",
+ "researched_at": "2026-12-12T03:57:56.276Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Chromoblastomycosis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/chromoblastomycosis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11194,
+   "content_hash": "af48e6036f13fe21",
+   "published": "15 November 2023",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Chromoblastomycosis Basics (CDC)",
+   "url": "https://www.cdc.gov/chromoblastomycosis/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7313,
+   "content_hash": "1a2bba9f272447ab",
+   "published": "September 30, 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Clinical Overview of Chromoblastomycosis (CDC)",
+   "url": "https://www.cdc.gov/chromoblastomycosis/hcp/clinical-overview/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9182,
+   "content_hash": "988fd53134b32116",
+   "published": "September 30, 2026",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Chromoblastomycosis is a fungal infection of the skin and the tissue just under it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The infection is found mostly in tropical and subtropical parts of the world.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cases can occur outside warm regions, but this is uncommon.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The World Health Organization counts it as a neglected tropical disease.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nobody knows how many people have it worldwide, partly because cases are not reported or tracked.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It develops slowly and can continue for a long time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many affected people are from communities with little money or support.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The largest numbers of cases have been seen in Central and South America, Africa, China and the Western Pacific.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many cases are never diagnosed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Fungi from the environment get into the deeper skin through a break in its surface.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The infection spreads slowly to nearby areas over months to years.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In very rare cases the fungi spread through the lymph system or blood to other organs such as the brain.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The infection is caused by dark, pigmented fungi.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These fungi live in soil, wood and plants.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A scrape or puncture of the skin lets the fungus in.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thorn pricks, scrapes from wood or concrete, and insect stings or bites can be the injury.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people do not remember being injured or infected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The disease does not pass directly from one person to another.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mosquitoes and other insects do not act as carriers that transmit the disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Common culprit fungi include Fonsecaea and Cladophialophora species.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The type of fungus varies with region and climate.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who work outdoors, especially farm workers, have a higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gardeners, forestry workers and sellers of farm products are also at greater risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healthy people can get the infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is mainly seen in adults.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not wearing shoes or gloves, poor hygiene and poor nutrition may raise the risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Wart-like raised patches or bumps appear, most often on the legs or arms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some patches look flat or scarred.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain and itching can occur, especially when the disease is severe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Flat patches are usually not itchy or painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Small dark dots on the surface of a lesion can hold clusters of the fungus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early on it often starts as small red bumps where the fungus entered.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Large lesions can make a limb swell badly and limit movement.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An infected limb may have an unpleasant smell.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A laboratory test is needed to confirm the diagnosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may take a skin scraping or a small skin sample (biopsy).",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The sample is looked at under a microscope for typical thick-walled fungal cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The fungus may also be grown in a laboratory culture to help confirm it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment decisions can be made without knowing the exact fungus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These fungi grow slowly, so culture can take weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "No blood test is available to diagnose it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can look like other skin conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early lesions are small bumps with no special features.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some affected areas have too little diagnostic expertise.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antifungal medicines are the main treatment and are usually taken by mouth.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itraconazole and terbinafine are commonly used antifungal medicines.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other antifungal medicines may be used when the disease is severe or does not respond.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat applied to the area, freezing treatment (cryotherapy) and light-based treatment (photodynamic therapy) are also used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery to remove affected tissue is sometimes used along with medicine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery is best done after medicine treatment has started, to lower the chance of the infection returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment can take from several months to more than a year.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe disease can need medicine for several years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early treatment gives the best results.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "No global treatment guideline exists.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cost of or access to antifungal medicine is a major barrier in many places.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ketoconazole is less effective and carries a risk of serious liver harm.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wearing protective clothing, shoes and gloves outdoors may lower the chance of skin injury and infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Access to clean water, sanitation and hygiene may help prevent infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no vaccine for chromoblastomycosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Preventing the infection is difficult.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early diagnosis and treatment can prevent severe disease, disability and long-term problems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "It can cause long-term swelling of a limb (lymphoedema).",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-standing untreated lesions can rarely turn into skin cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacteria can infect the damaged skin as well.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The disease can cause disability and social stigma.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Walking or moving the limb may become difficult.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Disability can stop a person from working.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Some limb swelling may remain even after treatment of large disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Health problems that a person already has do not seem to change risk in areas where the disease is common.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Early diagnosis and treatment matter, so skin changes of this kind should be checked early.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can chromoblastomycosis be treated?",
+   "claim": "Antifungal medicines treat it, sometimes with surgery or other methods, and treatment often takes months or longer.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I catch it from another person?",
+   "claim": "The disease does not pass directly from one person to another.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can I lower my risk?",
+   "claim": "Protective shoes, gloves and clothing outdoors may lower the chance of an injury that lets the fungus in.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "who is affected",
+   "detail": "S2 says underlying health does not appear to change risk in common areas, while S3 lists malnutrition and poor nutrition as raising the chance.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "emergency warning signs",
+  "India-specific information",
+  "daily self-care of lesions"
+ ],
+ "aliases": [
+  "chromomycosis"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 42
+ }
+}

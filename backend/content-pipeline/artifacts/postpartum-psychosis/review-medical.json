@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Planned care can lower the risk' of another episode is broader than the note, which gives only the chance of recurrence; the NHS page does say risks can be reduced.",
+   "fix": "Add a supporting note citing the NHS page."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Sadness about time missed with the baby' is not in the notes, though the NHS page states it.",
+   "fix": "Add it to the notes citing the NHS page."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Medicine advice in pregnancy and breastfeeding, including for valproate and lithium, is revised from time to time."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article treats the illness as an emergency, carries the lithium breast milk warning and matches the notes apart from minor gaps.",
+ "reviewed_at": "2026-12-12T06:21:31.443Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

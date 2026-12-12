@@ -1,0 +1,588 @@
+{
+ "slug": "broken-arm-or-wrist",
+ "name": "Broken arm or wrist",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:14:21.692Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Broken arm or wrist",
+   "url": "https://www.nhs.uk/conditions/broken-arm-or-wrist/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5798,
+   "content_hash": "8894fbf6dca16ec1",
+   "published": "02 October 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "MedlinePlus: Fractures",
+   "url": "https://medlineplus.gov/fractures.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8446,
+   "content_hash": "2a3e9abbbcff1567",
+   "published": "May 14, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "MedlinePlus: Wrist Injuries and Disorders",
+   "url": "https://medlineplus.gov/wristinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8377,
+   "content_hash": "c36c30fd21d6cb48",
+   "published": "August 10, 2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A broken arm or wrist is a break in a bone, usually caused by an injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Possible breaks need medical care as soon as possible.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wrist problems include fractures and sprains, among others.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fracture is also called a broken bone.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The wrist is made of several small joints that let the hand move in many ways.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The wrist includes the two forearm bones and eight small bones called carpals.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tendons join muscles to bones and ligaments join bones to each other.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A fracture may break the bone partly or completely.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An open fracture breaks through the skin and a closed fracture does not.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A stress fracture is a small break often caused by overuse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fractures can also be described by the direction or shape of the break.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Falls, road accidents and sports injuries commonly cause fractures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Overuse and repeated movements can harm bones or joints.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fall onto an outstretched hand can injure the wrist.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Sports raise the risk of injuries such as these.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weak bones, from low bone density or osteoporosis, make breaks much more likely.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The injured arm or wrist is often painful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swelling is common after the injury.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bruising can appear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The injured part can be difficult to move.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The limb may look bent, twisted or out of place.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The skin may change colour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The area may feel numb or tingle.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be hard to tell a broken wrist from a sprain or dislocation without tests.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Numbness, tingling or pins and needles in the injured arm or wrist needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A bone sticking through the skin needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A bad cut that is bleeding heavily needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An arm or wrist that has changed shape or sits at an odd angle needs urgent care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A change of colour in the injured arm or wrist needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health professional asks about the injury and examines you.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An X-ray is used to check whether a bone is broken.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other imaging tests are sometimes used.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Checking strength and range of movement is part of a wrist examination.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A cast holds the bone still while it heals.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A splint may be used to support the injured part.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "How long a cast is needed depends on the injury, often several weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A plaster cast may be fitted a few days later so swelling can go down.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A sling may be given to support the arm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may move the bones back into place by hand after giving pain-blocking medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some fractures need surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may use plates, pins or screws to hold the bone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain relief medicines are usually given.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can help after a wrist injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "While waiting for care, support the arm with a towel used as a sling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "While waiting, a wrapped ice pack held gently on the area can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "While waiting, press on any bleeding wound with a clean pad.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Remove rings and watches early because the hand may swell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not eat or drink while waiting, in case surgery is needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not try to use the injured arm or wrist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Getting enough calcium and vitamin D helps keep bones strong.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular physical activity, including weight-bearing exercise, helps bones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating osteoporosis lowers the risk of broken bones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Protective gear such as wrist guards helps during sports.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removing trip hazards, taking care on wet surfaces and wearing suitable shoes help prevent falls.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stretching, rest breaks and good wrist position at work are advised against wrist problems in general (such as overuse conditions); the source does not say they prevent broken bones.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A high temperature or shivering with the injury could mean infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scratching under a cast can cause infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stiffness and weakness can remain after the cast comes off, sometimes for months.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery usually takes about six to twelve weeks, longer for severe damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep the cast dry.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not put objects under the cast to scratch.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep the hand raised above the elbow when possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Follow the exercise advice given.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive or lift heavy items until told it is safe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Follow-up visits check how the bone is healing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults over fifty may benefit from a service that helps prevent further breaks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical care right away if you think a bone is broken.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get help if pain is severe or getting worse, or the arm cannot be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get help for large or worsening swelling or bruising.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With a cast, get help if it breaks or feels too tight or too loose.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With a cast, get help for numb, swollen, blue or white fingers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With a cast, get help for a bad smell or fluid from under it, or a high temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With a cast, get urgent help if the pain in the arm or wrist gets worse.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does healing take?",
+   "claim": "Usually about six to twelve weeks.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is it confirmed?",
+   "claim": "An X-ray checks for a break.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Will I need surgery?",
+   "claim": "Only some fractures need surgery.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "How fractures heal inside the bone",
+  "India-specific information"
+ ],
+ "aliases": [
+  "broken wrist",
+  "broken arm",
+  "arm or wrist fracture"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 27
+ }
+}

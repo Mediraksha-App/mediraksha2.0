@@ -1,0 +1,50 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'The most common concern is that the cyst may burst' ranks concerns; the notes do not.",
+   "fix": "Say 'One concern is that the cyst may burst'."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'often to repair damage in the knee' goes beyond the notes.",
+   "fix": "Say only that surgery is uncommon."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The burst-cyst care line states a single-source approach as general and does not remind the reader to rule out a clot first.",
+   "fix": "Say a doctor first needs to rule out a clot, and that rest and raising the leg are usually advised."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "The one-in-five figure is from a single encyclopedia page and may reflect particular study groups.",
+   "fix": "Attribute it and say estimates vary."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'Do not drive yourself to hospital' is not in the notes, although it is sensible safety advice.",
+   "fix": "Keep or soften as ambulance advice."
+  }
+ ],
+ "unsupported_claims": [
+  "Ranking of rupture as the most common concern",
+  "Surgery often repairs knee damage"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Ranking of rupture as the most common concern",
+  "Remove or soften (not in the notes): Surgery often repairs knee damage"
+ ],
+ "summary": "Supported and safe overall, with small wording overreaches to tidy.",
+ "reviewed_at": "2026-12-12T04:37:11.122Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

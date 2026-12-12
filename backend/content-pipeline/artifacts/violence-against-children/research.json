@@ -1,0 +1,677 @@
+{
+ "slug": "violence-against-children",
+ "name": "Violence against children",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T06:11:32.576Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Violence against children",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-children",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": "2026-05-06T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 14331,
+   "content_hash": "4c960a4d170aabec",
+   "published": "2026-05-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "About Violence Against Children and Youth Surveys",
+   "url": "https://www.cdc.gov/violence-against-children/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2024-03-13T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5511,
+   "content_hash": "bc45732cbb6ce9e8",
+   "published": "2024-03-14",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Help after rape and sexual assault",
+   "url": "https://www.nhs.uk/live-well/sexual-health/help-after-rape-and-sexual-assault/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11606,
+   "content_hash": "f9ac0b6684a4fa8a",
+   "published": "2024-11-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "About Child Abuse and Neglect",
+   "url": "https://www.cdc.gov/child-abuse-neglect/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2024-05-15T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7992,
+   "content_hash": "2b6baee9daebdf53",
+   "published": "2024-05-16",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S5",
+   "title": "Responding to children and adolescents who have been sexually abused",
+   "url": "https://www.who.int/news/item/19-10-2017-responding-to-children-and-adolescents-who-have-been-sexually-abused",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8861,
+   "content_hash": "c81a409a6dbf06cb",
+   "published": "2017-10-19",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Violence against children means any violence against a person under 18.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may come from parents, caregivers, peers, partners or strangers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Up to about 1 billion children are estimated to face violence or neglect each year.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Violence in childhood has lasting effects on health and well-being.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Violence against children can be prevented.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It carries a large economic cost.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many cases go unreported.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Early exposure to violence can harm brain development.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Abuse and neglect can cause toxic stress that changes how the brain develops.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children exposed to violence are more likely to use alcohol or drugs.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children who face violence may later be violent towards others or be hurt again.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Child maltreatment includes physical, sexual and emotional abuse and neglect by caregivers or people in authority.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physical abuse includes hitting, kicking or shaking a child.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sexual violence includes any unwanted sexual act against a child, with or without contact.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Emotional violence includes ridicule, shaming, threats and rejection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Neglect is failing to meet a child's basic physical and emotional needs.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bullying, including cyberbullying, is repeated harm with a power imbalance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Youth violence happens mostly between acquaintances and strangers in the community.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Partner violence can affect adolescents, including in dating or child marriage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children can experience more than one form of violence.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Violence against children has causes at individual, family, community and society levels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Social norms that treat violence as normal are one cause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Poverty raises the risk of violence or abuse.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Family stress can raise the risk of abuse and neglect.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Harmful use of alcohol or drugs is a risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children with a disability or mental health problem are at higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weak bonding between a child and caregiver raises risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor parenting practices raise risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Witnessing violence between caregivers is a risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early or forced marriage is a risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Girls and young women face a higher risk of sexual violence.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Abused children may have injuries such as cuts, bruises or broken bones.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "They may have anxiety or post-traumatic stress.",
+    "src": [
+     "S4",
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Sexually abused children face higher risks of depression, sleep problems and thoughts of suicide or self-harm.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A person who has been sexually assaulted may have no physical injuries or signs of it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "After a sexual assault, medical help is needed for any injuries and because of the risk of pregnancy or sexually transmitted infections.",
+    "src": [
+     "S3",
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Medicine to prevent HIV after rape should be offered to children and adolescents who reach care within 72 hours.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Emergency contraception should be offered to girls who have been raped and reach care within 120 hours, which is 5 days.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Household surveys measure how often sexual, physical and emotional violence occurs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Health workers should take the history, examine and record findings in a way that limits further distress.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A forensic medical examination can check for injuries and infections and collect evidence, and it is a choice.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parts of the examination can be accepted and other parts refused.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The sooner a forensic examination happens, the better the chance of collecting evidence.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Even more than 7 days after an assault it is still worth asking about a forensic examination.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Children exposed to violence should be able to get emergency care and psychosocial support.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Children who have been raped and arrive within 72 hours should be offered HIV post-exposure prophylaxis and help to keep taking it.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Girls who have been raped and arrive within 120 hours should be offered emergency contraception.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Treatment to prevent some sexually transmitted infections may be offered.",
+    "src": [
+     "S5",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hepatitis B and HPV vaccines should be offered according to national guidance.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Trauma-focused cognitive behavioural therapy can be considered for children with PTSD, involving a non-offending caregiver where safe.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "First-line support should centre on the child or teenager after they disclose sexual abuse.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Care should put the child's best interests first, including safety, privacy, choice and respect for their wishes.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Prevention works best when it addresses risk and protective factors at all levels.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Safe, stable, nurturing relationships and environments protect children.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laws can ban violent discipline and limit access to alcohol and firearms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changing harmful social norms is one strategy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Making neighbourhoods and other places safer helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Training and support for parents and caregivers helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Strengthening family income can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping children in school and teaching life skills helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Good data on violence helps plan prevention.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Violence against children can cause death.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause severe injuries.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It raises the risk of depression, anxiety, self-harm and suicide.",
+    "src": [
+     "S1",
+     "S5",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can lead to sexually transmitted infections including HIV.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It can cause reproductive health problems such as unintended pregnancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It raises the risk of long-term diseases like heart disease, cancer and diabetes later.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can harm learning and school achievement.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can limit job opportunities later.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Children exposed to violence need access to support services.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Believe a person who says they were sexually assaulted, and tell them so.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Listen without pressing for details and do not ask why they did not stop it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not tell them to forget it; recovery takes time and patience.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ask before touching or hugging them.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Children who have experienced violence should get emergency care when needed, and ongoing emotional support.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "After a sexual assault, try not to wash or change clothes straight away, because this can destroy evidence.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can still report to the police even if they have washed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medical help after sexual assault can be sought without reporting to the police.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A self-swab kit is not advised because it can affect DNA evidence.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone worried about a child should talk to a professional who can make sure the child is safe.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Where reporting child sexual abuse is required by law, health workers should explain this and the limits of confidentiality before asking questions.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can violence against children be prevented?",
+   "claim": "Yes, evidence shows it can.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is emotional abuse violence?",
+   "claim": "Yes, shaming, threats and rejection are forms of emotional violence.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Should a child wash after a sexual assault?",
+   "claim": "Try not to wash or change clothes at once, but get help even if this has already happened.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No full list of warning signs for spotting abuse",
+  "No India-specific information or reporting steps"
+ ],
+ "aliases": [
+  "child abuse",
+  "child maltreatment"
+ ],
+ "stats": {
+  "claims": 81,
+  "multi_source": 33
+ }
+}

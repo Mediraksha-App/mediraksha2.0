@@ -1,0 +1,660 @@
+{
+ "slug": "nosebleed",
+ "name": "Nosebleed",
+ "category": "ent",
+ "researched_at": "2026-12-12T05:40:11.634Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Nosebleed",
+   "url": "https://www.nhs.uk/conditions/nosebleed/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3833,
+   "content_hash": "d990b204d7eef5a9",
+   "published": "05 December 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Nose Injuries and Disorders",
+   "url": "https://medlineplus.gov/noseinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6729,
+   "content_hash": "fb4935765562d981",
+   "published": "March 23, 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Nosebleeds (The Dudley Group NHS Foundation Trust)",
+   "url": "https://www.dgft.nhs.uk/pil/nosebleeds/",
+   "org": "NHS (UK National Health Service)",
+   "host": "dgft.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13257,
+   "content_hash": "bdd479e6283253f5",
+   "published": "September 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Discharge information following a nosebleed (Gloucestershire Hospitals NHS)",
+   "url": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/discharge-information-following-a-nosebleed-epistaxis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "gloshospitals.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7842,
+   "content_hash": "e62146be6203d31f",
+   "published": "August 2024",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Nosebleeds are common and most are not serious.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most nosebleeds can be managed easily.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The medical name for a nosebleed is epistaxis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A nosebleed may last from a few seconds to more than 10 minutes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Serious nosebleeds are more usual in older people who have other medical conditions.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The nose filters, warms and moistens the air we breathe.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The lining inside the nose is delicate and full of tiny blood vessels that are easily damaged.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding happens when these small vessels are damaged.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "An anterior nosebleed starts just inside the nostrils, usually on the middle wall.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A posterior nosebleed comes from vessels deeper inside the nose.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Deeper nosebleeds are much less common and can be serious because blood flow is heavy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Deeper nosebleeds usually affect adults, especially older adults.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Picking the nose can start a nosebleed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blowing the nose very hard can start a nosebleed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dryness and cracking inside the nose from temperature changes can cause bleeding.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Minor knocks to the nose are a common cause.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Colds and other infections can dry or irritate the nose and lead to bleeding.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hay fever with a stuffy nose can play a part.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Using decongestant sprays more than the instructions allow can cause nosebleeds.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cocaine use can cause nosebleeds.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blow to the head or a broken nose can cause deeper bleeding.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Conditions that stop blood clotting properly, such as haemophilia, can cause bleeding.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood thinning medicines such as aspirin (S4) and warfarin (S1) can be a cause of deeper bleeding.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hardened arteries can cause deeper nosebleeds.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recent surgery on the nose can cause bleeding.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Von Willebrand disease and high blood pressure are also linked to deeper nosebleeds.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes no cause is found.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children are more likely to get nosebleeds.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults over 45 are more likely to get nosebleeds.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnancy makes nosebleeds more likely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with high blood pressure are more likely to get them.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Blood comes out of one or both nostrils.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In heavier bleeds blood can run back into the throat and form clots.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Go to emergency care if a nosebleed lasts longer than 10 to 15 minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy or excessive bleeding, or losing a lot of blood, needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swallowing so much blood that it makes you vomit needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A nosebleed that began after a blow to the head needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A nosebleed after a serious accident such as a car crash needs emergency care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling weak or dizzy during a nosebleed is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing during a nosebleed is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood running into the back of the nose and down the throat needs emergency care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If someone with a nosebleed is unwell and has other health conditions, call an ambulance.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may test for anaemia, haemophilia or other causes if nosebleeds are a concern.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may be referred to an ear, nose and throat specialist for more tests.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Sit down and lean forward.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pinch the soft part of the nose just above the nostrils for 10 to 15 minutes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathe through your mouth while pinching.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leaning forward lets blood drain out of the nose instead of down the throat.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An ice pack wrapped in cloth on the top or bridge of the nose may help.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The evidence that an ice pack works is not strong.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not lie down during a nosebleed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not put cotton wool or anything else into the nose, as removing it can restart bleeding.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor who can see the bleeding point may seal it with a chemical on a small stick.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Otherwise the nose may be packed with gauze or sponge, sometimes with a hospital stay of a day or two.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An antiseptic cream may be given afterwards to stop scabs forming; check it for peanut or soya if you are allergic.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoid blowing your nose for a while after a nosebleed (the NHS says 24 hours; another page says a few days).",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not pick your nose or any scab or clot.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid hot drinks and alcohol after a nosebleed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid heavy lifting and hard exercise after a nosebleed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid hot baths, smoking and straining on the toilet for a few days.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid lying flat after a nosebleed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep fingernails short and avoid picking.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blow the nose gently and as little as possible.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Petroleum jelly inside the nostrils keeps the lining moist.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wear head protection in activities where the head or nose could be hurt.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use nasal sprays only as instructed or prescribed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Losing a lot of blood, especially over a long time, can lead to anaemia.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs of anaemia include a fast or pounding heartbeat, breathlessness and paler skin than usual.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Frequent or heavy nosebleeds should be checked because they may point to high blood pressure or a clotting problem.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a child under 2 has a nosebleed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have regular or repeated nosebleeds.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a nosebleed while taking a blood thinner such as warfarin; aspirin is also named as a blood thinner (S4).",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a nosebleed and a clotting disorder such as haemophilia.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have symptoms of anaemia.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get advice if the nose is still bleeding heavily after 20 minutes with no sign of slowing.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I tilt my head back?",
+   "claim": "No, sit and lean forward so blood does not run down your throat.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long should I pinch my nose?",
+   "claim": "Pinch for 10 to 15 minutes.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I stuff cotton wool in my nose?",
+   "claim": "No, it does not help and can restart bleeding.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Are nosebleeds a sign of something serious?",
+   "claim": "Usually not, but frequent or heavy ones should be checked.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What should I avoid afterwards?",
+   "claim": "Blowing or picking the nose, hot drinks, alcohol and heavy effort.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "When to get emergency help",
+   "detail": "One page says go to emergency care if bleeding lasts longer than 10 to 15 minutes, another says longer than 20 minutes, and a third says to seek advice if still bleeding heavily after 20 minutes. Use the earliest threshold.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "epistaxis"
+ ],
+ "stats": {
+  "claims": 75,
+  "multi_source": 39
+ }
+}

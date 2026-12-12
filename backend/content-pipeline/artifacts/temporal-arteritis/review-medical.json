@@ -1,0 +1,41 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Blood tests and scans may be used to check for inflammation and changes in blood vessels' as follow-up is not in the notes.",
+   "fix": "Remove the sentence or limit it to checking progress and side effects."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Cranial arteritis' is not stated in any claim in the notes, only as a page alias.",
+   "fix": "Reviewer to confirm against the MedlinePlus page."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'Signs that make you think of a stroke' does not tell the reader what those signs are, because the source pages do not list them.",
+   "fix": "A clinical reviewer should consider adding stroke warning signs from an approved source."
+  }
+ ],
+ "unsupported_claims": [
+  "Follow-up blood tests and scans to check blood vessels"
+ ],
+ "safety_gaps": [
+  "Stroke warning signs are not listed"
+ ],
+ "outdated_risk": [
+  "The NHS page was last reviewed in August 2023; newer steroid-sparing treatments are not named"
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Follow-up blood tests and scans to check blood vessels",
+  "Safety wording to check: Stroke warning signs are not listed"
+ ],
+ "summary": "Accurate and cautious on vision loss and steroid safety, with only minor gaps.",
+ "reviewed_at": "2026-12-12T03:59:08.395Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

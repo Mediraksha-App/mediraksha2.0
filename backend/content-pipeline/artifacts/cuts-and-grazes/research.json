@@ -1,0 +1,496 @@
+{
+ "slug": "cuts-and-grazes",
+ "name": "Cuts and grazes",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:18:52.016Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cuts and grazes",
+   "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4804,
+   "content_hash": "76e18d8ddd583d0c",
+   "published": "02 April 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Wounds and Injuries - MedlinePlus",
+   "url": "https://medlineplus.gov/woundsandinjuries.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7714,
+   "content_hash": "1d6fdeaa9c31cc51",
+   "published": "March 10, 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Rabies - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17058,
+   "content_hash": "505e33d7854688d7",
+   "published": "17 September 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Cuts and grazes - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/cutsandgrazes/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5275,
+   "content_hash": "ab71eaf3aa95a44f",
+   "published": "09/12/2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "You can look after most cuts and grazes yourself, and they begin to heal within days.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A serious wound, or one likely to get infected, may need care from a health professional.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wounds are injuries that break the skin or other tissues, including cuts, scrapes, scratches and punctures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Small wounds are usually not serious but still need to be cleaned.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Wounds often come from accidents, though surgery and stitches also create them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rabies is a viral disease that passes through saliva, usually by a bite or scratch, or saliva touching an open wound.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Cuts, scrapes, scratches and punctured skin are all kinds of wound.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Falls, blows, accidents and weapons are among the causes of injury.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dog bites and scratches cause almost all human cases of rabies.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Rabies is a serious public health problem mainly in Asia and Africa.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children are frequent victims of rabies.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A cut that is swollen, red, increasingly sore or leaking pus needs medical attention.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early signs of rabies can include fever, pain, and odd tingling, pricking or burning where the wound is.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get emergency help if bleeding from a cut will not stop.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bright red blood that spurts and is difficult to control is an emergency.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of feeling near the wound, or difficulty moving the injured part, needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bad cut on the face or palm needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very large or deep wound needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Something stuck in a cut, for example glass, needs emergency care and should not be pulled out by you.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to emergency care; get a lift or call an ambulance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A careful assessment of the wound and exposure is used to decide whether rabies preventive treatment is needed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Home care means stopping the bleeding, cleaning the wound and covering it with a plaster or dressing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash and dry your hands first, and wear disposable gloves if available.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Check that nothing is stuck in the wound, then press on it with a bandage or clean folded cloth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If something is stuck in the wound, leave it and press firmly on both sides to bring the edges together.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raise an injured hand or arm above the head.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For a wound on the leg, lie down and lift the leg higher than the heart.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If blood soaks through, add another cloth or bandage on top and keep pressing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Once bleeding is controlled, tie the bandage to hold the dressing and support the injured part.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Check every 10 minutes that the bandage is not too tight, and loosen it slightly if pale skin does not regain colour within 2 seconds after 5 seconds of pressure.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rinse a small wound with tap or bottled water, or use sterile wipes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pat the area dry and cover the wound with sterile gauze or a clean cloth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Clean the skin around the wound with soap and water, wiping away from it with a fresh swab each time.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep the dressing clean and dry, and change it as often as needed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The dressing can come off after a few days when the wound has closed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painkillers such as paracetamol or ibuprofen may be used, but children under 16 should not be given aspirin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A health professional may close a cleaned cut with stitches, staples, strips or glue.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infected wound, or one at risk of infection, may be left open for a while.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tetanus injection or antibiotics may be given if the cut could be infected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After a bite or scratch from an animal that may have rabies, wash the wound at once with soap and water for at least 15 minutes and get medical care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment after rabies exposure includes wound washing and a course of rabies vaccine, with rabies immunoglobulin or monoclonal antibodies into the wound when indicated.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Minor scratches or grazes without bleeding, or nibbling of bare skin, from a suspect animal need washing and vaccine straight away.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bite or scratch that breaks through the skin, a lick on broken skin or mouth and eye linings, or direct contact with a bat is a severe exposure needing washing, vaccine and immunoglobulin or antibodies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Touching or feeding an animal, or a lick on unbroken skin, is not an exposure and only needs the skin washed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccinating dogs stops rabies at its source and prevents it in people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Teaching children and adults how to avoid dog bites and what to do after one helps prevent rabies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People at high risk, such as some laboratory and animal workers, may be vaccinated before exposure, but still need care after an exposure.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Cuts can become infected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Once rabies causes symptoms it is almost always fatal, but prompt treatment after exposure prevents death.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Cleaning a wound well and keeping it covered helps to stop infection while it heals.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if a wound contains soil, pus or body fluids, or stays dirty after cleaning.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice after a bite from a person or a wild or stray animal.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for a cut longer than about 5cm.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if you have a cut and feel unwell or have a high temperature.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if a wound is deep, you cannot close it, you cannot stop bleeding or get dirt out, or it is not healing.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "I was bitten by a dog. What should I do first?",
+   "claim": "Wash the wound with soap and water for at least 15 minutes at once, then get medical care.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I pull out glass stuck in a cut?",
+   "claim": "No. Leave it in place and get emergency care.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can a child take aspirin for the pain?",
+   "claim": "Aspirin should not be given to children under 16.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific information on cuts or bites."
+ ],
+ "aliases": [
+  "traumatic injuries",
+  "lacerations",
+  "scrapes"
+ ],
+ "stats": {
+  "claims": 55,
+  "multi_source": 34
+ }
+}

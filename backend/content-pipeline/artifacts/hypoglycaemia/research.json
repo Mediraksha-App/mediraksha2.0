@@ -1,0 +1,604 @@
+{
+ "slug": "hypoglycaemia",
+ "name": "Hypoglycaemia",
+ "category": "endocrine",
+ "researched_at": "2026-12-12T03:57:40.456Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hypoglycaemia, see Low blood sugar (hypoglycaemia)",
+   "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5947,
+   "content_hash": "086bca74ac165e2e",
+   "published": "2023-08-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hypoglycemia",
+   "url": "https://medlineplus.gov/hypoglycemia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8800,
+   "content_hash": "10632a11c8015e34",
+   "published": "2023-04-17",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hypoglycaemia means the sugar (glucose) level in the blood has dropped too low.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It needs quick treatment to stop it from getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People can often treat a low themselves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Glucose is the body's main source of energy and comes from food.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Insulin is a hormone from the pancreas that helps glucose move into cells to be used for energy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In diabetes the body does not make enough insulin or does not use it well, so glucose stays in the blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes medicines work by lowering blood sugar and can sometimes lower it too far.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A severe low can cause seizures or loss of consciousness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lows can be mild, moderate or severe.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Insulin and some other diabetes medicines can cause low blood sugar.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gliclazide and glimepiride are examples of diabetes tablets that can cause lows.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking too much insulin raises the chance of a low.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Problems with injection technique, such as always injecting in the same spot, can lead to lows.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Missing or delaying meals, or eating too little carbohydrate, can cause a low.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doing much more exercise than usual without extra food can cause a low.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking a lot of alcohol, especially without food, can cause a low.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being ill and unable to eat or keep food down can cause a low.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes the reason for a low is not clear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low blood sugar is rare in people who do not have diabetes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In people without diabetes, causes can include liver disease, kidney disease or a lack of certain hormones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Addison's disease, malnutrition and a tumour in the pancreas can sometimes cause lows.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some kinds of weight loss surgery can lead to low blood sugar.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines, including certain heart medicines and antibiotics, can cause low blood sugar.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with diabetes who take insulin or certain other diabetes medicines are most likely to get lows.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Feeling hungry is a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling dizzy is a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling anxious, nervous or irritable is a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sweating is a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shaking is a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tingling lips can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A fluttering or pounding heartbeat can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling tired or weak can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vision may change, for example becoming blurred.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Confusion can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms tend to come on quickly and differ from person to person.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A seizure or fit can be a sign of a severe low.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Passing out can be a sign of a severe low.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency help if someone with very low sugar is unresponsive or unconscious and glucagon is not available or nobody knows how to use it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency help if the person has not recovered soon after a glucagon injection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency help for a severe low in someone who has been drinking alcohol.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "People with diabetes who get symptoms should check their blood sugar if they can.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood glucose meter or a continuous glucose monitor can be used to check levels.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "For many people with diabetes, a low means blood glucose below 4 mmol/L (NHS), or below 70 mg/dL (MedlinePlus). Personal levels can differ, so people should check with their care team.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "For people without diabetes, the level used to define a low is usually lower than for people with diabetes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests can also be used to check whether glucose is too low.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People without diabetes who have lows will likely need other tests to find the cause.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A low is treated by eating or drinking something that raises blood sugar quickly, such as a small glass of fruit juice or sugary fizzy drink, or 5 glucose or dextrose tablets.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Glucose gel or sweets such as jelly sweets can also be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood sugar should be checked again after about 10 to 15 minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If blood sugar is still below 4 mmol/L, have another sugary drink or snack and check again after 10 minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After the level has recovered, eat a longer-lasting food such as biscuits, a sandwich or the next meal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An unconscious person should not be given food or drink because they cannot swallow safely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An unconscious person should be placed in the recovery position.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Glucagon, a hormone that raises blood sugar, is used to treat severe lows.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Glucagon can be given as an injection or a nasal spray.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Once the person recovers and can swallow safely, give them food or drink that raises blood sugar.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stay with the person until they have fully recovered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who often get lows may need changes to their meal plan, activity plan or diabetes medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In people without diabetes, treatment depends on the cause.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Follow the diabetes treatment and meal plan agreed with the care team.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check blood sugar regularly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Carry a fast-acting source of sugar such as glucose tablets or juice.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check blood sugar before and after physical activity, and eat a snack first if needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Take diabetes medicines correctly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not skip or delay meals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limit alcohol and never drink without eating.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Carry a glucagon kit and medical identification.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Make sure family and friends know how to treat a severe low.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask the care team about a continuous or flash glucose monitor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with type 1 diabetes who often have lows can ask about an insulin pump.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe hypoglycaemia can lead to coma or even death.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People who drive need to check blood sugar before each journey and regularly during it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a low, a person should not drive for at least 45 minutes after blood sugar returns to normal.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have diabetes and get lows often, have had severe lows or have lows at night.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you do not always notice the symptoms of a low.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People without diabetes who get symptoms of low blood sugar should see a health care provider to find the cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency services if someone with very low blood sugar is not responding normally or is unconscious and glucagon is not available or nobody knows how to use it, they have not recovered within 10 minutes of a glucagon injection, or they have been drinking alcohol.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can you have low blood sugar without diabetes?",
+   "claim": "Yes, but it is rare, and a doctor should look for the cause.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What should I do if someone passes out from a low?",
+   "claim": "Do not give food or drink; use glucagon if available and call emergency help if needed.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What should I carry to treat a low?",
+   "claim": "A fast-acting sugar source such as glucose tablets or juice.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can alcohol cause a low?",
+   "claim": "Yes, especially a lot of alcohol without food.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information.",
+  "No detail on hypoglycaemia in children or newborns."
+ ],
+ "aliases": [
+  "low blood sugar",
+  "low blood glucose",
+  "hypo"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 29
+ }
+}

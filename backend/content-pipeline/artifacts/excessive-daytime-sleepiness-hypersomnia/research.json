@@ -1,0 +1,530 @@
+{
+ "slug": "excessive-daytime-sleepiness-hypersomnia",
+ "name": "Excessive daytime sleepiness (hypersomnia)",
+ "category": "neurological",
+ "researched_at": "2026-12-12T04:27:36.854Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Excessive daytime sleepiness (hypersomnia)",
+   "url": "https://www.nhs.uk/conditions/excessive-daytime-sleepiness-hypersomnia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3285,
+   "content_hash": "80169cae4b13dc4e",
+   "published": "2023-06-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Idiopathic hypersomnia (NIH Genetic and Rare Diseases Information Center)",
+   "url": "https://rarediseases.info.nih.gov/diseases/8737/idiopathic-hypersomnia",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15578,
+   "content_hash": "2b03dd38a4f495cd",
+   "published": "December 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Excessive daytime sleepiness (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Excessive_daytime_sleepiness",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16679,
+   "content_hash": "8d6fe7c3aa8d6da1",
+   "published": "2026-10-08",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Excessive daytime sleepiness means repeatedly struggling to stay awake or falling asleep during the day.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also called hypersomnia or hypersomnolence.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is different from simply feeling tired all the time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can be a condition in itself or a symptom of another disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can disrupt everyday functioning at home, at work and socially.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Idiopathic hypersomnia is a form with no known cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Idiopathic hypersomnia is a sleep disorder that causes long-lasting daytime sleepiness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Narcolepsy is another sleep disorder that causes strong daytime sleepiness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Daytime sleepiness can continue even after long or apparently enough sleep at night.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In idiopathic hypersomnia, sleeping longer at night does not seem to reduce daytime sleepiness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "As the urge to sleep grows, the ability to complete tasks drops sharply.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms of idiopathic hypersomnia often begin between the teenage years and young adulthood and build over weeks to months.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Narcolepsy can cause excessive daytime sleepiness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea, where breathing is disturbed during sleep, can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Restless legs syndrome can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression can be linked with excessive sleepiness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bipolar disorder and ME/CFS can also be linked with excessive sleepiness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause daytime sleepiness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol or using drugs can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not getting enough sleep, or poor quality sleep at night, can cause it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Body clock disruption such as jet lag or shift work can cause it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other causes include head injury, brain tumours, underactive thyroid, anaemia and kidney failure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cause of idiopathic hypersomnia is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Some people with idiopathic hypersomnia have relatives with a sleep disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genes may play a part in daytime sleepiness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "People may nap repeatedly during the day.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People may fall asleep during the day, sometimes at unsuitable times.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People may still sleep for long hours at night.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with idiopathic hypersomnia can find it very hard to wake up and may feel unrefreshed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Waking up confused or irritable is known as sleep inertia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Brain fog, poor memory and short attention span can occur with idiopathic hypersomnia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loud snorting or snoring at night may point to sleep apnoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An unusual feeling in the legs at night may point to restless legs syndrome.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low mood and little interest in things may point to depression.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A strong urge to sleep can strike while driving or working.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor looks for the underlying cause of the sleepiness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor may ask about physical health, mental health and medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be asked to keep a diary of when you sleep.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be referred to a sleep specialist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A short questionnaire called the Epworth Sleepiness Scale can help screen for daytime sleepiness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep tests can measure how quickly a person falls asleep during the day.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other tests measure how well a person can stay awake.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors need to separate ongoing daytime sleepiness from occasional sleepiness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the underlying cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines that help keep a person awake may be used.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treating the underlying disorder may clear the sleepiness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When sleep apnoea is the cause, a breathing device called CPAP is advised before wake-promoting medicines.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some stimulant medicines can have significant side effects and are used less than before.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changing sleep habits may not cure the problem but may help you feel better.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Going to bed at the same time every night may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding alcohol and caffeine may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A calm, comfortable sleeping space may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If possible, avoid medicines that cause drowsiness, after checking with a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid working late into the night.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Falling asleep at the wrong time can interfere with work, school and daily life.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated sleepiness can affect family and social life.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Telling family and friends about the sleepiness can help them understand.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Daytime sleepiness can make driving unsafe.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People diagnosed with hypersomnia may not be allowed to drive, depending on local rules.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Patient organisations can offer support and connect people with others.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you often fall asleep during the day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if sleepiness is affecting your life.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is this the same as being tired?",
+   "claim": "No, it means repeatedly napping or falling asleep in the day.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What can cause it?",
+   "claim": "Sleep disorders, mood disorders, some medicines, alcohol or drugs and other illnesses.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will sleeping longer fix it?",
+   "claim": "Not always; in idiopathic hypersomnia more night sleep does not seem to help.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I drive?",
+   "claim": "Sleepiness can make driving unsafe, so ask your doctor.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age of onset",
+   "detail": "The NIH page says idiopathic hypersomnia symptoms often begin from adolescence to young adulthood, while its symptom section says they can start at any age.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No emergency warning signs are listed by the pages.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Hypersomnia",
+  "Hypersomnolence",
+  "Idiopathic excessive sleepiness"
+ ],
+ "stats": {
+  "claims": 62,
+  "multi_source": 22
+ }
+}

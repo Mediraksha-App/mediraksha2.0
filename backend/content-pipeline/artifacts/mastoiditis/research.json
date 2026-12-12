@@ -1,0 +1,678 @@
+{
+ "slug": "mastoiditis",
+ "name": "Mastoiditis",
+ "category": "ent",
+ "researched_at": "2026-12-12T05:31:57.099Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mastoiditis",
+   "url": "https://www.nhs.uk/conditions/mastoiditis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2956,
+   "content_hash": "64127816c6e12657",
+   "published": "2026-08-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Ear Infections in Children - NIDCD (NIH)",
+   "url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16524,
+   "content_hash": "4dc09d022c91b364",
+   "published": "March 2022",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Ear Infection Basics - CDC",
+   "url": "https://www.cdc.gov/ear-infection/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7727,
+   "content_hash": "b6949c1916965343",
+   "published": "2024-04-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Mastoiditis - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/mastoiditis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3191,
+   "content_hash": "0a2904aec3717d84",
+   "published": "2026-02-04",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mastoiditis is a serious infection of the mastoid, the bone that sits behind the ear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mastoiditis is rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mastoiditis happens more often in children.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It needs to be diagnosed and treated without delay.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The infection is serious and can cause lasting harm if treatment is slow.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mastoiditis is caused by bacteria.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A middle ear infection is called otitis media.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children get ear infections more often than adults do.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A middle ear infection is swelling of the middle ear, usually from bacteria, with fluid building up behind the eardrum.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The middle ear lies between the eardrum and the inner ear.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A small passage called the eustachian tube joins the middle ear to the back of the throat and lets fluid drain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the eustachian tube is swollen or blocked with mucus from a cold, fluid may not drain from the middle ear.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children have smaller and flatter eustachian tubes than adults, so fluid drains less easily.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child's immune system is still developing, which makes infections harder to fight.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are different kinds of ear infection, including acute otitis media, which is an active infection of the middle ear.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Otitis media with effusion is fluid in the middle ear without an active infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Mastoiditis is linked to ear infections, especially severe or repeated ones.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ear infections usually come from bacteria and often start after a sore throat, cold or other chest or nose infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Common bacteria behind middle ear infection include Streptococcus pneumoniae and Haemophilus influenzae.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viruses such as cold viruses can also lead to middle ear infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A severe ear infection raises the chance of getting mastoiditis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having many ear infections raises the chance of getting mastoiditis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children are more likely to get mastoiditis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing in tobacco smoke from smokers is linked with more ear infections in children.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Going to bed with a bottle is a risk factor for repeat ear infections.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain, soreness or tenderness behind the ear is a symptom of mastoiditis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness behind the ear can occur and may be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling behind the ear can occur and may push the ear outwards.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fluid or discharge may come from the ear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A high temperature can occur with mastoiditis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness and irritability can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hearing may be reduced in the affected ear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A simple ear infection often causes ear pain, fever, fussiness and trouble sleeping.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young children who cannot yet talk may tug or pull at a sore ear.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Balance problems, clumsiness or trouble hearing quiet sounds can be signs of an ear infection in a child.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Anyone with symptoms of mastoiditis should get urgent medical help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An ear infection that does not get better with treatment needs urgent medical help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mastoiditis that has not improved with treatment needs urgent medical help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child under 3 months old with a fever of 38 degrees Celsius or higher needs to see a healthcare provider right away.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fever of 39 degrees Celsius or higher with an ear infection is a reason to seek medical care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pus, discharge or fluid coming from the ear is a reason to seek medical care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss with an ear problem is a reason to seek medical care.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor uses a lighted magnifying instrument called an otoscope to look for infection inside the ear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If mastoiditis is suspected, the person is referred to an ear, nose and throat specialist at a hospital.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done at the hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A scan is sometimes needed to see the mastoid bone in more detail.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For ear infections, a doctor asks about symptoms and examines the eardrum.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A red, bulging eardrum points to a middle ear infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may puff air into the ear or use a test called tympanometry to check for fluid behind the eardrum.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "An ear specialist treats mastoiditis in hospital.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics are the main treatment for mastoiditis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The antibiotics are first given into a vein through a drip.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A hospital stay of 1 or 2 days is usual to check that the antibiotics are working.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Once symptoms start to improve, antibiotic tablets may be given to take at home.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If antibiotics fail or the infection gets worse, pus may be drained with a needle or a small cut in or behind the ear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed, including an operation to remove part of the mastoid bone called a mastoidectomy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some middle ear infections get better without antibiotics, while others need them.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe middle ear infections, or ones lasting more than 2 to 3 days, need antibiotics right away.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For a mild middle ear infection a doctor may suggest watching for a few days before using antibiotics.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A prescribed antibiotic should be taken for the full time, because stopping early can let the infection return.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain relief medicines can help with the pain and fever of an ear infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children should not be given aspirin, because of the risk of a rare serious illness called Reye's syndrome.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Flu and pneumococcal vaccines help prevent ear infections.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cleaning hands often helps stop germs that lead to ear infections.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping children away from tobacco smoke helps prevent ear infections.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breastfeeding only for the first 6 months, and continuing to at least 12 months, helps prevent ear infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies should not be put down to sleep with a bottle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limiting contact between sick children and others can lower the spread of infections.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drying the ears well after swimming helps prevent infection of the ear canal.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated mastoiditis can cause permanent hearing loss.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Untreated mastoiditis can lead to meningitis, a serious infection around the brain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "After an ear infection, fluid may stay in the middle ear and usually clears within three to six weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A follow-up visit lets the doctor check that an ear infection has cleared.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If ear infections keep coming back, a doctor may advise a small tube in the eardrum to let air in and stop fluid building up.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical help if you or your child have signs of mastoiditis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Go back for urgent help if an ear infection or diagnosed mastoiditis is not improving with treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a healthcare provider if ear infection symptoms last more than 2 to 3 days or get worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact the doctor again if a child still seems unwell several days after starting treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mastoiditis symptoms that call for urgent help include pain, redness or swelling behind the ear, ear discharge, a high temperature, tiredness and irritability, headache and hearing loss in that ear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is mastoiditis the same as an ear infection?",
+   "claim": "Mastoiditis is an infection of the bone behind the ear, and severe or repeated ear infections raise the risk of it.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does mastoiditis need hospital treatment?",
+   "claim": "Yes, an ear specialist treats it in hospital, mainly with antibiotics given into a vein.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can mastoiditis cause lasting problems?",
+   "claim": "If it is not treated quickly it can lead to permanent hearing loss or meningitis.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will my child need surgery?",
+   "claim": "Surgery is used if antibiotics do not work or the infection gets worse.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How can ear infections be prevented?",
+   "claim": "Vaccines, clean hands and avoiding tobacco smoke help lower the risk.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "How mastoiditis spreads from the middle ear into the bone is not explained",
+  "Types of mastoiditis are not covered",
+  "How often mastoiditis occurs is not given",
+  "Recovery time after mastoid surgery is not covered",
+  "Nothing India specific"
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 79,
+  "multi_source": 48
+ }
+}

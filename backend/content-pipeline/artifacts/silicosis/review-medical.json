@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "TB paragraph says get checked if a sign 'is new, gets worse or lasts'; the notes and the later TB section give no such qualifier for signs of active TB.",
+   "fix": "Say: see a doctor and ask about a TB test if you notice any of these, even if you think it is from silicosis; get coughed-up blood checked without delay."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Silicosis is lung damage that is already there. So any suspected collapsed lung needs to be checked in hospital' is awkward, and 'go to hospital straight away' omits not driving yourself (given later under urgent care).",
+   "fix": "Say: because you already have lung disease, a suspected collapsed lung needs hospital care; do not drive yourself, call your local emergency number (112 in India) if unwell."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'Listening to your chest' is not recorded in the research notes, though the NHS page (S1) does state it.",
+   "fix": "Add it to the notes, or leave as is."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims, TB warning signs and collapsed-lung emergency advice are accurate and intact, with only minor wording points.",
+ "reviewed_at": "2026-12-12T06:37:49.396Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

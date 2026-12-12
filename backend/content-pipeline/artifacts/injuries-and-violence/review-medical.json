@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Asking for this support is a normal part of getting better' is reassurance not found in the notes.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'water accidents' and 'harmful substances' are vaguer than the notes' drowning and poisoning.",
+   "fix": "Use the plain words drowning, burns and poisoning in a restructured sentence."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The notes give warning signs only for head injury; signs for heavy bleeding, breathing difficulty, burns or broken bones are absent and a clinical reviewer should consider adding them from an official first aid source."
+ ],
+ "outdated_risk": [
+  "The WHO fact sheet is dated June 2024."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The notes give warning signs only for head injury; signs for heavy bleeding, breathing difficulty, burns or broken bones are absent and a clinical reviewer should consider adding them from an official first aid source."
+ ],
+ "summary": "Claims match the notes; only minor wording points, with a source-driven gap in first aid warnings.",
+ "reviewed_at": "2026-12-12T04:01:21.192Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

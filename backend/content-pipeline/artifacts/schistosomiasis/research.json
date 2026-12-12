@@ -1,0 +1,556 @@
+{
+ "slug": "schistosomiasis",
+ "name": "Schistosomiasis",
+ "category": "infectious",
+ "researched_at": "2026-12-12T03:59:45.311Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Schistosomiasis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17578,
+   "content_hash": "528691dbe4eed153",
+   "published": "2026-02-23",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Bilharzia, see Schistosomiasis (bilharzia)",
+   "url": "https://www.nhs.uk/conditions/schistosomiasis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4199,
+   "content_hash": "fa2e4b8b7496eb21",
+   "published": "2025-07-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "CDC: About schistosomiasis",
+   "url": "https://www.cdc.gov/schistosomiasis/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6709,
+   "content_hash": "b3edc7f180341382",
+   "published": "2024-06-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "CDC: Preventing schistosomiasis",
+   "url": "https://www.cdc.gov/schistosomiasis/prevention/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5169,
+   "content_hash": "f03b1533b159640f",
+   "published": "2024-03-11",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Schistosomiasis is an infection caused by parasitic worms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also known as bilharzia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a major public health problem, with over 200 million people affected or needing preventive treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is counted among the neglected tropical diseases.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It has both sudden and long-lasting forms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is described as the second most dangerous parasitic disease after malaria.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Freshwater snails carry the parasite and release its infective larvae into the water.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The larvae enter the body through the skin during contact with infested water.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The larvae grow into adult worms that live in blood vessels.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Female worms release eggs, some of which leave the body in urine or stool.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eggs trapped in the body cause inflammation and can damage organs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infected people spread it when urine or stool with eggs reaches fresh water.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two main forms, intestinal and urogenital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Different species of Schistosoma cause the disease in different regions.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Contact with fresh water in rivers, lakes or ponds in affected areas causes infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "You cannot see the parasite, and water that looks clean may still be unsafe.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sea water and chlorinated swimming pools are not a source of infection.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It occurs in Africa, parts of Asia, the Middle East, South America and the Caribbean.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In Asia it occurs in southern China and south-east Asia, including Cambodia, Laos, Indonesia and the Philippines.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Southern and south-east Asia are listed among the regions where the worms are found; no source page names India.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor communities without safe water and sanitation are most affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Farming, fishing and washing clothes in infested water raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children are especially vulnerable because of water play and poor hygiene.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travellers to affected areas can be infected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people have no symptoms at first.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An itchy rash may appear on skin that was in the water within a few days.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever, cough and muscle aches can appear weeks after infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headache, tiredness and joint pain may occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tummy pain and diarrhoea, sometimes with blood, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood in the urine is a key sign of the urogenital form.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women may have genital sores, bleeding or pain during sex.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Men may have pain on ejaculation or blood in semen.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Stool or urine samples are checked for parasite eggs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests can also show signs of infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Testing is more accurate if done at least six to eight weeks after contact with unsafe water.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors ask about symptoms and travel history.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dipstick tests can detect hidden blood in the urine of infected children.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A medicine that kills the worms treats the infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Praziquantel is the recommended medicine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroid medicine may be given to reduce the effects of the body's reaction.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment may need to be repeated in some cases.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In high-risk areas, whole groups are treated regularly to prevent severe disease.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoid swimming, wading or bathing in unsafe fresh water.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no vaccine.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drink only safe water, such as boiled or filtered water.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Water for washing can be boiled to make it safe.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Water kept in a storage tank for one to two days is generally safe for bathing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drying with a towel after brief contact is not a reliable protection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Boots, waders or gloves help if you must enter fresh water.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Safe water, sanitation, snail control and health education reduce spread.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated infection can cause serious long-term health problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Advanced disease can cause an enlarged liver or spleen and fluid in the abdomen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney damage, bladder scarring and bladder cancer can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children can develop anaemia and learning problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stunted growth can occur in children and often improves with treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infertility and other lasting problems are possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Female genital disease may raise the risk of HIV infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travellers sometimes have severe sudden illness, including paralysis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "You can be infected again after treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you may have touched unsafe water and feel unwell or have a rash.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell the doctor where and when you travelled.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "Southern Asia is listed among regions where the worms are found.",
+    "src": [
+     "S2"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "src": [
+    "S2",
+    "S4"
+   ],
+   "question": "Can I catch it from a swimming pool?",
+   "claim": "No; chlorinated pools and sea water are not a risk."
+  },
+  {
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "question": "Can it be treated?",
+   "claim": "Yes; a medicine kills the worms."
+  }
+ ],
+ "conflicts": [
+  {
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "topic": "Global burden figures",
+   "detail": "Pages give different figures: over 200 million infected versus 253.7 million needing preventive treatment."
+  }
+ ],
+ "gaps": [
+  "No page lists specific emergency warning signs."
+ ],
+ "aliases": [
+  "bilharzia"
+ ],
+ "stats": {
+  "claims": 60,
+  "multi_source": 37
+ }
+}

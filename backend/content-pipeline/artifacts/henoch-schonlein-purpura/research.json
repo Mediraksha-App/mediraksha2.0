@@ -1,0 +1,594 @@
+{
+ "slug": "henoch-schonlein-purpura",
+ "name": "Henoch-Schönlein purpura",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:18:26.500Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Henoch-Schönlein purpura (HSP)",
+   "url": "https://www.nhs.uk/conditions/henoch-schonlein-purpura-hsp/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5027,
+   "content_hash": "a47bb6f8e6ca8708",
+   "published": "2023-10-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "IgA Vasculitis (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/iga-vasculitis",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16180,
+   "content_hash": "b91b5cff370aa082",
+   "published": "April 2020",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Henoch-Schonlein purpura affects the small blood vessels and causes a rash.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is now also called IgA vasculitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is more common in children, but adults can get it too.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is usually not serious but can sometimes harm the kidneys.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a rare condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It cannot spread to other people.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "An antibody called immunoglobulin A collects in small blood vessels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The affected vessels become inflamed and leak blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The immune system attacks the body's own cells and organs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inflamed vessels can affect the gut, joints and kidneys.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In rare cases the lungs, nervous system or other organs are affected.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Experts do not know why the immune system reacts this way.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people have an infection of the nose or throat before it starts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It has been linked with some bacteria, viruses, foods, vaccines, insect bites and medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain genes may raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diet has not been shown to cause or prevent it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is most common in young children aged about four to seven.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People of any age can get it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of the disease may raise the risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is a raised rash of red or purple spots.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The spots can look like small bruises or blood spots.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash usually appears on the legs and buttocks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash can also appear on the tummy, chest, back, arms or face.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash does not fade when pressed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash is not painful or itchy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There may be many spots or only a few.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Joints such as the knees and ankles may hurt or swell.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Elbows, wrists and finger joints can also be affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tummy pain is common and can be mild or severe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nausea or vomiting can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood may appear in the stool.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood or protein in the urine can show that the kidneys are affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "High blood pressure can be a sign of more serious kidney trouble.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some boys have swelling of the testicles.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely, fits or a lung infection can occur.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A rash that does not fade under a glass in someone who feels very unwell needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain when looking at bright lights with such a rash is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A stiff neck with such a rash is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These signs could mean something serious such as meningitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A very unwell person should not drive themselves to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health professional uses the medical history and a physical exam.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood and urine tests check the kidneys.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A skin biopsy, a small skin sample, can look for antibody deposits.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A kidney biopsy can confirm the diagnosis and show kidney damage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan of the kidneys or tummy may be done.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A glass pressed on the rash shows whether it fades.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "On brown or black skin, paler areas such as palms and soles should be checked.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no specific treatment and it usually gets better on its own.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resting at home is usually enough.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines may be used to ease pain and swelling.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Paracetamol can help with pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory painkillers such as ibuprofen need a doctor's advice because they can harm affected kidneys.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid medicines may be used for some symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other medicines that calm the immune system may be needed if the kidneys are involved.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some blood pressure medicines can lower protein in the urine and slow kidney damage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hospital care may be needed if the kidneys are affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A medicine that may have caused the disease is stopped.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blocked, folded section of bowel can be corrected with a special enema or surgery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Testicle pain can be eased with bed rest, cooling and support.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Experts have not found a way to prevent it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Kidney damage can sometimes occur and may be long lasting.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden kidney injury can progress to long-term kidney disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults are much more likely than children to develop long-term kidney disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe kidney damage is rare but may need strong treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely, part of the bowel folds into itself and becomes blocked.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women who had the disease are more likely to have high blood pressure and protein in the urine during pregnancy.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover fully.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually go away within weeks to months.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The illness can come back.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Returns usually happen within the first year and often settle again on their own.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children can go back to school and adults to work when they feel well enough.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular check-ups for kidney problems continue for months after the illness.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check-ups usually include a urine test and a blood pressure check.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnant women with a past history need close monitoring.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if a rash does not fade under a glass, even if the person feels well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get medical advice quickly if symptoms come back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speak to a health professional if tummy pain is severe.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it contagious?",
+   "claim": "No, it cannot spread to other people.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Will my child recover?",
+   "claim": "Most people recover completely.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why are urine tests needed after recovery?",
+   "claim": "The kidneys can be affected, so they are checked for months.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Length of kidney follow-up",
+   "detail": "S1 says check-ups for 6 to 12 months; S2 says at least 6 months after most symptoms disappear.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "HSP",
+  "IgA vasculitis",
+  "immunoglobulin A vasculitis"
+ ],
+ "stats": {
+  "claims": 77,
+  "multi_source": 20
+ }
+}

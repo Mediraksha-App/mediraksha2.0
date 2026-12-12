@@ -1,0 +1,583 @@
+{
+ "slug": "bone-cyst",
+ "name": "Bone cyst",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:03:43.892Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bone cyst",
+   "url": "https://www.nhs.uk/conditions/bone-cyst/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3198,
+   "content_hash": "33297d247ff36889",
+   "published": "2023-07-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Management of Calcaneal Cysts in the Pediatric Population (CC BY review)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10010847/",
+   "org": "National Institutes of Health (NIH)",
+   "host": "pmc.ncbi.nlm.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 29997,
+   "content_hash": "e418cd21746c39b9",
+   "published": "2023-03",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Bone cyst - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bone_cyst",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14822,
+   "content_hash": "90861cbced86aa0f",
+   "published": "2026-02-25",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Bone cyst - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/bonecyst/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3734,
+   "content_hash": "a968dcabe826242b",
+   "published": "2026-03-12",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A bone cyst is a hollow space that forms inside a bone.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bone cysts mostly affect children and teenagers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They are usually not serious but sometimes need surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone cysts are not cancer.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They do not spread to other parts of the body.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can appear in many different bones.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Simple and aneurysmal cysts are different problems but are often treated in similar ways.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A review notes they are benign but often treated because they can weaken the bone.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Simple cysts often form near the ends of long bones, such as the upper arm or thigh bone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cyst thins the outer layer of bone, which makes a break more likely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aneurysmal bone cysts often arise in the thigh bone, shin bone or spine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Theories for simple cysts include faulty bone formation, a response to injury and genetic factors.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "One well supported theory links aneurysmal cysts to blocked veins raising pressure inside the bone.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Simple, also called unicameral, bone cysts are filled with fluid.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aneurysmal bone cysts contain spaces filled with blood.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other rarer kinds include traumatic bone cysts of the jaw and epidermoid cysts of the finger or skull.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some aneurysmal cysts arise on their own and others develop from another bone problem.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of bone cysts is not known.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A simple cyst may form if fluid does not drain properly from a growing bone.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An aneurysmal cyst may be caused by a problem with blood vessels in the bone, possibly after injury or with a non-cancerous growth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Young age is the main pattern, with most cases in children and teenagers.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Simple cysts are about twice as common in boys as in girls.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sources differ on whether aneurysmal cysts affect one sex more than the other.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Simple cysts are reported about twice as often in boys.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain, swelling or a lump can occur, often in the arm, leg or spine.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cyst in the spine can press on nerves and cause numbness, tingling or other nerve symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bone may break after only a minor injury.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many bone cysts cause no symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cysts are often found on an X-ray done for another reason or after a fracture.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aneurysmal cysts may limit movement of a nearby joint.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A spinal cyst can cause back pain and reduced movement.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A suspected broken bone needs prompt medical care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "X-rays are used to find bone cysts.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MRI or CT scans give more detail, including fluid inside the cyst.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy or fluid sample may be needed to tell a cyst apart from a bone tumour.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-rays are the main way cysts are diagnosed.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A tissue sample may be needed when a more serious condition is possible.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A small cyst that causes no problems may not need treatment.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some cysts get better on their own, especially in young people.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Watching the cyst with repeat X-rays is often part of care.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment may be needed if a cyst is large, growing or causing pain, swelling or a lump.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "One option is draining the cyst with a needle and injecting medicine to help the bone heal.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Draining and injecting may need to be repeated over several months.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Another option is scraping out the cyst, often filling the space with bone graft.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The graft may be your own bone, donor bone or bone cement.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For aneurysmal cysts, surgeons may remove the affected part of the bone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Specialists may also use freezing, or blocking the blood supply, for aneurysmal cysts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is done under general anaesthetic, usually without an overnight stay.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone healing after treatment takes at least a few months.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The three broad approaches are observation, injection and surgery.",
+    "src": [
+     "S2",
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Observation is preferred where it is safe.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injections may use steroids or bone marrow.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Injections often need repeating and their success varies widely.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The best approach has no agreed standard and is decided case by case.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Protective headgear or mouth guards may lower the risk of the jaw type linked to injury in young athletes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The weakened bone can fracture.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone cysts commonly come back after treatment, mostly in the first couple of years.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery can be followed by infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fracture can occur if a cyst keeps weakening the bone.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "You may need to avoid sports or activities that could damage the bone until it heals.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular X-rays for a few years check that the bone is healing and the cyst is not growing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a lump, pain or swelling appears after treatment, as the cyst may be back or there may be infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A new lump, pain or swelling in a limb or the spine should be checked by a doctor.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is a bone cyst a cancer?",
+   "claim": "No, bone cysts are not cancer.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does every bone cyst need surgery?",
+   "claim": "No. Small cysts without problems may only need monitoring.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can a bone cyst come back?",
+   "claim": "Yes, return after treatment is quite common.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "sex ratio",
+   "detail": "Sources differ on whether aneurysmal cysts are more common in males or females.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information",
+  "The review used here focuses on cysts of the heel bone in children."
+ ],
+ "aliases": [
+  "unicameral bone cyst",
+  "solitary bone cyst",
+  "aneurysmal bone cyst"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 42
+ }
+}

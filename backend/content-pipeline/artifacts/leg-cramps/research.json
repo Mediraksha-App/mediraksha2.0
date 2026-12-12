@@ -1,0 +1,623 @@
+{
+  "slug": "leg-cramps",
+  "name": "Leg cramps",
+  "category": "musculoskeletal",
+  "researched_at": "2026-12-12T05:29:41.252Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Leg cramps",
+      "url": "https://www.nhs.uk/conditions/leg-cramps/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3114,
+      "content_hash": "e4c86f869fd237a6",
+      "published": "2023-12-01",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "&lt;span class=\"qt2\"&gt;Muscle &lt;/span&gt;&lt;span class=\"qt1\"&gt;&lt;span class=\"qt2\"&gt;Cramps&lt;/span&gt;&lt;/span&gt;",
+      "url": "https://medlineplus.gov/musclecramps.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 6198,
+      "content_hash": "37d6dba667a2a451",
+      "published": "2025-08-15",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Cramp (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cramp",
+      "org": "Wikipedia",
+      "host": "en.wikipedia.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "706a54a8e8c38bac",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "DVT (deep vein thrombosis)",
+      "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5888,
+      "content_hash": "9cdb89ac64a5fb48",
+      "published": "2026-04-30",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S5",
+      "title": "Kent and Medway formulary (NHS): Nocturnal leg cramps",
+      "url": "https://www.kentandmedwayformulary.nhs.uk/therapeutic-sections/musculoskeletal-system/neuromuscular-disorders/nocturnal-leg-cramps/",
+      "org": "NHS (UK National Health Service)",
+      "host": "kentandmedwayformulary.nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5340,
+      "content_hash": "50eb3da7443d3867",
+      "published": null,
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Leg cramps are very common.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A cramp is a sudden tightening of a muscle that you do not control.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Cramps are usually harmless.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A cramp passes after a short time.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Leg cramps often happen at night or while resting.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "The muscle contracts suddenly and this causes pain.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A cramp can leave the leg hard to move for a while.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Night-time leg cramps are a well known form.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Cramps linked to hard exercise are another common pattern.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Straining or overusing a muscle, such as during exercise, can cause cramps.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Hot or humid weather can make exercise cramps more likely.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Not drinking enough fluid can cause cramps.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pregnancy can cause leg cramps, usually in the later stage.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some medicines can cause cramps, including statins for cholesterol.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some water tablets (diuretics) can cause cramps.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Liver disease can be linked with cramps.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Low levels of magnesium, potassium or calcium may play a part.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A pressed or injured nerve in the back or neck can cause cramps.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Poor blood supply to the muscles can contribute.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Dialysis treatment for kidney failure is linked with cramps.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sometimes no cause is found.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Older age raises the chance of cramps.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pregnant women get cramps more often.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Athletes and people who exercise hard are more prone.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "People who are overweight may get more cramps.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Thyroid disease is linked with cramps.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Nerve disorders are linked with cramps.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "The main symptom is sudden pain in a tight muscle.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A cramp can last from a few seconds to several minutes, and the NHS says up to 10 minutes.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The calf is a common place for cramps.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The feet and thighs can also cramp.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A muscle may stay sore after the cramp has stopped, and the NHS says for up to 24 hours.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "DVT signs include throbbing pain and swelling in one leg (rarely both), usually calf or thigh, red, blue or darkened skin around the painful area and swollen veins; ask for an urgent GP appointment.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "DVT symptoms with shortness of breath or chest pain need emergency care, as a clot can travel to the lungs; do not drive yourself.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A doctor examines you and looks for a reason behind the cramps.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Other problems such as restless legs can look similar and can be told apart by history and examination.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Gently stretching and massaging the muscle may ease a cramp.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Standing up and putting weight on the leg may help.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Most cramps go away without any treatment.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Heat can help a tight muscle and ice can help a sore one.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A warm bath or shower may help end a cramp.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Drinking more fluid helps if you are dehydrated.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Common pain relievers may ease soreness afterwards but act too slowly to stop a cramp.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Treating an underlying medical problem will likely help.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A doctor may sometimes prescribe a medicine, but these do not always work and can cause side effects.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Quinine is not a routine treatment for night-time leg cramps and should only be used if cramps regularly disrupt sleep.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Quinine is considered only for very painful or frequent cramps, after other causes are ruled out and non-drug measures have failed; it is stopped if a trial brings no benefit.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "A doctor may offer quinine if exercise has not helped; it is not suitable for everyone and has risks and side effects to discuss.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Quinine can prolong the QT interval of the heart rhythm, depending on dose, and interacts with other medicines.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Regular calf stretching may reduce cramps, though it may not stop them fully.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Stretching before bed can help people with night cramps.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Stretching before exercise can help.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Drinking plenty of fluid helps prevent cramps.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "During hard exercise in heat, drinks containing salts can replace what is lost.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "One stretch is to lean towards a wall with your feet flat until the calf pulls.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Cramps that happen often at night can disturb sleep.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "If stretching lowers the number of cramps, you may be able to do it less often.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if cramps disturb your sleep.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if you also have swelling in your legs.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "See a doctor if you also have numbness.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if a cramp lasts a long time, for example more than 10 minutes.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "See a doctor if the cramps are severe or happen often.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "See a doctor if stretching and enough fluid do not help.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Contact a health care provider if a cramp comes with swelling, redness or warmth.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "See a doctor if you have muscle weakness with the cramps.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Why do I get cramps at night?",
+      "claim": "Night cramps are common and often have no clear cause.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "What should I do during a cramp?",
+      "claim": "Stretch and massage the muscle gently.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Are leg cramps serious?",
+      "claim": "They are usually harmless.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "Can pregnancy cause them?",
+      "claim": "Yes, mostly in the later stage.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "Should quinine be used for cramps?",
+      "claim": "Not routinely; a doctor may consider it in limited cases because it carries risks.",
+      "src": [
+        "S1",
+        "S5"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Quinine",
+      "detail": "NHS patient page says a doctor may offer quinine if exercise fails; the NHS formulary says it is not a routine treatment and only for regularly disrupted sleep.",
+      "src": [
+        "S1",
+        "S5"
+      ]
+    }
+  ],
+  "gaps": [
+    "The leg cramp pages do not mention blood clots; DVT signs come from the NHS DVT page."
+  ],
+  "aliases": [
+    "muscle cramps",
+    "charley horse",
+    "night leg cramps"
+  ],
+  "stats": {
+    "claims": 62,
+    "multi_source": 46
+  }
+}

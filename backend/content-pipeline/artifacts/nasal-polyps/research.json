@@ -1,0 +1,652 @@
+{
+ "slug": "nasal-polyps",
+ "name": "Nasal polyps",
+ "category": "ent",
+ "researched_at": "2026-12-12T05:35:39.432Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Nasal polyps",
+   "url": "https://www.nhs.uk/conditions/nasal-polyps/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3298,
+   "content_hash": "c1cd6ff2dcce24d6",
+   "published": "29 June 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;&lt;span class=\"qt1\"&gt;Nose&lt;/span&gt;&lt;/span&gt; Injuries and Disorders",
+   "url": "https://medlineplus.gov/noseinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6729,
+   "content_hash": "fb4935765562d981",
+   "published": "March 23, 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Nasal polyp, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nasal_polyp",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 26695,
+   "content_hash": "7fd49bb09ce74c61",
+   "published": "27 June 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Nasal Polypectomy, Dorset County Hospital NHS Foundation Trust",
+   "url": "https://dchft.nhs.uk/leaflets/nasal-polypectomy/",
+   "org": "NHS (UK National Health Service)",
+   "host": "dchft.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6075,
+   "content_hash": "c1a0b2c4b778df0a",
+   "published": "March 2020",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Sinusitis (sinus infection), NHS",
+   "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4636,
+   "content_hash": "e97b1665541ce928",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Nasal and sinus cancer, NHS",
+   "url": "https://www.nhs.uk/conditions/nasal-and-sinus-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16129,
+   "content_hash": "10c1b7f93556c75b",
+   "published": "17 September 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S7",
+   "title": "Endoscopic sinus surgery, Kingston and Richmond NHS Foundation Trust",
+   "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/endoscopy-sinus-surgery",
+   "org": "NHS (UK National Health Service)",
+   "host": "kingstonandrichmond.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17584,
+   "content_hash": "9250746777c49518",
+   "published": "8 July 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Nasal polyps are soft growths on the lining inside the nose or sinuses.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They are not cancer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The growths themselves are usually painless.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "They can keep growing and block the nose if not treated.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They are rare in children and mostly start in adults.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "They are more common in men.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The lining of the nose or sinuses swells and bulges to form a polyp.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-term inflammation or repeated infection is thought to play a part.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There are often several polyps, often in both nostrils.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Polyps can look like a bunch of grapes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some polyps grow from the ethmoid sinuses between the eyes and are usually small and many.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Another type starts in the cheek sinus, is usually single and larger, and is seen more in children.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of nasal polyps is not clear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Asthma raises the risk of nasal polyps.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sensitivity to aspirin or similar painkillers is linked to polyps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergies are linked to polyps.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cystic fibrosis is linked to polyps, especially in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term sinus inflammation, called chronic rhinosinusitis, is linked to polyps.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A blocked nose is the main symptom.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A runny nose is common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mucus may drip down the back of the throat.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The sense of smell or taste may be reduced or lost.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Snoring can happen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The voice may sound as if you have a heavy cold.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing through the mouth may happen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Facial pressure may occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blocked sinuses can cause sinus infection or sinusitis symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Polyps can feel like a cold, but a cold usually clears in a few days and polyps do not without treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor can often see polyps by looking inside the nose with a light.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A thin camera, called a nasal endoscope, may be used to see polyps further back.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT scan can show how far polyps extend and help plan surgery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A polyp on only one side may need a biopsy to rule out other conditions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other growths, including cancer, can look like polyps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blocked nose on one side that does not go away, or nosebleeds, can be symptoms of nasal and sinus cancer and should be checked.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A biopsy is one of the tests used to check for nasal and sinus cancer.",
+    "src": [
+     "S6",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer of the nose or sinuses is rare.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Steroid nose drops or sprays are usually the first treatment to shrink polyps.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A short course of steroid tablets may be used, because long use can cause side effects.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Salt water nose rinses can help unblock the nose.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Home-made salt water washes are not suitable for children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be offered if medicines have not helped enough.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is usually done through the nostrils with no cuts on the face.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The operation is often done under general anaesthetic.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery removes the polyps but does not cure the underlying problem.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroid spray is often continued after surgery to delay polyps returning.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics are only rarely needed for sinusitis.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A home-made salt water wash should use cooled boiled water, with hands washed first.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "People whose polyps are linked to aspirin sensitivity are helped by avoiding aspirin and similar medicines.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Polyps often grow back, even after surgery.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repeated sinus infections can result because the sinuses cannot drain.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Large polyps left for a long time can widen or damage the bones of the nose.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding can happen after polyp surgery, up to about ten days later.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection after surgery is rare but can be serious.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scar bands inside the nose or, very rarely, loss of smell and taste can follow surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sinus surgery rarely damages the eye; loss of sight is very rare.",
+    "src": [
+     "S7",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sinus surgery rarely causes a leak of the fluid around the brain, which may need another operation.",
+    "src": [
+     "S7",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Very rarely, infection spreads and causes meningitis.",
+    "src": [
+     "S7"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Follow your doctor's advice about how to use the medicines and for how long.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After surgery, expect a blocked, runny nose for a couple of weeks.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After surgery, do not blow your nose for about a week, and sneeze with your mouth open.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stay away from dusty or smoky places after surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Arrange about two weeks off work and do not drive for at least a day after a general anaesthetic.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ongoing follow-up with medicines and sometimes surgery is often needed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have nasal polyps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have difficulty breathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms get worse or your sense of smell changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After surgery, see a doctor if your nose becomes more blocked and painful.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for a one-sided blocked nose that does not go away, or nosebleeds.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "After sinus surgery, see a doctor if the nose gets more blocked or sore and you have a temperature.",
+    "src": [
+     "S7",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Are nasal polyps cancer?",
+   "claim": "No, they are non-cancerous growths.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do nasal polyps go away on their own?",
+   "claim": "They usually do not get better without treatment.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can nasal polyps come back after surgery?",
+   "claim": "Yes, they often return.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will surgery bring back my sense of smell?",
+   "claim": "It may improve it, but not always.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Do children get nasal polyps?",
+   "claim": "It is rare, and cystic fibrosis may need to be checked.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives emergency warning signs specific to nasal polyps.",
+  "No page describes how to prevent polyps in general.",
+  "No page mentions India."
+ ],
+ "aliases": [
+  "Nasal polyposis"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 37
+ }
+}

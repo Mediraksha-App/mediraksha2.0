@@ -1,0 +1,633 @@
+{
+ "slug": "varicose-eczema",
+ "name": "Varicose Eczema",
+ "category": "skin",
+ "researched_at": "2026-12-12T03:59:26.512Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Eczema (varicose), see Varicose eczema",
+   "url": "https://www.nhs.uk/conditions/varicose-eczema/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16062,
+   "content_hash": "5e6b875171490882",
+   "published": "20 April 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Eczema: gravitational eczema, patient leaflet - PCDS",
+   "url": "https://www.pcds.org.uk/patient-info-leaflets/eczema-gravitational-eczema",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19462,
+   "content_hash": "ea27c28061a31938",
+   "published": "Jan 31, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Eczema: gravitational (varicose) eczema, clinical guidance - PCDS",
+   "url": "https://www.pcds.org.uk/clinical-guidance/eczema-gravitational-eczema-syn-varicose-eczema-or-stasis-dermatitis",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13288,
+   "content_hash": "4e77999659b011aa",
+   "published": "Oct 12, 2023",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Varicose eczema is a type of eczema, or skin inflammation, on the lower legs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also called venous, gravitational or stasis eczema.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually a long-term condition that can be controlled with treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is mostly seen in adults and older people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is common in people with varicose veins or poor vein function in the legs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Small valves in leg veins stop working well, so blood leaks backwards.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "This raises pressure in the leg veins and pushes fluid into nearby tissue.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The leaked fluid is thought to trigger inflammation in the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Raised vein pressure from long-term poor vein function is the underlying problem.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Increased pressure in the leg veins is the main cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people develop it with no clear reason.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Increasing age raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more common in women.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Obesity raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnancy raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not being able to move for a long time raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A past blood clot in a leg vein raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Varicose veins are linked with it, though they are not always present.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of poor vein function raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A previous skin infection called cellulitis is associated with it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Past leg surgery or injury and leg ulcers are relevant history a doctor may ask about.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The skin on the lower legs is often itchy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin can be dry, scaly or crusted.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin can be wet and weepy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Both legs are often affected.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin can turn red or brown; on darker skin it may look darker, purple or grey and be harder to see.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Brown staining of the skin is common.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Legs may swell, especially after long standing or late in the day.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin may blister.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swollen, enlarged veins may be visible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have tight, hardened skin called lipodermatosclerosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small white scars may appear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can come and go in flare-ups.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain can occur, and eczema may spread elsewhere on the body.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A tender, spreading red or darker area on one leg with fever or feeling unwell may be cellulitis and needs urgent care.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor can often diagnose it by looking at the skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The doctor asks about vein problems, clots, ulcers, infections and leg surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pulses in the feet may be checked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A test comparing blood pressure at the ankle and arm checks blood flow in the arteries before compression is used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is sometimes mistaken for cellulitis, which usually affects only one leg and is tender.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergy patch tests may be used if a treatment seems to be causing a reaction.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin or vein specialist may be needed if the diagnosis is unclear or treatment does not help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Moisturisers called emollients are a key treatment and help stop dryness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Emollients should be used often and generously on all the lower leg skin, even when the skin is calm.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ointments are useful for very dry skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroid creams or ointments are used on affected patches to calm flare-ups.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term or frequent use of strong steroids can thin the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Calcineurin inhibitor creams may be prescribed as an alternative to steroids.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Compression stockings squeeze the legs more at the ankle and help blood flow upward.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Compression is part of long-term treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Compression stockings are not safe if the leg arteries are diseased.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stubborn cases may be treated with stronger steroids under medicated bandages.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics are only for skin that looks infected, not for red legs caused by eczema alone.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vein surgery may be considered by a vascular surgeon.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food supplements and herbal remedies lack good evidence.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoid knocking or injuring the leg skin, which can lead to ulcers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping active and walking help blood flow in the legs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Losing weight if overweight can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Raise the legs above heart level when resting.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "When standing or sitting for long, move the feet, rise onto toes or bend the knees.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Venous leg ulcers, open sores that are slow to heal, can develop.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lipodermatosclerosis can develop.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact allergy to a cream or ointment can develop.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The vein valve problem cannot be cured, so care is long term.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid soaps, bubble baths and detergents that irritate the skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Put on compression stockings in the morning and take them off at bedtime.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stockings need regular replacement and gentle hand washing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stop wearing stockings and tell a health worker at once if the skin starts to break down.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Moisturisers can make clothing and bedding catch fire easily, so keep away from flames and smoking.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Emollients can make baths slippery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms of varicose eczema.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a health professional if self-care and moisturisers do not help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek urgent care if you think you may have cellulitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can it be cured?",
+   "claim": "The underlying vein problem cannot be cured but it can be managed.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Is it the same as cellulitis?",
+   "claim": "No, cellulitis is an infection, usually in one leg.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "timing between moisturiser and steroid",
+   "detail": "S1 advises about 30 minutes between them; S2 advises at least 20 minutes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "venous eczema",
+  "gravitational eczema",
+  "stasis eczema",
+  "stasis dermatitis"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 58
+ }
+}

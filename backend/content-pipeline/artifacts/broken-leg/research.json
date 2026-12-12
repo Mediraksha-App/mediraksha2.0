@@ -1,0 +1,659 @@
+{
+ "slug": "broken-leg",
+ "name": "Broken leg",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:15:22.149Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Broken leg",
+   "url": "https://www.nhs.uk/conditions/broken-leg/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5244,
+   "content_hash": "c7911872f09b6a3f",
+   "published": "2025-06-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Fractures - MedlinePlus",
+   "url": "https://medlineplus.gov/fractures.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8446,
+   "content_hash": "2a3e9abbbcff1567",
+   "published": "2024-05-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Broken leg - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/b/article/brokenleg",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5818,
+   "content_hash": "15eecbfa5cd5cc1a",
+   "published": "2025-07-15",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Leg Injuries and Disorders - MedlinePlus",
+   "url": "https://medlineplus.gov/leginjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7590,
+   "content_hash": "017c2488a0786522",
+   "published": "2024-09-30",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A fracture means a bone has broken.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A broken leg often follows a serious accident, for example a road crash.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fractures can be serious, so anyone who thinks they have one should get medical care quickly.",
+    "src": [
+     "S2",
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fractures are among the common injuries that affect the legs.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The legs are built from bones, muscles, blood vessels and other connective tissue, and are needed to stand and move.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low bone density and osteoporosis weaken bones and make a break much more likely.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A fracture may go partly or completely through the bone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In an open (compound) fracture the bone breaks through the skin; in a closed fracture it does not.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fractures are also described by the direction or shape of the break.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A stress fracture is a small crack or break in a bone, often linked to overuse.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Car accidents can break bones.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Falls can cause fractures.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sports injuries can cause fractures.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress fractures usually come from repeating the same activity, such as running.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Weak bones from osteoporosis or low bone density raise the chance of a fracture.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Looking after bone health is especially important for women after menopause, to help prevent osteoporosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy running without enough rest raises the chance of a leg fracture.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A broken leg is usually painful, and the pain may be intense.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling and bruising around the injury are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The injured leg may be hard to move.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The leg may look out of shape, such as bent, twisted or shorter than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The broken ends of the bone may make a grating noise when they rub.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In a severe break there may be a wound with bone sticking out.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The injured area may be tender.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is not always easy to tell whether a bone is broken.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stress fracture may show up as leg pain that has built up over some weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms differ depending on which bone is broken.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "After an injury, a leg that is twisted or bent needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bone sticking out of the leg is an emergency.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bad cut or wound on the injured leg needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold, sweaty skin or a fast or weak pulse after a leg injury is an emergency sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing, or fast shallow breaths, after the injury needs emergency help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pale, blue, grey or blotchy skin, lips or tongue after the injury is an emergency sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health provider examines the injured part and asks how the injury happened.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An X-ray is usually needed to see whether the bone is broken.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other imaging tests may be used as well as X-ray.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of break and how severe it is.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cast is used to stop the bone moving and hold it in place while it heals.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A splint may be used instead of a cast.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some breaks need surgery to fix the bone with metal plates, screws, rods or pins.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Traction with a weight and pulley may be used to pull the bone into place, often for a broken thigh bone in small children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stress fracture is treated by resting from the activity that caused it, using crutches or a padded boot to take weight off.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "While waiting for medical help, do not move the leg or stand on it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "While waiting for help, do not raise the injured leg.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Padding such as a blanket or clothing around the leg can support it until help arrives.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding can be controlled by pressing on the wound with a clean cloth or dressing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A painkiller such as paracetamol can help ease pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is best not to eat or drink while waiting, in case surgery is needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Getting enough calcium and vitamin D helps keep bones strong.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A healthy diet with enough protein supports bones.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular weight-bearing activity, such as walking or dancing, helps keep bones strong.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Falls can be made less likely with good lighting on stairs and in rooms and non-slip mats.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removing tripping hazards at home and taking care on wet ground help prevent falls.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strength and balance exercises help prevent falls.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Suitable footwear helps prevent injury.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Protective equipment during sport can lower fracture risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating low bone density or osteoporosis, when needed, lowers fracture risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Stiffness of the leg can remain after the cast comes off.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A broken leg commonly takes about 6 to 12 weeks to heal, and sometimes longer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Follow-up visits are usual to check healing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Physiotherapy may be needed for several months after the cast is removed to reduce stiffness and rebuild strength.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ask the doctor before going back to contact sports or other activities that strain the leg.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Resting and raising the leg when possible during recovery can ease pain and help healing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gently moving the toes while in a cast helps ease stiff muscles.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A plaster cast should be kept dry.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nothing should be pushed under the cast to scratch the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy carrying and too much movement of the leg should be avoided while it heals.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "How long a cast stays on depends on the fracture and the bone, and is often several weeks.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical advice soon after a leg injury if pain, swelling or bruising is severe or getting worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get advice if it hurts to put weight on the injured leg or it is very stiff or hard to move.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "During recovery, get advice if pain gets worse or you feel feverish or shivery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Numbness, burning, swelling, or a blue or white colour in the leg, foot or toes during recovery needs prompt advice.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get advice if the cast rubs or feels too tight or too loose.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bad smell or wetness under the cast should be checked.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does a broken leg take to heal?",
+   "claim": "Usually about 6 to 12 weeks, sometimes longer.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can I tell if my leg is broken?",
+   "claim": "Pain, swelling, bruising, trouble moving it or an odd shape suggest a break, but an X-ray is usually needed to be sure.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Will I need surgery?",
+   "claim": "Only some breaks do; many are held in a cast.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What should I do while waiting for help?",
+   "claim": "Keep the leg still, do not stand on it, support it with padding and press on any bleeding wound.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information.",
+  "No detail on complications such as infection or poor healing.",
+  "No detail on differences between thigh bone and shin bone fractures."
+ ],
+ "aliases": [
+  "fractured leg",
+  "leg fracture"
+ ],
+ "stats": {
+  "claims": 74,
+  "multi_source": 57
+ }
+}

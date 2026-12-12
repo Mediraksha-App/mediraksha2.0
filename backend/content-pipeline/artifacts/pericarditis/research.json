@@ -1,0 +1,580 @@
+{
+  "slug": "pericarditis",
+  "name": "Pericarditis",
+  "category": "cardiovascular",
+  "researched_at": "2026-12-12T05:42:36.471Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Pericarditis",
+      "url": "https://www.nhs.uk/conditions/pericarditis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3214,
+      "content_hash": "2b88c0cfe337428d",
+      "published": "2023-07-17",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Pericardial Disorders",
+      "url": "https://medlineplus.gov/pericardialdisorders.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 4984,
+      "content_hash": "fc6371fa6871f982",
+      "published": "2025-12-27",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Heart Inflammation - Pericarditis",
+      "url": "https://www.nhlbi.nih.gov/health/heart-inflammation/pericarditis",
+      "org": "National Institutes of Health (NIH)",
+      "host": "nhlbi.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5481,
+      "content_hash": "ff9fcf49779723a0",
+      "published": "2023-10-10",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Symptoms and Diagnosis of Pericarditis",
+      "url": "https://www.heart.org/en/health-topics/pericarditis/symptoms-and-diagnosis-of-pericarditis",
+      "org": "heart.org",
+      "host": "heart.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 13760,
+      "content_hash": "7531c95937f3cfda",
+      "published": "2026-06-01",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Pericarditis is inflammation of the pericardium, the sac that surrounds the heart.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It usually causes chest pain, and chest pain needs medical attention.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It is usually not serious but can sometimes cause serious problems.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "The pericardium holds the heart in place and helps it work properly.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "The pericardium holds a small amount of fluid that cushions the heart.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "When the sac is inflamed, its two layers can rub against each other.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Fluid can build up around the heart, which is called a pericardial effusion.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Pericarditis that starts suddenly and lasts a short time is called acute.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Long-lasting pericarditis is called chronic.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "There are also subacute and recurrent forms.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "The exact cause is hard to confirm, but it is usually a viral infection such as a cold or flu.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "It can follow a viral infection or a respiratory illness.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Other infections can cause it.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A heart attack or chest injury can lead to it.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Heart surgery, other medical conditions and certain medicines can also cause it.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "A recent cold or flu-like illness can come before pericarditis.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Recent heart surgery or injury can raise the risk.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Chest pain is the main symptom.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The pain often feels sharp or stabbing.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The pain often worsens with breathing in deeply, coughing or lying down.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The pain often eases when sitting up and leaning forward.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The pain may spread to the shoulders, neck, arms or tummy.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The pain may start suddenly and is often felt in the middle or left side of the chest.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Swallowing can make the pain worse.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Fever is common, and some feel hot, cold or shivery.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A cough may occur.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Difficulty breathing or shortness of breath can occur.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A fast heartbeat can occur.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Palpitations, weakness and difficulty swallowing may occur.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Painful joints may occur.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Chronic pericarditis often causes tiredness, cough and shortness of breath, sometimes without chest pain.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Severe chronic cases can cause swelling of the tummy, legs, ankles and feet.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Chest pain can be a heart attack, so get emergency help right away.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Get emergency help for severe shortness of breath or symptoms that are getting worse.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Get emergency help for sudden chest pain that spreads to the arms, back, neck or jaw, or makes the chest feel tight or heavy.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Sudden chest pain that started with shortness of breath, sweating or feeling sick, or lasts more than 15 minutes, needs emergency care.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Do not drive yourself to the hospital if you may be having a heart attack.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "The doctor listens to the heart with a stethoscope for a rubbing sound.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Heart tests and imaging help make the diagnosis.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Blood tests check for inflammation and help find the cause.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "An ECG records the heart's electrical activity and is painless.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A chest X-ray may be done.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "An echocardiogram, an ultrasound of the heart, can show fluid around the heart.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A CT or MRI scan of the heart may be used.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "The doctor asks about recent infections, heart attack, chest injury and other conditions.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "More tests may be needed to find the cause.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Treatment depends on the cause.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Anti-inflammatory painkillers such as ibuprofen may be given to ease symptoms.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Colchicine may be used if anti-inflammatory medicines do not work or pericarditis keeps coming back.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Steroids may be used if colchicine does not work.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Antibiotics are used if bacteria are the cause.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Sitting up or leaning forward can help ease the pain.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Most people feel better within a few weeks.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Since it often follows a viral infection such as a cold or flu, the cause is often an ordinary virus.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Cardiac tamponade happens when so much fluid builds up that the heart cannot pump properly.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Cardiac tamponade can be life-threatening.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Constrictive pericarditis is a rare condition in which scar tissue makes the sac stiff and squeezes the heart.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Tamponade can cause a dangerous drop in blood pressure.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Pericarditis can come back or last a long time.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Medicine response can be checked with blood tests.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A family doctor often treats it, and a heart specialist may also be involved.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Seek medical help for any chest pain.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sharp or stabbing chest pain that worsens with breathing, swallowing, coughing or lying down needs urgent medical attention.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is every chest pain pericarditis?",
+      "claim": "No, chest pain can be a heart attack, so get help right away.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "How long does it take to feel better?",
+      "claim": "Most people feel better within a few weeks.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "What causes it?",
+      "claim": "It is often a viral infection, but the exact cause can be hard to confirm.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Can it be serious?",
+      "claim": "Yes, fluid build-up can stop the heart from pumping properly.",
+      "src": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "How urgently to get help",
+      "detail": "One page advises an urgent doctor visit for sharp positional chest pain, while others advise calling emergency services for any chest pain.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "gaps": [
+    "No clear prevention advice is given.",
+    "No information specific to India."
+  ],
+  "aliases": [
+    "Inflammation of the sac around the heart"
+  ],
+  "stats": {
+    "claims": 63,
+    "multi_source": 32
+  }
+}

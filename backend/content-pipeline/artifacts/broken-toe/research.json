@@ -1,0 +1,592 @@
+{
+ "slug": "broken-toe",
+ "name": "Broken toe",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:20:04.004Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Broken toe",
+   "url": "https://www.nhs.uk/conditions/broken-toe/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3660,
+   "content_hash": "42886606382d4faa",
+   "published": "06 March 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt1\"&gt;Toe&lt;/span&gt; Injuries and Disorders",
+   "url": "https://medlineplus.gov/toeinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6029,
+   "content_hash": "66630e266b54debc",
+   "published": "26 August 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Toe fracture - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toe_fracture",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 26920,
+   "content_hash": "53ab2180ed8f6500",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Toe injuries - University Hospitals Plymouth NHS",
+   "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-toe-injuries-6037/",
+   "org": "NHS (UK National Health Service)",
+   "host": "plymouthhospitals.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5068,
+   "content_hash": "631c1269c035a877",
+   "published": "February 2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A broken toe is a crack or break in one of the small bones of a toe.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most broken toes do not need hospital treatment and can be cared for at home.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Toe breaks are among the most common broken bones.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The toes, especially the big toe, help with balance and walking.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The big toe carries more weight, so a break there is more likely to cause problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A crushing injury or a bent joint can produce different patterns of break.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A break may leave the bone ends in line or shifted out of place.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A break may be closed, or open with a wound.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some breaks run into the joint surface.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other toe injuries include sprains and dislocations.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Stubbing a toe is a common cause.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dropping something heavy on the foot is another common cause.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sports and running can injure toes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Less often, a joint bent too far or a sudden rise in activity causes a break.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Hitting furniture barefoot at night is a typical way to break a toe.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shoes that are too loose or too tight can cause general toe problems; the page does not say they raise the risk of breaking a toe.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The injured toe is usually painful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling is common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bruising or a change in skin colour is common, and can be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Walking may be difficult or painful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The toe may feel stiff or be tender when pressed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The toe may point the wrong way or sit out of line.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood can collect under the toenail, which may turn black and sometimes come off.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A toe that points out at an odd angle needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A bone sticking out of the toe needs emergency care at A&E.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Numbness or tingling in the toe or foot needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A suspected break of the big toe should be checked at hospital.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child with a hurt or broken toe should be taken to hospital or urgent care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Crush injuries with open wounds can damage blood flow and need urgent treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest pain or breathlessness after an injury that limits walking needs emergency help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bad cut or wound after a toe injury, or severe toe pain, needs an urgent GP appointment or NHS 111.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor examines the toe and compares it with the same toe on the other foot.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It may be unclear whether the toe is broken or only bruised, and care is usually the same for both.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An X-ray is often not needed because it usually does not change treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An X-ray may be done if healing is not going well or further treatment may be needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Resting the foot and keeping it raised helps while it is swollen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ice wrapped in a cloth helps pain and swelling in the first few days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ice should not be placed directly on the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Simple painkillers such as paracetamol or anti-inflammatory medicines can ease pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise which painkiller suits you.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A sore small toe can be taped to the toe beside it for support.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Soft padding such as gauze goes between the two toes before taping.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not tape the toe if it is at an odd angle or if the big toe is hurt.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Taping is not advised for people with diabetes or poor blood flow in the legs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wide, flat shoes with a stiff sole are helpful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tight or pointed shoes should be avoided.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A toe that is out of line may need a doctor to put it back into place.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some cases need a boot, a cast or surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Broken big toes may be treated with a walking boot or a walking cast.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is rarely needed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "A bone that heals crooked can cause long lasting pain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A break into a joint can lead to arthritis later.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Open wounds can lead to bone infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Foot injuries can be more serious in people with diabetes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blood clot in a leg vein is a rare risk after an injury that limits movement.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Healing usually takes about four to six weeks and can take longer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain often lasts around three weeks, with full recovery taking longer.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sport should be avoided for some weeks, until the pain eases.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid long periods of walking or standing in the first few days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A walking stick or crutches may help for a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Activity can be increased slowly as the toe heals.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if pain and swelling have not started to ease after about five days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if walking still hurts after six weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with diabetes who injure a toe should see a doctor.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for severe pain or a bad cut.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor immediately if a calf becomes increasingly tender, red and hot; pain or swelling of one calf or thigh, with warm or red skin, can be a blood clot (deep vein thrombosis).",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How do I know if my toe is broken?",
+   "claim": "It can be hard to tell a break from a bruise, and treatment is usually similar.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Do I need an X-ray?",
+   "claim": "An X-ray is often not needed.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does healing take?",
+   "claim": "Healing usually takes about four to six weeks and sometimes longer.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "When should I go to hospital?",
+   "claim": "An odd angle, exposed bone, numbness or a big toe injury need hospital care.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Duration of avoiding sport",
+   "detail": "One page advises about six weeks, another about three weeks or until pain eases.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Healing time",
+   "detail": "Sources give four to six weeks, with some noting up to eight weeks or several months.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives clear prevention advice.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Toe fracture"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 33
+ }
+}

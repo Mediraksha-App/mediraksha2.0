@@ -1,0 +1,647 @@
+{
+ "slug": "roseola",
+ "name": "Roseola",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:59:58.075Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Roseola",
+   "url": "https://www.nhs.uk/conditions/roseola/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-09-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4736,
+   "content_hash": "981b9a077eb9a769",
+   "published": "2026-09-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Viral Infections",
+   "url": "https://medlineplus.gov/viralinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2023-11-07T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9131,
+   "content_hash": "021e9ad3e7380931",
+   "published": "2023-11-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Viral exanthems (Primary Care Dermatology Society)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/viral-exanthems",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": "2021-12-13T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 27763,
+   "content_hash": "93aef428e1a391bb",
+   "published": "2021-12-14",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Human Herpesvirus 6: An Emerging Pathogen (CDC Emerging Infectious Diseases)",
+   "url": "https://wwwnc.cdc.gov/eid/article/5/3/99-0306_article",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "wwwnc.cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "7d22158bc71c2366",
+   "published": "1999-06",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Roseola is a very common infection that mainly affects babies and toddlers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually causes a high temperature followed by a rash.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is usually mild and clears without lasting problems.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually affects children under 3 years old.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also called sixth disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Primary infection usually happens in the first 3 years of life, most often in the first year.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It is caused by human herpesvirus 6 or human herpesvirus 7.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus can spread through droplets from the nose and mouth or through saliva.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus stays in the body in a resting state after the illness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can spread even from people who have no symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The time from catching the virus to illness is about 10 to 15 days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child is thought to be most infectious while the temperature is high.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may be infectious even before the fever begins.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viruses invade living cells and use them to make copies of themselves.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "HHV-6B is the main cause of the classic illness, with HHV-7 causing it less often.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus multiplies in the salivary glands and is released in saliva.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "HHV-7 infection tends to happen at a somewhat later age than HHV-6B infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection passing to the baby in the womb appears to be very uncommon.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Roseola is a viral infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Young age is the main risk factor.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A weakened immune system can make the illness serious.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A sudden high temperature is often the first sign.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early symptoms can include sore throat, runny nose and cough.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Loss of appetite can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The eyelids may be swollen.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Glands in the neck may be swollen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child may have tummy upset such as pain or diarrhoea.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The fever stage usually lasts several days, about 3 to 7.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rash appears as the fever settles.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The rash is made of small pink or pinkish-red spots and flat patches, sometimes slightly raised.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The rash starts on the chest, tummy and back, then spreads to the neck and arms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash may be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash is not usually itchy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash usually fades within about 2 days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some children catch the virus with few or no symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The infection may also cause ear, stomach or breathing symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seizures can accompany the infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Blue, grey, pale or blotchy skin, lips or tongue is an emergency; on darker skin check palms and soles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when a glass is rolled over it is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing, grunting, the tummy sucking in under the ribs, breathlessness or very fast breathing is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A weak, high-pitched cry unlike the usual cry is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not responding as usual or losing interest in feeding or normal activities is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being sleepier than normal or hard to wake is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A seizure in a child with no previous seizures needs immediate medical attention.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An unexpected seizure in a baby or young child is an emergency: call emergency services or go to A&E.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis is usually made from the pattern of fever followed by rash.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most children can be cared for at home.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no special cure; care aims to ease symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Give plenty of fluids.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Let the child rest if they feel unwell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children's paracetamol can be used if a high temperature makes the child uncomfortable, following the label.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children's ibuprofen is another option but is not suitable for some children, including very young babies and children with asthma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Paracetamol should not be given to babies under 2 months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ibuprofen should not be given to babies under 3 months or under 5 kg.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not give aspirin to anyone under 16.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not combine paracetamol and ibuprofen unless a doctor advises it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not overdress or over-cover a feverish child.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics do not work against viral infections.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Regular handwashing can help limit the spread of viruses.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep the child at home while they have a high temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Once the fever has passed and the child feels well, they can return to nursery even if the rash remains.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Some children have a fever seizure when the temperature rises suddenly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "During a febrile seizure a child may become stiff and twitch or jerk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Febrile seizures usually last 2 to 3 minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They are unlikely to cause lasting harm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Serious complications such as inflammation of the brain are rare.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus can become active again in people with weakened immunity.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Complications of the first infection are uncommon and rarely fatal.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In rare cases the virus affects the brain and nervous system.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The illness usually passes within about a week.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most children recover fully.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent advice for a baby under 3 months with a temperature of 38C or higher.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for a baby aged 3 to 6 months with a temperature of 39C or higher.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you think a young baby has a high temperature even without a reading.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if the high temperature lasts 5 days or longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if the child refuses fluids or feeds.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if the child is not their usual self and you are worried.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if paracetamol or ibuprofen does not bring the temperature down.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for signs of dehydration such as fewer wet nappies, sunken eyes or no tears.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone with a weakened immune system who has been in contact with roseola should speak to a doctor.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can roseola be treated at home?",
+   "claim": "Usually yes, with rest, fluids and fever relief.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can my child go to nursery with the rash?",
+   "claim": "Yes, once the fever has gone and they feel well.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Does the rash itch?",
+   "claim": "It is not usually itchy.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "length of fever",
+   "detail": "One source says symptoms last 3 to 7 days before the rash and another says about 3 days of high fever.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information is not covered."
+ ],
+ "aliases": [
+  "roseola infantum",
+  "exanthema subitum",
+  "sixth disease",
+  "three-day fever"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 20
+ }
+}

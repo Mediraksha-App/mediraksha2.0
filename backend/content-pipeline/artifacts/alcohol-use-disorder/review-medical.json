@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Fever in severe withdrawal is placed below the emergency list as needing 'prompt medical care', which reads as less urgent than the other severe signs.",
+   "fix": "Add fever to the emergency list."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'not simply a bad habit' goes slightly beyond the note that it is a disease.",
+   "fix": "Optional: say only that it is a health condition."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes and withdrawal dangers are clearly stated; only minor wording points.",
+ "reviewed_at": "2026-12-12T04:14:37.273Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

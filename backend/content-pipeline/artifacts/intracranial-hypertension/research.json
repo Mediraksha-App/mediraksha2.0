@@ -1,0 +1,615 @@
+{
+ "slug": "intracranial-hypertension",
+ "name": "Intracranial Hypertension",
+ "category": "neurological",
+ "researched_at": "2026-12-12T03:58:51.518Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Intracranial hypertension",
+   "url": "https://www.nhs.uk/conditions/intracranial-hypertension/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5583,
+   "content_hash": "bc986ee362b90f1e",
+   "published": "28 March 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Brain Diseases",
+   "url": "https://medlineplus.gov/braindiseases.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8911,
+   "content_hash": "0526fc6e43b616a4",
+   "published": "February 9, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Idiopathic Intracranial Hypertension - National Eye Institute",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/idiopathic-intracranial-hypertension",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6489,
+   "content_hash": "32c5bebf6ebef8a0",
+   "published": "November 27, 2024",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Idiopathic intracranial hypertension - GARD",
+   "url": "https://rarediseases.info.nih.gov/diseases/4561/benign-intracranial-hypertension",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19204,
+   "content_hash": "983f38c6141c196a",
+   "published": "December 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Intracranial hypertension means high pressure around the brain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Idiopathic intracranial hypertension is the form where no cause can be found.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Idiopathic intracranial hypertension is rare.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It has been called pseudotumor cerebri, or false tumour, because symptoms can look like a brain tumour when there is none.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect eyesight.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Too much cerebrospinal fluid, the fluid around the brain and spinal cord, or poor absorption of it, is thought to raise the pressure.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The raised pressure presses on the brain and on the optic nerve at the back of the eye.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pressure can cause swelling of the optic nerve.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Raised pressure with no known cause is called idiopathic, and pressure with a known cause is called secondary.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden (acute) raised pressure usually follows a head injury or stroke.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term (chronic) raised pressure can come from a health problem such as a brain tumour or a blood clot, or from certain medicines.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause of idiopathic intracranial hypertension is not known.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Secondary raised pressure can follow a serious head injury or stroke.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A ruptured brain aneurysm can cause sudden raised pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Brain tumours can cause raised pressure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain infections or abscess, such as meningitis or encephalitis, can cause raised pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Raised pressure can be a complication of conditions such as high blood pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause raised pressure.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It mainly affects women of younger and middle adult age.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese raises the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recent weight gain raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About 19 out of 20 people with it are women.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some hormone conditions, such as underactive parathyroid glands or Addison's disease, have been linked with it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some medicines, including certain antibiotics, lithium and thyroid medicines, have been linked with it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High vitamin A levels have been linked with it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Iron deficiency anaemia and lupus have been linked with it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Headache is a common symptom.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The headache is often throbbing and may be worse in the morning or with coughing or straining.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vision may go dark or be lost for a short time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blurred or changed vision can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Double vision can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People may hear sounds in the ears or head, such as a pulsing noise or ringing.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling sick or vomiting can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bright light may hurt the eyes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blind spots and loss of side vision can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neck, shoulder or back pain or stiffness can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleepiness, irritability or confusion can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Balance or coordination problems, numbness or weakness can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Memory problems and eye pain may occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms may be mild or severe.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Seek emergency care if symptoms start quickly, such as a sudden severe headache, vision change, confusion or weakness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek emergency care if these symptoms follow a recent head injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek emergency care if these symptoms come with a high temperature or feeling unwell.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An eye examination checks the back of the eye and the eyesight.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A visual field test checks side vision.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A nervous system examination checks things such as strength, reflexes and balance.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT or MRI scan of the brain is used.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture, also called a spinal tap, checks the fluid and its pressure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The idiopathic form is diagnosed when pressure is raised and no other cause is found.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A neurologist, a brain and nerve specialist, may be involved.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Losing weight helps people who are overweight and is often a first step.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines can reduce how much cerebrospinal fluid the body makes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Water-removing medicines (diuretics) may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A short course of steroid medicine may be used for headache and to protect vision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may stop a medicine that could be causing the symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be considered if other treatments do not work.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shunt surgery places a thin tube to drain extra fluid to another part of the body.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Another operation opens the covering around the optic nerve to relieve pressure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Operations can help but carry a risk of serious complications.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment for the secondary forms depends on the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For most people, symptoms improve with treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "It can cause loss of vision.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is usually not life-threatening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can be a lifelong problem.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment can lower the risk of losing sight.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Report any change in vision to a doctor straight away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care from several specialists working together can help with rare conditions.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Patient organisations can offer support and information.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor or eye specialist if you notice changes in your vision.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have headaches with vision problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it a brain tumour?",
+   "claim": "No, though symptoms can look similar.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it affect my eyesight?",
+   "claim": "Yes, it can cause vision loss.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does weight loss help?",
+   "claim": "It helps people who are overweight.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "typical age",
+   "detail": "S1 says it mainly affects women in their 20s and 30s; S3 says women aged 20 to 50.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No prevention measures are described.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "idiopathic intracranial hypertension",
+  "IIH",
+  "pseudotumor cerebri",
+  "benign intracranial hypertension"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 41
+ }
+}

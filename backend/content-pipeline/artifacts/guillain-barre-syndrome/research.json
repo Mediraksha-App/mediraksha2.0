@@ -1,0 +1,642 @@
+{
+ "slug": "guillain-barre-syndrome",
+ "name": "Guillain-Barre syndrome",
+ "category": "neurological",
+ "researched_at": "2026-12-12T05:19:18.106Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Guillain-Barré syndrome",
+   "url": "https://www.nhs.uk/conditions/guillain-barre-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6093,
+   "content_hash": "93e7edd00be31f45",
+   "published": "2024-08-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Guillain-Barre Syndrome",
+   "url": "https://medlineplus.gov/guillainbarresyndrome.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5005,
+   "content_hash": "ed89a4e93a17043e",
+   "published": "2024-08-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Guillain-Barre syndrome (GARD, NIH)",
+   "url": "https://rarediseases.info.nih.gov/diseases/6554/guillain-barre-syndrome",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19178,
+   "content_hash": "5c349716b6a5b84c",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Guillain-Barre syndrome is a rare disorder that affects the nerves.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a serious illness that can put life at risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The body's own immune system attacks the peripheral nerves.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It needs urgent treatment in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people recover from it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The peripheral nerves link the brain and spinal cord to the rest of the body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When these nerves are damaged, signals cannot travel well and muscles respond poorly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In this illness the immune system turns against the nerves instead of only fighting germs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The attack can hit axons, the long parts of nerve cells that carry impulses.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nerves that control movement, nerves that carry feeling, or both can be affected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The illness usually has a worsening phase, then a level phase, then a recovery phase.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The worsening phase can last up to four weeks, with the worst point usually at one to two weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The level phase, when symptoms stay steady, can last weeks or months.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The commonest form damages myelin, the coating around nerve fibres, and is called AIDP.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In two other forms, AMAN and AMSAN, the axons themselves are damaged.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "AMAN damages only movement nerves, while AMSAN damages feeling nerves as well.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Miller Fisher syndrome is a form that involves nerves of the head and neck.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Miller Fisher syndrome causes weak eye muscles, poor balance and coordination, and lost reflexes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is thought to result from a problem with the immune system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It often begins after an infection with bacteria or a virus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually starts within a few weeks of an infection such as flu or a stomach bug.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery or a vaccination sometimes sets it off.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Very rarely, it has followed the RSV vaccine in older adults.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The illness can affect people of any age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is seen more often in adults and in males.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people with the illness had an infection before it began.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Muscle weakness is a main feature.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness often starts in the legs and can spread to the upper body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tingling, numbness or pins and needles may occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain can occur, such as sharp or shooting nerve pain in the legs or back.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be trouble swallowing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing can be affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The face may droop and speaking can become hard.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye problems such as double vision can happen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people become paralysed or nearly paralysed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heartbeat can be affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood pressure may swing and the heart rhythm may become irregular.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damage to feeling nerves can stop a person sensing where their limbs are.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually worsen over the first two to four weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually worsen over weeks and then become steady.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get emergency help if the muscles of the face are affected, for example one side droops.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help for trouble swallowing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help if one or both arms cannot be lifted.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help for trouble speaking, such as slurred words.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These same signs can be caused by a stroke, so they need urgent medical attention.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; get someone to take you or call an ambulance.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The illness can be hard to diagnose, and nerve tests are used to look for it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A spinal tap, where fluid is taken from the lower back, may be done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor checks reflexes and looks for numbness or weak muscles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A nerve specialist, called a neurologist, is usually involved.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests and a breathing test called spirometry may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scans of the brain or spine may be used.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment starts in hospital straight away once the illness is diagnosed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The main treatment calms the immune attack on the nerves, using immunoglobulin into a vein or plasma exchange.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment can help symptoms and may include medicines or plasma exchange.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Care also includes easing symptoms and watching the person closely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A breathing machine may be needed if breathing becomes very weak.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines and compression stockings may be used to lower the risk of leg clots when a person cannot walk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines for nerve pain may be given.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A hospital stay often lasts several weeks, and some people stay for months.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Some people are left with tingling in the hands and feet or nerve pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-lasting tiredness can follow.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle weakness or muscle pain may persist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people cannot walk without help afterwards.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anxiety and depression can follow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood clots in the deep veins are a risk when a person cannot walk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people never recover fully.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery can take from weeks to years.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people can walk within six months and recover within a year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can ease stiff muscles and help with movement.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Occupational therapy can help with daily tasks and going back to work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor checks the person every few months after recovery and then once a year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people become unwell again and need more treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The illness cannot always be cured, and the risk of death is higher in older people or after severe illness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking therapy can help with the effect on mental health.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor urgently if you think you may have this illness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact your specialist at once if long-term symptoms are getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact your specialist at once if symptoms return after you have recovered.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is Guillain-Barre syndrome curable?",
+   "claim": "Most people recover, but it cannot always be cured.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What causes it?",
+   "claim": "The exact cause is unknown; it often follows an infection.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does recovery take?",
+   "claim": "It can take weeks to years, and many recover within a year.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What are the types?",
+   "claim": "AIDP, AMAN, AMSAN and Miller Fisher syndrome are forms of it.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "Some people become unwell again and need more treatment.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "how symptoms progress",
+   "detail": "One page says symptoms usually worsen over the first 2 to 4 weeks, and the other says over weeks before stabilising.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "prevention",
+  "India-specific information"
+ ],
+ "aliases": [
+  "acute inflammatory polyneuropathy",
+  "Landry-Guillain-Barre syndrome"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 24
+ }
+}

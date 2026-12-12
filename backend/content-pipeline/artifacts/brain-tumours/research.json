@@ -1,0 +1,714 @@
+{
+ "slug": "brain-tumours",
+ "name": "Brain tumours",
+ "category": "cancer",
+ "researched_at": "2026-12-12T04:07:24.831Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Brain tumours",
+   "url": "https://www.nhs.uk/conditions/brain-tumours/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5732,
+   "content_hash": "f01d0661815f8426",
+   "published": "2023-06-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Brain and Spinal Cord Tumors (NINDS)",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/brain-and-spinal-cord-tumors",
+   "org": "National Institutes of Health (NIH)",
+   "host": "ninds.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 25587,
+   "content_hash": "2d0a55db69546df6",
+   "published": "2026-03-13",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Adult Central Nervous System Tumors Treatment (PDQ) - Patient Version (NCI)",
+   "url": "https://www.cancer.gov/types/brain/patient/adult-brain-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "b4ce70ca87626086",
+   "published": null,
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A brain tumour is an abnormal, uncontrolled growth of cells in the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain tumours may be non-cancerous or cancerous.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A tumour can affect anyone, including children.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "They are more common in older adults.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A tumour can press on or damage healthy tissue and stop part of the brain working properly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A tumour can block the flow of fluid around the brain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changes in genes that control cell growth let tumour cells multiply.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary tumours start in the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary or metastatic tumours spread to the brain from elsewhere in the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary tumours are more common than primary ones.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Up to half of secondary brain tumours come from lung cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tumours are graded by how fast they grow and how likely they are to return.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low grades grow slowly and high grades grow quickly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Non-cancerous tumours usually grow slowly and rarely spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancerous tumours can grow into nearby tissue.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gliomas, which grow from support cells, are a common type.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There are more than 120 types of brain and spinal cord tumours.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Meningiomas grow from the coverings of the brain and are usually slow growing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medulloblastomas occur mostly in children or young adults.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause of most brain tumours is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Risk rises with age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to radiation raises the risk for a small number of people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some inherited conditions raise the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neurofibromatosis is one such condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tuberous sclerosis is one such condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Von Hippel-Lindau disease can raise the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact with certain chemicals may raise the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Immune system problems may raise the risk of some types.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms depend on where the tumour is and how big it is.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some tumours cause no symptoms at first.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headaches may get worse over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Morning headache or headache that eases after being sick can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nausea and vomiting can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drowsiness or unusual sleepiness can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Memory or thinking problems can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changes in personality or behaviour can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness, sometimes down one side, can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vision problems can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speech problems can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing problems can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of balance or trouble walking can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trouble swallowing or loss of smell can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies may have a quickly growing head or a swollen soft spot.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A first seizure in an adult without a known cause can be a warning sign.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Back pain with loss of feeling or muscle control in the limbs, difficulty walking, or bladder or bowel problems can be signs of a spinal cord tumour. The source does not state urgency; emergency care is advised as a safety precaution because these can signal pressure on the spinal cord.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor takes a history and examines the nervous system.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Referral to a brain and nerve specialist may be needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Brain scans such as MRI or CT are used.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "MRI is considered the best imaging test.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy, which takes a small tissue sample, is often used to confirm the type and grade.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some tumours cannot safely be biopsied and are treated based on scans.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A vision field test may be done.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lumbar puncture, blood tests or brain wave tests may also help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type, grade, size and place of the tumour.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person's age and general health also affect the choice.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery is often the first treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The surgeon aims to remove as much as is safe.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not always possible to remove all of a tumour.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiotherapy may be used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chemotherapy may be used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Targeted medicines may be used for some tumours.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some slow growing tumours that cause no problems are only watched.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroids can reduce swelling around a tumour.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anti-seizure medicines can control seizures.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painkillers may be used for headaches.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Supportive care eases the problems caused by the disease or its treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clinical trials may be an option.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiation and other treatments can cause side effects.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A team of specialists plans the care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A second opinion from a specialist centre can help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Brain tumours can come back after treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiation in very young children can affect learning and growth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiation can have late effects months or years later.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular follow-up appointments and scans are used to check for return.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outlook depends on tumour type, place, treatment and general health.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment of a non-cancerous tumour is often successful and full recovery is possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In UK figures about 17 in 100 people with a cancerous brain tumour live five years or more.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some complementary therapies or supplements can be harmful during treatment, so discuss them with the care team.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need medicine for anxiety or low mood after diagnosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about headaches that are new, different or getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for symptoms such as seizures, vision changes or new weakness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Are all brain tumours cancer?",
+   "claim": "No, some are non-cancerous and some are cancerous.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the most common symptom?",
+   "claim": "Headache is a common symptom but has many other causes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can they be treated?",
+   "claim": "Yes, options include surgery, radiotherapy and medicines, depending on the tumour.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "need for treatment",
+   "detail": "One page says both benign and malignant tumours cause symptoms and need treatment; another says some benign tumours only need monitoring.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No proven prevention is described.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "brain tumor"
+ ],
+ "stats": {
+  "claims": 83,
+  "multi_source": 62
+ }
+}

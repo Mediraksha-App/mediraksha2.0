@@ -1,0 +1,57 @@
+{
+ "pass": true,
+ "flags": [],
+ "warnings": [
+  "non-authoritative reference host(s): en.wikipedia.org",
+  "Images: none used in this article, so no image licences are involved.",
+  "Clinical accuracy still requires sign-off by a qualified clinician (this check is not legal or medical certification).",
+  "3 source conflict(s) recorded; a reviewer should confirm how the article words them.",
+  "evidence gaps noted by research: No page gives India-specific information.; No page describes a proven way to prevent colic."
+ ],
+ "similarity": [
+  {
+   "source": "S1",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0.004,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 4
+  },
+  {
+   "source": "S2",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S3",
+   "org": "Wikipedia",
+   "overlap_6gram": 0.001,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 1
+  },
+  {
+   "source": "S4",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0.001,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 1
+  }
+ ],
+ "max_overlap": 0.004,
+ "references_checked": 3,
+ "authoritative_references": 2,
+ "sources_cited": [
+  "S1",
+  "S3",
+  "S4"
+ ],
+ "orgs": [
+  "NHS (UK National Health Service)",
+  "MedlinePlus (U.S. National Library of Medicine)",
+  "Wikipedia"
+ ],
+ "images": "none",
+ "disclaimer_note": "Automated similarity and compliance screening only. It is not a legal opinion or certification.",
+ "checked_at": "2026-12-12T05:07:11.407Z"
+}

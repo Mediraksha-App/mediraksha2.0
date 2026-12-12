@@ -1,0 +1,619 @@
+{
+ "slug": "white-phosphorus-exposure",
+ "name": "White Phosphorus Exposure",
+ "category": "skin",
+ "researched_at": "2026-12-12T04:00:24.395Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "White phosphorus",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/white-phosphorus",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13104,
+   "content_hash": "56616b4b8fc9c1ee",
+   "published": "2026-10-13",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "White phosphorus: systemic agent - CDC NIOSH",
+   "url": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750025.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 29221,
+   "content_hash": "c629020fa5218b8d",
+   "published": "2021-10-20",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "White phosphorus ToxFAQs - ATSDR",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=284&toxid=52",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "wwwn.cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9554,
+   "content_hash": "79a10517c63429f4",
+   "published": null,
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "White phosphorus is a waxy white or yellow solid chemical that may smell like garlic.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It catches fire on its own when it meets oxygen in the air.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It harms people whether it is breathed in, swallowed or touches the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Militaries use it to light up areas, make smokescreens and start fires.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Industry uses it to make other chemicals, including those used in fertilisers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It has been used in fireworks and in pest poisons.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smell should not be relied on to detect it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It dissolves easily in fat, so it can soak through skin into deeper tissue.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can be absorbed through burnt skin and poison the whole body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Burns come from both heat and chemical injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Burning phosphorus gives off thick white irritating smoke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The smoke forms phosphoric acid on moist surfaces such as eyes and airways.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Exposure can happen through the skin, eyes, lungs or by swallowing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Harm can be a local burn or a delayed whole-body poisoning.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Exposure can follow military use of weapons containing white phosphorus.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoke from burning phosphorus can spread through indoor and outdoor air.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Water can become contaminated with it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Rescuers and medical staff can be exposed by particles from an injured person.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People near ignition sources risk particles catching fire again.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term breathing of fumes at work has caused illness.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Skin contact causes very painful deep burns.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Burnt areas may look yellowish.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoke may rise from a wound while particles keep burning.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The burns heal slowly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoke makes the eyes sore and watery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoke can make the eyes sensitive to light and cause spasms of blinking.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Particles can burn and even puncture the cornea, the clear front of the eye.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathing the smoke irritates the throat and airways.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coughing and headache can follow breathing the smoke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fluid can build up in the lungs some time after breathing the smoke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swallowing it can cause burning pain in the throat and belly with strong thirst.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swallowing it can cause nausea, vomiting, diarrhoea and severe stomach pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breath, vomit and stool may smell of garlic after swallowing it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After swallowing it, vomit and stool may glow and can burn skin on contact, which is a hazard to helpers.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Whole-body effects can be delayed for up to a day after exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A symptom-free gap of hours to days can come before serious organ damage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe poisoning can damage the liver and kidneys.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can disturb the heart and cause circulation to collapse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can cause reduced consciousness and coma.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe exposure can cause death.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seizures, confusion and abnormal bleeding can occur in the later stage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart rhythm changes can follow absorption through burns.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Hidden particles may glow under ultraviolet light.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medical teams watch breathing, heart rhythm and blood pressure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A full eye examination is needed after eye exposure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood salts, sugar and oxygen levels are checked after swallowing.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The first priority is to stop the burning.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Move the person away from the source of exposure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Remove contaminated clothing, which can catch fire again.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contaminated items should go into a labelled container, with WHO advising that it be filled with water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Flush or soak affected skin with cool water or saline.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep burnt areas wet, for example with wet cloths, on the way to hospital.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Use cool water, not warm, because warmth can reignite or melt the particles.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Particles should be removed with instruments, never with bare or gloved hands.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Removed particles go into cold water.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oil or grease based ointments should not be used because they may increase absorption.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposed eyes should be rinsed at once with plenty of water or saline.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact lenses should be taken out if this is easy to do.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye injury needs urgent care from an eye specialist.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vomiting should not be forced after swallowing it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no antidote, and care is mainly supportive.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A burns specialist should guide further care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cooling must be balanced against the risk of the person getting too cold.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposed eyes should be rinsed for at least 15 minutes (WHO says 10 to 15 minutes).",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "After rinsing, keep exposed eyes covered with wet compresses so particles do not re-ignite, and avoid direct pressure on the eyeball.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Helpers should avoid touching particles and protect unexposed skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep flames, electrical equipment and smoking away from an exposed person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Emergency responders need full protective suits and breathing equipment at a chemical release.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-term workplace fume exposure can destroy the jaw bone, known as phossy jaw.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term exposure can also cause bronchitis, anaemia and weight loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is not classified as a cause of cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Effects on fertility and unborn babies from long-term exposure are unknown.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Burns are slow to heal and need continuing care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Particles left in tissue can reignite during or after first treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Anyone exposed needs medical attention straight away.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Why is water so important?",
+   "claim": "Cool water keeps particles from burning.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I feel fine and still be in danger?",
+   "claim": "Yes, whole-body effects can be delayed.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is there an antidote?",
+   "claim": "No, care is supportive.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "washing skin",
+   "detail": "S1 advises rinsing with cool water or saline; S2 also describes soap and cold water during decontamination.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information",
+  "S3 is a fact sheet about a different substance (arsenic) and was not used"
+ ],
+ "aliases": [
+  "yellow phosphorus",
+  "phosphorus burns"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 41
+ }
+}

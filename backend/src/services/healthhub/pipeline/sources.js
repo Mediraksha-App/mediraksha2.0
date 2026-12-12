@@ -130,17 +130,19 @@ export const discoverSources = async (name, slug, usedUrls, usedOrgs, need) => {
   return found;
 };
 
-/** Reads up to SETTINGS.maxSources pages. Returns the readable sources (with text) and the ones that failed. */
+/** Reads up to SETTINGS.maxSources pages (more where source-limits.json says so). Returns the readable sources (with text) and the ones that failed. */
 export const gatherSources = async (conditionId, slug, name = slug) => {
   const cands = await candidateSources(conditionId, slug);
   const sources = []; const failed = [];
+  // A few articles need an extra page (e.g. one for emergency signs); everything else keeps the default limit.
+  const limit = Math.max(SETTINGS.maxSources, Number((readJson(PATHS.sourceLimits) || {})[slug]) || 0);
   const add = (c, text) => sources.push({
     id: `S${sources.length + 1}`, title: c.title, url: c.url, org: c.org || orgOf(c.url), host: hostOf(c.url), authoritative: true,
     publication_date: c.publication_date || null, accessed: todayIso(), chars: text.length,
     content_hash: crypto.createHash('sha256').update(text).digest('hex').slice(0, 16), text,
   });
   for (const c of cands) {
-    if (sources.length >= SETTINGS.maxSources) break;
+    if (sources.length >= limit) break;
     try { add(c, await fetchCached(c.url)); } catch (e) { failed.push({ url: c.url, error: String(e.message || e).slice(0, 160) }); }
   }
   let discovered = 0;

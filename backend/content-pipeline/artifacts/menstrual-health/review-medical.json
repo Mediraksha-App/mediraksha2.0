@@ -1,0 +1,42 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "Glosses state facts the notes do not give: endometriosis linked to painful periods, fibroids as a growth in the womb, adenomyosis tissue growing into the womb muscle, bleeding disorders affecting clotting.",
+   "fix": "Name the conditions without extra descriptions, or keep only very plain glosses."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'physical or learning disabilities' and 'in prison' are more specific than the notes (disabilities, institutions).",
+   "fix": "Say people with disabilities and people living in institutions."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "'there is nothing to prevent' sits awkwardly next to the statement that not every period problem can be avoided.",
+   "fix": "Say a period itself does not need preventing."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "'Explain which symptoms are a good reason to get help' is not listed in the notes as part of good education.",
+   "fix": "Remove or keep in the seek-care section only."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "Sources give no emergency warning signs for periods (for example toxic shock); a clinician may want to add them from an approved source."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: Sources give no emergency warning signs for periods (for example toxic shock); a clinician may want to add them from an approved source."
+ ],
+ "summary": "Faithful to the notes with only minor wording and gloss issues.",
+ "reviewed_at": "2026-12-12T03:59:44.062Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

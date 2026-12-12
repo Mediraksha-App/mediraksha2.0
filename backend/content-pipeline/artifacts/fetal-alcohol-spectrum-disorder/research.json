@@ -1,0 +1,481 @@
+{
+ "slug": "fetal-alcohol-spectrum-disorder",
+ "name": "fetal alcohol spectrum disorder",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T05:19:17.531Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Fetal alcohol spectrum disorder",
+   "url": "https://www.nhs.uk/conditions/fetal-alcohol-spectrum-disorder/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4752,
+   "content_hash": "a51310eaf7633d0e",
+   "published": "21 October 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Fetal Alcohol Spectrum Disorders",
+   "url": "https://medlineplus.gov/fetalalcoholspectrumdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6304,
+   "content_hash": "3d57f6d18e87efc0",
+   "published": "August 19, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Alcohol-use disorder - NHS",
+   "url": "https://www.nhs.uk/conditions/alcohol-misuse/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7459,
+   "content_hash": "4d58bc0c4a235905",
+   "published": "24 April 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Alcohol support - NHS",
+   "url": "https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5606,
+   "content_hash": "498db007e751be98",
+   "published": "17 August 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "FASD is a group of problems in a baby caused by alcohol drunk during pregnancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The problems are lifelong.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children can have medical, learning, behaviour and social difficulties.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking in pregnancy also raises the risk of miscarriage, stillbirth and early birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Alcohol in the mother's blood reaches the baby through the placenta.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby cannot process alcohol well, so it stays in the body for a long time and can harm the brain and body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alcohol can harm a baby at any stage of pregnancy, even before the pregnancy is known.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The kinds of problems depend on the type of FASD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fetal alcohol syndrome is the most serious type, with facial, growth and nervous system differences.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "FASD is caused by drinking alcohol during pregnancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The more alcohol drunk in pregnancy, the higher the risk and the worse the problems tend to be.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "No amount of alcohol has been shown to be safe in pregnancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Poor coordination and balance problems can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vision or hearing problems can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty with attention, memory and learning is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hyperactivity and trouble controlling impulses can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speech and language problems can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The heart, kidneys or bones can be affected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children may find it hard to manage emotions and social skills.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some children have a small head, short height, low weight or different facial features such as a smooth area between nose and upper lip.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies may have problems with sleeping and sucking.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe alcohol withdrawal with severe or visible shaking needs emergency care.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hallucinations during alcohol withdrawal need emergency care.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A seizure or fit during alcohol withdrawal needs emergency care.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Confusion, or unusual restlessness, irritability or upset after stopping alcohol needs emergency care.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "No single medical test, such as a blood test, can diagnose FASD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis relies on the child's signs and on knowing about alcohol use in pregnancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child may be referred to a specialist team for examinations.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests may rule out genetic conditions that look similar.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure, and damage to the brain and body cannot be undone.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment and support can lessen the effect on a child's life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Educational and behaviour strategies or therapy can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can help some symptoms and health problems get medical care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Parent training can be part of treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A treatment plan should fit the child and be followed up and changed when needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Someone dependent on alcohol can be in serious danger if they suddenly stop drinking.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person dependent on alcohol needs medical advice about stopping safely and may need medicine or a stay in a supported unit.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Withdrawal symptoms include anxiety, sweating, shaking and nausea or vomiting.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other withdrawal symptoms include trouble sleeping, a racing heart, confusion, hallucinations and seizures.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Withdrawal symptoms usually begin 6 to 12 hours after the last drink and last 3 to 7 days.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "FASD can be completely avoided by not drinking alcohol in pregnancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not drinking at all is the safest choice for anyone pregnant or planning a pregnancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pregnant person who finds it hard to stop drinking should get help from a doctor, midwife or alcohol support service.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Alcohol harm in the womb can lead to loss of the pregnancy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without early diagnosis and support, adults may face mental health problems and trouble with work and independent living.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Early diagnosis and support make a big difference.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A stable, loving home free of violence helps a child reach their potential.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis before age 6 and special education and social services help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support groups can offer advice and connect families.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Speak to a doctor or health visitor about concerns over a child's development or possible FASD.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell the doctor if the child was exposed to alcohol in pregnancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get medical help before trying to stop if you have withdrawal symptoms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried about your own or someone else's drinking.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is any amount of alcohol safe in pregnancy?",
+   "claim": "No safe amount is known.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "I drink heavily and am pregnant. Should I stop at once?",
+   "claim": "If you are dependent, stopping suddenly can be dangerous, so get medical help straight away to stop safely.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can FASD be cured?",
+   "claim": "No, but treatment and support can help.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page covers India or South Asia."
+ ],
+ "aliases": [
+  "FASD",
+  "fetal alcohol spectrum disorders"
+ ],
+ "stats": {
+  "claims": 53,
+  "multi_source": 30
+ }
+}

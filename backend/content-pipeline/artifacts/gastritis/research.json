@@ -1,0 +1,634 @@
+{
+ "slug": "gastritis",
+ "name": "Gastritis",
+ "category": "digestive",
+ "researched_at": "2026-12-12T03:59:44.321Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Gastritis",
+   "url": "https://www.nhs.uk/conditions/gastritis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4617,
+   "content_hash": "2b2fe3c6e0c0bf80",
+   "published": "05 August 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Stomach Disorders",
+   "url": "https://medlineplus.gov/stomachdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7093,
+   "content_hash": "9681d2792a715c05",
+   "published": "June 27, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Gastritis and Gastropathy: Symptoms and Causes - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy/symptoms-causes",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5946,
+   "content_hash": "9397861f025229f6",
+   "published": "August 2019",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Gastritis and Gastropathy: Definition and Facts - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy/definition-facts",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10102,
+   "content_hash": "8050adfd58995ad2",
+   "published": "August 2019",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Gastritis means the lining of the stomach is inflamed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A related problem called gastropathy damages the stomach lining with little or no inflammation.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gastritis can be acute, starting suddenly and lasting a short time, or chronic, lasting a long time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The stomach stores food and mixes it with acid before passing it to the small intestine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Indigestion is a very common stomach complaint.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Erosive forms wear away the stomach lining and can cause shallow breaks and ulcers.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Serious illness or injury can reduce blood flow to the stomach lining so that stomach acid damages it.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the autoimmune form the immune system attacks the cells of the stomach lining.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "One common type is caused by Helicobacter pylori bacteria and is long-lasting.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reactive gastropathy comes from long contact with irritating substances.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Autoimmune gastritis is a long-lasting form that usually does not erode the lining.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acute erosive gastropathy develops quickly with breaks in the lining and bleeding.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress gastritis is a form seen in people who are critically ill or badly injured or burned.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Infection with H. pylori bacteria is a key cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory pain medicines, including aspirin and ibuprofen, can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bile flowing back into the stomach from the small intestine can damage the lining.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stomach surgery, including some weight-loss operations, can lead to it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe stress from serious illness can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An immune system fault can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cocaine can injure the stomach lining.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Less common causes include coeliac disease, Crohn's disease, sarcoidosis, food allergies and cancer treatments.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections with other germs can cause it, mostly in people with weak immunity.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "H. pylori may spread through contact with an infected person's vomit, stool or saliva, or through contaminated food or water.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "About half the world's population carries H. pylori.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "H. pylori infection is more common in developing countries.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "H. pylori infection often starts in childhood.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "H. pylori gastritis and reactive gastropathy are more common in older people.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who take anti-inflammatory pain medicines have a higher risk of reactive gastropathy.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Autoimmune gastritis is more common in people with other autoimmune diseases such as type 1 diabetes, Addison's disease or autoimmune thyroid disease.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people with gastritis have no symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gastritis can cause pain or discomfort in the upper tummy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause indigestion.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause nausea and vomiting.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person may feel full or bloated.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Appetite may fall.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight loss can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Vomiting blood or material that looks like coffee grounds is an emergency sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Black, tarry stool can mean bleeding in the stomach.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Red or maroon blood in the stool can mean bleeding.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden severe pain in the tummy or chest needs urgent care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling tired, breathless or light-headed can be a sign of stomach bleeding.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A breath test can check for H. pylori.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A stool sample or a blood test may be used to look for the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A specialist may look inside the stomach with a camera test called gastroscopy or endoscopy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics are used when H. pylori is the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antacids, proton pump inhibitors or alginates may be used to control stomach acid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may advise changing from anti-inflammatory painkillers to another medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stopping alcohol is advised when alcohol is the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A stomach specialist may be needed if symptoms are severe or do not improve.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Over-the-counter medicines and lifestyle changes can ease some stomach problems.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest medicines for mild indigestion.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Early diagnosis and treatment of H. pylori can prevent some stomach cancers.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated gastritis can lead to stomach ulcers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Erosions or ulcers can make the stomach lining bleed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory medicines can cause serious bleeding, blockage or a hole in the stomach or small intestine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some forms reduce iron absorption and can cause iron-deficiency anaemia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Autoimmune gastritis can stop vitamin B12 being absorbed and cause pernicious anaemia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-term gastritis can destroy the glands that make stomach acid and enzymes, called atrophic gastritis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-term H. pylori or autoimmune gastritis raises the risk of stomach growths, including cancer.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "H. pylori gastritis raises the risk of a lymphoma of the stomach called MALT lymphoma.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Without treatment, H. pylori gastritis can last for life.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Cutting down on caffeine drinks can ease symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Losing excess weight can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding food in the few hours before bed can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acidic, fizzy, spicy or fatty food and drink can worsen symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not drinking alcohol and not smoking are advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is important to follow the treatment the doctor advises.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if tummy pain or indigestion lasts longer than a week.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if the pain keeps returning or gets worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unplanned weight loss needs a prompt medical check.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Repeated vomiting needs a prompt medical check.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Painful or difficult swallowing, feeling full after very little food or a lump in the tummy need a prompt check.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe tummy pain is a reason to see a doctor.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heartburn that antacids do not relieve should be checked.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can gastritis have no symptoms?",
+   "claim": "Many people with gastritis notice nothing.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "What bacteria cause gastritis?",
+   "claim": "H. pylori is a key cause.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can painkillers cause gastritis?",
+   "claim": "Anti-inflammatory painkillers can damage the stomach lining.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it turn into an ulcer?",
+   "claim": "Untreated gastritis can lead to ulcers.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes India-specific information.",
+  "General prevention measures beyond treating H. pylori are not described."
+ ],
+ "aliases": [
+  "stomach inflammation",
+  "gastropathy (related term)"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 32
+ }
+}

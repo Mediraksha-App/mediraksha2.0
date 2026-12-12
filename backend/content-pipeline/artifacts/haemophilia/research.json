@@ -1,0 +1,706 @@
+{
+ "slug": "haemophilia",
+ "name": "Haemophilia",
+ "category": "blood",
+ "researched_at": "2026-12-12T04:14:55.575Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Haemophilia",
+   "url": "https://www.nhs.uk/conditions/haemophilia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9558,
+   "content_hash": "97a123000d6df225",
+   "published": "2025-01-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Hemophilia (CDC)",
+   "url": "https://www.cdc.gov/hemophilia/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10830,
+   "content_hash": "53435d51f17b3374",
+   "published": "2025-03-05",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Hemophilia (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/hemophilia/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10400,
+   "content_hash": "f23cbdd0ab97a5ac",
+   "published": "2022-05-06",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Haemophilia is a bleeding disorder where blood cannot clot in the normal way.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with haemophilia bleed more easily or for longer than others.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually cannot be cured, but treatment can help keep symptoms under control.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bleeding can happen after injury or surgery, and sometimes with no clear reason.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The problem comes from a shortage of clotting factor, a protein that helps blood form clots.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A changed gene can reduce the clotting protein or make it work poorly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The genes linked to haemophilia sit on the X chromosome.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Males have one X chromosome, so one changed copy is enough to cause the condition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fathers cannot pass X-linked conditions on to their sons.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Females have two X chromosomes and are affected much less often.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A female can have low factor levels if the healthy X chromosome is switched off in most of her cells.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Haemophilia A is caused by a lack of clotting factor 8.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Haemophilia B is caused by a lack of clotting factor 9 and is also called Christmas disease.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Haemophilia A is more common than haemophilia B.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Haemophilia can be mild or severe depending on how much clotting factor is in the blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Haemophilia A and B cause the same symptoms but are treated with different medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acquired haemophilia is a rare form that develops later in life.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In acquired haemophilia the body makes antibodies that attack clotting factor 8.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acquired haemophilia has been linked with pregnancy or recent childbirth.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rare form called haemophilia B Leyden causes bleeding in childhood that becomes much less of a problem after puberty.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Most haemophilia is inherited through a changed gene.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The changes are in the genes that give instructions for making clotting factor 8 or 9.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About one third of babies diagnosed with haemophilia have a new gene change with no family history.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acquired haemophilia can be linked to immune system disorders, cancer or allergic reactions to some medicines.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In about half of acquired cases no cause is found.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Boys and men are far more likely to have haemophilia than girls and women.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of haemophilia raises the chance that a baby will have it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women who carry the changed gene can pass it to their children.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Haemophilia affects people of all racial and ethnic groups.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Bleeding that goes on for a long time after an injury is a common sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long bleeding after surgery or having a tooth removed is a typical sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Easy bruising is a common sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding into joints can cause pain and swelling.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Knees, elbows and ankles are often affected by joint bleeding.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding into muscles and soft tissue can collect as a swelling called a haematoma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mouth and gum bleeding and frequent nosebleeds that are hard to stop can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies may bleed after circumcision, injections or a difficult delivery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood in the urine or stool can be a sign of bleeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In severe haemophilia, bleeding can happen after very minor knocks or with no obvious injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start in early childhood, but mild forms may not be noticed until surgery or a serious injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other bleeding conditions such as von Willebrand disease can look similar.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Women who carry the gene can have symptoms of their own.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A head injury in someone with haemophilia is an emergency because bleeding in the brain can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sudden bad headache with confusion, light sensitivity or vomiting can mean bleeding in the brain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A serious injury such as a deep cut needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vomiting or coughing up blood needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Black or dark red stool or blood in the stool needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bleeding that cannot be stopped, or bleeding in a vital organ, can cause death.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In an emergency, if possible, treat any bleeding straight away with the usual medicines before going to the emergency department.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After calling emergency services, contact the haemophilia team so they can support treatment in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Take any medicines you use with you to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Blood tests measure clotting factor levels to diagnose haemophilia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The factor tests show which type it is and how severe it is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies in families with haemophilia can be tested soon after birth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic counselling can help families understand risks and options.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A genetic test can show whether a person carries the changed gene.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chorionic villus sampling or amniocentesis can check a baby for haemophilia during pregnancy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatment is replacing the missing clotting factor by injection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular preventive treatment, called prophylaxis, can prevent most bleeds, especially in severe disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mild or moderate haemophilia often needs treatment only when bleeding happens.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people or families can learn to give the injections at home.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some non-factor medicines, such as emicizumab for haemophilia A, are given to help prevent bleeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Desmopressin and tranexamic acid are other medicines that may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gene therapy is an option for some people with haemophilia A or B.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Extra treatment may be needed before surgery or dental work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people develop antibodies called inhibitors that make treatment work less well.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inhibitors make bleeds much harder to treat and often lead to more joint disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeds should be treated as early as possible to cut pain, recovery time and lasting damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Specialist haemophilia centres provide care and teaching.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Inherited haemophilia comes from genes passed in families, so genetic advice is useful before pregnancy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular treatment can stop many bleeds before they happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bleeding into joints, muscles, the brain or other organs can cause serious problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated joint bleeding can cause long-term joint damage and pain.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Compartment syndrome, a dangerous build-up of pressure in a muscle, can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bleeding in the brain can lead to long-term problems such as seizures or paralysis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Serious bleeding can follow surgery or an injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood products received long ago could carry infections such as hepatitis C, though current products are very safe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Joint damage from bleeding sometimes means a joint has to be replaced.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "With good treatment, most people with haemophilia can live full lives.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular exercise helps keep joints healthy, with advice from a physiotherapist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Good care of teeth and gums and regular dental checks are advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with haemophilia should avoid aspirin, ibuprofen and similar anti-inflammatory painkillers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "New medicines should be checked with the haemophilia team first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact sports should be avoided unless the care team says they are safe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wearing a medical alert bracelet is advised.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you or your child have signs such as long bleeding or easy bruising.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are pregnant or planning a pregnancy and haemophilia runs in either family.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact the haemophilia team quickly for pain, swelling, tingling or numbness in a joint or muscle.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact the care team for blood in the urine or any bleeding that worries you.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can haemophilia be cured?",
+   "claim": "It usually cannot be cured, but treatment helps control it.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can women have haemophilia?",
+   "claim": "Women are affected much less often, but some carriers have bleeding symptoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Which painkillers should be avoided?",
+   "claim": "Aspirin, ibuprofen and similar drugs should be avoided.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it happen without a family history?",
+   "claim": "Yes, some babies have a new gene change.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives information specific to India."
+ ],
+ "aliases": [
+  "Hemophilia",
+  "Christmas disease (haemophilia B)",
+  "Classic hemophilia (haemophilia A)"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 38
+ }
+}

@@ -1,0 +1,593 @@
+{
+ "slug": "personality-disorder",
+ "name": "Personality disorder",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T05:42:03.476Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Personality disorder",
+   "url": "https://www.nhs.uk/mental-health/conditions/personality-disorder/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5126,
+   "content_hash": "7da358fd553956cf",
+   "published": "2024-01-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;&lt;span class=\"qt2\"&gt;Personality&lt;/span&gt;&lt;/span&gt;&lt;span class=\"qt2\"&gt; &lt;/span&gt;&lt;span class=\"qt1\"&gt;&lt;span class=\"qt2\"&gt;Disorders&lt;/span&gt;&lt;/span&gt;",
+   "url": "https://medlineplus.gov/personalitydisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9626,
+   "content_hash": "3d0708ff8b02abaf",
+   "published": "2024-01-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Borderline personality disorder (NHS)",
+   "url": "https://www.nhs.uk/mental-health/conditions/borderline-personality-disorder/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 27760,
+   "content_hash": "ecc141747c16c85e",
+   "published": "2022-11-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Personality disorder (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/p/article/personalitydisorder",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5448,
+   "content_hash": "2f6305f85ef3d94f",
+   "published": "2025-11-19",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A person with a personality disorder thinks, feels, behaves or relates to others very differently from most people.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These long-term patterns cause serious problems with relationships, work and social life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The patterns are unhealthy and hard to change, and can make everyday stress difficult to cope with.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people with a personality disorder recover over time.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support is available for the person and for family and friends.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Personality is a person's own way of thinking, feeling, behaving and relating to others.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Personality usually does not change much once someone is an adult.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems with how people see themselves are part of these disorders.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Differences in some brain chemicals and brain areas have been linked to borderline personality disorder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are several different types of personality disorder.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older systems group 10 types into three clusters.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cluster A involves unusual or odd thinking and includes paranoid, schizoid and schizotypal types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cluster B involves dramatic and changing emotions and includes antisocial, borderline, histrionic and narcissistic types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cluster C involves anxious and fearful thinking and includes avoidant, dependent and obsessive-compulsive types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis is changing to mild, moderate or severe personality disorder with particular traits.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Borderline personality disorder is one of the most common and most recognised types.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Obsessive-compulsive personality disorder is not the same as obsessive-compulsive disorder.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not clear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is thought to result from a mix of inherited genes and early life experiences.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Abuse, neglect or trauma in childhood can play a part.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Borderline personality disorder can run in families.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long periods of fear or distress in childhood are common in people with borderline personality disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Growing up with a family member who had a serious mental health or drug or alcohol problem is linked to it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start in the teenage or early adult years.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms differ depending on the type of personality disorder.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with borderline personality disorder may have intense, unstable emotions and act on impulse.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They may have intense but unstable relationships and fear being left.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with antisocial traits may get frustrated easily and struggle to control anger.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with antisocial traits may blame others and behave aggressively.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Borderline personality disorder can cause long-lasting feelings of emptiness and severe mood swings.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with borderline personality disorder self-harm or attempt suicide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some have upsetting thoughts or strange experiences, such as hearing voices.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People may not realise they have a problem, because their thoughts feel normal to them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety, or drug or alcohol problems often occur alongside.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Suicidal thoughts in someone with these symptoms need immediate help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An overdose or self-harm injury is an emergency; call your local emergency number (112 in India).",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Losing touch with reality, such as voices telling you to harm yourself or others, is a sign to get help.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A mental health professional diagnoses personality disorders.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diagnosis considers symptoms, life experiences and family medical history.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A medical examination may be done to rule out other causes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor checks for other conditions such as depression and for any immediate risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A specialist, usually a psychologist or psychiatrist, may do a detailed assessment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Talking therapy, also called psychotherapy, is the main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Therapy helps a person understand their thoughts, feelings and behaviour.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment may last months or years depending on severity and other problems.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment should be tailored to each person, as no single approach suits everyone.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Therapeutic communities offer intensive group therapy for some people.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines may be used for related problems such as depression, anxiety or psychotic symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "No medicine is licensed specifically to treat borderline personality disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dialectical behaviour therapy was designed for borderline personality disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For borderline personality disorder, mentalisation-based therapy helps people notice and question their own and others' thoughts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For borderline personality disorder, arts therapies can help people who find it hard to put feelings into words.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "During a severe crisis, a short hospital stay may sometimes be needed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "The condition can have a big effect on the person's life and on family and friends.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Self-harm and suicide attempts are serious risks in borderline personality disorder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People with a personality disorder may need extra support during pregnancy and after a baby is born.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support groups can help the person and those close to them.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Telling trusted people can help them notice a crisis, but the choice is yours.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A crisis plan with contact numbers for your care team is useful.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extra treatment is advised if symptoms come back.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you or someone close may have a personality disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ask for support from a doctor or midwife if you are pregnant or a new parent with a personality disorder.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get help if you are struggling with unusual beliefs or voices.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can people recover?",
+   "claim": "Yes, many people recover over time, especially with treatment and support.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is the main treatment?",
+   "claim": "Talking therapy is the main treatment.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What causes it?",
+   "claim": "The cause is unclear, but genes and childhood experiences are thought to matter.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Are there medicines for it?",
+   "claim": "Medicines mainly treat related symptoms such as depression or anxiety.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "When does it start?",
+   "claim": "Usually in the teenage or early adult years.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Classification",
+   "detail": "MedlinePlus lists 10 named types in 3 clusters; NHS says diagnosis is changing to mild, moderate or severe with personality traits.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives how common personality disorders are.",
+  "No page describes prevention.",
+  "No page gives India specific information."
+ ],
+ "aliases": [
+  "personality disorders"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 28
+ }
+}

@@ -1,0 +1,496 @@
+{
+ "slug": "gilberts-syndrome",
+ "name": "Gilbert's syndrome",
+ "category": "blood",
+ "researched_at": "2026-12-12T03:58:33.121Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Gilbert's syndrome",
+   "url": "https://www.nhs.uk/conditions/gilberts-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3391,
+   "content_hash": "298327f202f921b7",
+   "published": "2025-08-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Gilbert syndrome (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/gilbert-syndrome/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8262,
+   "content_hash": "cd12d464db5d7bd5",
+   "published": "2012-02-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Gilbert's syndrome (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gilbert%27s_syndrome",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "cd8ce7e32d71d732",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Gilbert's syndrome is a common genetic condition in which bilirubin builds up in the blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually mild and harmless.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause mild jaundice that comes and goes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the United States it affects roughly 3 to 7 in every 100 people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Bilirubin is a yellow substance made when old red blood cells break down.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The liver has to change bilirubin into a form the body can remove.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In this condition the liver enzyme that does this works at only about a third of normal.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "As a result, the unprocessed form of bilirubin collects in the blood.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "A change in a gene called UGT1A1 causes it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The altered gene is passed down from parents.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often inherited when a person gets a changed copy from both parents.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "With some gene changes, one copy is enough.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The common gene change differs between populations, and a different type of change is often seen in Asian people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not everyone with the gene change has raised bilirubin, so other factors also matter.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is found more often in men.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more common in people with type 1 diabetes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is often first noticed in the teenage years or early adulthood.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main sign is mild yellowing of the eyes or skin that comes and goes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yellowing may be harder to see on brown or black skin, and easier to see in the whites of the eyes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people never have any symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have tiredness or tummy discomfort.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itching, dark urine or pale stools are not usual in this condition and suggest another cause of jaundice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Going without food can bring on jaundice.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dehydration can trigger it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hard exercise can trigger it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Illness can trigger it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Menstruation can trigger it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poor sleep and drinking alcohol can also trigger it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stress on the body can trigger it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Jaundice in someone not already diagnosed with this condition needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Jaundice that is worse than usual or lasts more than a few days needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Blood tests showing raised unprocessed bilirubin help diagnose it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Liver blood tests are checked to make sure there is no liver problem.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors rule out other causes such as liver disease or red blood cells breaking down too fast.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A genetic test can confirm it, but is not always needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often found by chance during tests done for another reason.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "No treatment is usually needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Episodes of jaundice usually go away on their own.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding known triggers can reduce episodes of jaundice.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking enough fluids helps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating regular meals and not fasting helps.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding very hard exercise helps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Getting enough sleep helps.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "It does not damage the liver.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be a slightly higher chance of gallstones.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines may need closer monitoring in people with this condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "It does not shorten life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no cure, but it rarely causes serious health problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping a record of jaundice episodes can help find triggers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check with a doctor or pharmacist before starting a new medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A more severe related condition, Crigler-Najjar syndrome, is different and much more serious.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor promptly if you have jaundice and no diagnosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact a doctor if jaundice is worse than usual or does not clear within a few days.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is Gilbert's syndrome dangerous?",
+   "claim": "It is usually harmless and does not damage the liver.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What can bring on jaundice?",
+   "claim": "Fasting, dehydration, illness and hard exercise are common triggers.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does it need treatment?",
+   "claim": "Usually not.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "other health risks",
+   "detail": "One page says only gallstone risk is slightly raised; the encyclopedia page reports links with some other conditions and possible protective effects.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Gilbert syndrome",
+  "Gilbert's disease",
+  "Meulengracht syndrome",
+  "constitutional liver dysfunction",
+  "familial nonhemolytic jaundice"
+ ],
+ "stats": {
+  "claims": 53,
+  "multi_source": 39
+ }
+}

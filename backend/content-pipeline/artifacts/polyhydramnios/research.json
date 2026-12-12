@@ -1,0 +1,601 @@
+{
+ "slug": "polyhydramnios",
+ "name": "Polyhydramnios",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T05:41:37.659Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Polyhydramnios (too much amniotic fluid)",
+   "url": "https://www.nhs.uk/conditions/polyhydramnios/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3957,
+   "content_hash": "e838ad6c6ac9ffba",
+   "published": "2024-04-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "I have more amniotic fluid in pregnancy (Polyhydramnios) - Newcastle Hospitals NHS Foundation Trust",
+   "url": "https://www.newcastle-hospitals.nhs.uk/resources/i-have-more-amniotic-fluid-in-pregnancy-polyhydramnios/",
+   "org": "NHS (UK National Health Service)",
+   "host": "newcastle-hospitals.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8170,
+   "content_hash": "1116513fb2de0f9f",
+   "published": "2024-10-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Mild Polyhydramnios - University Hospitals Plymouth NHS Trust",
+   "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-mild-polyhydramnios-5586/",
+   "org": "NHS (UK National Health Service)",
+   "host": "plymouthhospitals.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4261,
+   "content_hash": "00cd5ff8cf4e3760",
+   "published": "2021-08",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Polyhydramnios means there is more amniotic fluid than expected around the baby during pregnancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Amniotic fluid is the liquid that surrounds the baby inside the womb.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In many pregnancies with extra fluid, no cause is found.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually not serious.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When the extra fluid is the only finding and the baby looks normal on the scan, it is unlikely to harm the baby.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The amniotic fluid cushions and protects the baby.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The fluid helps the baby's muscles, joints or bones develop.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The fluid plays a part in the development of the baby's lungs.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After about 12 weeks, the fluid is mostly made from the baby's urine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The baby swallows the fluid, absorbs it and passes it out again as urine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extra fluid can build up if the baby passes more urine than usual.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extra fluid can build up if the baby swallows or absorbs less than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Polyhydramnios can be graded as mild, moderate or severe.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The grade depends on how much fluid the scan shows.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The extra fluid can sometimes build up quickly.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is often not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "One hospital leaflet says no cause is found in about half of cases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes that develops during pregnancy (gestational diabetes) can cause extra fluid.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Expecting more than one baby can be linked with extra fluid.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In twins who share a placenta, extra fluid may be a sign of unequal sharing of the placenta, called twin to twin transfusion syndrome.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A problem with the baby's swallowing can be a cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blockage in the baby's gut, chest or neck can stop fluid moving through normally.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A brain or muscle problem in the baby can rarely affect swallowing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An infection during pregnancy can be a cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A genetic condition in the baby can be a cause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Gestational diabetes makes extra fluid more likely.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sudden build-up of fluid is more common when expecting more than one baby.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Polyhydramnios usually causes no symptoms and is often found at a routine scan or check-up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Possible symptoms include indigestion and heartburn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Constipation and breathlessness can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swollen feet and legs can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Urine infections can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many of these symptoms are also common in a normal pregnancy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Contact your midwife or doctor urgently if your tummy gets bigger suddenly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact your midwife or doctor urgently if you have tummy pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If your waters break early, call your midwife straight away.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An ultrasound scan is needed to diagnose polyhydramnios.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The scan is used to measure how much fluid is around the baby.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The normal range of fluid changes with the stage of pregnancy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "One measurement used on scans is called the amniotic fluid index (AFI).",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A midwife may notice that you are larger than expected for your due date.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Extra fluid may make the baby's heartbeat harder to hear at appointments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be offered a test for gestational diabetes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some causes need extra tests during pregnancy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Mild polyhydramnios often needs no treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may have extra check-ups or follow-up scans.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If a condition such as gestational diabetes is causing it, that condition is treated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For severe cases, some fluid may be drained using a needle put into the womb through the tummy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Draining may be needed more than once, with monitoring afterwards.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be referred to fetal medicine specialists, who check the baby in detail.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "One hospital arranges a follow-up scan after four weeks to check fluid levels and the baby's growth for some women.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Serious complications are uncommon.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The waters may break early.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The umbilical cord can slip down in front of the baby once the waters break (cord prolapse).",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The placenta may separate from the womb before birth (placental abruption).",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The baby may be born early.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The baby may have a low birth weight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The baby may not settle into a head-down position.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The risk of complications is higher when there is more fluid.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "If the condition is moderate or severe, you may be advised to give birth in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A hospital birth allows close monitoring and quick treatment if needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There may be a higher chance of needing a caesarean section.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speak to your midwife about any worries, including your birth plan.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "With mild polyhydramnios and a normal glucose test, the rest of pregnancy and birth is expected to be normal.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In most cases with extra fluid, babies are healthy at birth.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Writing down questions for your next specialist appointment can help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent advice from a midwife or doctor for sudden tummy swelling or tummy pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call your midwife straight away if your waters break early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact your maternity team if you have any concerns.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is polyhydramnios dangerous for my baby?",
+   "claim": "It is usually not serious, and most babies are healthy at birth, though rare complications can occur.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Did something cause it?",
+   "claim": "Often no cause is found; known causes include gestational diabetes, twins or more, infection, swallowing problems and genetic conditions.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will I need treatment?",
+   "claim": "Mild cases usually need none; severe cases may have fluid drained.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will I need a caesarean?",
+   "claim": "There may be a higher chance of one.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it found?",
+   "claim": "It is confirmed by an ultrasound scan.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "prevention",
+  "India-specific information",
+  "how often extra fluid happens"
+ ],
+ "aliases": [
+  "too much amniotic fluid",
+  "excess amniotic fluid",
+  "excess liquor"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 34
+ }
+}

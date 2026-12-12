@@ -1,0 +1,732 @@
+{
+ "slug": "excessive-sweating-hyperhidrosis",
+ "name": "Excessive sweating (hyperhidrosis)",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:20:05.913Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Excessive sweating (hyperhidrosis)",
+   "url": "https://www.nhs.uk/conditions/excessive-sweating-hyperhidrosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3154,
+   "content_hash": "1622040420c70cf9",
+   "published": "2023-11-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hyperhidrosis",
+   "url": "https://www.pcds.org.uk/clinical-guidance/hyperhidrosis",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19913,
+   "content_hash": "e6f8ce8f80cb26d8",
+   "published": "2026-06-08",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Sweat (MedlinePlus)",
+   "url": "https://medlineplus.gov/sweat.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5115,
+   "content_hash": "16115ed946d97090",
+   "published": "2024-08-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Hyperhidrosis (excess sweating) - patient information leaflet",
+   "url": "https://www.pcds.org.uk/patient-info-leaflets/hyperhidrosis-excess-sweating",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16715,
+   "content_hash": "58c0ba6b607208fc",
+   "published": "2025-01-31",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hyperhidrosis is the medical name for sweating much more than the body needs.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Excessive sweating is a common problem.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect the whole body or only certain areas.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause embarrassment and affect work, relationships and daily life.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sweating is normal in heat or during exercise.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sometimes excessive sweating gets better with age.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Sweating is the body's way of cooling itself.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sweat is a salty fluid made by glands in the skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The brain controls sweating through sympathetic nerves that signal the sweat glands.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These nerves work automatically and cannot be controlled at will.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Primary hyperhidrosis is linked to overactivity of this nerve system.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "When sweat mixes with skin bacteria it can produce a smell.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary hyperhidrosis has no identified underlying cause.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Secondary hyperhidrosis is caused by another condition or a medicine.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Primary sweating is usually focused on the palms, soles, armpits, face or scalp.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Primary hyperhidrosis usually affects both sides of the body equally.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Secondary hyperhidrosis is often all over the body and can happen during sleep.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gustatory sweating is triggered by eating and affects the face and scalp.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Primary hyperhidrosis usually starts in childhood or adolescence.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "In most people the reason for excessive sweating is unknown.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be a side effect of a medicine, including some antidepressants.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An overactive or other thyroid disorder can cause it.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes can be an underlying cause.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections can be an underlying cause.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nervous system or nerve conditions can cause it.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Menopause can bring on sweating.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low blood sugar can cause sweating.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gustatory sweating most often follows surgery or injury near the parotid salivary glands.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Night sweats can sometimes be a sign of a serious illness such as lymphoma and need checking.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "About a third of people with primary hyperhidrosis have an affected family member.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being overweight is linked with secondary sweating in adults.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hormone changes around periods and pregnancy can lessen or worsen sweating.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress can make sweating worse but does not cause primary hyperhidrosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-lasting cosmetics and high factor sunscreens can worsen sweating.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Sweating happens when the body does not need to cool down.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Armpit sweating can leave clothes damp and stained.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin folds can become sore and sometimes infected, with an unpleasant smell.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sweaty hands can make writing, using a keyboard and other hand tasks difficult.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sweaty feet can become sore, infected and smelly.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sweating of the feet raises the chance of fungal infection.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Itchy blisters of hand or foot eczema called pompholyx are more likely.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with primary hyperhidrosis do not sweat excessively while asleep.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor may diagnose it from the history and pattern of sweating.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests are seldom needed for sweating limited to certain areas.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may arrange tests, such as blood tests, if another condition may be the cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Night sweats, an unusual starting age or feeling unwell suggest a possible secondary cause.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause and the body areas affected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stronger antiperspirants are a usual first step.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antiperspirants containing aluminium chloride can irritate the skin.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Armpit sweat pads or shields, foot powders and gentle soap substitutes can help.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cream applied to the skin may be prescribed by a specialist.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anticholinergic tablets, which block nerve signals to sweat glands, may be used, especially for widespread sweating.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These tablets can cause dry mouth, blurred vision, constipation or trouble passing urine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "These tablets should be avoided in pregnancy and in some conditions such as glaucoma.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-term use of these tablets has some evidence linking it to dementia risk.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Iontophoresis passes a gentle electric current through water or a wet pad to reduce sweating.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Iontophoresis results do not last, so it usually needs repeating, often with a home machine.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Iontophoresis is not suitable in pregnancy or for people with pacemakers or metal implants.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Botulinum toxin injections can reduce sweating for some months, especially in the armpits.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Botulinum injections in palms or soles can be painful and cause temporary weakness.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery such as removing sweat glands or cutting sympathetic nerves may be considered in severe cases.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nerve surgery can cause serious side effects and sweating elsewhere on the body, so it is a last resort.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If another condition is causing the sweating, treatment is aimed at that condition.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Loose clothes reduce signs of sweating.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding synthetic fabrics such as nylon helps.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Moisture-absorbing socks changed often can help sweaty feet.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leather shoes are better than enclosed boots or sports shoes.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol and spicy food can make sweating worse.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing weight helps if you are overweight.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Sweating can harm mental health, confidence and social life.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people are bullied or left out because of it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin infections can develop in sweaty folds and feet.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "For most people the aim is to control sweating rather than cure it.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If an underlying cause can be treated, the sweating may be cured.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people with primary hyperhidrosis need ongoing treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Using an emollient instead of soap is advised.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell a health professional if sweating is affecting your mental health.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular bathing and antiperspirants or deodorants help control odour.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if self-help measures do not work.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the sweating has lasted 6 months or more.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if it stops you doing daily activities or happens at least once a week.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you sweat at night.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if excessive sweating runs in your family.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you take medicine for another condition and are sweating excessively.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling unwell or having a fever with sweating should be investigated.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sweating attacks with pallor, tremor or headaches may rarely be due to phaeochromocytoma or insulinoma, and tests are ideally done during an attack.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is excessive sweating a disease?",
+   "claim": "It can be a condition on its own or a sign of another problem.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "Usually it is controlled; treating an underlying cause may cure it.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Does stress cause it?",
+   "claim": "Stress can worsen it but does not cause primary hyperhidrosis.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Does it run in families?",
+   "claim": "Around a third of people with primary sweating have affected relatives.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is night sweating part of it?",
+   "claim": "Primary sweating stops in sleep, so night sweats need a doctor's check.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page lists emergency warning signs.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "hyperhidrosis",
+  "excess sweating"
+ ],
+ "stats": {
+  "claims": 86,
+  "multi_source": 54
+ }
+}

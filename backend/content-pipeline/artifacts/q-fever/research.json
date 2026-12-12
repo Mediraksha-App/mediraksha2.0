@@ -1,0 +1,735 @@
+{
+ "slug": "q-fever",
+ "name": "Q fever",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:53:14.801Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Q fever",
+   "url": "https://www.nhs.uk/conditions/q-fever/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4082,
+   "content_hash": "b516e2ff8cbad647",
+   "published": "2024-04-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Q fever (CDC)",
+   "url": "https://www.cdc.gov/q-fever/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6516,
+   "content_hash": "fdb22355c8213716",
+   "published": "2026-11-23",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Signs and Symptoms of Q fever (CDC)",
+   "url": "https://www.cdc.gov/q-fever/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4916,
+   "content_hash": "b532a2e95a833d56",
+   "published": "2025-01-30",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Clinical Signs and Symptoms of Q fever (CDC)",
+   "url": "https://www.cdc.gov/q-fever/hcp/clinical-signs/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7956,
+   "content_hash": "1c0c2259bef4c86e",
+   "published": "2026-11-23",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Q fever is a bacterial infection that people can pick up from infected farm animals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sheep, goats and cattle are the animals most often linked to Q fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Q fever is usually not harmful, but a few people develop serious problems.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [],
+  "types": [
+   {
+    "claim": "Q fever can be a short-term acute illness or a long-term chronic illness.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A small number of people go on to develop chronic Q fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic Q fever occurs in fewer than 5 in 100 infected people.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic Q fever can appear months or even years after the first infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The bacterium that causes Q fever is called Coxiella burnetii.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infected animals carry the germ in the placenta, urine and droppings.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The milk of an infected animal can contain the germ.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Birth fluid from an infected animal can carry the germ.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People can catch Q fever by breathing in contaminated material such as dust.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Close contact with infected animals is a main way people are exposed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surroundings contaminated by animals can also expose people.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking milk that has not been heated to kill germs can pass on Q fever.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Catching Q fever from unheated milk is less likely than catching it from animals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Animal skins, fur, wool and blood can also carry the bacteria.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An infected animal may look completely healthy.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who work closely with animals, such as farmers and vets, have a higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Slaughterhouse and meat processing workers have a higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dairy workers, livestock ranchers and researchers working near sheep and goats are also more exposed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stable workers are another group at higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart valve disease raises the risk of serious or chronic Q fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A weakened immune system raises the risk of serious or chronic Q fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnancy raises the concern about complications and chronic infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Disease of the blood vessels raises the risk of chronic Q fever.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many infected people have no symptoms at all.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When symptoms appear, they often feel like flu.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aching muscles are a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chills or sweats can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling sick is a possible symptom.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vomiting or diarrhoea can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cough and chest pain are possible.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people lose weight.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sore throat and swollen glands can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin about two to three weeks after exposure.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flu-like symptoms usually last up to two weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can range from mild to severe.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart valve infection may cause night sweats, tiredness, breathlessness, weight loss or swollen limbs.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Q fever can be hard to recognise because its symptoms resemble many other illnesses.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may order blood tests to check for Q fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Test results can take time, so antibiotics may be started before they return.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibody blood tests are often negative in the first two weeks of illness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A genetic test called PCR can confirm an early infection quickly.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Telling the doctor about contact with animals or farm areas helps with diagnosis.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Extra tests are needed to check for heart valve infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pregnant person who tests positive may be referred for tests to check the baby.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People at higher risk may need regular blood tests for about two years to watch for chronic infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Q fever is treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people with mild illness recover without antibiotics.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doxycycline is the usual recommended antibiotic.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is important to finish the whole antibiotic course even after feeling better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic Q fever needs a much longer course of antibiotics, lasting months or more.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic Q fever is often treated with doxycycline together with hydroxychloroquine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hospital care may be needed if chronic Q fever causes complications.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "No Q fever vaccine is available in the United Kingdom or the United States.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding contact with animals, especially while they are giving birth, lowers the risk; infected animals can appear healthy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not drink milk or eat milk products that have not been heat treated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who work with animals should wash their hands often and cover cuts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Waterproof gloves and goggles help protect animal workers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Animal afterbirth should be cleared up safely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnant people should not help animals give birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnant people should avoid contact with animals, and it is especially important to avoid sheep and lambs during the lambing season.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating in places where animals are kept should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clothing, boots or gloves that have touched animal blood or waste can be a risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe acute Q fever can cause pneumonia, which is a lung infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe acute Q fever can inflame the liver.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Less often, acute Q fever affects the heart muscle or the brain and nervous system.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic Q fever can infect the heart valves, a serious condition called endocarditis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic Q fever can be deadly if it is not treated properly.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection during pregnancy can lead to miscarriage.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection in pregnancy can also cause stillbirth, early birth or a low birth weight baby.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The infection may affect the eyes or brain in people with a weak immune system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic infection can also involve bone, liver, blood vessel bulges or reproductive organs.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people with acute Q fever recover fully.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you feel unwell after being near farm animals.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you have heart valve disease and may have Q fever, see a doctor.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If you are pregnant and may have Q fever, see a doctor.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If your immune system is weak and you may have Q fever, see a doctor.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "question": "Can I catch Q fever from milk?",
+   "claim": "Milk that has not been heated to kill germs can carry the bacteria."
+  },
+  {
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "question": "Is there a vaccine?",
+   "claim": "No vaccine is available in the UK or the United States."
+  },
+  {
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "question": "Does everyone who is infected get sick?",
+   "claim": "No, many infected people have no symptoms."
+  },
+  {
+   "src": [
+    "S3",
+    "S4"
+   ],
+   "question": "Can it come back later?",
+   "claim": "A small number develop chronic Q fever months or years later."
+  }
+ ],
+ "conflicts": [
+  {
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "topic": "When antibiotics are given",
+   "detail": "NHS says a doctor may give antibiotics if symptoms are severe or not improving; CDC recommends doxycycline for people with symptoms and early treatment on suspicion."
+  }
+ ],
+ "gaps": [
+  "No page describes Q fever in India.",
+  "No page describes emergency warning signs specific to Q fever."
+ ],
+ "aliases": [
+  "chronic Q fever"
+ ],
+ "stats": {
+  "claims": 82,
+  "multi_source": 54
+ }
+}

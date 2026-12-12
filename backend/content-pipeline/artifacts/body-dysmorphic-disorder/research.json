@@ -1,0 +1,581 @@
+{
+ "slug": "body-dysmorphic-disorder",
+ "name": "Body dysmorphic disorder",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T03:58:29.392Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Body dysmorphic disorder",
+   "url": "https://www.nhs.uk/mental-health/conditions/body-dysmorphia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7711,
+   "content_hash": "86fe09241c6ea2f6",
+   "published": "18 October 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Obsessive-compulsive disorder and body dysmorphic disorder: treatment (CG31) - NICE",
+   "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "1a029afcbed0d997",
+   "published": "29 November 2005",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Body dysmorphic disorder - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Body_dysmorphic_disorder",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "2f4af9289fb98f0e",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Body Dysmorphic Disorder (BDD) - South London and Maudsley NHS",
+   "url": "https://slam.nhs.uk/body-dysmorphic-disorder/",
+   "org": "NHS (UK National Health Service)",
+   "host": "slam.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9494,
+   "content_hash": "dcc77ed139979df2",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Body dysmorphic disorder is a mental health condition in which a person worries intensely about perceived flaws in their appearance.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The perceived flaws are often minor or not noticeable to other people.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "BDD can cause great distress and seriously disrupt daily life.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects people of all genders.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often begins or is commonest in teenagers and young adults.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having BDD does not mean a person is vain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Estimates suggest that a small percentage of people, roughly one to three in a hundred, have BDD.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "BDD often goes unrecognised, sometimes for many years.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with BDD often feel ashamed and find it hard to talk about their symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Thoughts about the perceived flaw become intrusive and can take up hours each day.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "BDD is grouped with obsessive-compulsive conditions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The symptoms are involuntary rather than chosen.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Muscle dysmorphia is a form in which a person thinks their body is too small or not muscular enough.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of BDD is not known.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetic factors may play a part.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficult childhood experiences such as teasing, bullying or abuse may contribute.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Social and media pressure about appearance may contribute.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a relative with BDD, obsessive compulsive disorder or depression may raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being teased, bullied or abused as a child may raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with depression, social anxiety, obsessive compulsive disorder or an eating disorder are at higher risk of also having BDD.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low self-esteem and perfectionism may be linked with BDD.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Worry often centres on particular body parts, especially the face or skin, but can involve any part.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People may check mirrors again and again or avoid them completely.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Comparing one's looks with other people's is common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People may hide the perceived flaw with make-up or clothing.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some spend a long time grooming or changing clothes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin picking can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people repeatedly ask others for reassurance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some avoid school, work or social events, and may even struggle to leave home.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Trouble concentrating at school or work can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people with BDD seek cosmetic or skin procedures.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Thoughts of suicide or self-harm can occur with BDD and need immediate help.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about the symptoms and how much they affect daily life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor may ask about thoughts of self-harm or suicide.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A mental health specialist may carry out a further assessment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Screening questions cover how much the person worries about looks and how this affects work and friendships.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "BDD can be mistaken for conditions such as social anxiety, depression or obsessive compulsive disorder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Cognitive behavioural therapy, a talking therapy, is a main treatment for BDD.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The therapy often includes exposure and response prevention, which means facing triggers gradually without carrying out the usual habits.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A type of antidepressant called an SSRI is another treatment option.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The choice of therapy, medicine or both depends on how severe the symptoms are.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults with severe BDD are usually offered cognitive behavioural therapy and an SSRI together.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "For children and young people, therapy usually involves family members or carers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "For children and young people with BDD, cognitive behavioural therapy (with exposure and response prevention) involving family or carers is the first-line treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children and young people may be offered an SSRI if symptoms are severe; medicine should only be suggested after they have seen a psychiatrist and been offered talking therapies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "SSRIs can take several weeks to work.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children, adults younger than 30, people with a history of suicidal behaviour, and those with comorbid depression or otherwise at higher risk of suicide need careful monitoring for suicidal thoughts and self-harm when taking an SSRI, especially early on.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stopping an SSRI should be done gradually under medical supervision to limit withdrawal effects and relapse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If first treatments do not help, specialist services can offer further options.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cosmetic procedures usually do not relieve the distress of BDD.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with BDD seeking cosmetic procedures should be assessed by a mental health professional.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "BDD can lead to depression.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can lead to self-harm and suicidal thoughts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can damage work, education, relationships and social life.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anxiety and low mood are common.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Symptoms can improve with treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without treatment symptoms are unlikely to go away and may get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severity can rise and fall over time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Support groups may offer advice and coping tips.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular exercise, enough sleep and relaxation exercises may support wellbeing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Families can be supported to reduce their part in reassurance seeking and avoidance.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you might have BDD.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell a doctor promptly about thoughts of self-harm or worsening anxiety during treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is BDD just vanity?",
+   "claim": "No, it is a mental health condition that causes real distress.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can BDD be treated?",
+   "claim": "Yes, symptoms can improve with talking therapy and sometimes medicine.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will cosmetic surgery help?",
+   "claim": "It usually does not relieve the distress.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "prevalence",
+   "detail": "S4 gives about one to two in a hundred; S3 gives up to two to three in a hundred in one place and a much higher pooled estimate (about 17 percent) elsewhere.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No proven way to prevent BDD is described.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "BDD",
+  "body dysmorphia",
+  "dysmorphophobia"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 46
+ }
+}

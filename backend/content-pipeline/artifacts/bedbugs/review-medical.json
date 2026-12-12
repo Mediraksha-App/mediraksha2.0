@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'freeze them for a few weeks' gives a duration the notes describe only as a long period.",
+   "fix": "Say 'for a long period', or confirm against the NHS page."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Most people recover fully from the bites' is not stated in the notes.",
+   "fix": "Say bites usually settle on their own."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "Telling a building manager is advice not found in the notes.",
+   "fix": "Keep as optional or remove."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "Signs of anaphylaxis are not described because the notes do not list them."
+ ],
+ "outdated_risk": [
+  "The MedlinePlus page was last updated in 2023."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: Signs of anaphylaxis are not described because the notes do not list them."
+ ],
+ "summary": "Bite care and pest control advice follow the notes without doses, and the rare severe allergy has a clear emergency instruction.",
+ "reviewed_at": "2026-12-12T04:41:04.774Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

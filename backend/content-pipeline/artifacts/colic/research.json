@@ -1,0 +1,530 @@
+{
+ "slug": "colic",
+ "name": "Colic",
+ "category": "digestive",
+ "researched_at": "2026-12-12T04:08:58.074Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Colic",
+   "url": "https://www.nhs.uk/conditions/colic/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4209,
+   "content_hash": "8e016b8781b50d78",
+   "published": "2022-04-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Common Infant and Newborn Problems",
+   "url": "https://medlineplus.gov/commoninfantandnewbornproblems.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7865,
+   "content_hash": "dbffb4b4cb0fa15d",
+   "published": "2025-06-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Baby colic - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Baby_colic",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 25713,
+   "content_hash": "a12b9a93fea81501",
+   "published": "2026-09-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Soothing a crying baby - NHS",
+   "url": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6530,
+   "content_hash": "c463e613b0be5079",
+   "published": "2026-04-22",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Colic is when an otherwise healthy baby cries a lot for no clear reason.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a common problem in young babies.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually passes with time without long-term harm.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Colic usually stops by about 3 to 4 months of age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Colic happens in both breastfed and bottle-fed babies.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The exact cause of colic is not known.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some think colic is linked to cramping or discomfort in the tummy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Young babies may find food harder to digest, which might play a part.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A food allergy, such as to cows' milk, might play a part in some babies.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Studies do not support the idea that a parent's personality or anxiety causes colic.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Some evidence suggests that cigarette smoke may raise the risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A common definition is crying over 3 hours a day, on over 3 days a week.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crying is often worse in the afternoon and evening.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The baby is hard to soothe or settle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The baby may clench the fists.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The face may turn red.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The baby may pull the knees up to the tummy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The back may arch.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The tummy may rumble or the baby may be very windy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Colic can start when a baby is a few weeks old.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crying often comes in waves that can go on for hours.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A weak or high-pitched cry, or a cry unlike the baby's usual one, needs urgent care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fit or seizure is an emergency.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blue, grey, pale or blotchy skin, lips or tongue is an emergency.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A baby who is floppy or harder to wake than usual needs emergency care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing or very fast breathing is an emergency.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Forceful repeated vomiting is an emergency sign.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A high or low body temperature needs urgent attention.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when pressed is an emergency sign.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "No wet nappy for 8 hours is a warning sign.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Green, yellow or bloody vomit is a warning sign that needs medical checking and should not be put down to colic.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood or mucus in the stool is a warning sign that needs medical checking.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A swollen abdomen is a concerning finding in a crying baby.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors diagnose colic after ruling out other reasons for crying.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests such as blood tests or X-rays are usually not needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hunger, a wet or dirty nappy, wind, reflux and constipation can also make babies cry.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping a record of when and how often the baby cries can help the doctor.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Holding or cuddling the baby may help.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gentle rocking or movement may help.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A warm bath may calm some babies.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gentle background noise may help settle the baby.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping the baby upright during feeds and winding after feeds may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "No medicine has been shown to be both safe and effective for colic.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anti-colic drops and herbal or probiotic supplements are not recommended by the NHS.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changing the baby's usual feeding or the mother's diet is generally not needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Spinal or skull manipulation is not advised because evidence is lacking and it may harm the baby.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Constant crying can leave parents tired, stressed or low in mood.",
+    "src": [
+     "S3",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parents under strain may be at risk of shaking a baby, which can cause brain damage.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [],
+  "living_with": [
+   {
+    "claim": "Looking after a baby with colic can be upsetting, and support from family and friends helps.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If you feel unable to cope, put the baby somewhere safe and take a short break in another room.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Never shake a baby, however frustrated you feel.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you are worried about your baby's crying.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if nothing seems to help or you are struggling to cope.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the baby is not growing or gaining weight as expected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if colic symptoms continue after 4 months of age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact a doctor if the baby seems unwell, has a high temperature or is not interested in feeding.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do colic drops work?",
+   "claim": "Anti-colic drops and supplements are not recommended for colic.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is colic caused by something the parent did?",
+   "claim": "The cause of colic is unknown, and studies do not show that parents' personality or worry causes it.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "When does colic go away?",
+   "claim": "Colic usually settles by about 3 to 4 months of age.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "when colic resolves",
+   "detail": "S1 says 3 to 4 months; parts of S3 say by 6 months and another part says 12 to 16 weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "duration in definition",
+   "detail": "S1 says for at least 1 week; S3 says for at least 3 weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "diet and probiotics",
+   "detail": "S3 reports tentative evidence for some probiotics and a maternal low-allergen diet; S1 says probiotics are not recommended and diet changes are not needed.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information.",
+  "No page describes a proven way to prevent colic."
+ ],
+ "aliases": [
+  "infantile colic",
+  "baby colic"
+ ],
+ "stats": {
+  "claims": 52,
+  "multi_source": 32
+ }
+}

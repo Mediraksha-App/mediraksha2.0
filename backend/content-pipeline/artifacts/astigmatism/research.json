@@ -1,0 +1,534 @@
+{
+ "slug": "astigmatism",
+ "name": "Astigmatism",
+ "category": "eye",
+ "researched_at": "2026-12-12T04:28:12.991Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Astigmatism",
+   "url": "https://www.nhs.uk/conditions/astigmatism/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2416,
+   "content_hash": "fe47a8fd8ce83d4e",
+   "published": "2024-09-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Refractive Errors",
+   "url": "https://medlineplus.gov/refractiveerrors.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9739,
+   "content_hash": "a3e0ef1a2205fca0",
+   "published": "December 1, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Astigmatism (National Eye Institute)",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/astigmatism",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4452,
+   "content_hash": "2053faf55b6de684",
+   "published": "December 4, 2024",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Astigmatism (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Astigmatism",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "c2a31017ff16f4e9",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Astigmatism is a common eye problem that makes vision blurry or distorted.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a type of refractive error, which means the eye does not focus light properly.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can blur vision at both near and far distances.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is very common in adults.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The front surface of the eye (cornea) or the lens inside has an uneven shape.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Light is focused at more than one point instead of a single point.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The unusual shape changes how light bends as it enters the eye.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An astigmatic eye is shaped more like a rugby ball than a round ball.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "In regular astigmatism the steepest and flattest curves of the eye are at right angles.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In irregular astigmatism the curves are not at right angles.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Astigmatism can be grouped as short-sighted, long-sighted or mixed astigmatism.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can come from the shape of the cornea or of the lens.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause of astigmatism is not well understood.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people are born with it, and others develop it later.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people develop it as children or young adults.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can follow an eye injury or eye surgery, including cataract surgery.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A condition called keratoconus, where the cornea thins and bulges, can be linked with astigmatism.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Family history or genes may play a part.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It becomes more common as people get older.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Blurred vision is the main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headaches can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye strain or tired eyes can occur, especially after concentrating.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people need to squint to see clearly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seeing at night can be harder.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people notice double vision.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mild astigmatism may cause no symptoms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may affect a child's reading or concentration.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children may not realise that their vision is not normal.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It often occurs together with short-sightedness or long-sightedness or other refractive errors.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An eye specialist diagnoses it during a full eye examination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A dilated eye exam is simple and painless.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vision is tested at different distances, with and without lenses.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drops may be used to widen the pupils and check for other eye problems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Instruments can measure the curve of the cornea.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An eye exam is the only way to know for sure that you have astigmatism.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Astigmatism does not always need treatment, especially when it is mild.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glasses are a common treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact lenses can correct astigmatism.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laser or other refractive surgery can reshape the cornea for some people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glasses are usually the simplest and cheapest choice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact lenses can suit active people or give a wider view.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact lenses may not suit everyone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery has a higher risk and cost than glasses or lenses.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "During cataract surgery in older people, a special lens implant can correct astigmatism.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people with keratoconus see better with certain contact lenses or need regular checks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no known way to prevent astigmatism.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular eye exams help find vision problems early.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated astigmatism in childhood, especially in one eye, can cause lazy eye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Untreated astigmatism can make night driving harder and lower quality of life.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor contact lens hygiene can cause eye infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Tell your eye specialist if your vision changes or you have problems with glasses or lenses.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who already wear glasses may need a new prescription if symptoms return.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular eye tests help track changes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See an optician or eye specialist if you or your child has symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get an eye test if you have not had one for two years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children should have their eyes checked because they may not report problems.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does astigmatism always need treatment?",
+   "claim": "No, mild astigmatism may not need treatment.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "No known way prevents it, but eye exams find it early.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can children have it?",
+   "claim": "Yes, and untreated astigmatism can cause lazy eye.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can surgery correct it?",
+   "claim": "Refractive surgery can reshape the cornea for some people, with risks.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Genetics",
+   "detail": "MedlinePlus says family members wearing glasses raises the chance of refractive errors, while Wikipedia says genes seem to play only a small role in astigmatism.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No emergency warning signs are listed for astigmatism.",
+  "No India-specific information."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 56,
+  "multi_source": 33
+ }
+}

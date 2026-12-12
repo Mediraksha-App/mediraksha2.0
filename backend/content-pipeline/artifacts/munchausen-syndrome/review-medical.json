@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "Fabricated or induced illness is described as a carer making a child 'appear ill' (FAQ: 'made to seem ill'). The official page says the carer may also deliberately cause symptoms. The seek-help line does say 'being made ill'.",
+   "fix": "Say the carer makes a child seem ill or actually makes the child ill."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'They can avoid rewarding it' has no caveat beside it, so a relative might ignore a real illness or injury. The caveat to treat every symptom as real appears only in the urgent help section.",
+   "fix": "Add next to the family advice that new or worrying symptoms still need a doctor's check."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'Personality disorders are linked with the condition. Depression may also occur alongside it.' repeats the causes section.",
+   "fix": "Remove the repeated sentences."
+  },
+  {
+   "severity": "minor",
+   "section": "who_is_affected",
+   "problem": "'The condition may be missed often' drops the attribution: the source says some experts believe it is underdiagnosed.",
+   "fix": "Say 'Some experts think the condition is often missed'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the official source text, states uncertainty, gives no doses, and keeps clear emergency and child safeguarding advice; only minor wording points remain.",
+ "reviewed_at": "2026-12-12T06:40:07.910Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 3
+}

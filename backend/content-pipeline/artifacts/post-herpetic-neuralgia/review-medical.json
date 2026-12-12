@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Paracetamol and codeine are named but the notes speak only of pain relief medicines; the NHS page names both.",
+   "fix": "Name them in the research note."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "Hearing or balance problems, facial weakness, bacterial infection and death are not listed in the notes, though the source pages describe them.",
+   "fix": "Add notes citing the pages that list these complications."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Vaccine eligibility advice may change and differs by country."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The 3 day antiviral window and urgent signs are clear, and the remaining points are small omissions in the notes.",
+ "reviewed_at": "2026-12-12T06:21:31.147Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

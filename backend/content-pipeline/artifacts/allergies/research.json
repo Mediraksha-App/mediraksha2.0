@@ -1,0 +1,653 @@
+{
+ "slug": "allergies",
+ "name": "Allergies",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T04:14:21.422Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Allergies",
+   "url": "https://www.nhs.uk/conditions/allergies/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4836,
+   "content_hash": "e2a3e447e5a5a88a",
+   "published": "2026-03-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Food &lt;span class=\"qt0\"&gt;Allergy&lt;/span&gt;",
+   "url": "https://medlineplus.gov/foodallergy.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11394,
+   "content_hash": "942754020b6469f7",
+   "published": "2025-11-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Allergy - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Allergy",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "5e4864f62c54c6d0",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Allergy - MedlinePlus",
+   "url": "https://medlineplus.gov/allergy.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9210,
+   "content_hash": "b05e934e7700c46e",
+   "published": "2025-11-19",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "An allergy is an immune reaction to something that does not harm most people.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The substances that set off allergies are called allergens.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Allergies range from mild to very serious.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Allergies are common.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people with allergies react to more than one thing.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The immune system, which normally fights germs, responds to a false alarm.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibodies called IgE can trigger immune cells to release chemicals such as histamine.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Hay fever, also called allergic rhinitis, is an allergy that mainly affects the nose and eyes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food allergy is a reaction to certain foods.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin allergies can show as eczema, hives or contact reactions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have allergic asthma, which affects breathing.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis is a severe reaction that can be life-threatening.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A food intolerance is not an allergy because it does not involve the immune system.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Tree and grass pollen are common allergens.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "House dust mites are a common allergen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Animals such as cats and dogs can cause allergies through their dander.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Insect stings such as those from bees and wasps can cause allergic reactions.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Certain medicines can cause allergies.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mould spores can cause allergies.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Latex can cause allergic reactions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common food triggers include milk, eggs, peanuts, tree nuts, fish, shellfish, wheat, soy and sesame.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Genes and surroundings both appear to play a part.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Allergies are more likely if family members have allergies, asthma or eczema.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with eczema or asthma are more likely to have a food allergy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young children have the highest chance of developing sensitivity to allergens.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some children outgrow certain food allergies, while some adults develop new ones.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term stress can make allergic conditions worse.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A runny nose and sneezing are common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eyes may be red or watery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coughing, wheezing or breathlessness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An itchy rash or raised bumps called hives can appear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lips, eyes, face or throat may swell.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tummy pain, bloating, vomiting or diarrhoea can occur, especially with food allergy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can start within minutes or some hours after contact.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food allergy symptoms can differ between people and from one time to the next.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Redness of the skin can be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden swelling of the lips, mouth, throat or tongue needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Struggling to breathe, choking or a tight throat needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Trouble swallowing needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blue, grey or pale skin, tongue or lips needs emergency care; on brown or black skin this may be easier to see on the palms of the hands or soles of the feet.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, drowsiness, dizziness or fainting needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child who becomes limp, floppy or unresponsive needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis can cause a serious fall in blood pressure and shock.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis symptoms can seem to settle and then return.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and medical history.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin prick test places a small amount of allergen on the skin to check for a reaction.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests can help diagnose allergies.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food elimination diets or supervised food challenges may be used for suspected food allergy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A positive test does not always mean the substance causes a real allergy.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Avoiding the trigger is a key part of treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antihistamines are used to ease symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroid medicines, such as nasal sprays, creams or tablets, may be used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adrenaline, also called epinephrine, is the emergency medicine for severe reactions.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People at risk of severe reactions may be given an adrenaline auto-injector to carry.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Immunotherapy, such as allergy shots, gradually gets the body used to an allergen under medical care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Immunotherapy helps some allergies such as hay fever and insect stings, but its use for food allergy is less clear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In anaphylaxis, use an auto-injector if there is one, then call for an ambulance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "During anaphylaxis the person should lie down, or sit up if breathing is hard, and should not stand or walk at any time, even if they feel better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A second auto-injector is used if symptoms have not improved after 5 minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe reactions need hospital treatment even after an injection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pregnant person having anaphylaxis should lie on their left side.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If anaphylaxis follows an insect sting, try to remove the sting if it is still in the skin.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding known triggers is the way to prevent food allergy reactions.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early introduction of foods such as peanut and egg in infancy has been linked with less food allergy in some groups.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mite-proof covers for mattresses, pillows and duvets reduce contact with dust mites.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe narrowing of the airways can stop normal breathing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anaphylaxis can cause loss of consciousness and can be fatal.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergies and asthma often occur together.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A specialist may give a written allergy management plan.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A medical alert bracelet can tell others about a food allergy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People prescribed an auto-injector should learn how to use it and keep it with them.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you or your child may have an allergy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is food intolerance the same as food allergy?",
+   "claim": "No, intolerance does not involve the immune system.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can a child outgrow an allergy?",
+   "claim": "Some children outgrow some food allergies.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a cure for food allergy?",
+   "claim": "There is no cure for food allergy, so avoiding the food matters.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Do allergy tests give a certain answer?",
+   "claim": "A positive result needs to be read along with the person's history.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "immunotherapy for food allergy",
+   "detail": "NHS lists desensitisation as a treatment option; Wikipedia says its use in food allergy is unclear and MedlinePlus says there is no cure for food allergy.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information",
+  "Detailed prevention of non-food allergies"
+ ],
+ "aliases": [
+  "hypersensitivity",
+  "allergic reactions"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 45
+ }
+}

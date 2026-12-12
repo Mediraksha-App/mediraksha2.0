@@ -1,0 +1,40 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "Saying staph is a key cause of boils is inferred: the second source says staph skin infections can look like boils, and covers staph infections in general.",
+   "fix": "Clinician to confirm the link wording."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The caution that the warm cloth should not be hot enough to burn, and the advice to check pain relievers with a pharmacist, are added safety wording not found in the notes.",
+   "fix": "Acceptable as cautious advice."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The emergency-number line for confusion or being hard to wake is not in the notes.",
+   "fix": "Acceptable safety escalation; clinician may confirm."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "The statement that skin lumps can have other causes is general and not in the notes.",
+   "fix": "Acceptable as caution against self-diagnosis."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NHS page was last reviewed in June 2023."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Content follows the notes with only small cautious additions; urgent signs are clear and no doses are given.",
+ "reviewed_at": "2026-12-12T03:59:39.529Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

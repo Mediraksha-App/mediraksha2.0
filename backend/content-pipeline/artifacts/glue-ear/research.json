@@ -1,0 +1,582 @@
+{
+ "slug": "glue-ear",
+ "name": "Glue ear",
+ "category": "ent",
+ "researched_at": "2026-12-12T04:07:42.389Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Glue ear",
+   "url": "https://www.nhs.uk/conditions/glue-ear/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4583,
+   "content_hash": "708236e2d06bff7e",
+   "published": "2023-06-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Otitis media with effusion in under 12s: information for the public (NICE NG233)",
+   "url": "https://www.nice.org.uk/guidance/ng233/informationforpublic",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4372,
+   "content_hash": "7a717c1b9eedea64",
+   "published": "2023-08-30",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Ear Infections in Children (NIDCD)",
+   "url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16524,
+   "content_hash": "4dc09d022c91b364",
+   "published": "2022-03-16",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Glue Ear (United Lincolnshire Hospitals NHS Trust)",
+   "url": "https://www.ulh.nhs.uk/patients/patient-information-library/glue-ear/",
+   "org": "NHS (UK National Health Service)",
+   "host": "ulh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21682,
+   "content_hash": "39561c62f606f482",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Glue ear is fluid building up in the middle ear, behind the eardrum.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The medical name is otitis media with effusion, often shortened to OME.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause hearing loss that is usually temporary.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is very common in children.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect one ear or both ears.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often clears on its own over weeks or months.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The middle ear is normally filled with air.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The Eustachian tube links the middle ear to the back of the nose and upper throat.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If this tube is blocked, fluid can stay trapped in the middle ear.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "With fluid in the middle ear, sound passes less easily to the inner ear and quiet sounds are harder to hear.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children's Eustachian tubes are smaller and flatter than adults', so fluid drains less easily.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "When fluid stays for a long time or keeps returning without infection, it is called chronic OME.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Glue ear often follows a cold or cough.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also follow an ear infection.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cold or other breathing infection can swell or block the Eustachian tube.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Young children are affected far more than adults.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children with Down's syndrome or a cleft lip and palate are less likely to get better without help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is temporary hearing loss.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some children have no symptoms at all.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some have earache or ear discomfort.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ringing or buzzing in the ears, called tinnitus, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Balance problems can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "How much hearing is affected, and for how long, can vary and go up and down.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may ask for the television to be louder.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may not answer when called or may seem not to pay attention.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may seem frustrated, tired or irritable because listening is hard.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may speak loudly or be hard to understand.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child may ask people to repeat themselves or struggle to hear people far away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some children prefer to play alone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leaking from the ear can happen if an infected eardrum bursts.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor looks inside the ear with a lighted instrument to check for fluid.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The check should not hurt.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A puff of air into the ear canal can show whether fluid is stopping the eardrum from moving normally.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A test called tympanometry uses sound and air pressure to see how flexible the eardrum is.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing tests can show how severe the hearing loss is.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children may be reassessed over time if needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Referral to a specialist may follow if glue ear lasts more than three months.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A watch and wait period, often about three months, is usually the first step.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glue ear does not always need treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no effective medicine that clears glue ear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Autoinflation, such as blowing up a special balloon through the nose, can help fluid drain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Autoinflation is not usually suggested for very young children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be used if there is an ear infection, not for glue ear alone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Temporary hearing aids can help with hearing loss.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Grommets, small tubes placed in the eardrum, are a surgical option.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Grommets let fluid drain and air get into the middle ear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Grommets usually fall out on their own after several months.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sometimes the adenoids, small pads of tissue behind the nose, are removed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Families should be told the benefits and risks of surgery so they can choose.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child may be referred to a hospital specialist if glue ear is affecting learning and development, if they already had severe hearing loss before glue ear, or if they have Down's syndrome or a cleft lip and palate.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keeping children away from cigarette smoke helps lower the risk of repeated middle ear infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands often helps prevent colds that can lead to ear infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping vaccinations such as flu and pneumococcal vaccines up to date lowers the risk of ear infections.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-lasting glue ear can affect speech and language development.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect progress at school.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hearing loss can lead to behaviour problems and difficulty joining conversations.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-lasting fluid makes it harder for the ear to fight new infections.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Get your child's attention before you speak.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Let your child see your face when you talk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speak clearly at a normal pace without shouting.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reduce background noise.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ask for your child to sit near the front in class.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parents should get advice on everyday ways to reduce the impact of hearing loss at home and school.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may be monitored for up to a year in case symptoms change.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Glue ear can come and go.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about any hearing problems in your child.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Signs such as needing louder sound or asking for repeats are reasons to have hearing checked.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Adults with glue ear have the same symptoms and should get hearing problems checked.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does glue ear go away by itself?",
+   "claim": "It often clears on its own within a few months.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do antibiotics treat glue ear?",
+   "claim": "There is no effective medicine for glue ear; antibiotics are for infection.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives specific emergency warning signs for glue ear.",
+  "No page gives ways to prevent glue ear itself; prevention points relate to ear infections.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "otitis media with effusion",
+  "OME"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 37
+ }
+}

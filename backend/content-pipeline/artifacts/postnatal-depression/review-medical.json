@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Sleep, appetite and focus may improve before mood does' is not listed in the research notes, though the NIMH page states it.",
+   "fix": "Add it to the notes citing the NIMH page."
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "Thyroid hormone change is offered as a possible cause, while the notes mention the thyroid only as something blood tests may check.",
+   "fix": "Keep the thyroid point to the diagnosis section or add a supporting note."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Availability of the newer medicines for severe postpartum depression differs by country and may change."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Emergency signs and the all-ages antidepressant monitoring warning are clear and match the notes, with only minor gaps in the notes.",
+ "reviewed_at": "2026-12-12T06:21:31.291Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

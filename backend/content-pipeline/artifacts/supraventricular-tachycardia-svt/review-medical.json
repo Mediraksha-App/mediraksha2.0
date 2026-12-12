@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "'You cannot reliably tell these apart by how they feel. A heart tracing is needed.' is stronger than the notes, which only say an ECG is used to find the cause.",
+   "fix": "Soften to say that a heart tracing is used to work out which rhythm it is."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'which treatment may help to control' after high blood pressure is not in the notes.",
+   "fix": "Remove the added phrase."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "One source page on arrhythmia types was last updated in 2022."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes and emergency warning signs are clear; only two minor wording points.",
+ "reviewed_at": "2026-12-12T06:03:25.374Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

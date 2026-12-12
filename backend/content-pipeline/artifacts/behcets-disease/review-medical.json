@@ -1,0 +1,20 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "X-ray, CT and MRI are named as examples of scans, but the notes only say scans.",
+   "fix": "Optional: say \"scans\"."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes and emergency signs and contraception advice are present.",
+ "reviewed_at": "2026-12-12T05:41:28.458Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,607 @@
+{
+ "slug": "social-anxiety-social-phobia",
+ "name": "Social Anxiety (Social Phobia)",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T05:59:22.944Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Social anxiety (social phobia)",
+   "url": "https://www.nhs.uk/mental-health/conditions/social-anxiety/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6326,
+   "content_hash": "3e8a85d079579236",
+   "published": "2023-05-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Phobias",
+   "url": "https://medlineplus.gov/phobias.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5287,
+   "content_hash": "f06b098db7301d18",
+   "published": "2025-12-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Social Anxiety Disorder: More Than Just Shyness (NIMH)",
+   "url": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nimh.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21179,
+   "content_hash": "d7db69bcd539afb6",
+   "published": "2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Social anxiety disorder: recognition, assessment and treatment (NICE CG159)",
+   "url": "https://www.nice.org.uk/guidance/cg159/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "c08696d7e857e0df",
+   "published": "2013-05-22",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Social anxiety disorder is a strong, lasting fear of social situations.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also called social phobia.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a common condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more than ordinary shyness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect work, school, relationships and self confidence.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There are effective treatments for it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually starts in childhood or the teenage years.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more common in women than in men.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Several parts of the brain are involved in fear and anxiety, and genes affect how they work.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People often worry long before, during and after a social event.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding feared situations may bring short relief but tends to keep the anxiety going.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "For some people the fear appears only when performing, such as giving a speech.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "No one knows the exact cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Researchers are studying the role of stress and surroundings.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Phobias and social anxiety can run in families.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bullying by peers can help keep the problem going in children.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Fear of meeting strangers, starting conversations or speaking on the phone is typical.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating in front of others or joining parties can cause fear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People fear being judged, criticised or embarrassed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blushing, sweating or trembling can happen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fast or pounding heartbeat is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling sick can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye contact may be hard.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The mind may go blank, or the voice may be very soft.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have panic attacks, which are sudden rushes of intense fear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People often try to avoid the situations they fear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may avoid school or find it hard to join in class.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children may cry, get angry or have outbursts around social events.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may complain of stomach aches or headaches.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may find it hard to make friends or mix with others.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can be worse in times of stress or change.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Thoughts of suicide, or any life-threatening situation, need emergency help at once.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some antidepressants can raise suicidal thoughts and self-harm in a few people under 30, so tell a doctor at once if this happens.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor or mental health professional asks about your feelings, behaviour and symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "You may be referred to a mental health specialist for a full assessment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diagnosis needs strong fear lasting at least six months that disrupts daily life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A physical check may be done to rule out another cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor may ask when symptoms began and how they affect your life.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children should get a chance to speak with the assessor on their own where possible.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment may involve talking therapy, medicine or both.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cognitive behavioural therapy, or CBT, is a main treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CBT helps you spot unhelpful thoughts and behaviour and change them.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CBT may include gradually facing feared situations.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CBT can be one to one or in a group.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For adults, guidance prefers one to one CBT over group CBT.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Guided self-help based on CBT is another option.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antidepressants called SSRIs may be used in adults.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A related group of medicines called SNRIs may also be used.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Beta-blockers can ease a racing heart and shaking, especially for performance fear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some calming medicines can cause dependence and are used only briefly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antidepressants take a few weeks to work.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines can cause side effects such as restlessness, nausea or sleep problems.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stopping medicine should be done slowly with a doctor's advice.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines are not usually used for children and young people.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children's therapy is matched to their age and often involves parents.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acceptance and commitment therapy is another option.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A short form of psychodynamic therapy may be considered if adults decline CBT and medicine.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Depression and other anxiety disorders often occur with it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people use alcohol or drugs to cope.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Learning about your anxiety and keeping a diary can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breathing and relaxation exercises may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Break hard situations into smaller steps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Try to focus on what others are saying rather than expecting the worst.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups can help, but they do not replace advice from a health worker.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep, exercise, a healthy diet and support from people you trust can help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Setbacks can happen, so be patient and notice small progress.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people improve as they get older, but many do not without treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if social fear is affecting your daily life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor if you are worried about your child.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it just shyness?",
+   "claim": "No, it is a stronger fear that does not go away and disrupts daily life.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will it go away on its own?",
+   "claim": "It often does not without treatment.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Are medicines used for children?",
+   "claim": "Not usually.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "group therapy",
+   "detail": "S3 says group CBT can offer unique benefits; S4 says not to prefer it over individual CBT for adults.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "How to prevent social anxiety disorder"
+ ],
+ "aliases": [
+  "Social phobia",
+  "Social anxiety disorder"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 39
+ }
+}

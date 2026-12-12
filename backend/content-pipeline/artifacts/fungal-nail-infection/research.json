@@ -1,0 +1,610 @@
+{
+ "slug": "fungal-nail-infection",
+ "name": "Fungal nail infection",
+ "category": "skin",
+ "researched_at": "2026-12-12T03:58:32.890Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Fungal nail infection",
+   "url": "https://www.nhs.uk/conditions/fungal-nail-infection/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5721,
+   "content_hash": "09c0ea7da8bd686f",
+   "published": "27 March 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt1\"&gt;Nail&lt;/span&gt; Diseases",
+   "url": "https://medlineplus.gov/naildiseases.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6366,
+   "content_hash": "8bfa548db4fa8582",
+   "published": "June 22, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Onychomycosis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Onychomycosis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "6f515911e26d7b44",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Fungal nail infection (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/fungalnailinfection/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4221,
+   "content_hash": "7fa9bbdd934de2ce",
+   "published": "29/09/2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A fungal nail infection, also called onychomycosis, is an infection of the nail caused by fungus.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects toenails more often than fingernails.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is usually not serious but can take a long time to treat.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nail infections caused by fungi are one of the nail problems that may need treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is very common and is seen more often in older people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men are affected more often than women.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The infection can make the nail thicker and change its colour.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often begins at the edge of the nail and spreads across it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The nail can come away from the toe or finger.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Several kinds of fungi can cause it, including dermatophytes, yeasts and moulds.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dermatophytes are the most common cause in cooler climates, while yeasts and moulds are seen more in hot, humid regions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Warm, damp feet make it easier for the fungus to take hold.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Wearing shoes that keep feet hot and sweaty raises the chance.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Athlete's foot can spread to the nails.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older age is a major risk factor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes is linked with higher risk or more serious foot problems.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A weakened immune system is a concern.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor blood circulation raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nail injury and psoriasis raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Walking barefoot in damp public places such as pool areas raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of the infection is associated with higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Frequently wet hands can lead to yeast infection of the fingernails.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The nail may look discoloured, often white or yellow.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The nail may become thicker than usual.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The nail may turn brittle and crumbly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The whole nail can lift off and the skin around it can become swollen and painful.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nails may also look black or green.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is often no pain unless the infection is severe.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scaly skin or a bad smell may be present.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor may take a nail sample to find out which infection is present before prescribing tablets.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laboratory testing can confirm that a fungus is the cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done to check the liver before and during tablet treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other problems such as psoriasis or injury can look like a fungal infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nail bed tumours such as melanoma can be mistaken for a fungal nail infection, so laboratory confirmation may be necessary.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antifungal nail medicines brushed onto the nail are one treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on antifungal nail treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These brushed-on medicines often need regular use for many months.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antifungal tablets may be prescribed if nail treatments have not worked.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tablets can cause side effects and may affect the liver.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Common tablet side effects include headache, itchy rash, stomach ache, nausea and diarrhoea.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tablets are not suitable for people with some conditions, including liver or kidney disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnant or breastfeeding people may not be able to use these medicines.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Brushed-on medicines may not be suitable for people under 18.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A badly infected nail is sometimes removed after numbing the area.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cure shows as healthy nail growing back from the base.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Trimming affected nails during treatment may help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not every case needs treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Treat athlete's foot quickly so it does not spread to the nails.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep nails short.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep feet and nails clean and dry.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear clean socks every day.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear flip-flops in shared showers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Choose well-fitting shoes that do not squeeze the toes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Throw away old shoes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not share towels, shoes or nail clippers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid shoes that make feet hot and sweaty.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The infection often comes back after treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can sometimes lead to a bacterial skin infection of the lower leg.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with diabetes or weak immunity can have more serious problems.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause lasting damage to the nail.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changes in nail appearance can affect confidence and wellbeing.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "It may take several months before improvement is seen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tablet treatment can last several months.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if the infection is severe and treatment has not worked.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the infection spreads to other nails.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with diabetes should see a doctor about a fungal nail infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with a weakened immune system should see a doctor about it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can help if the nail's look bothers you or it hurts.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A black or dark nail should be checked by a doctor rather than assumed to be fungus, because a nail bed tumour such as melanoma can look similar.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is a fungal nail infection serious?",
+   "claim": "It is usually not serious, but treatment can take a long time.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How will I know it is cured?",
+   "claim": "Healthy nail grows back from the base.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How can I stop it coming on?",
+   "claim": "Keep feet clean and dry, treat athlete's foot quickly and do not share nail tools.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "emergency warning signs"
+ ],
+ "aliases": [
+  "onychomycosis",
+  "tinea unguium"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 47
+ }
+}

@@ -1,0 +1,603 @@
+{
+  "slug": "lipoedema",
+  "name": "Lipoedema",
+  "category": "endocrine",
+  "researched_at": "2026-12-12T05:36:47.996Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Lipoedema",
+      "url": "https://www.nhs.uk/conditions/lipoedema/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": "2023-07-24T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 4474,
+      "content_hash": "fd9a2e105bae71d8",
+      "published": "2023-07-25",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "NICE HTG618: The condition, current treatments and procedure",
+      "url": "https://www.nice.org.uk/guidance/htg618/chapter/2-the-condition-current-treatments-and-procedure",
+      "org": "National Institute for Health and Care Excellence (NICE)",
+      "host": "nice.org.uk",
+      "authoritative": true,
+      "publication_date": "2022-03-28T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 3727,
+      "content_hash": "5b0cc6265df8d370",
+      "published": "2022-03-29",
+      "evidence_level": "clinical guidance"
+    },
+    {
+      "id": "S3",
+      "title": "PCDS: Lipoedema",
+      "url": "https://www.pcds.org.uk/clinical-guidance/lipoedema",
+      "org": "Primary Care Dermatology Society (PCDS)",
+      "host": "pcds.org.uk",
+      "authoritative": true,
+      "publication_date": "2026-03-10T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 15296,
+      "content_hash": "f7babe26891d914c",
+      "published": "2026-03-11",
+      "evidence_level": "clinical guidance"
+    },
+    {
+      "id": "S4",
+      "title": "Lipedema (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lipedema",
+      "org": "Wikipedia",
+      "host": "en.wikipedia.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "9eb4dc4eca00ac54",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S5",
+      "title": "NICE HTG618: Liposuction for chronic lipoedema, recommendations",
+      "url": "https://www.nice.org.uk/guidance/htg618/chapter/1-recommendations",
+      "org": "National Institute for Health and Care Excellence (NICE)",
+      "host": "nice.org.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 1856,
+      "content_hash": "8a6e79013c9886c6",
+      "published": "2022-03-29",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Lipoedema is a long-term build-up of fat in the legs, and sometimes the arms, hips and buttocks.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It can cause pain and make daily life harder.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It almost always affects women and very rarely men.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It is a different condition from obesity and from lymphoedema.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Its effect on movement and appearance can harm physical and mental health.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "The exact way it develops is unknown and several factors are probably involved.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Fat cells may grow larger, multiply, or both.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Fragile small blood vessels in the fat may explain easy bruising, though this is only suggested.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Some people develop lymphoedema, a fluid swelling, on top of lipoedema.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "The cause is not known.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Hormone changes such as puberty, pregnancy and menopause seem to play a part.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Contraceptive pills may be a trigger in some women.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Genes are thought to be involved.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It is not caused simply by being overweight.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "It often runs in families.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Being female is the main risk factor.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Signs often start between about 10 and 30 years of age.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Weight gain may come before onset.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Both legs are usually affected evenly.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The bottom, thighs and lower legs look out of proportion with the upper body.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The feet and hands are usually not affected.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "There may be a step or cuff of fat above the ankles or wrists.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The legs may feel painful, tender or heavy.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The area bruises easily.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The skin may feel soft and cool.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The skin may be dimpled or uneven, like orange peel.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people have joint pain or very sensitive tissue.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people have mild symptoms while others have serious physical and emotional problems.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Get urgent care if a leg becomes swollen, red, hot and painful with flu-like symptoms, which may be cellulitis needing antibiotics.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A doctor makes the diagnosis from your history and a physical examination.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "There is no blood test or scan that confirms it.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Tests may be done to rule out other causes of swelling.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "It is often mistaken for obesity or lymphoedema.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The doctor may try to pinch skin at the base of the second toe (Stemmer's sign); it can be pinched in pure lipoedema but not in lymphoedema.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A doctor may refer you to a specialist.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "There is no cure, but treatment can ease symptoms.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Care usually begins with healthy lifestyle and non-surgical treatment.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The fat often does not respond well to dieting or exercise.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Healthy eating, exercise and a healthy weight still help overall health.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Compression garments or bandages can reduce pain and make walking easier.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Compression does not remove the fat.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Manual lymphatic drainage, a light specialist massage, is sometimes used.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Physiotherapy can help with movement.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Counselling or talking therapy can help with low mood.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Liposuction (surgery to remove fat) may be considered in severe cases.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "NICE says evidence on liposuction safety and effect is too weak, so it should only be done in research.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Safety concerns with liposuction include fluid imbalance, fat embolism, deep vein clots and toxic effects of local anaesthetic.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Surgery does not cure lipoedema.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "More than one operation may be needed.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Weight-loss surgery may help people who also have obesity.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "NICE says patient selection for liposuction should be by a multidisciplinary team and it should only be done in specialist centres by experienced surgeons.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "No page gives a way to prevent it; keeping a healthy weight may help stop it getting worse.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Movement can become limited.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Low mood and anxiety are common.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Skin folds can get fungal infections.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "There is a higher risk of cellulitis, a skin infection, especially if there is fluid swelling.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Moisturise the skin regularly to stop it drying.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Wash skin folds and dry them carefully.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Support groups can help with coping.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if you have signs of lipoedema.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if swollen legs, ankles or feet do not improve after a few days.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is it the same as obesity?",
+      "claim": "No, though the two can occur together.",
+      "src": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "question": "Will dieting remove it?",
+      "claim": "The affected fat often does not respond well, but a healthy weight still helps.",
+      "src": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "question": "Is there a cure?",
+      "claim": "No, treatment controls symptoms.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Liposuction",
+      "detail": "NHS lists it for severe cases; NICE says only in research.",
+      "src": [
+        "S1",
+        "S5"
+      ]
+    }
+  ],
+  "gaps": [
+    "The share of people affected is uncertain."
+  ],
+  "aliases": [
+    "lipedema"
+  ],
+  "stats": {
+    "claims": 60,
+    "multi_source": 48
+  }
+}

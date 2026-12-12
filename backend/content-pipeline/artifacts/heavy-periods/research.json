@@ -1,0 +1,587 @@
+{
+ "slug": "heavy-periods",
+ "name": "Heavy periods",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T04:27:37.352Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Heavy periods",
+   "url": "https://www.nhs.uk/conditions/heavy-periods/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3235,
+   "content_hash": "813774c0cf605a65",
+   "published": "2024-09-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Heavy Menstrual Bleeding (CDC)",
+   "url": "https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13671,
+   "content_hash": "400c09ba03411160",
+   "published": "2024-05-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Heavy menstrual bleeding: assessment and management (NICE NG88)",
+   "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18607,
+   "content_hash": "0ef398ec58d601bb",
+   "published": "2026-07-07",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Heavy periods, also called menorrhagia, are periods with unusually heavy or long bleeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "They are very common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "They can affect anyone who has periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy periods can have a major effect on quality of life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "For some people heavy periods are normal for them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many women do not realise help is available or feel too embarrassed to ask.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Menstrual cycles and blood loss naturally vary from person to person.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care should focus on how the bleeding affects daily life rather than only on the amount of blood.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A period lasting more than seven days is a sign of heavy bleeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Needing to change a pad or tampon every one to two hours is a sign of heavy bleeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Needing two period products together to control the flow is a sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Passing large blood clots is a sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood leaking onto clothes or bedding, or needing changes at night, can be a sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoiding normal activities because of periods is a sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very tired or short of breath can happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ongoing pain in the lower tummy during periods can come with heavy bleeding.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Sometimes no cause is found.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fibroids, which are non-cancerous growths in the womb, can cause heavy periods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Polyps in the womb can cause heavy bleeding.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adenomyosis can cause heavy periods.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Endometriosis can be linked with heavy, painful periods.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pelvic inflammatory disease can cause heavy periods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone conditions such as polycystic ovary syndrome can be linked with heavy periods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding disorders such as von Willebrand disease can cause heavy periods.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood-thinning medicines can cause heavier bleeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some chemotherapy medicines can cause heavier bleeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An intrauterine device can be a cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnancy problems such as miscarriage or ectopic pregnancy can cause heavy bleeding.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely or less often, cancer of the womb can be a cause; cancer of the cervix is also listed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Periods can be heavier when they first start, after pregnancy or near menopause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor will ask about your medical history and the pattern of your periods.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tracking period dates and how many pads or tampons you use can help the doctor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pelvic or physical examination may be done.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests can check for anaemia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests for blood clotting problems may be advised for some people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ultrasound scans can look for causes in the womb.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hysteroscopy uses a small camera to look inside the womb.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A small sample of the womb lining may be taken to check for abnormal cells.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Heavy periods do not always need treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The choice of treatment depends on the cause, the person's health and their wishes, including plans for pregnancy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A hormone-releasing device placed in the womb can reduce bleeding.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The combined contraceptive pill or other hormone treatments can reduce bleeding.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tranexamic acid is a non-hormone medicine that reduces bleeding.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some anti-inflammatory painkillers can reduce pain and bleeding.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In some women anti-inflammatory painkillers can raise the risk of bleeding, so ask a doctor first.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Iron supplements may be given if there is anaemia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Desmopressin may be used for some bleeding disorders.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Endometrial ablation removes the lining of the womb to reduce bleeding.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fibroids can be removed if they are causing the bleeding.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hysterectomy, which removes the womb, is a major operation that ends periods.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnancy is not possible after hysterectomy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After endometrial ablation, pregnancy should be avoided and effective contraception used if needed, so it is not an option for someone who may want a pregnancy later.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Uterine artery embolisation is an option for some people with fibroids.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If medicines do not work or symptoms are severe, a specialist referral may follow.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Heavy bleeding can lead to iron deficiency anaemia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An untreated bleeding problem can lead to other health problems.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Talking openly with a doctor helps in getting the right diagnosis and treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People should be involved in decisions and told about all treatment options.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if heavy periods are affecting your life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have had heavy periods for some time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for severe period pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for bleeding between periods or after sex.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you also have pain when passing urine or stool or during sex.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to a doctor if bleeding lasts over seven days or you need to change protection nearly every hour.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Soaking through pads or tampons every hour for several hours in a row is a sign of very heavy bleeding that needs medical attention.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "prevention": [],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How do I know if my period is heavy?",
+   "claim": "Bleeding over seven days, very frequent changes of protection or large clots suggest it is heavy.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can heavy periods cause anaemia?",
+   "claim": "Yes, they can lead to iron deficiency anaemia.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does everyone need treatment?",
+   "claim": "No, but treatment can help if daily life is affected.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Do I need surgery?",
+   "claim": "Medicines and a hormone device are usually tried; surgery is one option for some.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Thyroid testing",
+   "detail": "CDC lists thyroid problems among blood test checks, while NICE says to test thyroid only if there are other signs of thyroid disease.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Dilation and curettage",
+   "detail": "CDC lists it as a treatment, while NICE says not to offer it as a treatment for heavy menstrual bleeding.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Clot size",
+   "detail": "NHS and CDC give slightly different coin sizes for large clots.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Prevention is not covered.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Menorrhagia",
+  "Heavy menstrual bleeding"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 39
+ }
+}

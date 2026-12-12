@@ -1,0 +1,586 @@
+{
+ "slug": "tendonitis",
+ "name": "Tendonitis",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T06:00:49.384Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Tendonitis",
+   "url": "https://www.nhs.uk/conditions/tendonitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4431,
+   "content_hash": "1b9bea6a22c17ded",
+   "published": "2023-06-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Tendinitis",
+   "url": "https://medlineplus.gov/tendinitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5858,
+   "content_hash": "628d7e4fcd8787d7",
+   "published": "2026-09-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Sports Injuries (tendinitis) - NIAMS",
+   "url": "https://www.niams.nih.gov/health-topics/tendinitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16293,
+   "content_hash": "733581c13d35cd9e",
+   "published": "2024-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Tenosynovitis / Tendonitis - University Hospitals Plymouth NHS Trust",
+   "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-tenosynovitis-tendonitis-6042/",
+   "org": "NHS (UK National Health Service)",
+   "host": "plymouthhospitals.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4291,
+   "content_hash": "6a2c2b8b14325f87",
+   "published": "2025-02",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Tendonitis is inflammation of a tendon, often after injury or overuse.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tendon is a strong band of tissue that joins a muscle to a bone.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause pain around a joint and make movement harder.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There are tendons all over the body, and any of them may be affected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A mild tendon injury can often be treated at home and should feel better within 2 to 3 weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inflammation sometimes settles in a few days, but without treatment it can last weeks or months.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The tendon swells and becomes inflamed, which can affect how it moves.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some tendons sit inside a fluid-filled sheath that helps them glide, and inflammation of that sheath is called tenosynovitis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some forms are named after sports, such as tennis elbow and golfer's elbow.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other sport-named forms include pitcher's shoulder, swimmer's shoulder and jumper's knee.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Achilles tendinitis affects the tendon joining the calf muscle to the back of the heel.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Golfer's elbow causes pain on the inner side of the elbow.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tennis elbow causes pain on the outer side of the elbow.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Repeating the same motion again and again is the usual cause.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden sharp movements or a sudden injury can also cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sports with running, jumping or throwing can overload tendons.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poor posture or technique at work or during sport can contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy writing, typing, canoeing or assembly line work can trigger inflammation around the wrist.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many cases appear for no clear reason.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Arthritis can sometimes include inflammation of tendon sheaths.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Carpenters, gardeners, musicians, golfers and tennis players have a higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The risk rises with age because tendons become less flexible.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines, such as fluoroquinolone antibiotics, are linked to tendinitis and tendon rupture.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Training too much or increasing intensity too quickly raises the risk of sports injuries.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poorly supportive shoes and running or jumping on hard surfaces raise the risk of sports injuries.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A previous injury raises the risk of another sports injury.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is pain in or around the affected tendon.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The pain gets worse when the person moves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It may become harder to move the joint or body part.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area may be swollen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin over the tendon may feel warm or look red.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A grating or crackling feeling may be noticed when the tendon moves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The affected part of the tendon may be tender.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often affects areas such as the wrist, ankle, shoulder, elbow, hip or knee.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden severe pain during an accident or activity may mean the tendon has torn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A popping or snapping sound when the pain started can be a sign of a torn tendon.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with a lot of pain, or who thinks a tendon has ruptured, should get urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor diagnoses it from the medical history, a physical examination and imaging tests.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Resting the tendon helps the inflammation settle.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ice wrapped in a cloth can ease pain and swelling, especially after a recent injury.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ice should never be placed directly on the skin.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bandage, wrap, splint or brace can support the area.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A support should be snug but not tight, and should be taken off before bed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Raising the injured area can also help.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Once movement is no longer stopped by pain, the joint should be kept moving so it does not become stiff.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Painkillers such as paracetamol or ibuprofen can ease pain, and a pharmacist or doctor can advise which is suitable.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An ibuprofen gel may be rubbed on the skin over the sore area.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory painkillers can have side effects.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy may be offered, particularly for severe or long-lasting pain or limited movement.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroid injections may be offered for some severe cases.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid injections may give only short-term pain relief.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ultrasound treatment is another option.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed to remove damaged tissue or repair a torn tendon.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery to release a tendon is rarely needed.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Warm up before exercise and stretch gently afterwards.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear shoes with good support for exercise.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid doing the same repetitive movement too much, and take regular breaks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not start a new sport without training or practice, and use correct technique.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not overtrain or overexercise tired muscles.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rehabilitation programme with exercise is usually advised before returning to the activity that caused the injury.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Serious Achilles tendinitis can lead to a tear that may need surgery.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Heavy lifting and strong gripping or twisting that worsen symptoms should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sport should wait until the tendon has recovered.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if an injured joint does not improve within a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If physiotherapy does not help, a referral to a bone and muscle specialist may be made.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does tendonitis take to heal?",
+   "claim": "A mild tendon injury treated at home should feel better within 2 to 3 weeks.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Should I keep moving the joint?",
+   "claim": "Rest it at first, then keep it moving once pain no longer stops you.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can I tell if a tendon is torn?",
+   "claim": "Sudden severe pain, sometimes with a popping or snapping sound, may mean a rupture.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What causes tendonitis?",
+   "claim": "Overuse from repeating the same motion is the most common known cause.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "Not always, but warming up, breaks and avoiding overuse lower the chance.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Duration",
+   "detail": "One page says mild cases should improve in 2 to 3 weeks; another says some cases last weeks or months if untreated.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information.",
+  "Recovery time for severe cases or after surgery is not stated."
+ ],
+ "aliases": [
+  "tendinitis",
+  "tendon inflammation"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 26
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "slug": "asbestosis",
+ "name": "Asbestosis",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T05:20:05.002Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Asbestosis",
+   "url": "https://www.nhs.uk/conditions/asbestosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3172,
+   "content_hash": "a1fbf6b445a31183",
+   "published": "31 July 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Asbestos",
+   "url": "https://medlineplus.gov/asbestos.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4383,
+   "content_hash": "bde1ebe252090f67",
+   "published": "September 27, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Asbestos health effects - ATSDR",
+   "url": "https://www.atsdr.cdc.gov/asbestos/health-effects/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "atsdr.cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4658,
+   "content_hash": "718b77611f7c12e4",
+   "published": "August 26, 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Asbestos - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/asbestos",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13935,
+   "content_hash": "2ed115e07c03b3de",
+   "published": "11 August 2026",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Asbestosis is a serious lung disease caused by breathing in asbestos.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It involves scarring of the lungs that makes breathing harder.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The damage cannot be reversed or cured, though treatment may ease symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Asbestos is a group of mineral fibres that has been widely used, including in building materials.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "All forms of asbestos can cause cancer.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Disturbing asbestos releases tiny fibres, too small to see, that can be breathed in.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fibres that lodge in the lungs irritate and scar the tissue over time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oxygen and carbon dioxide pass less easily through scarred lungs.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Asbestos also causes mesothelioma, lung cancer and pleural disease, which are separate from asbestosis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The main form of asbestos in current use is chrysotile, or white asbestos.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Asbestosis usually follows heavy exposure over a long time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people who become ill were exposed at work.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Building, construction, maintenance and demolition work can expose people to asbestos.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Jobs in old buildings such as plumbing, electrical work and heating work carry a risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mining, processing and making asbestos products such as brake pads and cement roof tiles can expose workers.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking adds to the risk from asbestos.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Damaged or ageing asbestos materials, including after disasters, can release fibres.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Shortness of breath is a symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other symptoms are a lasting cough, wheezing and great tiredness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There may be pain in the chest or shoulder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Advanced cases may have swollen fingertips.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms may take 20 to 30 years after exposure to appear, and some people have none.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Asbestos diseases usually develop over many years.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor listens to the lungs and asks about your work history.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be referred to a lung specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests can include a chest X-ray, a CT scan and lung function tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pulmonary rehabilitation, a programme of exercise and education, can help manage symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oxygen therapy may help if blood oxygen is low.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An inhaler may ease breathing when symptoms are mild.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stopping smoking helps, since smoking may worsen symptoms and raises lung cancer risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Flu and pneumococcal vaccines lower the chance of lung infections.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Asbestos diseases can be prevented by avoiding exposure.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The most effective prevention is to stop using all forms of asbestos.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Workers need protection during maintenance and removal of asbestos.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Asbestos waste should be treated as hazardous.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "More than 50 countries have banned asbestos, but some countries still use it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Deaths and illness will continue for many years even after a ban.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Asbestos exposure raises the risk of lung cancer, much more so in people who smoke.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause mesothelioma, a rare cancer of the lining of the lungs or abdomen.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause cancer of the larynx and ovary.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some asbestos diseases can be serious or fatal.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lung infections are a risk that vaccines help reduce.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Quitting smoking and keeping vaccines up to date help manage the condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exercise and education programmes can help with daily symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early diagnosis, treatment and rehabilitation services matter for people with asbestos diseases.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medical checks for exposed workers are encouraged.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms and think you were exposed to asbestos.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can asbestosis be cured?",
+   "claim": "No, but treatment may ease symptoms.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is asbestos still used?",
+   "claim": "Many countries have banned it, but some still use it.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Why do symptoms appear so late?",
+   "claim": "Asbestos diseases develop over many years; symptoms may take 20 to 30 years.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page states whether asbestos is used, made or banned in India.",
+  "No page lists emergency warning signs specific to asbestosis."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 48,
+  "multi_source": 18
+ }
+}

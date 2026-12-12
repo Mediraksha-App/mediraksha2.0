@@ -2,7 +2,7 @@
  "slug": "animal-bites",
  "name": "Animal bites",
  "category": "infectious",
- "researched_at": "2026-12-10T06:16:51.023Z",
+ "researched_at": "2026-12-12T06:35:36.457Z",
  "sources": [
   {
    "id": "S1",
@@ -12,10 +12,10 @@
    "host": "who.int",
    "authoritative": true,
    "publication_date": null,
-   "accessed": "2026-12-10",
+   "accessed": "2026-12-12",
    "chars": 18172,
    "content_hash": "0148111a89995058",
-   "published": "12 January 2024",
+   "published": "2024-01-12",
    "evidence_level": "public health agency"
   },
   {
@@ -26,10 +26,10 @@
    "host": "medlineplus.gov",
    "authoritative": true,
    "publication_date": null,
-   "accessed": "2026-12-10",
+   "accessed": "2026-12-12",
    "chars": 4956,
    "content_hash": "dba1adf999393240",
-   "published": "September 8, 2021",
+   "published": "2021-09-08",
    "evidence_level": "patient information"
   },
   {
@@ -40,10 +40,52 @@
    "host": "nhs.uk",
    "authoritative": true,
    "publication_date": null,
-   "accessed": "2026-12-10",
+   "accessed": "2026-12-12",
    "chars": 3215,
    "content_hash": "fa42280130b1f7fa",
    "published": "2025-10-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "CDC - Rabies Prevention",
+   "url": "https://www.cdc.gov/rabies/prevention/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6828,
+   "content_hash": "6410cb5df497fad4",
+   "published": "2025-07-01",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S5",
+   "title": "WHO - Rabies",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17058,
+   "content_hash": "505e33d7854688d7",
+   "published": "2026-09-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S6",
+   "title": "Rabies - NHS",
+   "url": "https://www.nhs.uk/conditions/rabies/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10735,
+   "content_hash": "f1a00da1ed229989",
+   "published": "2026-08-03",
    "evidence_level": "patient information"
   }
  ],
@@ -51,80 +93,74 @@
  "notes": {
   "overview": [
    {
-    "claim": "Bites from pets and other domestic animals are far more common than bites from wild animals.",
+    "claim": "Bites from pets and other tame animals are far more common than bites from wild animals.",
     "src": [
      "S1",
      "S2"
     ]
    },
    {
-    "claim": "A bite wound that becomes infected can lead to serious illness.",
-    "src": [
-     "S1",
-     "S2",
-     "S3"
-    ]
-   },
-   {
-    "claim": "Most bites are not serious and are rarely life-threatening.",
+    "claim": "Most animal bites are not serious and rarely threaten life.",
     "src": [
      "S2",
      "S3"
     ]
    },
    {
-    "claim": "Dogs and cats are among the animals that most often bite people.",
+    "claim": "An infected bite wound can cause severe illness or even death.",
     "src": [
      "S1",
-     "S3"
+     "S2"
     ]
    },
    {
-    "claim": "Getting prompt medical attention after a bite is key to a good outcome.",
+    "claim": "More than half of people hurt by animal bites are children.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Knowing which animal caused the bite helps guide care.",
+    "claim": "The effect of a bite depends on the animal, its health, the bitten person and access to care.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "How serious a bite is depends on the type and health of the animal, the size and health of the person, and access to care.",
+    "claim": "Getting medical care in good time and knowing which animal bit helps the outcome.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "More than half of people bitten by animals are children.",
+    "claim": "Rabies is a viral disease that affects the brain and nerves and is found mainly in Asia and Africa.",
     "src": [
-     "S1"
+     "S5",
+     "S6"
     ]
    },
    {
-    "claim": "Snakes, insects, spiders, scorpions and some sea creatures such as jellyfish and stingrays can also bite or sting.",
+    "claim": "Dogs cause up to 99% of human rabies cases.",
     "src": [
-     "S1"
+     "S5"
     ]
    }
   ],
   "mechanism": [
    {
-    "claim": "Animals can pass on venoms, toxins and germs through a bite.",
+    "claim": "Rabies spreads through the saliva of an infected animal by bites, scratches or contact with eyes, mouth or open wounds.",
     "src": [
-     "S1"
+     "S5",
+     "S6"
     ]
    },
    {
-    "claim": "Cat bites become infected about twice as often as dog bites.",
+    "claim": "Treatment after exposure works by stopping the rabies virus before it reaches the nervous system.",
     "src": [
-     "S1"
+     "S5"
     ]
    },
    {
-    "claim": "Bat bites may leave no visible mark, which makes the risk of rabies exposure hard to judge.",
+    "claim": "Snake bites can put venom into the body.",
     "src": [
      "S1"
     ]
@@ -132,13 +168,19 @@
   ],
   "types": [
    {
-    "claim": "Animal bites include snake bites, dog bites, cat bites, other mammal bites, and bites or stings from insects and sea creatures.",
+    "claim": "Animals of concern include dogs, cats, monkeys, rodents, bats and snakes.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Human bites that break the skin are handled in a similar way to animal bites.",
+    "claim": "Insects, spiders, scorpions, jellyfish, stingrays and sea urchins can bite or sting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A human bite that breaks the skin needs care much like an animal bite.",
     "src": [
      "S3"
     ]
@@ -146,19 +188,19 @@
   ],
   "causes": [
    {
-    "claim": "Wild animals usually avoid people but may bite if they feel threatened, are sick, or are guarding their young or territory.",
+    "claim": "Wild animals usually avoid people but may attack if threatened, sick or guarding young or territory.",
     "src": [
      "S2"
     ]
    },
    {
-    "claim": "Provoked bites often happen when people try to feed or handle an animal.",
+    "claim": "Provoked bites often follow attempts to feed or handle an animal.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "An unprovoked dog bite can be linked to the animal having rabies.",
+    "claim": "Unprovoked bites are often linked with rabies.",
     "src": [
      "S1"
     ]
@@ -166,31 +208,33 @@
   ],
   "risk_factors": [
    {
-    "claim": "Children have the highest risk of dog bites.",
+    "claim": "Children are bitten by dogs more than other groups.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Children are more likely than adults to be bitten on the head and neck, which makes injuries worse.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Children are more likely than adults to be bitten on the head and neck, which makes injuries more serious.",
+    "claim": "Snake bites mostly affect rural people with few resources, such as farm workers, women and children, mostly in Africa and South-East Asia.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Snake bites mostly affect people in rural, low-resource areas, especially farm workers, women and children, mainly in Africa and South-East Asia.",
+    "claim": "Vets, animal control staff and wildlife workers are more exposed to bat and monkey bites.",
     "src": [
-     "S1"
+     "S1",
+     "S6"
     ]
    },
    {
-    "claim": "People who handle animals at work, such as vets, animal control staff and wildlife workers, face more risk of bites from bats and monkeys.",
-    "src": [
-     "S1"
-    ]
-   },
-   {
-    "claim": "People who are allergic to insect venom or have weak immunity are at high risk from stings.",
+    "claim": "People allergic to insect venom or with weak immunity are at high risk from stings.",
     "src": [
      "S1"
     ]
@@ -198,31 +242,40 @@
   ],
   "symptoms": [
    {
-    "claim": "A bite that is hot, swollen, painful, or red or darker than the skin around it may be infected.",
+    "claim": "An infected bite may be hot, swollen, painful, red or darker than nearby skin.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "Fluid leaking from the bite or an unpleasant smell can be signs of infection.",
+    "claim": "Leaking fluid, a bad smell, fever or shivers can mean a bite is infected.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "A high temperature or feeling hot, cold or shivery after a bite can point to infection.",
+    "claim": "Early rabies signs include fever, pain and tingling or burning at the wound.",
     "src": [
-     "S3"
+     "S5",
+     "S6"
     ]
    },
    {
-    "claim": "Stings from insects, spiders and scorpions can cause anything from mild pain to a life-threatening reaction in people who are allergic.",
+    "claim": "Later rabies signs include hallucinations, agitation, difficulty swallowing, paralysis and, per the NHS rabies page, difficulty breathing.",
     "src": [
-     "S1"
+     "S5",
+     "S6"
     ]
    },
    {
-    "claim": "Stings from jellyfish, stingrays and sea urchins can cause reactions ranging from mild to life-threatening.",
+    "claim": "Rabies signs usually start weeks to months after exposure but can start much sooner or later.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Stings can cause anything from mild pain to a life-threatening reaction.",
     "src": [
      "S1"
     ]
@@ -230,7 +283,7 @@
   ],
   "urgent_signs": [
    {
-    "claim": "A large or deep wound needs emergency care.",
+    "claim": "A large or deep bite wound needs emergency care.",
     "src": [
      "S3"
     ]
@@ -242,13 +295,13 @@
     ]
    },
    {
-    "claim": "Breathing difficulty or a severe allergic reaction after a sting needs urgent care.",
+    "claim": "Watch for breathing trouble or a severe allergic reaction after a sting or bite.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Once signs of rabies appear, there is no treatment and the illness is fatal.",
+    "claim": "A snake bite needs prompt medical attention and transport to the nearest health facility.",
     "src": [
      "S1"
     ]
@@ -256,126 +309,139 @@
   ],
   "diagnosis": [
    {
-    "claim": "A doctor or nurse will examine the wound after a bite.",
+    "claim": "A health worker checks the wound and the risk of tetanus and rabies.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "The doctor will assess the risk of rabies and tetanus.",
+    "claim": "After a human bite, blood tests for hepatitis B, hepatitis C and HIV may be offered.",
     "src": [
-     "S1",
      "S3"
     ]
    },
    {
-    "claim": "People bitten by another person may be offered blood tests for hepatitis B, hepatitis C and HIV.",
+    "claim": "A careful risk assessment decides whether rabies treatment is needed.",
     "src": [
-     "S3"
+     "S5",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no approved test that finds rabies before signs start.",
+    "src": [
+     "S5"
     ]
    }
   ],
   "treatment": [
    {
-    "claim": "Wash the bite with soap and water as soon as possible.",
+    "claim": "Wash a bite or scratch from a possibly rabid animal with soap and water for at least 15 minutes, straight away.",
     "src": [
      "S1",
-     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "After washing, get medical care.",
+    "src": [
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Rabies treatment after exposure includes wound washing, rabies vaccine and, when needed, rabies immunoglobulin or antibodies.",
+    "src": [
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Licks on intact skin and touching or feeding animals need only washing of the skin.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Nibbles on uncovered skin and minor scratches without bleeding need washing and vaccine straight away.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Bites or scratches through the skin, saliva on broken skin or mucous membranes, and bat contact need washing, vaccine and immunoglobulin or antibodies.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A wound may be cleaned thoroughly and very dirty tissue may be removed.",
+    "src": [
      "S3"
     ]
    },
    {
-    "claim": "The wound may need thorough cleaning by a health worker to lower infection risk.",
+    "claim": "A wound may be closed or left open.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be given to prevent infection.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A tetanus vaccine may be needed if vaccination is not adequate.",
     "src": [
      "S1",
      "S3"
     ]
    },
    {
-    "claim": "Some bite wounds are closed by a health worker, while others are left open.",
-    "src": [
-     "S1",
-     "S3"
-    ]
-   },
-   {
-    "claim": "Antibiotics may be given to prevent a bite from becoming infected.",
-    "src": [
-     "S1",
-     "S3"
-    ]
-   },
-   {
-    "claim": "Treatment to prevent rabies may be given after a bite, depending on the animal and its vaccination status.",
-    "src": [
-     "S1",
-     "S3"
-    ]
-   },
-   {
-    "claim": "A tetanus vaccine may be needed if the person is not up to date.",
-    "src": [
-     "S1",
-     "S2",
-     "S3"
-    ]
-   },
-   {
-    "claim": "Very dirty wounds may need damaged tissue removed to reduce infection risk.",
+    "claim": "If bleeding is heavy, press a clean dry cloth or dressing firmly on the wound.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "Gently letting the wound bleed a little, unless it is already bleeding, can help lower infection risk.",
+    "claim": "Painkillers such as paracetamol or ibuprofen can ease pain and swelling, and children under 16 should not take aspirin.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "Heavy bleeding can be controlled by pressing a clean dry dressing or cloth firmly on the wound.",
-    "src": [
-     "S3"
-    ]
-   },
-   {
-    "claim": "After cleaning, pat the wound dry and cover it with a clean dressing.",
-    "src": [
-     "S3"
-    ]
-   },
-   {
-    "claim": "Paracetamol or ibuprofen can ease pain and swelling, but aspirin should not be given to children under sixteen.",
-    "src": [
-     "S3"
-    ]
-   },
-   {
-    "claim": "For snake bites, the bitten body part should be kept completely still and the person taken quickly to the nearest health facility.",
+    "claim": "For snake bites, keep the bitten part completely still and go quickly to a health facility.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Tourniquets and cutting the wound should be avoided after a snake bite.",
+    "claim": "Do not use a tourniquet or cut a snake bite wound.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Snake bite envenoming is treated with antivenom suited to the local snakes, along with support such as help with breathing.",
+    "claim": "Snake venom is treated with antivenom suited to local snakes, and some people need help with breathing.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "A dog that has bitten someone should be confined and watched by a vet, working with local health authorities.",
+    "claim": "Wash sea creature stings with seawater and soak in hot water if possible to ease pain.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "For sea creature stings, wash the area with seawater and, if possible, soak it in hot water to ease pain.",
+    "claim": "A dog that has bitten someone should be confined and watched under a vet with public health authorities.",
     "src": [
      "S1"
     ]
@@ -383,91 +449,118 @@
   ],
   "prevention": [
    {
-    "claim": "Do not touch, handle or feed animals you do not know, including stray dogs and wild animals.",
+    "claim": "Do not touch or feed unknown, stray or wild animals, even if they seem well.",
+    "src": [
+     "S2",
+     "S6",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Never leave a child alone with a dog and watch children closely around animals.",
     "src": [
      "S1",
      "S2"
     ]
    },
    {
-    "claim": "Watch children closely around animals and never leave a child alone with a dog.",
+    "claim": "Vaccinate pet dogs and cats against rabies.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mass dog vaccination is the most cost-effective way to prevent human rabies.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Spaying or neutering a dog may make it less aggressive.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep tetanus vaccination up to date.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Leave snakes alone and wear protective footwear and long trousers where snakes live.",
     "src": [
      "S1",
      "S2"
     ]
    },
    {
-    "claim": "Vaccinate pet cats and dogs against rabies.",
-    "src": [
-     "S1",
-     "S2"
-    ]
-   },
-   {
-    "claim": "Wear boots and long trousers or protective footwear in areas with snakes.",
-    "src": [
-     "S1",
-     "S2"
-    ]
-   },
-   {
-    "claim": "Keeping tetanus vaccination up to date helps prevent complications from bites.",
-    "src": [
-     "S2"
-    ]
-   },
-   {
-    "claim": "Leave snakes alone.",
-    "src": [
-     "S2"
-    ]
-   },
-   {
-    "claim": "Spaying or neutering a dog can make it less aggressive.",
-    "src": [
-     "S2"
-    ]
-   },
-   {
-    "claim": "Raising beds off the floor, keeping storage areas free of rodents and tucking mosquito nets under sleeping mats can reduce snake bites.",
+    "claim": "Sleeping on raised beds, rodent-free storage and tucked-in mosquito nets help prevent snake bites.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Wearing protective clothing outdoors and avoiding contact helps prevent insect and sea creature stings.",
+    "claim": "Protective clothing and avoiding contact help prevent stings.",
     "src": [
      "S1"
+    ]
+   },
+   {
+    "claim": "Rabies vaccine before exposure is for some high-risk people and does not replace treatment after exposure.",
+    "src": [
+     "S5",
+     "S6"
     ]
    }
   ],
   "complications": [
    {
-    "claim": "Rabies is a major concern after bites from dogs, cats, bats or monkeys.",
+    "claim": "Once rabies signs appear, the disease is almost always fatal.",
+    "src": [
+     "S1",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Prompt treatment after exposure can prevent rabies.",
+    "src": [
+     "S1",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Snake venom can cause death or lasting disability.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Rabies can be prevented by vaccine, and treatment given soon after exposure can save lives.",
+    "claim": "Cat, monkey and rodent bites can pass on bacteria.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Snake bite envenoming can cause death or lasting disability.",
+    "claim": "Monkey bites can spread herpes B virus and mpox.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Cat, monkey and rodent bites can pass on bacterial infections.",
+    "claim": "Cat bites become infected about twice as often as dog bites.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Monkey bites can also pass on viruses such as herpes B virus and mpox.",
+    "claim": "Bat bites may leave no mark that can be seen.",
     "src": [
      "S1"
     ]
@@ -476,50 +569,59 @@
   "living_with": [],
   "when_to_seek_care": [
    {
-    "claim": "Get medical help if a bite is severe or shows signs of infection.",
+    "claim": "Get medical care urgently after a possible rabies exposure from a bite or scratch.",
     "src": [
-     "S3"
+     "S4",
+     "S5",
+     "S6"
     ]
    },
    {
-    "claim": "Seek prompt medical attention after any snake bite.",
+    "claim": "Get medical care at once if an animal licks your eyes, nose, mouth or a wound where rabies is a risk.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Get help even if you have had the rabies vaccine before.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Any bite from wildlife should be treated as a risky exposure.",
     "src": [
      "S1"
     ]
    },
    {
-    "claim": "Get medical advice if a bite is on the hands, feet, face or head.",
+    "claim": "See a doctor if a bite looks infected or may contain teeth, hair or dirt.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "Get medical advice if there may be teeth, hair or dirt left in the wound.",
+    "claim": "See a doctor for bites on the hands, feet, face or head.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "Get medical advice after any human bite that breaks the skin.",
+    "claim": "See a doctor for a human bite or if tetanus vaccination is not up to date.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "Get medical advice if your tetanus vaccination is not up to date.",
-    "src": [
-     "S1",
-     "S3"
-    ]
-   },
-   {
-    "claim": "If a body part such as part of a finger or ear is torn off, wrap it in clean tissue, put it in a plastic bag surrounded by ice and take it to hospital.",
+    "claim": "A torn-off body part should be wrapped in clean tissue, bagged, kept with ice around the bag and taken to hospital.",
     "src": [
      "S3"
     ]
    },
    {
-    "claim": "A person with a serious bite should not drive themselves to hospital.",
+    "claim": "A bitten person should not drive themselves to emergency care.",
     "src": [
      "S3"
     ]
@@ -533,64 +635,64 @@
     ]
    },
    {
-    "claim": "Most snake bites in the world happen in Africa and South-East Asia.",
+    "claim": "Dog-spread rabies is a serious public health problem in Asia.",
     "src": [
-     "S1"
+     "S5",
+     "S6"
     ]
    }
   ]
  },
  "faq_candidates": [
   {
-   "question": "What should I do straight after an animal bite?",
-   "claim": "Wash the wound with soap and water as soon as possible and get medical help if needed.",
+   "question": "Can a scratch or lick give rabies?",
+   "claim": "Scratches, and saliva on broken skin, eyes or mouth, can spread rabies.",
    "src": [
-    "S1",
-    "S2",
-    "S3"
+    "S5",
+    "S6"
    ]
   },
   {
-   "question": "Will I need antibiotics after a bite?",
-   "claim": "A health worker may give antibiotics to prevent infection.",
+   "question": "Do I need care if the animal looks healthy?",
+   "claim": "Animals with rabies may show no signs.",
    "src": [
-    "S1",
-    "S3"
+    "S6"
    ]
   },
   {
-   "question": "Can a bite give me rabies?",
-   "claim": "Yes, bites from dogs, cats, bats and monkeys can carry rabies, but prompt treatment after exposure can prevent it.",
+   "question": "Do I need care if I was vaccinated before?",
+   "claim": "People vaccinated before should still get help quickly.",
    "src": [
-    "S1",
-    "S3"
-   ]
-  },
-  {
-   "question": "Do I need a tetanus shot after a bite?",
-   "claim": "You may need one if your tetanus vaccination is not up to date.",
-   "src": [
-    "S1",
-    "S2",
-    "S3"
+    "S5",
+    "S6"
    ]
   }
  ],
- "conflicts": [],
+ "conflicts": [
+  {
+   "topic": "Letting the wound bleed and covering it",
+   "detail": "The NHS bites page advises squeezing the wound to bleed slightly and covering it. The WHO bite and rabies pages do not advise either. For an India rabies setting this advice is left out.",
+   "src": [
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "topic": "Time to rabies signs",
+   "detail": "NHS says usually 3 to 12 weeks; WHO says typically 2 to 3 months, ranging from one week to one year.",
+   "src": [
+    "S5",
+    "S6"
+   ]
+  }
+ ],
  "gaps": [
-  "No page describes how long a bite takes to heal.",
-  "Snake bites are only covered by S1; S3 refers to a separate snake bite page that was not supplied.",
-  "No page gives India-specific advice on rabies treatment access.",
-  "Pages mention a UK-only phone and emergency service, which is not recorded.",
-  "No page covers long-term recovery or living with the effects of a bite."
+  "Recovery time and long-term outlook after a bite are not covered.",
+  "No readable India government page on local access to rabies treatment."
  ],
- "aliases": [
-  "dog bites",
-  "cat bites",
-  "animal and human bites"
- ],
+ "aliases": [],
  "stats": {
-  "claims": 74,
-  "multi_source": 16
+  "claims": 81,
+  "multi_source": 29
  }
 }

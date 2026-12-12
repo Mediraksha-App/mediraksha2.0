@@ -1,0 +1,633 @@
+{
+ "slug": "orf",
+ "name": "Orf",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:40:42.585Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Orf",
+   "url": "https://www.nhs.uk/conditions/orf/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4986,
+   "content_hash": "4b6e6e7d2f7d98f5",
+   "published": "01 August 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Orf Virus (CDC)",
+   "url": "https://www.cdc.gov/orf-virus/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5886,
+   "content_hash": "c67c2c51aab7bc3c",
+   "published": "May 13, 2024",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Orf (PCDS)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/orf",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10805,
+   "content_hash": "cb12fe7adecfabc8",
+   "published": "Nov 18, 2021",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Orf (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/Orf/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4409,
+   "content_hash": "a3a6f3c8cfbcf72b",
+   "published": "15/10/2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Orf is a viral skin infection that people can catch from sheep and goats.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is also called sore mouth disease, after the illness it causes in animals.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It usually gets better on its own.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually clears in about 6 weeks.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Orf virus is found worldwide wherever sheep, goats and similar animals live.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The cause is a type of pox virus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is fairly common among sheep farmers and others who handle sheep and goats.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not usually serious in animals but spreads easily between them.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The virus gets into skin through cuts, scratches or sores.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also be passed directly from an infected animal or carcass into the skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs start after about 5 or 6 days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The sore changes through several stages over around six weeks.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Touching an infected animal can cause infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Touching contaminated bedding or equipment such as a harness can spread it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bottle feeding lambs or goats is a risk activity.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tube feeding, shearing and petting infected animals can spread it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A bite from an infected animal can pass it on.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Animals that have recently been vaccinated, as well as unvaccinated ones, can infect people.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It does not spread from one person to another, according to most sources.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Touching or scratching a sore can spread it to other parts of your own body.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Farmers and others in regular contact with sheep or goats are most at risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Young animals such as lambs are a common source.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A weakened immune system raises the risk of serious illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "HIV or treatments such as chemotherapy can weaken immunity.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Sores usually appear on the fingers, hands, forearms or face.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The first mark is small and reddish blue, or darker on brown or black skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area may be itchy or tender.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It grows over days to weeks into a raised blister or lump, usually 2 to 3cm and up to 5cm.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may weep fluid and then crust over.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A typical sore can look like a target, with a red centre, white middle and red outer edge.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Later, black dots and small bumps may appear, and the thick crust eventually falls off.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There are usually only one or a few sores.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have a mild fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people feel tired.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glands near the elbow, armpit or neck may swell.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with weak immunity may have larger or multiple tumour-like sores.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A laboratory test on a sample from the sore can confirm orf virus.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no specific cure, and most sores heal without treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep the sore covered and dry, using a waterproof dressing especially while working.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dry sores can be left uncovered at bedtime, while wet sores should be loosely covered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Protect the sore from infection with other germs.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be needed only if bacteria infect the sore.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Freezing, creams or minor surgery may be used if a sore does not clear.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some stubborn sores, mostly in people with weak immunity, may not respond and can return after surgery.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wear latex or rubber gloves when handling sheep and goats, especially near the mouth.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash your hands with warm water and soap after touching animals.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash for at least 20 seconds; alcohol sanitiser can be used if there is no soap and hands are not visibly dirty.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cover cuts and sores with waterproof dressings when handling animals.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vaccinating sheep and goats helps control orf in the flock.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Clean and disinfect barns and sheds regularly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bacteria can infect the sore.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rash called erythema multiforme can follow, often looking like targets.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rarer complication is a blistering rash similar to bullous pemphigoid.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with weak immunity may have more severe or longer lasting sores.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People can catch orf more than once, and later infections are often milder and heal faster.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Another source says one infection gives lifelong immunity.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People and animals usually recover without long-term effects.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a sore gets bigger or has not healed after 6 weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the sores are getting bigger or spreading, as another germ could be the cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a painful sore with fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if a painful, red, swollen sore comes with a high temperature.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you get a target-like rash.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have many blisters, big painful blisters or blisters that keep returning.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I catch orf from another person?",
+   "claim": "It does not spread between people, or only very rarely.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does it take to heal?",
+   "claim": "About 6 weeks.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I get it again?",
+   "claim": "Sources differ: one says it can happen more than once, another says immunity is lifelong.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can farm workers stay safe?",
+   "claim": "Wear gloves, cover cuts and wash hands.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is there a medicine for it?",
+   "claim": "No specific treatment exists; most cases heal by themselves.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Reinfection",
+   "detail": "CDC says people can be infected several times with milder later illness; PCDS says there is lifelong immunity after infection.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Person to person spread",
+   "detail": "NHS says it is very rare; CDC and PCDS say it does not happen.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "sore mouth disease"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 44
+ }
+}

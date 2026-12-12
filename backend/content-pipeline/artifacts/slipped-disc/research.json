@@ -1,0 +1,664 @@
+{
+ "slug": "slipped-disc",
+ "name": "Slipped disc",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:58:27.878Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Slipped disc",
+   "url": "https://www.nhs.uk/conditions/slipped-disc/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4970,
+   "content_hash": "c6d00582888a2db0",
+   "published": "2024-04-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Herniated Disk (MedlinePlus)",
+   "url": "https://medlineplus.gov/herniateddisk.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6294,
+   "content_hash": "ead81588f12dfaa2",
+   "published": "2025-12-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Back Pain: Diagnosis, Treatment, and Steps to Take (NIAMS)",
+   "url": "https://www.niams.nih.gov/health-topics/back-pain/diagnosis-treatment-and-steps-to-take",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12305,
+   "content_hash": "49ddb6c0adda5381",
+   "published": "February 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Sciatica (NHS)",
+   "url": "https://www.nhs.uk/conditions/sciatica/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5124,
+   "content_hash": "23809f668cc5460e",
+   "published": "2024-12-03",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A slipped disc happens when a soft cushion between the bones of the spine pushes out or breaks open.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors also call it a herniated or prolapsed disc.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people get better over time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Discs sit between the spine bones, cushion them and hold them in place.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Discs have a soft, jelly-like centre.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "With age, discs wear down and lose some of their cushioning.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A damaged disc can press on or irritate nearby nerves and cause pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pressure on the sciatic nerve from a disc can cause sciatica.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A slipped disc can cause symptoms in the lower back or in the neck.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Ageing is one reason a disc can slip.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifting heavy objects in the wrong way can cause a slipped disc.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exercising too hard can cause a slipped disc.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A slipped disc is a common cause of sciatica.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Sitting or driving for long periods raises the chance of a slipped disc.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being inactive or overweight raises the chance of a slipped disc.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking is linked to disc and back problems.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Lower back pain is a common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Numbness or tingling can be felt in the legs or feet.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Numbness or tingling can also affect the shoulders, back, arms or hands.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have neck pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can be hard to bend or straighten the back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Muscle weakness can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain may spread to the buttock and down the leg.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sciatica often feels sharp or burning and can reach the foot and toes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sciatica pain may get worse with moving, sneezing or coughing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some slipped discs cause no symptoms, so people may never know about them.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Numbness around the genitals or bottom with back pain or sciatica needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being unable to pee needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing control of pee or poo when this is not normal for you needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Finding it hard to start peeing, or not noticing when you need to poo, needs emergency care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing feeling in one or both legs with back pain needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weakness or numbness in both legs that is severe or getting worse needs emergency care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sciatica on both sides needs emergency care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Back pain that starts after a serious accident, such as a car crash, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive yourself to hospital and take your medicines with you.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor can often diagnose a slipped disc from your symptoms and a physical examination.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "You may be asked to lift your arms or legs or bend, to see what brings on the pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor may test reflexes, muscle strength and feeling.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor asks where the pain is, when it began and what makes it better or worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scans such as MRI are sometimes used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people with back pain do not need extra tests.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An MRI shows soft tissues such as discs and nerve roots.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A nerve and muscle test called EMG may be used.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Staying active helps recovery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gentle exercise should be started and built up gradually.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Walking, swimming and yoga are examples of gentle exercise.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stop or change any exercise that makes the pain worse.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain medicines can be used to ease symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory painkillers are not suitable for everyone, so ask a pharmacist first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heat packs or hot packs may help, and cold packs may also ease back pain.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe a muscle relaxant or stronger pain medicine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Injections into the back may be used for some people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can help.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hands-on spinal therapies may help some people with back pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is sometimes needed but most people do not need it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may be considered when other treatments have not helped.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may also be discussed if muscle weakness or numbness is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Discectomy or microdiscectomy removes part of a herniated disc to take pressure off a nerve.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people may be offered disc replacement, but it does not suit everyone.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Regular exercise helps protect the back.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use a safe technique when lifting heavy things.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not smoke.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep a healthy weight.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep good posture when sitting and standing.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When lifting, use your legs and tummy muscles rather than your back.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [],
+  "living_with": [
+   {
+    "claim": "The outlook is usually good and symptoms tend to improve.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sciatica usually settles in weeks to months but can come back.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "When sitting for long, get up and move often.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "On long drives, support your back and stop to stretch.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleeping on your side with a pillow between the knees may be more comfortable.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid staying in bed or sitting still for long periods.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if pain does not improve after a few weeks of home care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if painkillers are not helping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if sciatica is getting worse or stops your usual activities.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for back pain with a very high temperature or feeling hot, cold or shivery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for back pain with weight loss you cannot explain, a swelling in the back, or pain that is worse at night.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is a slipped disc always painful?",
+   "claim": "No, some slipped discs cause no symptoms at all.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Will I need an operation?",
+   "claim": "Usually not, as surgery is kept for a smaller number of people.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I stay in bed?",
+   "claim": "Gentle activity is advised, though a short rest may be needed if pain is very bad.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "bed rest",
+   "detail": "S1 says rest may be needed at first if pain is very bad; S3 says to avoid bed rest and limit painful activity.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "anti-inflammatory painkillers",
+   "detail": "S1 advises them for slipped disc pain; S4 says it is unclear how much they help sciatica.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "How common slipped discs are"
+ ],
+ "aliases": [
+  "Herniated disc",
+  "Prolapsed disc",
+  "Bulging disc",
+  "Ruptured disc"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 39
+ }
+}

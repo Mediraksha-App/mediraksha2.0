@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "'This has been described by one of our sources' is unclear to a reader and it is not obvious which sentences it covers.",
+   "fix": "Fold the caution into the sentence itself, for example 'One source explains that the bladder muscle may weaken'."
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "'Over months or years' gives a time frame that the notes do not state; they only say 'over time'.",
+   "fix": "Use 'Over time'."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'The most urgent is acute urinary retention' ranks the complications, which the notes do not do.",
+   "fix": "Say 'One urgent problem is acute urinary retention'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, warning signs are clear and there are no doses or promises; only small wording points remain.",
+ "reviewed_at": "2026-12-12T03:59:59.205Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

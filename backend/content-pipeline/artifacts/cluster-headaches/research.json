@@ -1,0 +1,715 @@
+{
+ "slug": "cluster-headaches",
+ "name": "Cluster headaches",
+ "category": "neurological",
+ "researched_at": "2026-12-12T04:07:10.481Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cluster headaches",
+   "url": "https://www.nhs.uk/conditions/cluster-headaches/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4628,
+   "content_hash": "4ac3866b4014484e",
+   "published": "2023-08-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Headache (NINDS)",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/headache",
+   "org": "National Institutes of Health (NIH)",
+   "host": "ninds.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 24164,
+   "content_hash": "15f35198caa8922e",
+   "published": "2026-03-13",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Headaches in over 12s: diagnosis and management, recommendations (NICE CG150)",
+   "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 23160,
+   "content_hash": "98e1e1d9526eb2a9",
+   "published": "2025-06-03",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Cluster headache causes attacks of severe or very severe head pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Attacks come in bouts that can last weeks or months.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not caused by another illness, so it counts as a primary headache.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is rare.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can have a major effect on a person's life.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It belongs to a group of headaches with one-sided pain plus eye and nose symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A link with the body's sleep and wake cycle is being studied.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "In the episodic form there are pain-free gaps of more than a month.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the chronic form attacks go on with little or no break.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The chronic form means pain-free spells of under a month across a year.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is more common in men.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It often starts or is seen between about 20 and 40 or 50 years of age.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can start at any age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having a close family member with it raises the chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smokers are more likely to have it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol can trigger attacks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking can trigger attacks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Strong smells such as perfume, paint or petrol can trigger attacks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exercise can trigger attacks in some people.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain is on one side of the head.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain is often around or behind one eye.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The pain can feel sharp, burning or boring.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Attacks start suddenly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain usually reaches its peak within minutes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An attack can last from about 15 minutes to three hours.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Attacks can happen several times a day.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bout can include attacks from every other day up to eight times a day.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Attacks often happen at the same time of day.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bouts often return at the same time of year.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Attacks often happen at night and wake people up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The person often feels restless or agitated and may pace about.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The eye on the painful side may be red or watery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The eyelid may swell or droop.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The pupil on that side may become smaller.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The nose may be blocked or runny.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The face or forehead may sweat.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people feel sick.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart rate and blood pressure may change.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A drooping eyelid or a smaller pupil appearing for the first time needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A sudden severe headache needs medical attention at once.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A first or worst headache with confusion, weakness, double vision or fainting needs urgent care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache with new weakness or numbness can signal a serious problem.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headache with fever needs prompt assessment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe headache with jaw pain, blurred vision or a sore scalp needs urgent care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A headache after a head injury needs assessment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A change in personality or level of consciousness with headache needs checking.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sudden severe headache, possibly with a stiff neck, needs a doctor right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A headache with convulsions (shaking) or trouble breathing needs a doctor right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A severe headache with fever, nausea or vomiting not related to another illness needs a doctor right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acute glaucoma may cause headache with a painful red eye, misty vision or haloes and sometimes nausea, and needs assessment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no single test for it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor asks about the pain, where it is and how often attacks happen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A headache diary helps with diagnosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A brain scan may be used to rule out other causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A first bout should be discussed with a headache or nerve specialist about whether a scan is needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scans are not needed just for reassurance once diagnosed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may do a physical and nervous system examination.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other conditions such as migraine or acute glaucoma can look similar.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The pupil is semi-dilated in acute glaucoma but constricted in cluster headache.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure, but treatment can ease and prevent attacks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ordinary painkillers such as paracetamol do not work for cluster attacks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing pure oxygen through a mask can treat an attack.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Triptan medicines can treat an attack.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Triptans for attacks are given by injection or nasal spray rather than tablets.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Home oxygen may be arranged.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Verapamil is often used to prevent attacks during a bout.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart tracing checks are advised when using verapamil.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Corticosteroids or lithium may be used for prevention.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lidocaine, ergots and octreotide are other options mentioned.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Guidance advises against ergots, opioids and tablet triptans for attacks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A device giving mild electrical pulses to the neck may help during an attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery to implant a small device is rarely used when other treatments fail.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Specialist advice is needed if the usual preventive medicine does not work.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Specialist advice is needed for treatment during pregnancy.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Knowing and avoiding triggers may help prevent attacks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Preventive medicine can reduce attacks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Overusing some headache medicines can make headaches worse.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keeping a headache diary helps identify triggers and track treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Good sleep habits can help with headaches.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Relaxation and talking therapies can help manage headache stress.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support groups can help people cope.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have cluster headaches.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if headaches keep coming back or affect daily life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go back if attacks get worse, last longer or treatment stops working.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if ordinary painkillers do not help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do ordinary painkillers work?",
+   "claim": "No, they do not work for cluster attacks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does an attack last?",
+   "claim": "About 15 minutes to three hours.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a cure?",
+   "claim": "No, but treatment can ease and prevent attacks.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "age of onset",
+   "detail": "One page says it is more common in people in their 30s and 40s; another says it usually begins between 20 and 40.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "tablet triptans",
+   "detail": "The guideline advises against tablet triptans for attacks; another page lists triptans without naming the form.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "cluster headache"
+ ],
+ "stats": {
+  "claims": 81,
+  "multi_source": 45
+ }
+}

@@ -1,0 +1,1168 @@
+{
+ "slug": "nephrotic-syndrome",
+ "name": "Nephrotic syndrome",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-12T06:07:37.497Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Nephrotic syndrome in children - NHS",
+   "url": "https://www.nhs.uk/conditions/nephrotic-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2022-10-04T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9367,
+   "content_hash": "3c9d56b5a0305b61",
+   "published": "2022-10-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Nephrotic Syndrome in Children - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/children/nephrotic-syndrome-children",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18512,
+   "content_hash": "1b120559caa3166a",
+   "published": "2021-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Venous thromboembolism (blood clots): about (CDC)",
+   "url": "https://www.cdc.gov/blood-clots/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2025-03-04T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 10213,
+   "content_hash": "589c2f1934deaa00",
+   "published": "2025-03-05",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Nephrotic syndrome (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nephrotic_syndrome",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "138dbdf555554de1",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Nephrotic syndrome in adults (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/nephrotic-syndrome-adults",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13313,
+   "content_hash": "76d6439dc099c4fe",
+   "published": "2020-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Sepsis (NHS)",
+   "url": "https://www.nhs.uk/conditions/sepsis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8744,
+   "content_hash": "4f4a2c0ef1b8a789",
+   "published": "2026-05-14",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Nephrotic syndrome involves a lot of protein leaking into the urine.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The typical features are protein in the urine, low blood albumin, swelling and high blood fats.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The features show that the kidneys are not working as they should.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "People of any age can get nephrotic syndrome.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The condition is not very common in children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In adults it is most often caused by rare kidney diseases.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The kidneys filter blood through tiny units called glomeruli.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Damage or inflammation in the glomeruli lets protein leak into the urine.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "With less protein in the blood, fluid stays in body tissues and causes swelling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibodies that help fight germs are lost in the urine, so infections are more likely.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Proteins that help stop clotting are lost, so clots are more likely.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can settle, called remission, and then come back, called a relapse.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary nephrotic syndrome comes from a disease that affects only the kidneys.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Secondary nephrotic syndrome comes from another condition that also affects the kidneys.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Congenital nephrotic syndrome is present from birth or early infancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Minimal change disease is the most common cause in children.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "In minimal change disease the kidney looks almost normal under an ordinary microscope.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The cause of minimal change disease is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Focal segmental glomerulosclerosis scars parts of the filters.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Membranous nephropathy causes immune proteins to affect the filter lining.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "In adults, focal segmental glomerulosclerosis and membranous nephropathy are leading kidney causes.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Lupus can cause nephrotic syndrome.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Diabetes can cause nephrotic syndrome.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Infections such as HIV and hepatitis can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Blood cancers such as leukaemia, lymphoma or myeloma can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines, including certain anti-inflammatory painkillers, can cause it.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Amyloidosis, a build-up of abnormal protein, can cause it.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some allergic reactions can cause it.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Cases in newborns are often due to an inherited gene change.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections present at birth, such as syphilis or toxoplasmosis, can cause it in babies.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is usually first diagnosed in children aged 1 to 6 years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It most often affects children aged 2 to 7 years.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Among children, boys are affected more often.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It tends to be more common in people of Asian background, for unclear reasons.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Among adults it is more common at older ages.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "The other illnesses that can cause it tend to be more common in adults with the syndrome.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Swelling is a main sign and may affect the eyelids, legs, feet, belly and other parts.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Swelling is often noticed first around the eyes.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Puffiness around the eyes is often worse in the morning.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urine may look foamy or frothy.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Tiredness is a common sign.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Weight gain from holding fluid can happen.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Loss of appetite can happen.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some children pass less urine than usual during relapses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some children have blood in the urine, muscle cramps, diarrhoea or nausea.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A clot in the lungs can cause difficulty breathing and needs immediate medical help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A clot in the lungs can cause a fast or irregular heartbeat.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A clot in the lungs can cause chest pain or discomfort, often worse with a deep breath or cough.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A clot in the lungs can cause a cough or coughing up blood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A clot in the lungs can cause very low blood pressure, lightheadedness or fainting.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A clot in a deep vein can cause swelling, pain or tenderness, warmth, or redness or colour change in a leg or arm, and needs a doctor as soon as possible.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sepsis is a life-threatening reaction to an infection that develops quickly and needs urgent hospital treatment.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Get medical help immediately if you think you or your child might have sepsis.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "In a child under 5, very fast or difficult breathing, grunting, or the tummy sucking in under the ribs is an emergency.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "In a child under 5, blue, grey, pale or blotchy skin, lips or tongue is an emergency.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when pressed is an emergency at any age.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A temperature of 38C or more in a baby under 3 months is an emergency.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A temperature of 39C or more in a baby aged 3 to 6 months is an emergency.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "In a child under 5, a temperature below 36C, feeling cold to touch or being shivery is an emergency.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A weak, high-pitched or continuous cry in a child under 5 is an emergency.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A child under 5 who is not responding as usual, not feeding, hard to wake or more sleepy than usual needs emergency care.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A child under 5 who has not peed for 12 hours needs emergency care.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "At age 5 or over, including adults, breathing very fast is an emergency sign.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "At age 5 or over, confusion, slurred speech or not making sense is an emergency sign.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "At age 5 or over, blue, pale or blotchy skin is an emergency sign.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "At age 5 or over, a very high or very low temperature, feeling hot or cold to touch, or shivering is an emergency sign.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Any symptom that makes you worry it might be sepsis needs emergency care.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A child with sepsis may have difficulty breathing or breathe very fast.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A child with sepsis may have a seizure.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A child with sepsis may be sleepier than usual or hard to wake.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A child 5 or over with sepsis may not pee all day.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Babies and children under 5 with sepsis may not want to feed or may keep vomiting.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Adults with sepsis may have muscle pain, difficulty breathing or uncontrollable shivering.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Adults with sepsis may have confusion or slurred speech.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Adults with sepsis may have blue, pale, grey or blotchy skin, lips or tongue.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Adults with sepsis may have a high or low temperature, and a high one is less common in older adults.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Adults with sepsis may not pee all day or pee very little over 18 hours.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "On black or brown skin, colour changes may be easier to see on the palms or soles.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Urine tests check for large amounts of protein.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The loss can be measured with a 24-hour urine collection or an albumin-to-creatinine ratio.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Blood tests check albumin, kidney function and linked illnesses.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A kidney ultrasound may be used.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A kidney biopsy, taking a small piece of kidney with a needle, may be needed.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Genetic testing may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many children do not need a biopsy.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A biopsy is often used when steroid medicines do not work.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A biopsy is more often used in adults than in children.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Steroid medicines are the main treatment in children.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most children respond well to steroids.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Relapses may be treated with steroids again.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid side effects include bigger appetite or weight gain and mood changes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroids can cause red cheeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term steroid use can affect growth, blood pressure, eyes and bones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other medicines that calm the immune system may be used if steroids fail or cause serious side effects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Water tablets reduce swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "ACE inhibitors or ARBs lower blood pressure and reduce protein loss.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Statins may lower cholesterol.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Blood thinners are used for blood clots.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be used to prevent or treat infections.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Albumin may be given into a vein for severe signs or in congenital cases.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When another condition is the cause, it is treated.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Adults may need immune-suppressing medicines depending on the cause.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Once the cause is treated, the syndrome may go away and kidney function returns to normal.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some children with inherited forms need one or both kidneys removed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dialysis and later a kidney transplant may be needed if the kidneys fail or are removed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment is guided by the cause and the extent of kidney damage, with specialist care.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "No way has been found to prevent the syndrome in children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Knowing the signs can help a child get early treatment and lower complication risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pneumococcal vaccine is advised.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A yearly flu vaccine is advised.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Live vaccines may need to be avoided or delayed while taking certain medicines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Live vaccines such as MMR, chickenpox and BCG should not be given while a child is on treatment for the condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some children may be advised to have the chickenpox vaccine between relapses.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The risk of infection is higher.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Blood clots can be serious.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A clot that travels to the lungs can be life-threatening.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure can develop.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "High cholesterol can develop.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Brief or long-lasting kidney problems can develop.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Kidney failure can occur in some cases.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Infections linked to the condition include peritonitis, which is infection of the belly lining, and lung, skin and urinary infections.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the most serious cases infection can spread to the blood.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Any infection can lead to sepsis, especially chest, urine, belly and skin infections.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Sepsis risk is higher when steroids or immune-suppressing medicines weaken the immune system.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Inherited forms are more serious and may lead to kidney failure and transplant.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cases that do not respond to steroids are harder to treat and more likely to progress to kidney failure.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Less salt may be advised to limit swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some people are asked to limit fluids.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Foods low in saturated fat and cholesterol may be advised.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Talk to the care team before changing a child's diet.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Parents may be asked to test the child's urine with a dipstick each morning and keep a diary.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A dipstick result of 3+ or more for 3 days in a row means a relapse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In a relapse, follow the advice given about steroids or contact the doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Relapses usually become less frequent with age and often stop by the late teens.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children born with the condition need regular checks of blood pressure, growth, weight, kidney function and bones.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if a child with the condition is unwell or has a high temperature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if a child with the condition has diarrhoea and is vomiting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if a child who is not immune has been near someone with chickenpox or measles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get immediate medical help if you or your child are unwell and you think something is seriously wrong.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A person with sepsis may not have every symptom, so trust your instincts.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Sepsis can be harder to notice in babies, young children, people with dementia or a learning disability, and people who struggle to communicate.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive yourself; call an ambulance or have someone take you, and bring your medicines.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "If you or your child had sepsis in the past 12 months and have signs of infection, get urgent medical advice.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Seek care immediately for any sign of a blood clot in the lungs.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can adults get nephrotic syndrome?",
+   "claim": "It can affect children and adults of any age.",
+   "src": [
+    "S1",
+    "S5"
+   ]
+  },
+  {
+   "question": "Will it cause kidney failure?",
+   "claim": "Most children who respond to steroids are not at risk, but some forms can lead to kidney failure.",
+   "src": [
+    "S1",
+    "S2",
+    "S5"
+   ]
+  },
+  {
+   "question": "Are all vaccines safe during treatment?",
+   "claim": "Live vaccines may need to be avoided while taking certain medicines.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why does infection matter so much?",
+   "claim": "Lost antibodies raise infection risk, and infection can lead to sepsis, which is an emergency.",
+   "src": [
+    "S1",
+    "S5",
+    "S6"
+   ]
+  },
+  {
+   "question": "Is a biopsy always needed?",
+   "claim": "Many children do not need one.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age when most often affected",
+   "detail": "One page says 1 to 6 years, another 2 to 7 years.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "The blood clot and sepsis warning signs are general ones, not specific to nephrotic syndrome.",
+  "No India-specific information was found."
+ ],
+ "aliases": [
+  "Childhood nephrotic syndrome"
+ ],
+ "stats": {
+  "claims": 144,
+  "multi_source": 66
+ }
+}

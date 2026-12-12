@@ -1,0 +1,706 @@
+{
+ "slug": "infectious-mononucleosis",
+ "name": "Infectious mononucleosis",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:27:20.858Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Glandular fever - NHS",
+   "url": "https://www.nhs.uk/conditions/glandular-fever/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3854,
+   "content_hash": "326c07e2ac120cd4",
+   "published": "2023-12-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Infectious Mononucleosis - CDC",
+   "url": "https://www.cdc.gov/epstein-barr/about/mononucleosis.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6009,
+   "content_hash": "b63db44326934f9c",
+   "published": "2024-05-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Infectious Mononucleosis (MedlinePlus)",
+   "url": "https://medlineplus.gov/infectiousmononucleosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8286,
+   "content_hash": "053415377f7fb858",
+   "published": "2024-06-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "About Epstein-Barr Virus (CDC)",
+   "url": "https://www.cdc.gov/epstein-barr/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5529,
+   "content_hash": "9de5a493e70c985d",
+   "published": "2024-05-09",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Infectious mononucleosis is a contagious viral disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also called mono or glandular fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is common in teenagers and young adults.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It gets better without specific treatment but can last for weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is often called the kissing disease because saliva spreads it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Epstein-Barr virus stays in the body in an inactive state after infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus can become active again, more likely with symptoms in people with weak immunity.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "At least one in four infected teenagers and young adults develop mono.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children who catch the virus usually have no symptoms or only a mild illness.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people catch Epstein-Barr virus at some time in life.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Epstein-Barr virus causes most cases, while some are due to other viruses or infections.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Epstein-Barr virus is the most common cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other causes include cytomegalovirus, adenovirus, HIV, rubella, hepatitis viruses and toxoplasmosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The virus spreads mainly through saliva.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Kissing can pass it on.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sharing cups, cutlery, food or drinks can pass it on.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also spread through blood, organ transplants and sexual contact.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person can spread it for weeks before symptoms begin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people may stay infectious for several months after being ill.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Teenagers and young adults, including college students, are most affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is most common between 15 and 24 years of age.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Extreme tiredness is a typical symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sore throat is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glands in the neck and armpits often swell.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glands in the head, elbows or groin can also swell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headache is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Body aches can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rash can appear, and it may be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rash is a possible symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The liver or spleen may swell, though this is less common.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin four to six weeks after infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms often build slowly and do not all appear together.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Being unable to swallow, even your own saliva, is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe difficulty breathing, with gasping, choking or being unable to speak, is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe stomach pain is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being more short of breath than usual needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Difficulty and pain when swallowing needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A ruptured spleen is a medical emergency.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors often diagnose mono from the symptoms and an examination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The examination checks the lymph nodes, tonsils, liver and spleen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blood test can confirm the infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Laboratory tests are usually not needed unless the illness is not typical.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests may help rule out other illnesses such as tonsillitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood results may show extra or unusual white cells, low platelets or abnormal liver tests.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Rest is important.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drink plenty of fluids to avoid dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Over-the-counter medicines can ease pain and fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children and teenagers should not be given aspirin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics do not work against the virus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Penicillin-type antibiotics such as amoxicillin or ampicillin should not be taken for mono.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These antibiotics can cause a rash in people with mono.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bacterial infection such as strep throat alongside mono may need a different antibiotic.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe illness may need treatment aimed at the affected organs.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no specific medicine against Epstein-Barr virus.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no vaccine.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not kiss while you or the other person has mono.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not share cups, cutlery, toothbrushes, food or drinks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash hands often.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash items that may have your saliva on them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not donate blood while ill.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The spleen can rupture.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The liver can be affected, for example with hepatitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inflammation of the heart and other heart problems can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney problems can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low platelets, low blood cells or sepsis can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nerve conditions such as Guillain-Barré syndrome or Bell's palsy can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tiredness can last for several months.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people feel better within two to four weeks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness can continue for several more weeks.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms sometimes last six months or longer.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid contact sports and hard exercise until fully recovered, because the spleen may be enlarged.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recovery before returning to contact sports takes about a month.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "You can return to school or work once you feel better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid heavy lifting while recovering.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for a very high temperature or feeling hot, cold or shivery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for a severe sore throat or one that is not getting better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for swelling on both sides of the neck.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for extreme tiredness or exhaustion.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How does mono spread?",
+   "claim": "Mainly through saliva, such as by kissing or sharing cups.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does it last?",
+   "claim": "Most people recover in two to four weeks, though tiredness can last longer.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will antibiotics help?",
+   "claim": "No, because a virus causes it.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I play sports?",
+   "claim": "Avoid contact sports until fully recovered.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page mentions India or South Asia."
+ ],
+ "aliases": [
+  "glandular fever",
+  "kissing disease",
+  "mono"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 43
+ }
+}

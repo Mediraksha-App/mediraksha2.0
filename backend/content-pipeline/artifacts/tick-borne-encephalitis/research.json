@@ -1,0 +1,591 @@
+{
+  "slug": "tick-borne-encephalitis",
+  "name": "Tick-borne encephalitis",
+  "category": "infectious",
+  "researched_at": "2026-12-12T06:03:10.847Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Tick-borne encephalitis (TBE)",
+      "url": "https://www.nhs.uk/conditions/tick-borne-encephalitis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5774,
+      "content_hash": "bde5b7fa4ed7f42c",
+      "published": "2024-07-19",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Tick-borne encephalitis (CDC)",
+      "url": "https://www.cdc.gov/tick-borne-encephalitis/index.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3997,
+      "content_hash": "edc1024077ca7881",
+      "published": "2026-06-23",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Tick-borne encephalitis (WHO)",
+      "url": "https://www.who.int/health-topics/tick-borne-encephalitis",
+      "org": "World Health Organization (WHO)",
+      "host": "who.int",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 9427,
+      "content_hash": "32107afaea6d8a56",
+      "published": null,
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S4",
+      "title": "Clinical Signs and Symptoms of Tick-borne Encephalitis (CDC)",
+      "url": "https://www.cdc.gov/tick-borne-encephalitis/hcp/clinical-signs/index.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 8347,
+      "content_hash": "35ddb52ac57618ef",
+      "published": "2026-10-22",
+      "evidence_level": "clinical guidance"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Tick-borne encephalitis is a viral infection spread mainly by tick bites.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It is an important cause of viral infection of the brain and nervous system in parts of Europe and Asia.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "The illness is rare in many travellers but can be severe.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Infected ticks are found in parts of Europe and Asia.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It occurs in northern China, Mongolia and Russia as well as much of Europe.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "About 10,000 to 12,000 cases are reported each year, and the true number is probably higher.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "The virus belongs to a group called flaviviruses.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "In some people the infection spreads to the brain and causes serious illness.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "There are three main virus subtypes, European, Far Eastern and Siberian.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "The Far Eastern subtype usually causes more severe illness.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "The virus spreads through the bite of an infected tick.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It can rarely spread through unpasteurised milk or dairy products.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It does not spread directly from person to person.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Outdoor activity in forests, woodland or grassy areas brings people into contact with ticks.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Ticks can also live in some parks and gardens.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Most infections cause no symptoms.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "When illness occurs, it usually starts about 7 to 14 days after infection, though it can range from 2 to 28 days.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Early symptoms are flu-like, with fever, tiredness, headache and feeling unwell.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Aching muscles, nausea or vomiting can occur in the first phase.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The first phase lasts several days.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "After the first phase there is often a gap with few or no symptoms before a second phase.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A second phase affects the brain or nervous system.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Severity is higher in older people, and children usually have a milder illness.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "A stiff neck with a severe headache is an emergency sign.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pain when looking at bright lights is an emergency sign.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A seizure is an emergency sign.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sudden confusion, drowsiness, change in behaviour or slurred speech are emergency signs.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Weakness or loss of movement in any part of the body, including a drooping face, is an emergency sign.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Problems with balance or coordination, tremors or stiffness can mean the brain is affected.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Very high fever can occur in the second phase.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sensory disturbances are a sign of brain involvement in the second phase.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "The second phase follows 1 to 20 days without symptoms and often brings fever above 40 °C with brain or nervous system signs.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "Blood tests for antibodies are the main way to diagnose it.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Doctors consider travel history and tick exposure.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Other infections, including Lyme disease and Japanese encephalitis, may need to be ruled out.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "There is no specific medicine that treats the virus.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "People who are seriously unwell need hospital care.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Hospital care may include medicines, fluids into a vein and a breathing machine.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Surgery to drain fluid from the brain is rarely needed.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Vaccines against tick-borne encephalitis are available.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "WHO considers vaccination the most effective protection.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Vaccination is advised for some travellers to areas where the disease is common, especially for outdoor activity.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Where the disease is very common, WHO advises offering vaccination to all ages including children.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "More than one injection is needed, so plan well before travel.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Wear long sleeves, long trousers and closed shoes in tick areas.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Use insect repellent such as DEET on the skin.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Stay on clear paths and avoid brushing against plants.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Light coloured clothing makes ticks easier to spot.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Check the whole body, hair and clothes for ticks after being outdoors.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Remove attached ticks as soon as possible.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Remove a tick with fine tweezers or a removal tool, gripping close to the skin and pulling slowly upwards without crushing it.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Clean the bite with antiseptic or soap and water.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Avoid unpasteurised milk and dairy products in risk areas.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The vaccine does not protect against Lyme disease, which is also spread by ticks.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Infection of the brain can be life threatening.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people are left with paralysis or other lasting nervous system problems.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Lasting effects have been reported in about 10 to 50 percent of people, varying by area.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "The death rate is about 1 to 2 percent for the European subtype, 6 to 8 percent for the Siberian and about 20 percent for the Far Eastern subtype.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Some long-lasting and progressive forms of the disease have been reported, especially with the Siberian subtype.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Tick bites are usually painless and easy to miss.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Most tick bites do not cause illness, and medical help is needed only if you become unwell.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Get urgent medical advice if you have flu-like symptoms after a tick bite or a visit to a tick area in the past month.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A circular rash after a tick bite needs urgent advice, as it may be Lyme disease.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Tell the doctor about any tick bite or possible bite.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Can it spread from person to person?",
+      "claim": "No, there is no direct spread between people.",
+      "src": [
+        "S3"
+      ]
+    },
+    {
+      "question": "Is there a cure?",
+      "claim": "There is no specific treatment; care is supportive.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Is there a vaccine?",
+      "claim": "Yes, and it is advised for some people visiting or living in risk areas.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Can milk spread it?",
+      "claim": "Rarely, unpasteurised milk or dairy products can.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "What should I do after a tick bite?",
+      "claim": "Remove the tick promptly, clean the bite and watch for symptoms.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Death rate",
+      "detail": "WHO states about 1 percent of cases with neurological disease may die, with higher rates in Russia; CDC gives 1 to 2, 6 to 8 and about 20 percent by subtype.",
+      "src": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "topic": "Incubation period",
+      "detail": "WHO states 2 to 28 days; CDC states 4 to 28 days.",
+      "src": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "gaps": [
+    "No India-specific information about tick-borne encephalitis."
+  ],
+  "aliases": [
+    "TBE"
+  ],
+  "stats": {
+    "claims": 62,
+    "multi_source": 30
+  }
+}

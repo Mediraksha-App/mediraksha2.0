@@ -1,0 +1,562 @@
+{
+ "slug": "black-eye",
+ "name": "Black eye",
+ "category": "eye",
+ "researched_at": "2026-12-12T03:57:54.940Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Black eye",
+   "url": "https://www.nhs.uk/conditions/black-eye/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2577,
+   "content_hash": "892e14a39561b1ac",
+   "published": "2023-07-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt3\"&gt;Eye&lt;/span&gt; Injuries",
+   "url": "https://medlineplus.gov/eyeinjuries.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6439,
+   "content_hash": "c9cd733fed376a02",
+   "published": "2019-07-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Black eye - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_eye",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8315,
+   "content_hash": "d382afe08aaf1780",
+   "published": "2026-01-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Black eye - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/b/article/blackeye",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3016,
+   "content_hash": "d59b8a5ece73b48f",
+   "published": "2026-03-12",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A black eye means the area around the eye is bruised.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling around the eye often comes with the bruising.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Another name for it is periorbital haematoma, and some people call it a shiner.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most black eyes are not serious.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most need little or no treatment and clear up without help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The name can mislead, because the eye itself is usually not the injured part.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A blow bursts small blood vessels around the eye socket, so blood collects under the skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The tissue around the eye is soft, so it bruises easily when pressed against the bone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fatty tissue and little muscle around the socket leave room for blood to gather.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin changes colour as the collected blood is slowly broken down and absorbed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The usual cause is a blow to the area.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A punch can cause a black eye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fall can cause a black eye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A head injury or an operation on the skull can lead to a black eye some hours later.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Sports that use sticks or involve boxing are linked with black eyes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Playing sports can raise the chance of eye injury, and protection may be needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some jobs and hobbies, such as industrial work or carpentry, make it more likely that something irritates the outer surface of the eye. This is a different injury from a black eye and is not a risk factor for it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Bruising appears around the eye, often purple or blue.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area around the eye may swell.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Blood that can be seen in the eye needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pupil with an irregular shape needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bruising around both eyes after a blow to the head needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing consciousness after a blow to the head needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vomiting after a blow to the head needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Double vision needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of vision needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seeing flashing lights, halos or shadows needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain when looking at bright light needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being unable to move the eye needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood or clear fluid coming from the nose or ears is a sign of a more serious injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood on the surface of the eye, or a cut on the eye itself, is a sign of a more serious injury.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Unless the eye itself is injured, a black eye usually does not need extensive medical attention.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Hold a cold pack wrapped in cloth gently against the area around the eye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cold helps in the first one to two days.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cold keeps swelling down and reduces bleeding under the skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After the first two days, gentle warmth from a warm, not hot, cloth or pack can be used.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain relievers such as paracetamol or ibuprofen can ease pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain relievers can help with the discomfort.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not take aspirin unless a doctor has prescribed it, because it can worsen bruising.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not press or rub the area around the eye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not put ice straight onto the skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no evidence that putting raw meat on a black eye helps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cosmetics can hide the discolouration while it heals, if the skin is not broken.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A severe injury that breaks the floor of the eye socket may need surgery.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Most eye injuries can be prevented.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eye protection may be needed for sports or certain jobs.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bleeding inside the eye, called hyphaema, is serious and can permanently reduce vision.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pressure inside the eyeball can sometimes become high.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blowout fracture of the eye socket floor can cause double vision.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bruising around both eyes may be a sign of a skull fracture or other serious head injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye injuries can sometimes be severe enough to cause loss of vision.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A black eye should get better in about two to three weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many black eyes fade within one to two weeks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if the black eye has not gone within three weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for a headache that does not go away.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for blurry vision.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if the area around the eye is warm or leaking pus.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for a very high temperature or feeling hot, cold or shivery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if you take a blood-thinning medicine such as warfarin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if you have a bleeding disorder such as haemophilia.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Someone else should drive you to emergency care, and bring the medicines you take.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does a black eye last?",
+   "claim": "It usually gets better within two to three weeks.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Should I put raw meat on a black eye?",
+   "claim": "There is no evidence that it helps.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I take aspirin for the pain?",
+   "claim": "Not unless a doctor has prescribed it, because it can worsen bruising.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "healing time",
+   "detail": "NHS pages say two to three weeks; Wikipedia says one to two weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Children-specific advice",
+  "India-specific information"
+ ],
+ "aliases": [
+  "periorbital haematoma",
+  "shiner"
+ ],
+ "stats": {
+  "claims": 62,
+  "multi_source": 35
+ }
+}

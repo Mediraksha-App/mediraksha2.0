@@ -1,0 +1,716 @@
+{
+  "slug": "mucositis",
+  "name": "Mucositis",
+  "category": "cancer",
+  "researched_at": "2026-12-12T05:34:30.592Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Mucositis",
+      "url": "https://www.nhs.uk/conditions/mucositis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 4793,
+      "content_hash": "d1b33a41900d325e",
+      "published": "2023-08-25",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Oral Complications of Cancer Therapies (NCI PDQ, patient)",
+      "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "99b31cf2f3201b8a",
+      "published": "2024-10-15",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Cancer Treatments and Oral Health (NIDCR)",
+      "url": "https://www.nidcr.nih.gov/health-info/cancer-treatments",
+      "org": "National Institutes of Health (NIH)",
+      "host": "nidcr.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 6853,
+      "content_hash": "ba55b36aa1913e16",
+      "published": "2024-10",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S4",
+      "title": "Oral Complications of Cancer Therapies (NCI PDQ, health professional)",
+      "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-hp-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "b51291d2c971fd7c",
+      "published": "2024-02-16",
+      "evidence_level": "clinical guidance"
+    },
+    {
+      "id": "S5",
+      "title": "Watch Out for Fever During Chemotherapy (CDC)",
+      "url": "https://www.cdc.gov/cancer-preventing-infections/patients/fever.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3303,
+      "content_hash": "bf53d834eadde29a",
+      "published": "2024-11-14",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Mucositis is soreness and inflammation of the lining of the mouth or gut.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "It is a common side effect of chemotherapy and radiotherapy.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Oral mucositis, in the mouth, is one of the most common side effects of cancer treatment.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It can be painful but usually improves a few weeks after cancer treatment ends.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Mouth problems from treatment can make it hard to eat, talk or swallow.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Mouth side effects can get in the way of cancer treatment and lower quality of life.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Cancer treatment damages fast-growing healthy cells, including those lining the mouth.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "This slows the mouth's ability to repair its own lining.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Chemotherapy and radiation also disturb the balance of germs in the mouth.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "The broken lining and a weak immune system let germs cause infection more easily.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Mucositis can affect the mouth, the gut, or both.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Stomatitis is a wider term for inflammation of the mouth and is not the same thing.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Chemotherapy can cause it.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Radiation treatment, especially to the head and neck, can cause mouth mucositis.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "High-dose chemotherapy given before a stem cell transplant can cause it.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Head and neck cancer patients are especially likely to get mouth complications.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Problems such as cavities, broken teeth, loose fillings or gum disease can get worse during treatment.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Smoking can slow recovery during treatment for head and neck cancer.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Higher doses or longer treatment can increase side effects on the lining.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Mouth mucositis causes redness, burn-like sores or ulcers.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The mouth is sore, and eating or drinking can hurt.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Dry mouth is common.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Bad breath and oral thrush, a fungal mouth infection, can occur.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Swallowing may be painful or difficult.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Mouth symptoms usually begin about a week after starting chemotherapy or about two weeks after starting radiotherapy.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "With cycled chemotherapy, first signs can appear three to four days after the infusion and are often worst between days seven and fourteen.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Gut symptoms usually begin about two weeks after treatment starts.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Gut mucositis can cause diarrhoea, constipation, stomach cramps and bloating.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "It can cause sores around the bottom and bleeding from the gut.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Black or dark red poo needs urgent medical help.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Bloody diarrhoea needs urgent medical help.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Mouth mucositis can cause trouble breathing.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A fever during chemotherapy is a medical emergency, because infection at this time can be life-threatening.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "During chemotherapy, a temperature of 100.4F (38C) or higher needs an immediate call to the doctor.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "People on chemotherapy should check their temperature whenever they feel warm, flushed, chilled or unwell.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "A fever may be the only sign of an infection.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "At an emergency room, say that you are a cancer patient having chemotherapy.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Being unable to eat or drink with mouth ulcers is graded life-threatening and needs urgent intervention.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Being unable to drink can cause dehydration.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Bleeding in the mouth can be severe, especially at the gum line and from ulcers.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "The care team assesses mouth pain with a history, mouth and dental examination and sometimes tooth X-rays.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Doctors grade severity, from mild soreness to being unable to eat or drink.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A careful diagnosis matters because mouth pain during cancer treatment can have many causes, including infection.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Care aims to keep the mouth clean, moist and as pain free as possible.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Painkillers, including gels, sprays or mouthwashes that numb the mouth, may be used.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Stronger painkillers, such as opioids, may be used when mouth treatments are not enough.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Mouthwashes or gels that coat and protect the mouth lining may be offered.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Frequent gentle rinsing removes food and germs and soothes the lining.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Salt water or saline rinses are often used.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Saliva substitute sprays or gels can keep the mouth moist.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Low-level laser therapy may help prevent or treat mouth mucositis.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Gut mucositis treatments depend on symptoms and may include medicines for cramps, pain, stomach acid and diarrhoea.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Anti-inflammatory painkillers such as aspirin-type drugs should not be used during chemotherapy because of bleeding risk.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Infections in the mouth may need antifungal, antibacterial or antiviral medicines.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "A dental check before cancer treatment, ideally about a month ahead, helps lower mouth problems.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Treating tooth and gum problems before treatment can make complications fewer or milder.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Brush gently with a soft toothbrush, and floss if you can without injuring the gums.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Do not smoke.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Ice chips held in the mouth during some chemotherapy, such as fluorouracil, may help prevent it.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people having high-dose treatment with a stem cell transplant may get medicine to help prevent it.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Stem cell transplant or head and neck radiation patients should have an oral care plan before treatment.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Infections can develop in the mouth and may spread through the blood.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Bleeding can occur, mostly in people having chemotherapy.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Not being able to eat or drink can lead to malnutrition and dehydration.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Severe mouth problems can mean treatment doses are lowered or treatment is stopped.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Pain that is not controlled can cause anxiety and low mood and affect daily life.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Avoid spicy, acidic, hot, rough or hard foods.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Eat soft, moist foods such as soup, jelly or soft fruit.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Avoid alcohol and alcohol-based mouthwashes.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sucking ice chips or chewing sugar-free gum can help a dry mouth.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Drink plenty of water to keep the mouth moist.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Use lip balm or lip care products to stop lips drying and cracking.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Clean dentures every day and leave them out when the mouth is very sore.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A dietitian may help, and liquid diets or tube feeding may be used if eating is not possible.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Chemotherapy mucositis usually heals on its own, typically within a few weeks if there is no infection.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Mucositis from radiation usually lasts six to eight weeks, depending on how long treatment was.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "With stem cell transplant treatment it often begins seven to ten days after starting and lasts about two weeks after treatment ends.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Mouth pain can continue for a while after the sores have healed.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Talking with others going through cancer treatment may help.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Tell your care team if you get a sore mouth or mouth ulcers during cancer treatment.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Tell them if pain makes swallowing, eating or talking difficult.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Tell them about a dry mouth and lips, diarrhoea, blood specks or streaks in your poo, or pain when passing stool.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Call your healthcare provider if your mouth hurts.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Problems treated as soon as they appear may be less severe.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "How long does it last?",
+      "claim": "It usually gets better within weeks after treatment, though radiation-related sores last longer.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "Is it an infection?",
+      "claim": "It is damage from treatment, but the broken lining makes infection more likely.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "What should I eat?",
+      "claim": "Soft, mild, moist foods are easier, and spicy, acidic, hot and rough foods are best avoided.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "Should I see a dentist before treatment?",
+      "claim": "Yes, ideally about a month before.",
+      "src": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Does it only affect the mouth?",
+      "claim": "No, it can also affect the gut.",
+      "src": [
+        "S1"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No page gives India-specific information."
+  ],
+  "aliases": [
+    "Oral mucositis",
+    "Gastrointestinal mucositis"
+  ],
+  "stats": {
+    "claims": 84,
+    "multi_source": 36
+  }
+}

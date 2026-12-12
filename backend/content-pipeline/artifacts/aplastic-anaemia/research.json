@@ -1,0 +1,647 @@
+{
+ "slug": "aplastic-anaemia",
+ "name": "Aplastic anaemia",
+ "category": "blood",
+ "researched_at": "2026-12-12T05:36:46.966Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Aplastic Anemia - MedlinePlus",
+   "url": "https://medlineplus.gov/aplasticanemia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6541,
+   "content_hash": "2734f4e01458804d",
+   "published": "November 28, 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Aplastic Anemia - NHLBI",
+   "url": "https://www.nhlbi.nih.gov/health/anemia/aplastic-anemia",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6121,
+   "content_hash": "6c19cefb02c2c84a",
+   "published": "March 24, 2022",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Aplastic anaemia (Great Ormond Street Hospital)",
+   "url": "https://www.gosh.nhs.uk/conditions-and-treatments/conditions-we-treat/aplastic-anaemia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "gosh.nhs.uk",
+   "authoritative": true,
+   "publication_date": "2020-12-31T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 17512,
+   "content_hash": "27b5bbcaeeb9f4cb",
+   "published": "2021-01-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Treatment for aplastic anemia and myelodysplastic syndromes (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/blood-diseases/aplastic-anemia-myelodysplastic-syndromes/treatment",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9438,
+   "content_hash": "c859063fe0148048",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Aplastic anaemia is a rare but serious blood condition in which the bone marrow does not make enough new blood cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also described as a form of bone marrow failure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can develop suddenly or slowly and can be mild or severe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "All three main types of blood cell are usually low.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect any age and is seen often in young people and older adults.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It affects males and females about equally.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Damage to blood-forming stem cells in the bone marrow causes it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The most common form of damage is the immune system attacking these stem cells.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Red cells carry oxygen, white cells fight infection and platelets help blood clot.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A shortage of all blood cell types is called pancytopenia.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "When no cause is found, it is called idiopathic aplastic anaemia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fanconi anaemia is an inherited type.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors grade how severe it is using blood counts and marrow findings.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Autoimmune reactions are the most common known cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be inherited, though this is less common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Toxic chemicals such as benzene, pesticides or arsenic can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiation can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemotherapy and some other medicines can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Viral infections such as hepatitis can trigger it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Epstein-Barr virus and HIV are also linked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnancy has been linked with it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Often the cause is not known.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Exposure to some toxins and chemicals raises the chance of bone marrow damage.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cancer treatment with chemotherapy or radiation can raise the chance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Tiredness is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness may occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dizziness may occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shortness of breath may occur, especially with activity.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Easy bruising is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding may happen more easily than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gums may bleed and nosebleeds may occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiny red spots under the skin or a rash may appear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin may look pale.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections may be frequent or last longer than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A child with aplastic anaemia who develops a temperature or becomes unwell needs immediate treatment, especially when neutrophils are low.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The doctor takes a history and orders tests of the blood and bone marrow.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A full blood count can suggest the marrow is not making enough cells.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Examining a bone marrow sample under a microscope confirms the diagnosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Further tests rule out other causes of low blood counts, such as leukaemia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetic tests can check for inherited forms such as Fanconi anaemia.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on severity and cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood transfusions of red cells or platelets can correct low counts.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bone marrow or stem cell transplant can cure some people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines that calm the immune system are a main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These medicines often include antithymocyte globulin and ciclosporin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A matched brother or sister is the preferred transplant donor.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A matched unrelated donor may be used.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines help the body make new blood cells.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A medicine called eltrombopag has been studied as an added treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding harmful toxins is part of treatment.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fevers or infections need prompt antibiotics when white cells are low.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recovery with immune medicines can take many months.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antithymocyte globulin can cause allergic reactions or serum sickness with fever, rash and joint pain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ciclosporin can cause extra body hair.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Any suspected trigger, such as a chemical, a medicine or a viral infection, is dealt with first.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment also depends on age, general health and whether a donor is available.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mild or moderate disease may not need treatment straight away.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Transfusions relieve symptoms only for a time and often need repeating.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stem cell transplant is the only possible cure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Immune-calming medicines are used when a transplant is not possible or while waiting for one, and they are not a cure.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is currently no way to prevent aplastic anaemia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People taking immune-suppressing medicine need to take steps to avoid infection and have yearly flu vaccines.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Serious infections can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding is a risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Untreated disease can lead to irregular heartbeat and heart failure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can raise the risk of other serious blood disorders such as leukaemia or myelodysplastic syndrome.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The condition can return after treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated transfusions can cause iron to build up and damage organs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The body may make antibodies against donated blood cells.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular monitoring and screening for blood disorders is needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular blood counts are needed for years after treatment to spot relapse or side effects.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "A family doctor or local children's doctor can do blood tests to explain symptoms such as these.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child with the condition who has a fever or feels unwell should be treated straight away.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is aplastic anaemia?",
+   "claim": "The marrow does not make enough blood cells.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is it an autoimmune disease?",
+   "claim": "Most often the immune system attacks stem cells.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is it cancer?",
+   "claim": "It is different from leukaemia, where abnormal cancer cells are seen.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "A stem cell transplant can cure some people.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "There is no known way to prevent it.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "Yes, relapse can happen.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives a full list of emergency warning signs for adults.",
+  "India-specific information is not covered."
+ ],
+ "aliases": [
+  "bone marrow failure",
+  "idiopathic aplastic anemia"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 37
+ }
+}

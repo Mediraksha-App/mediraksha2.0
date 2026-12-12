@@ -1,0 +1,524 @@
+{
+ "slug": "peritonitis",
+ "name": "Peritonitis",
+ "category": "digestive",
+ "researched_at": "2026-12-12T05:42:03.122Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Peritonitis",
+   "url": "https://www.nhs.uk/conditions/peritonitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3013,
+   "content_hash": "051188321b111de6",
+   "published": "2023-08-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Peritoneal Disorders",
+   "url": "https://medlineplus.gov/peritonealdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4822,
+   "content_hash": "af0fd5104a248e35",
+   "published": "2025-12-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Peritoneal Dialysis (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/peritoneal-dialysis",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18977,
+   "content_hash": "80e005f66405eb6d",
+   "published": "2018-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Peritonitis (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/Encyclopaedia/p/article/peritonitis",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3480,
+   "content_hash": "83d771401d5058a3",
+   "published": "2026-04-07",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Peritonitis is inflammation or infection of the inner lining of the tummy, called the peritoneum.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Peritonitis can become life threatening if it is not treated.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It needs prompt medical treatment, usually in hospital with antibiotics.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Disorders of the peritoneum are not common.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The peritoneum lines the abdominal wall and covers most of the organs in the tummy.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A small amount of fluid lubricates the surface of this lining.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "When the lining becomes infected, the organs it covers can also be damaged.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection can spread and lead to serious complications such as sepsis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In peritoneal dialysis, the lining of the belly is used to filter the blood through a soft tube called a catheter.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some cases are linked to kidney failure treatment called peritoneal dialysis, where germs enter through equipment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A burst stomach ulcer can cause peritonitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A burst appendix can cause peritonitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Digestive diseases such as Crohn's disease or diverticulitis can lead to it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pancreatitis can lead to peritonitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery or an injury to the stomach area can lead to it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pelvic inflammatory disease can lead to it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cirrhosis of the liver can lead to it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Germs can enter the belly through a dialysis catheter while bags are being connected or disconnected.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People on peritoneal dialysis have a risk of peritonitis, and infection is one of its most serious problems.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Tummy pain is a key symptom of peritonitis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very high temperature, or feeling hot, cold or shivery, can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rapid heartbeat can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Peeing much less than normal, or not at all, can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of appetite can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling or being sick can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The tummy may become swollen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In dialysis users, the drained fluid may look cloudy, unusually coloured or contain white flecks.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dialysis users may notice redness or pain around the catheter.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The catheter cuff pushing out from the body can be a sign in dialysis users.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Ask for urgent medical help if you have any symptoms of peritonitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dialysis users should seek immediate care if they have signs of infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors may use imaging tests or laboratory tests of the fluid in the belly to diagnose the problem.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Peritonitis needs treatment in hospital to clear the infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment usually involves antibiotics given into a vein.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In dialysis related cases, antibiotics can be added to the dialysis fluid, often used at home.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may suggest a different way of doing dialysis until the infection has been treated.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeding through a tube may be needed because digesting food can be difficult.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If a feeding tube cannot be used, liquid nutrition can be given into a vein.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed to remove badly damaged parts of the lining.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pus collections called abscesses may need to be drained with a needle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An operation may also be needed to treat the cause, such as removing a burst appendix.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Quick treatment may prevent further problems.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Dialysis users should wash their hands carefully before handling the catheter.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wearing a surgical mask over the nose and mouth during exchanges can help prevent infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clean the skin where the catheter enters the body every day, as the care team teaches.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Check each bag of dialysis fluid for cloudiness before using it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Store dialysis supplies in a cool, clean and dry place.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do exchanges in a clean, dry and well lit space.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Sepsis can happen if the infection spreads.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Organs inside the tummy can be damaged by the infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Dialysis users are trained by a nurse to do exchanges and avoid infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Catheter exit site infections cause redness, pus, swelling, bulging or tenderness; seek immediate care; they are treated with antibiotics.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A trained family member or friend can help with dialysis exchanges on sick days.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical help for tummy pain with fever, a fast heartbeat or peeing much less than usual.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dialysis users should get care at once for cloudy, oddly coloured or flecked fluid, tummy pain, fever, nausea or vomiting, redness, pus, swelling or pain at the catheter, or the cuff pushing out.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is peritonitis an emergency?",
+   "claim": "It can become life threatening, so symptoms need urgent medical help.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What causes it?",
+   "claim": "Common causes include a burst appendix or ulcer, gut disease, surgery, injury and dialysis infection.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is it treated?",
+   "claim": "Usually with antibiotics into a vein in hospital, and sometimes surgery.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can dialysis users get it?",
+   "claim": "Yes, germs entering through the catheter can infect the belly lining.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "How can dialysis users lower their risk?",
+   "claim": "Careful hand washing, wearing a mask and clean catheter care help.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes mild and severe types, such as primary or secondary peritonitis, in detail.",
+  "No page gives India specific information.",
+  "No page states how long recovery takes."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 56,
+  "multi_source": 35
+ }
+}

@@ -1,0 +1,488 @@
+{
+ "slug": "dioxin-exposure",
+ "name": "Dioxin Exposure",
+ "category": "cancer",
+ "researched_at": "2026-12-12T04:06:21.406Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Dioxins",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15259,
+   "content_hash": "03ab10a777e1b150",
+   "published": "2026-08-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "ToxFAQs for Chlorinated Dibenzo-p-dioxins (ATSDR/CDC)",
+   "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=363&toxid=63",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "wwwn.cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9554,
+   "content_hash": "79a10517c63429f4",
+   "published": "2015-03-12",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Dioxins (NIEHS, National Institutes of Health)",
+   "url": "https://www.niehs.nih.gov/health/topics/agents/dioxins",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niehs.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "14c05ede7fa93512",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Emissions from Industrial Sources (National Cancer Institute, DCEG)",
+   "url": "https://dceg.cancer.gov/research/what-we-study/emissions-industrial-sources",
+   "org": "dceg.cancer.gov",
+   "host": "dceg.cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4903,
+   "content_hash": "8415049e00df564e",
+   "published": null,
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Dioxins are a family of related chemicals that persist in the environment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They belong to the group known as persistent organic pollutants.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some dioxins are highly toxic, and toxicity differs greatly between members of the family.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They can harm reproduction and development, the immune system and hormones, and can cause cancer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Everyone carries a background level of dioxins, which is not expected to harm health on average.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Because they are so toxic, efforts are still needed to lower current background exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "General population exposure from sources other than food is not well understood.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Dioxins are absorbed into body fat and stored there.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The body removes them very slowly, taking roughly seven or more years to clear half of the most toxic one.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They build up along the food chain, especially in animal fat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The most toxic dioxin does not directly damage genetic material.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The term covers chlorinated dibenzo-dioxins, chlorinated dibenzofurans and some dioxin-like PCBs.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The most toxic and most studied member is called TCDD.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Only about thirty of several hundred related compounds are considered significantly toxic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scientists compare the toxicity of different dioxins against TCDD using equivalence factors.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Several dioxin and furan compounds are classed as human carcinogens by the international cancer agency.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Dioxins are mainly unwanted by-products of industrial processes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Burning waste, especially uncontrolled incineration, releases dioxins.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Natural events such as volcanoes and forest fires can also form them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smelting, chlorine bleaching of paper pulp and making some herbicides and pesticides can produce them.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poorly stored or discarded PCB waste oils can release dioxins into the environment and food.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most human exposure comes from food, mainly meat, dairy products, fish and shellfish.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contaminated animal feed has caused several food contamination incidents.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Making and using PCBs and chlorophenols also produces dioxins as by-products.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coal-fired power plants are another industrial source.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The developing baby in the womb is the most sensitive to dioxins.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Newborns may also be more vulnerable to some effects.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Workers in some industries, such as waste incineration or pulp and paper, may have higher exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who eat a lot of contaminated animal foods or fish may take in more.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Accidents and food contamination episodes have caused very high exposures.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Living near industrial sources can raise residential exposure, depending on distance and type of facility.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "High short-term exposure can cause a skin disease called chloracne, which looks like severe acne.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High exposure can cause patchy darkening of the skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High exposure can change how the liver works.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Exposure can be checked by measuring dioxins in blood or breast milk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Measuring dioxins needs complex methods that only a limited number of laboratories offer, and it is costly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a contamination incident, exposed people should be checked for signs of ill health.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "WHO describes eating less dioxin over the long term, for example by trimming fat, as a way to gradually lower the amount stored in the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a contamination incident, health follow-up such as clinical monitoring for signs of ill health is advised for affected people.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "The best way to reduce exposure is to control dioxin release at industrial sources.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Proper high-temperature incineration is the best way to destroy contaminated material.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trimming fat from meat and choosing low-fat dairy products may reduce exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A balanced diet with fruits, vegetables and cereals helps avoid too much exposure from one food.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing intake over the long term is probably most important for girls and young women, to protect future babies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is only so much individuals can do on their own to reduce exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Governments and food producers are responsible for monitoring food and animal feed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-term exposure is linked to a weakened immune system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exposure can affect the developing nervous system, hormones including the thyroid, and reproduction.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The international cancer agency classifies TCDD as a known human carcinogen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cancer risk at everyday low exposure is thought to be very small or negligible, though this is debated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changes in sexual development and lower sperm quality have been reported after higher exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Much of the human evidence on cancer comes from workplaces and industrial accidents.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A United States study found more non-Hodgkin lymphoma in people living near cement kilns that emit these chemicals.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Research has linked higher residential exposure from industrial emissions with breast cancer risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "People affected by a known contamination incident should be examined to check their exposure and any health effects.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How do dioxins get into the body?",
+   "claim": "Mostly through food, especially fatty animal foods.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How long do dioxins stay in the body?",
+   "claim": "Many years, because they are stored in fat and removed very slowly.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Should I worry about normal everyday exposure?",
+   "claim": "Ordinary background exposure is not expected to affect health on average.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can dioxins cause cancer?",
+   "claim": "The most toxic dioxin is a known human carcinogen.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How can I lower my exposure?",
+   "claim": "Trim fat from meat, choose low-fat dairy and eat a varied diet.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes a specific medicine or procedure that treats dioxin exposure or removes dioxins quickly.",
+  "No page gives clear guidance on when to see a doctor or emergency signs.",
+  "No India-specific information.",
+  "Page S2 as fetched covers arsenic, not dioxins, so nothing was taken from it.",
+  "Page S3 as fetched held only navigation menus, so nothing was taken from it."
+ ],
+ "aliases": [
+  "TCDD exposure",
+  "dioxin and dioxin-like compounds"
+ ],
+ "stats": {
+  "claims": 56,
+  "multi_source": 12
+ }
+}

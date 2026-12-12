@@ -1,0 +1,735 @@
+{
+ "slug": "foodborne-illnesses",
+ "name": "Foodborne illnesses",
+ "category": "infectious",
+ "researched_at": "2026-12-12T03:59:07.632Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Food safety",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19064,
+   "content_hash": "24ec5a82e7fb1a46",
+   "published": "2026-06-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;&lt;span class=\"qt2\"&gt;Foodborne&lt;/span&gt;&lt;/span&gt;&lt;span class=\"qt2\"&gt; Illness&lt;/span&gt;",
+   "url": "https://medlineplus.gov/foodborneillness.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6872,
+   "content_hash": "3017d36f6590f81f",
+   "published": "2025-03-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Symptoms & Causes of Food Poisoning (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/food-poisoning/symptoms-causes",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12010,
+   "content_hash": "c9220aac4421cd87",
+   "published": "June 2019",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Symptoms of Food Poisoning (CDC)",
+   "url": "https://www.cdc.gov/food-safety/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8066,
+   "content_hash": "b1efcf82947923f0",
+   "published": "2025-11-24",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Foodborne illness, often called food poisoning, is sickness that comes from eating contaminated food.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO estimates that close to one in nine people worldwide became ill from contaminated food in 2021.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "WHO estimates about 1.52 million deaths worldwide from unsafe food in 2021.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children under five carry a disproportionate share of the harm from unsafe food, especially in low and middle income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contaminated food can cause more than 200 different diseases, from diarrhoea to cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Illness can be mild or serious, and some infections can threaten life.",
+    "src": [
+     "S2",
+     "S3",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most cases begin suddenly and last only a short time, and most people recover on their own.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Germs or harmful chemicals enter the body through contaminated food.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Food can become contaminated at any point, including growing, slaughter, processing, storage, shipping and preparation.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Germs from raw foods can move to other foods through hands, utensils, cutting boards and kitchen surfaces.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Germs can multiply when food is not cooked thoroughly, kept hot, or chilled promptly.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who are infected can pass germs to food, especially if they do not wash their hands well.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Foodborne illnesses are usually either infections or poisonings by toxins.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infections may be caused by bacteria, viruses or parasites, and some cases come from harmful chemicals.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Travellers' diarrhoea is caused by eating food or drinking water contaminated with germs.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Common bacterial causes include Salmonella, Campylobacter, E. coli, Shigella, Listeria, Vibrio, Clostridium species and Staphylococcus aureus.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Norovirus and hepatitis A are common viruses spread through food.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parasites such as Toxoplasma, Giardia and Cryptosporidium can be spread through food or water.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemical causes include large amounts of pesticide on produce, toxins in fish and shellfish, and some wild mushrooms.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Metals such as arsenic, lead, mercury and cadmium in food can cause long-term disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Toxins made by moulds can build up in staple foods such as maize and peanuts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Raw or undercooked meat, poultry and eggs can carry harmful germs.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Unpasteurized milk, dairy products and juices can carry harmful germs.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raw or undercooked seafood and shellfish can cause illness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fresh fruits and vegetables can be contaminated, including through dirty water.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ready-to-eat foods such as deli meats, salads, sandwiches and soft cheeses can carry germs.",
+    "src": [
+     "S3",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Listeria can grow even at refrigerator temperatures.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Food that is not properly canned can carry the bacteria that cause botulism.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Infants and young children are more likely to have serious harm from unsafe food.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older adults face a higher risk of severe illness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant women need special care because some infections can harm the pregnancy or baby.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with weak immune systems or other health conditions should take symptoms more seriously.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travelling to places with less safe food or water can lead to travellers' diarrhoea.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Diarrhoea is a common symptom and may sometimes contain blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea and vomiting are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tummy pain or cramps are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms vary with the germ or toxin that caused the illness.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can last from a few hours to several days.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some germs cause illness within hours, while others take days or weeks.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some types, such as botulism and fish or shellfish poisoning, can affect the nerves, causing blurred vision, weakness, tingling or paralysis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs of dehydration include thirst, dry mouth, passing little urine and dizziness on standing.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In babies and young children, dehydration may show as no tears when crying, fewer wet nappies, low energy or sunken eyes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Botulism can cause difficulty swallowing, muscle weakness, double or blurred vision, drooping eyelids, slurred speech and difficulty moving the eyes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nervous system symptoms of food poisoning can include tingling or numbness of the skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Invasive listeria can cause headache, stiff neck, confusion, loss of balance and seizures.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Black, tarry stools or stools with blood or pus need a doctor right away.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Confusion, unusual irritability or marked lack of energy needs urgent medical care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nerve symptoms such as blurred or double vision, muscle weakness or paralysis need emergency care.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs of dehydration need prompt medical care.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe pain in the belly or rectum needs a doctor right away.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Any nervous system symptom, including numbness or tingling, needs a doctor or emergency room right away.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "If a health care provider can find the specific cause, treatment can be aimed at it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Replacing lost fluids and salts is important to prevent dehydration.",
+    "src": [
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solutions are a way to replace fluids.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some bacterial causes may be treated with antibiotics when the cause is identified.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Serious illness or severe dehydration may need treatment in hospital.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Overuse and misuse of antibiotics can lead to resistant bacteria.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Handling food safely helps prevent foodborne illness.",
+    "src": [
+     "S2",
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not leave food at room temperature for more than two hours.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Refrigerate or freeze food that can spoil without delay.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cook food thoroughly to kill harmful bacteria.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep raw meat, poultry, seafood and eggs apart from other foods.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash hands, utensils, cutting boards and surfaces after they touch raw food.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash hands after using the toilet or changing a nappy and before preparing food or drinks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "WHO advises food handlers and consumers to follow its Five Keys to Safer Food.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping food safe is a shared job of governments, food producers and consumers.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Dehydration is the most common complication.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some infections can lead to kidney damage, including haemolytic uraemic syndrome, which can cause kidney failure.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some infections can lead to meningitis, arthritis, or brain and nerve damage.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Listeria infection in pregnancy can cause miscarriage or serious infection in the newborn.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Toxoplasmosis in pregnancy can cause serious problems in the unborn baby.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some chemical contaminants and toxins can cause long-term diseases, including cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some health problems can last weeks or months after the illness, and some may be permanent.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people get better without specific treatment, as long as they keep up their fluids.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for diarrhoea that lasts more than three days.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for high fever.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if frequent vomiting stops you keeping liquids down.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older adults, pregnant women and people with weak immunity should see a doctor right away if they have food poisoning symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pregnant woman with fever and flu-like symptoms should see a doctor.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek advice from a doctor without delay for a baby or child with signs of food poisoning, as infants can dehydrate within a day or two.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults with six or more loose stools in a single day should see a doctor right away.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you or your child cannot drink enough liquids or oral rehydration solution to prevent dehydration, or do not improve after drinking it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek a doctor right away for a child with diarrhoea lasting more than a day, frequent loose stools, any fever in an infant, or high fever in an older child.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How soon after eating does food poisoning start?",
+   "claim": "It depends on the germ; symptoms may start within hours or after days or longer.",
+   "src": [
+    "S4",
+    "S1"
+   ]
+  },
+  {
+   "question": "Do I need antibiotics for food poisoning?",
+   "claim": "Most people recover without them; antibiotics are used only for some bacterial causes.",
+   "src": [
+    "S2",
+    "S1"
+   ]
+  },
+  {
+   "question": "What should I drink if I have diarrhoea or vomiting?",
+   "claim": "Drink plenty of fluids and consider oral rehydration solution to prevent dehydration.",
+   "src": [
+    "S3",
+    "S4",
+    "S2"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Young children, older people, pregnant women and people with weak immunity are at higher risk.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "High fever threshold",
+   "detail": "CDC gives a temperature figure for high fever; NIDDK only says high fever.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information.",
+  "Diagnostic tests are barely described."
+ ],
+ "aliases": [
+  "food poisoning",
+  "foodborne disease"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 47
+ }
+}

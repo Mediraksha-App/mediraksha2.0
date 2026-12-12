@@ -1,0 +1,632 @@
+{
+ "slug": "glomerulonephritis",
+ "name": "Glomerulonephritis",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-12T04:05:13.877Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Glomerulonephritis",
+   "url": "https://www.nhs.uk/conditions/glomerulonephritis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10007,
+   "content_hash": "a0306b0fa81f1b39",
+   "published": "2023-04-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Kidney Diseases",
+   "url": "https://medlineplus.gov/kidneydiseases.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13811,
+   "content_hash": "15fa1072e7c5b276",
+   "published": "2025-09-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Glomerular Diseases (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-diseases",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15556,
+   "content_hash": "b6bdab60bcd20340",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Glomerulonephritis is damage to the tiny filters of the kidneys, called glomeruli.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mild cases can often be treated well, but some people develop long-term kidney problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The kidneys filter the blood and remove waste and extra water as urine.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Glomerular disease can affect people of any age, sex or ethnic group.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The immune system attacking the body's own healthy tissue often causes the damage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damaged filters can let protein and red blood cells leak into the urine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Losing a lot of protein can cause fluid to build up and swelling.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damaged filters may fail to remove waste, which then builds up in the blood.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Loss of a lot of protein with swelling is known as nephrotic syndrome.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "IgA nephropathy, also called Berger's disease, is one form in which an antibody builds up in the filters.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other forms include lupus nephritis, membranous nephropathy, minimal change disease and anti-GBM disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Focal segmental glomerulosclerosis causes scar tissue in some of the filters.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Inflammatory or autoimmune diseases such as lupus can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vasculitis, which is inflammation of blood vessels, can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HIV, hepatitis B and hepatitis C infections can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection of the inner lining of the heart can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Strep throat infection is another possible cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause it, including anti-inflammatory painkillers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some cancers can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some forms are inherited or due to genetic disorders.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sometimes no cause can be found.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes can damage the filters over several years and is a common cause of glomerular disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a family member with kidney or glomerular disease raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes can damage the kidney filters (diabetic kidney disease, grouped under glomerular disease) and raises the risk of kidney disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure is listed as a risk factor only for kidney disease in general (S2), not specifically for glomerulonephritis; the glomerular disease pages describe it as a result that can damage the kidneys further.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Mild disease often causes no noticeable symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often found when blood or urine tests are done for another reason.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood can make the urine look dark, pink or cola coloured.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood in the urine is often seen only when a sample is tested.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urine may look frothy or foamy when it contains a lot of protein.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling can affect the legs, ankles, hands, face or around the eyes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure may appear or get worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight can rise as fluid builds up.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people pass much less urine than usual.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tiredness can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Loss of appetite and weight loss can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depending on the cause, there may be rashes, joint pain or stomach pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fever, breathlessness or yellow eyes or skin can occur with some causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nausea, vomiting and worse swelling can happen if the kidneys fail.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Rapid kidney failure can cause confusion and death if not treated immediately.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Urine tests check for blood and protein.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests check how well the kidneys work, including the creatinine level.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests also check protein levels in the blood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Further blood tests may be needed to find the cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan can check kidney size and shape.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A kidney biopsy takes a small piece of tissue to confirm the disease and help find its cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT scan may also be used for imaging.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause, the symptoms and how badly the kidneys are damaged.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treating an underlying cause can help and sometimes makes the disease go away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A kidney specialist usually manages severe cases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "ACE inhibitors or angiotensin receptor blockers lower blood pressure and protein loss and protect the kidneys.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines that calm the immune system may be used when the immune system is the cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroids reduce inflammation and suppress the immune system.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Immune suppressing medicines raise the risk of infection and can cause other side effects such as bone thinning, so they are monitored closely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Water pills called diuretics can reduce swelling.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines such as statins may be used to lower cholesterol and protect the heart.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antiviral medicine may be used if a viral infection is linked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Plasma exchange may be used in some severe cases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "SGLT2 inhibitors can also slow kidney disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dialysis or a kidney transplant may be needed if the kidneys fail.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Seasonal flu and pneumonia vaccines are advised because infections are a greater risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diet has not been shown to cause or prevent glomerular disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stopping smoking can help because smoking may worsen the kidney disease.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "High blood pressure can develop and can damage the kidneys further.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol is common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood clots, including in the legs or lungs, can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease can develop.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney failure can develop.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart disease is more common in people with this disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stroke is more common in people with glomerulonephritis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A doctor or dietitian may advise eating less salt.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limits on fat may be advised, especially when cholesterol is high.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people are advised to limit protein, potassium or fluids, only as their care team directs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular reviews check blood pressure, salt and potassium levels and kidney function.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The disease can sometimes go away and later return.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Glomerular disease often progresses slowly and may cause no symptoms for years.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you notice blood in your urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for symptoms such as joint pain, tiredness and breathlessness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek care quickly for confusion, as rapid kidney failure needs immediate treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can glomerulonephritis go away?",
+   "claim": "In some cases it goes away once the cause is treated, though it may return.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it have no symptoms?",
+   "claim": "Mild disease often causes no noticeable symptoms.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific causes and services"
+ ],
+ "aliases": [
+  "glomerular disease"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 45
+ }
+}

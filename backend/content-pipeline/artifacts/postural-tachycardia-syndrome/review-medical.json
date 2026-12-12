@@ -1,0 +1,36 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'If you have fainted before, ask your doctor how to exercise and swim safely' is not in the notes.",
+   "fix": "Keep only as a general see-your-doctor prompt or remove."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The caution about other health problems before adding salt goes beyond the notes, although it errs on the side of safety.",
+   "fix": "A clinician should confirm the salt wording."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Emergency advice for sudden or severe chest pain, breathlessness or fainting is general safety wording; the sources list no PoTS emergency signs.",
+   "fix": "Clinical reviewer to confirm."
+  }
+ ],
+ "unsupported_claims": [
+  "Advice about swimming safety after fainting"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Advice about swimming safety after fainting"
+ ],
+ "summary": "Claims match the notes; only minor safety wording goes beyond the sources.",
+ "reviewed_at": "2026-12-12T05:49:25.224Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

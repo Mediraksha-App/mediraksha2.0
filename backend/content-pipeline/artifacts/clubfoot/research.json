@@ -1,0 +1,472 @@
+{
+ "slug": "clubfoot",
+ "name": "Clubfoot",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:08:57.998Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Clubfoot",
+   "url": "https://www.nhs.uk/conditions/club-foot/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4353,
+   "content_hash": "0293e58a6bc48ee2",
+   "published": "2025-11-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Birth Defects",
+   "url": "https://medlineplus.gov/birthdefects.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12337,
+   "content_hash": "3ad76b065dd5c0ae",
+   "published": "2024-01-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Clubfoot (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Clubfoot",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "d1d7062b2392d93c",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Boots and Bar Ponseti Treatment (Alder Hey Children's NHS Foundation Trust)",
+   "url": "https://www.alderhey.nhs.uk/conditions/patient-information-leaflets/boots-and-bar-ponseti-treatment/",
+   "org": "NHS (UK National Health Service)",
+   "host": "alderhey.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8156,
+   "content_hash": "4c270c3912fd3f9b",
+   "published": "2026-01-19",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Clubfoot is a condition where a baby is born with one or both feet turned into an unusual position.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The foot typically points inwards and downwards.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is also called talipes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment usually works well when started soon after birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a birth defect.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About one baby in a thousand is born with it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The problem involves the muscles and soft tissues of the lower leg, which hold the foot in the turned position.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A tight Achilles tendon pulls the foot downwards.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It begins early in pregnancy.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Positional talipes is when the foot looks turned but moves to a normal position by itself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most clubfoot occurs on its own, while some is linked to another condition.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It may affect one foot or both, with both affected in about half of cases.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Usually the cause is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can run in families through inherited genes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is sometimes linked to another condition such as spina bifida.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be linked to a chromosome condition such as trisomy 18.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A mix of genetic and environmental factors is thought to be involved.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of clubfoot raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Boys are affected more often than girls.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking during pregnancy is linked to a higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Maternal obesity or diabetes has been linked to a higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The foot is bent and curved.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The foot feels stiff and tight when gently moved.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The affected foot and leg may be smaller than the other.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Clubfoot may be seen on an ultrasound scan during pregnancy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be found by examining the baby after birth.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A specialist in children's bones and muscles usually assesses the baby.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The specialist checks the legs, hips and spine and asks about family history.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An ultrasound or X-ray may sometimes be arranged.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The Ponseti method is the usual treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The foot is gently moved and held in plaster casts that are changed about weekly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many babies need a small operation on the Achilles tendon after casting.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cast is worn for about three weeks after the operation.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After casting, boots joined by a bar hold the feet in position.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The boots and bar are worn most of the day for about the first three months.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After that they are worn mainly at night and naps, often until around age five.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some children need further surgery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The French method uses stretching, taping and splinting and is another option.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Without treatment the foot stays turned, which can cause pain and trouble walking.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The foot can return to the turned position if the boots are not worn as advised.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rubbing from the boots can cause sores or blisters.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Following the brace schedule is very important for a lasting result.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The boots are worn with socks to protect the skin.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Check the feet each time the boots are off.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bring the boots and bar to every review appointment so fit can be checked.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stop using the brace and contact the clinic if sores, blisters or pain appear.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parents are often the first to notice tightening or other changes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support from other parents and charities can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact the clubfoot team if the brace causes sores, pain or rubbing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact the team if you notice the foot becoming tight again.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies thought to have clubfoot should be referred to a specialist within a few weeks of birth.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can clubfoot be treated?",
+   "claim": "Treatment usually works well if started soon after birth.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Why must the boots be worn for so long?",
+   "claim": "They stop the foot returning to the turned position.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives proven ways to prevent clubfoot.",
+  "No emergency warning signs are listed.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "talipes",
+  "congenital talipes equinovarus",
+  "CTEV",
+  "club foot"
+ ],
+ "stats": {
+  "claims": 51,
+  "multi_source": 27
+ }
+}

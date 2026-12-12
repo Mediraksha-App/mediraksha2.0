@@ -1,0 +1,30 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Follow-up visits help your doctor see whether the plan is working' is not in the notes.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Advice to stop in a safe place when sleepy at the wheel goes slightly beyond the notes, which only say sleepiness can make driving unsafe.",
+   "fix": "Word it as not driving while sleepy."
+  }
+ ],
+ "unsupported_claims": [
+  "Follow-up visits help the doctor see whether the plan is working."
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Follow-up visits help the doctor see whether the plan is working."
+ ],
+ "summary": "The article follows the notes, states that sources list no emergency signs and warns about driving.",
+ "reviewed_at": "2026-12-12T04:30:09.717Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,669 @@
+{
+ "slug": "chilblains",
+ "name": "Chilblains",
+ "category": "skin",
+ "researched_at": "2026-12-12T03:58:30.804Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Chilblains",
+   "url": "https://www.nhs.uk/conditions/chilblains/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3130,
+   "content_hash": "77f571c45bf02b5f",
+   "published": "2026-04-22",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Perniosis (syn. chilblains)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/perniosis",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10939,
+   "content_hash": "146975c9f248a5c3",
+   "published": "2021-11-18",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Chilblains (Pernio) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pernio",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13986,
+   "content_hash": "f1817fad34cc2de2",
+   "published": "2026-10-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Chilblains treatment (NHS podiatry)",
+   "url": "https://www.lscft.nhs.uk/our-services/service-finder-z/podiatry/chilblains-treatment",
+   "org": "NHS (UK National Health Service)",
+   "host": "lscft.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5495,
+   "content_hash": "6e99aeb3ccfd524d",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Chilblains are small itchy patches or swellings on the skin that follow exposure to cold.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition is also called pernio or perniosis.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chilblains usually clear up by themselves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most cases have no known underlying disease, but some are linked to another condition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The patches may be tender or painful as well as itchy.",
+    "src": [
+     "S2",
+     "S4",
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Cold makes small blood vessels in the skin narrow, which reduces blood flow.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Deeper vessels can stay narrow while surface vessels widen as the skin warms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fluid or blood leaks into nearby tissue as flow returns, causing swelling and inflammation.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Warming cold skin too quickly is thought to help bring on chilblains.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary chilblains occur without an underlying illness and are the most common kind.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary chilblains are caused by an underlying condition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chilblain lupus is a form linked with lupus that causes persistent purplish patches on fingers and toes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ulcerated chilblains are sometimes called kibes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Chilblains are a reaction of the skin to cold.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Damp conditions add to the risk along with cold.",
+    "src": [
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Connective tissue diseases such as lupus or systemic sclerosis can cause secondary chilblains.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some blood cancers and blood protein or clotting disorders can be linked with secondary chilblains.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chilblain-like changes have also been linked with COVID-19.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Women are affected more often than men.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young and middle-aged women and children are often affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poor circulation or blood vessel problems make chilblains more likely.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family tendency can play a part.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low body weight, for example from anorexia, can contribute.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone changes may play a part, and chilblains can improve in pregnancy.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People working outdoors in the cold are more prone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older people, people who get little exercise and people with anaemia may be more prone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking can affect blood flow to fingers and toes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Chilblains most often appear on the fingers and toes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can also appear on the face, nose or ears.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can appear on the legs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "They usually show up a few hours after being in the cold.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The skin may itch.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be a burning feeling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may turn red or purple.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness may be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The area may swell.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blisters can form.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In severe cases the skin breaks into sores or ulcers.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may dry and crack.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Itching and burning can get worse on entering a warm room.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Pus coming from the skin needs a doctor's review.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A high temperature or feeling hot, cold or shivery needs a doctor's review.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A broken or ulcerated chilblain is prone to infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor usually checks the symptoms and skin to decide whether they are chilblains.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the cause of repeated chilblains is unclear, a specialist may be asked to do tests.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe or lasting symptoms, ulcers or dead skin call for tests for an underlying disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Such tests may look for connective tissue disease, blood cancers or abnormal blood proteins.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Similar symptoms can come from other serious conditions, so these may need ruling out.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most chilblains heal without treatment within about one to three weeks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest a lotion to soothe itching.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines that widen blood vessels, such as nifedipine, may be prescribed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An antiseptic dressing may be used on an ulcerated chilblain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping away from cold and damp and wearing warm gloves and socks is a first step.",
+    "src": [
+     "S3",
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding cold and damp conditions helps prevent chilblains.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wearing gloves and warm socks helps.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Waterproof warm clothing helps outdoors.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping the whole body warm matters, not only hands and feet.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hand and foot warmers may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stopping smoking is advised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Caffeine and blocked-nose medicines called decongestants can narrow blood vessels and are best avoided.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Chilblains can blister and ulcerate.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Broken skin can let infection in.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some chilblains persist through the winter.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A share of people with chilblain lupus, up to about one in five, go on to develop systemic lupus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Foot problems can be more serious for people with diabetes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Do not scratch or pick the affected skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dry and warm cold skin slowly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid warming hands or feet on a radiator or under hot water.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people keep getting chilblains, especially in winter.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if the skin does not improve after two to three weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if chilblains keep coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with diabetes should have chilblains or ulcers checked by a doctor or foot specialist.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if there is pus, fever or shivering.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long do chilblains last?",
+   "claim": "They often heal in one to three weeks.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I warm my hands on a heater?",
+   "claim": "No, warm cold skin slowly and avoid direct heat or hot water.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Who gets chilblains?",
+   "claim": "Women, children and people with poor circulation are among those more often affected.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can chilblains signal another illness?",
+   "claim": "Sometimes, for example lupus, especially if they are severe or persistent.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can they be prevented?",
+   "claim": "Keep warm and dry and do not smoke.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Healing time",
+   "detail": "Pages give slightly different healing times, from about one to three weeks, and one notes some last much longer.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information on the pages"
+ ],
+ "aliases": [
+  "Pernio",
+  "Perniosis"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 45
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The advice not to rely on an adrenaline pen covers ACE inhibitor swelling, while the notes state non-response to adrenaline only for hereditary attacks.",
+   "fix": "An editor could say the pen's benefit for medicine related bradykinin swelling is not established; keep the advice to call 112."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The 112 line under bradykinin swelling names mouth, tongue and throat but not lips.",
+   "fix": "Add lips to match the emergency list."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Availability may differ from place to place' is not in the notes.",
+   "fix": "Keep only as a prompt to ask a specialist, or remove."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims are supported, ACE inhibitor and emergency advice is clear, and only small wording points remain.",
+ "reviewed_at": "2026-12-12T05:06:01.259Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

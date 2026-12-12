@@ -1,0 +1,663 @@
+{
+ "slug": "non-typhoidal-salmonella-infection",
+ "name": "Non-typhoidal salmonella infection",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:28:28.655Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Salmonella Infections - MedlinePlus",
+   "url": "https://medlineplus.gov/salmonellainfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5878,
+   "content_hash": "5b3b90fd13e2c076",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Salmonella (non-typhoidal) - WHO",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal)",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14885,
+   "content_hash": "c109542ef1c3b83a",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "About Salmonella infection (CDC)",
+   "url": "https://www.cdc.gov/salmonella/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6221,
+   "content_hash": "8bf7ec2ddbe44a0b",
+   "published": "2026-12-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Symptoms of Salmonella infection (CDC)",
+   "url": "https://www.cdc.gov/salmonella/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5732,
+   "content_hash": "0a98f658d4ceef55",
+   "published": "2026-12-07",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Salmonella are bacteria that cause an illness called salmonellosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a common cause of foodborne illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is one of the main causes of diarrhoeal disease worldwide.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most cases are mild, but some can be life-threatening.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotic-resistant salmonella is a growing concern.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Typhoid fever is a different, more serious disease caused by other types of salmonella.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bacteria live in the intestines of people and animals.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People are infected by swallowing the bacteria.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacteria can survive for weeks in dry places and for months in water.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The illness usually affects the stomach and intestines.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "More than 2,500 types of salmonella are known.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fewer than 100 types cause most human illness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Enteritidis and Typhimurium are the two most important types passed from animals to people in most places.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Eating contaminated food is the source of most infections.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eggs, meat, poultry and milk are common sources.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vegetables and fruit, including unwashed produce or those soiled by manure, can carry it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contaminated water can spread it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Touching animals, their droppings or where they live can spread it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pets, especially reptiles such as turtles, snakes and lizards, can carry it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infected animals often look healthy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can pass from person to person by the faecal-oral route.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children under 5, especially babies, are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older adults are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with weak immunity are at higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with chronic health problems are at higher risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "International travellers are at higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection is more common in summer, when unrefrigerated food spoils.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Diarrhoea, often watery, is the main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stool may contain blood or mucus.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stomach cramps can occur and may be severe.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea and vomiting can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of appetite can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start 6 hours to 6 days after infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO says onset is 6 to 72 hours, usually 12 to 36 hours.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Illness usually lasts 4 to 7 days.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO says illness lasts 2 to 7 days.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe dehydration can be life-threatening, especially in children and older people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Little or no urine or very dark urine are signs of dehydration.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very bad thirst, a dry mouth or throat, dizziness or crying without tears are signs of dehydration.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood in the stool or urine needs a call to the doctor.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fever above 102°F (about 39°C) needs a call to the doctor.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A stool test diagnoses the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many cases are never diagnosed because people do not see a doctor or give a sample.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people recover without specific treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluids is important.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe cases need replacement of fluids and salts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children with diarrhoea or vomiting should get extra fluids, such as oral rehydration solution.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics are not routinely advised for mild or moderate illness in healthy people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics may not fully clear the bacteria and can encourage resistance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infants, older people and people with weak immunity may need antibiotics.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics are used if the infection spreads beyond the intestine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics are a usual treatment when the bacteria get into the blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Cook food thoroughly and eat it hot.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Refrigerate or freeze perishable food and leftovers promptly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid raw milk and drink only pasteurised or boiled milk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid ice unless it is made from safe water.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Boil or disinfect water if its safety is doubtful.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash hands often with soap, especially after touching animals or using the toilet.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash fruit and vegetables carefully and peel them if possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep raw and cooked food separate.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep things clean and use safe water and raw ingredients.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Supervise contact between young children and pets.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Professional food handlers with fever, diarrhoea, vomiting or infected skin sores should tell their employer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Dehydration can develop quickly in young children.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have diarrhoea for several months.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The infection can spread to blood, urine, bones, joints or brain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause meningitis, bone infection or joint infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection in the blood can be serious.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A few people get reactive arthritis, with joint pain that can last months or years.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reactive arthritis may come with irritated eyes and pain on passing urine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reactive arthritis is most common at ages 15 to 35.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people get better within about a week.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call a doctor if diarrhoea or vomiting lasts more than 2 days.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call a doctor for bloody stool or urine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call a doctor for a high fever above 102°F.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call a doctor for signs of dehydration.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call a doctor if long-term complications such as joint pain appear.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How do people catch it?",
+   "claim": "Mostly from contaminated food, and also from water, animals or other people.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does it last?",
+   "claim": "Usually under a week.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Do I need antibiotics?",
+   "claim": "Usually not if you are otherwise healthy.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can pets carry it?",
+   "claim": "Yes, including reptiles, even when they look healthy.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Onset and duration",
+   "detail": "CDC gives 6 hours to 6 days and 4 to 7 days, while WHO gives 6 to 72 hours and 2 to 7 days.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "salmonellosis",
+  "salmonella infection"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 30
+ }
+}

@@ -21,6 +21,7 @@ export const PATHS = {
   progress: path.join(ROOT, 'HEALTH_HUB_PROGRESS.md'),
   clinicalQueue: path.join(ROOT, 'CLINICAL_REVIEW_QUEUE.csv'),
   sourceCandidates: path.join(ROOT, 'source-candidates.json'),
+  sourceLimits: path.join(ROOT, 'source-limits.json'), // {"slug": n}: articles allowed more than SETTINGS.maxSources
 };
 
 const int = (name, d) => Math.max(0, parseInt(process.env[name] || '', 10) || d);

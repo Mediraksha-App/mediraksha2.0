@@ -1,0 +1,832 @@
+{
+  "slug": "respiratory-tract-infections",
+  "name": "Respiratory Tract Infections",
+  "category": "respiratory",
+  "researched_at": "2026-12-12T05:52:53.628Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Respiratory tract infections (RTIs)",
+      "url": "https://www.nhs.uk/conditions/respiratory-tract-infection/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5452,
+      "content_hash": "abda0d809f9eb155",
+      "published": "2024-12-23",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "About Respiratory Illnesses (CDC)",
+      "url": "https://www.cdc.gov/respiratory-viruses/about/index.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 9345,
+      "content_hash": "8161e53e368e84b9",
+      "published": "2026-09-10",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Common Cold (MedlinePlus)",
+      "url": "https://medlineplus.gov/commoncold.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 8925,
+      "content_hash": "48073eba533ab72b",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Chest infection (NHS)",
+      "url": "https://www.nhs.uk/conditions/chest-infection/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5513,
+      "content_hash": "5ffecc7eb1d8480e",
+      "published": "2026-11-24",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Respiratory tract infections are infections of the parts used for breathing, such as the nose, sinuses, throat, airways and lungs.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Most get better without treatment, but some are serious.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some lung infections can be severe or life-threatening, even in healthy people.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Adults get about 2 to 3 colds a year on average, and children get more.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Germs spread through coughs and sneezes.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "They also spread by touching contaminated things and then touching the eyes, mouth or nose.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A virus in the nose and throat can sometimes move on to cause a serious lung infection.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Upper infections affect the nose, sinuses and throat.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Lower infections affect the airways and lungs.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Upper infections include colds, sinusitis, tonsillitis and laryngitis.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Lower infections include bronchitis, bronchiolitis, chest infection and pneumonia.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Flu and COVID-19 can affect either the upper or the lower airways.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Lower infections tend to last longer and can be more serious.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Many of these infections are caused by viruses.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some are caused by bacteria, including some pneumonia.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "More than 200 viruses can cause a cold, and rhinoviruses are the most common.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Common causes include flu, COVID-19, RSV, adenovirus and pneumococcal bacteria.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Chest infections often follow a cold or flu.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "People aged 65 or over are at higher risk of serious illness.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Children under 2 are at higher risk.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Long-term heart, lung or kidney conditions raise the risk.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A weakened immune system, such as from diabetes or chemotherapy, raises the risk.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Pregnancy raises the risk.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Disability may raise the risk.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Smoking can make symptoms or risk worse.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "A cough is common, sometimes bringing up mucus.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sneezing or a stuffy or runny nose can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A sore throat is common.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Headache can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Muscle aches can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Breathlessness, a tight chest or wheezing can occur.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "There may be a high temperature.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Tiredness or feeling generally unwell is common.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people lose taste or smell, lose appetite, vomit or have diarrhoea.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Difficulty breathing or shortness of breath can be an emergency.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Choking, gasping or being unable to speak is an emergency.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Blue, pale or blotchy lips, face, skin or tongue is an emergency sign.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Coughing up blood with hard breathing, a very fast heartbeat or chest or upper back pain is an emergency.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sudden confusion is an emergency.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Persistent chest or tummy pain or pressure is an emergency sign in adults.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Ongoing dizziness, being unable to wake up, or seizures are emergency signs.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Not passing urine, severe muscle pain, or severe weakness or unsteadiness are emergency signs in adults.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A fever or cough that gets better and then returns or worsens needs immediate care.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "In children, fast breathing or ribs pulling in with each breath is an emergency.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "In children, chest pain or refusing to walk because of muscle pain is an emergency.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "In children, no urine for 8 hours, a dry mouth or no tears are emergency signs of dehydration.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A child who is not alert or interacting when awake needs emergency care.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "In children, a fever above 40 C (104 F) that does not come down with fever medicine is an emergency.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Any fever of 38 C (100.4 F) or more in a baby under 12 weeks needs immediate care.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A baby who is floppy and cannot be woken needs emergency care.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A mucus sample may be tested to find the cause.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A blood test may be needed.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Quick tests can detect some respiratory viruses.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Rest and plenty of fluids help.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Raising the head with extra pillows can ease breathing.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Painkillers can bring down fever and ease aches and sore throat.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A hot lemon and honey drink may soothe a cough or sore throat.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Gargling with warm salt water can ease a sore throat, but children should not try it.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A pharmacist can suggest decongestants, nasal sprays or other remedies.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "There is little evidence that cough medicines and lozenges help.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Antibiotics treat bacterial infections and do not work against viruses.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Finish the whole antibiotic course as advised, even if you feel better.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Antiviral medicines can reduce severe illness from flu and COVID-19 and work best when started early.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Do not give aspirin to children or teenagers.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Do not give honey to babies under 12 months old.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Do not let children breathe steam from hot water because of the risk of scalds.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some cough and cold medicines are not suitable for children, babies or pregnant women.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Check labels so you do not take the same painkiller twice.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Cough medicines are not suitable for children under 6 years old.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Cover coughs and sneezes and throw used tissues away.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Wash your hands often.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Clean surfaces that are touched often.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Vaccines such as flu and pneumococcal vaccines can protect against some serious illness.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "There is no vaccine for the common cold.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Stay at home and away from others while sick.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Stay away until symptoms are improving and there has been no fever without medicine for at least 24 hours.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Take extra care for the next five days after going back to normal.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Fresh air, cleaner indoor air, masks and distance can help limit spread.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Stopping smoking helps lower the risk.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Cutting down on alcohol helps if you keep getting chest infections.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "A cold can sometimes lead to bronchitis or pneumonia.",
+        "src": [
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "claim": "Serious respiratory illness can lead to hospital admission and death.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Most infections pass within 1 to 2 weeks.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Infections caused by viruses usually clear by themselves within a few weeks.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Most colds feel better after a week or two, and some symptoms last 10 to 14 days.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chest infections usually improve in about 7 to 10 days, but the cough can last 2 to 3 weeks or longer.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if you feel very unwell or symptoms get worse.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "See a doctor if a high temperature lasts more than 3 days.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Contact a doctor if fever lasts longer than 4 days.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Contact a doctor if symptoms last more than 10 days without getting better.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "See a doctor if a cough lasts 3 weeks or more.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "See a doctor if you cough up blood or blood-stained mucus.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "People who are over 65, have long-term conditions or weak immunity should see a doctor early.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "See a doctor if you are pregnant and have symptoms.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Get urgent advice for a cough with feeling very unwell, short breath and yellow or green mucus.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Get urgent advice for chest pain that comes and goes or happens with breathing or coughing.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Get urgent advice if symptoms are severe and pneumonia is possible.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Contact a doctor for trouble breathing, dehydration or a long-term condition that is getting worse.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Do antibiotics help?",
+      "claim": "Only for bacterial infections, not for viruses.",
+      "src": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "question": "How long does it last?",
+      "claim": "Most pass in 1 to 2 weeks, but a cough can last longer.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "question": "When is it an emergency?",
+      "claim": "Breathing trouble, blue lips or sudden confusion need emergency care.",
+      "src": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "question": "Can I spread it?",
+      "claim": "Yes, through coughs, sneezes and touch.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "Can children take aspirin?",
+      "claim": "No, not without medical advice.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "fever duration before seeing a doctor",
+      "detail": "One page says more than 3 days, another says longer than 4 days.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "gaps": [
+    "No India-specific information is given."
+  ],
+  "aliases": [
+    "RTI",
+    "RTIs"
+  ],
+  "stats": {
+    "claims": 97,
+    "multi_source": 54
+  }
+}

@@ -1,0 +1,564 @@
+{
+ "slug": "mycotoxicoses-and-mycotoxin-exposure",
+ "name": "Mycotoxicoses and Mycotoxin Exposure",
+ "category": "infectious",
+ "researched_at": "2026-12-12T04:01:49.467Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mycotoxins",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/mycotoxins",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14367,
+   "content_hash": "2d7d9c3d587f589e",
+   "published": "2023-10-02",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Aflatoxins - Cancer-Causing Substances (National Cancer Institute)",
+   "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/aflatoxins",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4474,
+   "content_hash": "c78b7167bd9484a3",
+   "published": "2024-07-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Mold, Testing, and Remediation (CDC NIOSH)",
+   "url": "https://www.cdc.gov/niosh/mold/testing-remediation/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8665,
+   "content_hash": "7301571ea7feb57d",
+   "published": "2026-10-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Mycotoxin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mycotoxin",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "e08eec736937167a",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mycotoxins are poisons made naturally by certain moulds (fungi).",
+    "src": [
+     "S1",
+     "S4",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mycotoxins can contaminate food crops and pose a health threat to people and farm animals.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mycotoxicosis is the name for poisoning linked to mycotoxin exposure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Health effects range from sudden poisoning to long-term problems such as cancer and weak immunity.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Several hundred mycotoxins have been identified, and about a dozen get the most attention.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Moulds can grow on crops before or after harvest, including during storage.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mould growth is favoured by warm and damp or humid conditions.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most mycotoxins are stable and survive food processing, including cooking or freezing for some.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "One mould can make several mycotoxins, and several moulds can make the same one.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aflatoxins can damage DNA and so can cause cancer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mycotoxins can block protein making and harm immune defences.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Indoors, moulds need moisture and a food source such as building materials to grow.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The common mycotoxins of concern include aflatoxins, ochratoxin A, patulin, fumonisins, zearalenone and trichothecenes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aflatoxins are among the most poisonous and are made mainly by Aspergillus moulds.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aflatoxins are found on crops such as maize, peanuts, cottonseed and tree nuts.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ochratoxin A is made by Aspergillus and Penicillium moulds and forms during storage.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Patulin is often found in rotting apples and apple products.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fusarium moulds in cereal crops make fumonisins, trichothecenes and zearalenone.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ergot alkaloids from infected cereal grains cause a disease called ergotism, now much less common in people.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poisoning from mushrooms is usually treated as a separate subject.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some indoor moulds, such as Stachybotrys chartarum, can produce mycotoxins.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "People are exposed mainly by eating contaminated food.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exposure can also come from milk or meat from animals that ate contaminated feed.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Farm workers can breathe in aflatoxin dust while handling or processing crops.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mycotoxins can also enter the body by breathing them in or through skin contact.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cereals, nuts, spices, dried fruits and coffee beans are foods that can carry these moulds.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aflatoxins can affect spices such as chilli, black pepper, coriander, turmeric and ginger.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mould growing in damp buildings is another possible source.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People living in warm, humid regions face conditions that favour aflatoxin moulds.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Agricultural workers have added exposure from crop dust.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Effects depend on the toxin, the amount and length of exposure, and the person's age and health.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor diet, heavy alcohol use and infections may add to the harm.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aflatoxin outbreaks have happened in some developing countries.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Some mycotoxins cause sudden illness soon after eating contaminated food.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Patulin has been reported to cause nausea, stomach upset and vomiting in people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trichothecenes can quickly irritate the skin or gut lining and cause diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some moulds in damp buildings have been linked with allergies and airway inflammation.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A large dose of aflatoxin can cause life-threatening acute poisoning, usually by damaging the liver.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Special laboratory methods can be used to test for mycotoxins.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "There are no health-based standards for mould in indoor air, so air test results cannot be linked to health risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A healthcare provider can give proper diagnosis and treatment for health problems thought to be caused by building dampness or mould.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A healthcare provider can advise whether to stay away from an affected work area.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Check grains and nuts for mould and throw away any that look mouldy, discoloured or shrivelled.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Buy grains and nuts as fresh as possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Store food dry, cool and free of insects.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not keep foods for a long time before using them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eat a varied diet to lower mycotoxin exposure and improve nutrition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Buying major commercial brands of nuts and nut butters can lower aflatoxin exposure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drying crops well and keeping them dry stops most mould growth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid damaging grain before and during drying and storage, as damaged grain moulds more easily.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mould can reach deep inside food, not only the surface.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Controlling moisture and airing homes helps stop indoor mould.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Governments and international bodies set maximum limits for mycotoxins in food.",
+    "src": [
+     "S1",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mould in buildings signals a water or moisture problem that should be fixed straight away.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painting over mouldy or water-damaged surfaces does not solve the problem and can make things worse.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Aflatoxin exposure raises the risk of liver cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ochratoxin A damages kidneys in animals, and effects on human kidneys have been shown, though the cancer link in people is unclear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fumonisins have been linked to cancer of the food pipe in people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term exposure can weaken the immune system.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Zearalenone acts like the hormone oestrogen and can cause infertility in animals at high intake.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Workers should report damp or mould concerns to a supervisor or building maintenance.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a healthcare provider if you think damp or mould in a building is causing health problems.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "Studies of Indian spices have found mycotoxins, with red chilli, black pepper and dry ginger most affected.",
+    "src": [
+     "S4"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Does cooking destroy mycotoxins?",
+   "claim": "Not always; many survive processing and cooking.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Which foods can carry aflatoxins?",
+   "claim": "Maize, peanuts, tree nuts, other cereals and spices.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I just cut off the mouldy part?",
+   "claim": "Mould can penetrate deep into food, so mouldy grains and nuts should be discarded.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can mycotoxins cause cancer?",
+   "claim": "Aflatoxins are linked to liver cancer.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes specific medical treatment for mycotoxin poisoning from food.",
+  "No page gives warning signs for seeking care after eating contaminated food.",
+  "No detail on how a doctor diagnoses food-related mycotoxin poisoning."
+ ],
+ "aliases": [
+  "mycotoxin poisoning",
+  "aflatoxicosis"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 32
+ }
+}

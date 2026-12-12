@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'get advice quickly even if the person seems fine' is softer than the emergency list for a possible harmful exposure.",
+   "fix": "Say 'get medical help at once, even if the person seems fine'."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'including common pain relievers' is more specific than the notes.",
+   "fix": "Drop the phrase if the notes are the only reference."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, emergency signs are complete, and the stricter advice and generator distance are applied.",
+ "reviewed_at": "2026-12-12T06:20:58.295Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,597 @@
+{
+ "slug": "skin-tags",
+ "name": "Skin tags",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:55:01.707Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Skin tags",
+   "url": "https://www.nhs.uk/conditions/skin-tags/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3592,
+   "content_hash": "e4bde049d0b0f23e",
+   "published": "13 April 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Skin tag (PCDS)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/skin-tag",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9992,
+   "content_hash": "3fbd248d9105a215",
+   "published": "Nov 19, 2021",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Skin tags (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/skintags/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3569,
+   "content_hash": "8665ffe41e1cb8b8",
+   "published": "03/02/2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Skin tags (MyHealth Devon NHS)",
+   "url": "https://myhealth-devon.nhs.uk/my-condition/skin-tags",
+   "org": "NHS (UK National Health Service)",
+   "host": "myhealth-devon.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3291,
+   "content_hash": "9d872803399affab",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Skin tags are very common growths on the skin that are usually harmless.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags are soft growths that match the skin in colour.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin tags are usually small.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin tag is a benign growth made of loose fibrous tissue.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Skin tags are made of loose collagen fibres and blood vessels covered by skin.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Larger skin tags are often reported by the laboratory as fibroepithelial polyps.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Skin tags are different from warts and moles, although they can be confused with them.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause of skin tags is not always known.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rubbing of skin against skin sometimes causes skin tags.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone can get skin tags.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin tags can occur at any age for no clear reason.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe insulin resistance is thought to make more skin tags grow.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormone changes in pregnancy are thought to lead to skin tags.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Obesity makes skin tags more likely.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having skin folds that rub together makes skin tags more likely.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Type 2 diabetes makes skin tags more likely.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnancy makes skin tags more likely.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags tend to occur more in older people.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A skin tag is usually the same colour as the skin around it or slightly darker.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The colour of skin tags can vary, and some are darker than usual skin.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin tag can hang off the skin, sometimes on a long stalk.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin tags do not usually cause pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags cause no symptoms unless they catch on clothes or jewellery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin tags feel soft and not stretchy to the touch.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin tags range from about 2 mm to 5 cm in size.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The average size of a skin tag is about 2 mm, but some are much larger.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "You may have a single skin tag or many of them.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin tags often appear on the neck.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags often appear in the armpits.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags are commonly found around the groin.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags can appear on the eyelids.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags can appear under the breasts.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags can appear around the bottom or buttocks.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin tags often grow in skin folds or where skin rubs against skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When there are very many, skin tags can also affect the face and trunk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Doctors usually find skin tags easy to recognise.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Warts are more common on the hands and feet and are usually firm with a rough surface.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Moles are usually flat and round or oval and often on sun-exposed skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Moles usually differ in colour from the surrounding skin and may be pink or shades of brown.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A large skin tag can look like a certain kind of mole or a neurofibroma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Birt-Hogg-Dube syndrome is a rare inherited condition that causes many skin tags along with other benign skin growths.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with Birt-Hogg-Dube syndrome have a higher risk of kidney cancer and of a collapsed lung.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most skin tags do not need any treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin tag that causes problems can be removed.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Removal can be done using heat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removal can be done by freezing the skin tag.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin tag can be cut off with a surgical blade or scissors.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin tag with a wide base needs a local anaesthetic before it is snipped.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "When there are many skin tags, a numbing cream or gel may be more suitable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A skin tag does not usually come back after it is removed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin tags can sometimes fall off by themselves when twisting cuts off their blood supply.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the UK removal is treated as cosmetic and people usually pay for it privately.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Skin tags cannot be prevented.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Removing a skin tag can leave a scar.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removal can darken the skin where the tag was, especially on black or brown skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scarring or darkening after removal is usually temporary but can sometimes be permanent.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removing a skin tag yourself risks infection, bleeding and scarring.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Do not try to remove a skin tag yourself unless a doctor recommends it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use a suitable professional if you choose to have a skin tag removed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a skin tag grows bigger.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if a skin tag becomes painful.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if a skin tag starts to bleed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you develop lots of skin tags.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact a doctor if a growth is changing and you worry it could be skin cancer.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do skin tags need to be removed?",
+   "claim": "No, removal is not needed unless a tag causes problems.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do skin tags come back after removal?",
+   "claim": "A removed skin tag does not usually return.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I remove a skin tag at home?",
+   "claim": "Do not remove it yourself unless a doctor advises it, because of infection, bleeding and scarring.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can skin tags be prevented?",
+   "claim": "They cannot be prevented.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page states whether skin tags spread from person to person.",
+  "No page mentions India or South Asia."
+ ],
+ "aliases": [
+  "Acrochordon",
+  "Fibroepithelial polyp"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 47
+ }
+}

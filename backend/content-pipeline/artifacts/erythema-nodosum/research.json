@@ -1,0 +1,614 @@
+{
+ "slug": "erythema-nodosum",
+ "name": "Erythema nodosum",
+ "category": "skin",
+ "researched_at": "2026-12-12T04:21:39.851Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Erythema nodosum",
+   "url": "https://www.nhs.uk/conditions/erythema-nodosum/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4125,
+   "content_hash": "0eb7b3b26cdcedfa",
+   "published": "2023-10-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Skin Conditions",
+   "url": "https://medlineplus.gov/skinconditions.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15587,
+   "content_hash": "ed3dc661bc17e431",
+   "published": "2024-04-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Erythema nodosum - Primary Care Dermatology Society",
+   "url": "https://www.pcds.org.uk/clinical-guidance/erythema-nodusum",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12042,
+   "content_hash": "769d1e126b4edaf2",
+   "published": "2022-05-28",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Erythema nodosum - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Erythema_nodosum",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 22854,
+   "content_hash": "60dbddc18944054d",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Erythema nodosum causes painful inflamed lumps or patches in the skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually gets better on its own.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can sometimes be a sign of another illness that needs attention.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It is a form of panniculitis, which means inflammation of the fat layer under the skin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is thought to be an over-reaction of the immune system to a trigger.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A less common form ulcerates, and this is seen with Crohn's disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rare long-lasting form has lumps that slowly move to new places.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Often no cause can be found.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Streptococcal throat infections are a common cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tuberculosis can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sarcoidosis, where small clumps of swollen tissue form in organs, can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Crohn's disease and ulcerative colitis can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines can trigger it, including some antibiotics and contraceptive pills.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sulfonamide medicines are among the known triggers.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other infections, such as yersinia and mycoplasma, have been linked with it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leprosy is among the infections linked with it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnancy can be associated with it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cancers, mainly of the blood or lymph system, are a rare cause.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hepatitis B vaccination has been listed as a possible trigger.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is much more common in women than in men.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most cases occur between the ages of 15 and 45.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The patches are tender or painful.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches look red, or darker than the skin around them.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The shins and lower legs are the most common site.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lumps can also appear on the thighs, arms and other areas.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The lumps often appear on both sides of the body in a fairly even pattern.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The lumps feel warm.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A high temperature can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Joints may ache or swell, especially knees, ankles and wrists.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may feel generally unwell.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flu-like symptoms may start before the skin patches appear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people feel otherwise well.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "As lumps heal they can look like bruises.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "New lumps can keep appearing for several weeks.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor can often tell what it is by looking at the skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A biopsy, a small skin sample studied under a microscope, may be taken if the picture is unclear.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests are done to look for the underlying cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A throat swab or blood test may check for streptococcal infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A chest X-ray may check for tuberculosis or sarcoidosis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may look for signs of inflammation.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A urine test may also be done.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause, and treating that cause may help.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infection that caused it may need antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may advise stopping a medicine that seems to be the trigger.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not stop a medicine without asking a doctor first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rest and raising the legs can ease symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Limiting exercise, standing and walking helps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cool wet cloth or wet dressing on the area can soothe it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Supportive or compression bandages or stockings may help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory painkillers such as ibuprofen or naproxen can ease pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with Crohn's disease or colitis should not take anti-inflammatory painkillers unless a doctor advises it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-lasting or returning cases may be treated with steroids.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroids must not be used if tuberculosis is suspected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Specialists sometimes use other medicines, such as potassium iodide or colchicine, for stubborn cases.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Joint pain and swelling can continue after the skin has settled.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition can come back after it has cleared.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The skin usually heals without scars.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin usually heals within about 3 to 8 weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Joint symptoms may last for weeks or months but do go away.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a painful skin problem is affecting daily life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if many lumps or marks start appearing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if the lumps or marks have not gone after 8 weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest pain relief and may advise seeing a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Will erythema nodosum go away by itself?",
+   "claim": "It usually gets better on its own.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does it leave scars?",
+   "claim": "The skin usually heals without scars.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What causes it?",
+   "claim": "Infections, bowel disease, sarcoidosis and some medicines can cause it, and often no cause is found.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "The condition can come back after it has cleared.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "healing time",
+   "detail": "One page says the skin heals in 3 to 8 weeks, others say about 3 to 6 weeks or 3 to 4 weeks.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "typical age",
+   "detail": "One page gives 15 to 45 years, another gives younger ranges.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs.",
+  "No prevention advice.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "EN",
+  "subacute migratory panniculitis"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 50
+ }
+}

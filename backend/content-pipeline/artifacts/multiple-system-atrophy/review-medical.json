@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Being unable to pass urine is listed as a symptom, but the only advice attached to bladder problems is a routine visit to a doctor. A complete inability to pass urine normally needs care the same day. The notes give no urgency threshold for it, and the NHS MSA page places it under non-urgent advice.",
+   "fix": "Using an official page on urinary retention as a source, add that not being able to pass urine at all needs urgent medical care."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The S4 precautions for blood pressure drops (stand up slowly; avoid dehydration, hot weather and alcohol) and the warning about high blood pressure when lying down are not in the article. They rest on Wikipedia alone.",
+   "fix": "If an official second source is added, restore standing up slowly and the trigger advice as points to discuss with the care team."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'keep you comfortable and independent' drops the source's limit 'for as long as possible'.",
+   "fix": "Add 'for as long as possible'."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'The sources do not show any lifestyle risk factor that you can change' is internal wording that means little to a patient.",
+   "fix": "Say that no changeable lifestyle risk factor is known, or remove the sentence."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The claims match the notes and source pages, there are no doses or cure claims, and breathing and swallowing changes now carry a prompt-contact instruction alongside an emergency line; only minor gaps and wording points remain.",
+ "reviewed_at": "2026-12-12T06:40:07.910Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 3
+}

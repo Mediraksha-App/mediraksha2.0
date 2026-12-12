@@ -1,0 +1,561 @@
+{
+ "slug": "maternal-mortality",
+ "name": "Maternal Mortality",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T03:59:08.469Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Maternal mortality",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15772,
+   "content_hash": "a821057b12e90ad4",
+   "published": "2025-04-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Maternal Mortality (CDC)",
+   "url": "https://www.cdc.gov/maternal-mortality/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3840,
+   "content_hash": "6cd733e84bb0925f",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Maternal Morbidity and Mortality - NICHD",
+   "url": "https://www.nichd.nih.gov/health/topics/factsheets/maternal-morbidity-mortality",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "e4d845f5b9a3418e",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Maternal death - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maternal_death",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "7267fef78847f1e1",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Maternal death means a woman dying from complications of pregnancy or childbirth.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "One common definition covers deaths during pregnancy or within about 6 weeks after it ends.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About 260,000 women died during or after pregnancy and childbirth worldwide in 2023.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In 2023 a maternal death happened roughly every 2 minutes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most maternal deaths can be prevented.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Just over 90 in 100 maternal deaths in 2023 were in low and lower-middle income countries.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The maternal mortality ratio counts maternal deaths per 100,000 live births.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The global ratio fell by about 40 percent between 2000 and 2023.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The global ratio in 2023 was 197 per 100,000 live births.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A global goal aims to bring the ratio below 70 per 100,000 live births by 2030.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing maternal deaths is a goal shared by many health bodies worldwide.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Direct deaths come from complications of pregnancy, birth or ending a pregnancy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Indirect deaths happen when pregnancy worsens a health problem the woman already has.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most complications develop during pregnancy and most are preventable or treatable.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The causes of maternal death are grouped as direct or indirect.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Severe bleeding, mostly after childbirth, is a major cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection, usually after childbirth, is a major cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "High blood pressure in pregnancy, including pre-eclampsia and eclampsia, is a major cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Unsafe abortion is a major cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Complications during delivery, such as obstructed labour, are a cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These main complications account for around three quarters of maternal deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart and blood vessel disease can contribute to maternal death.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Malaria, anaemia and HIV are examples of indirect causes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood clots are another cause.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Very young mothers, especially girls of 15 or under, face higher risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older age of the mother is linked with higher risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Obesity before pregnancy and long-term illnesses raise the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having no prenatal care raises the risk of dying from pregnancy complications.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor women in remote areas are least likely to get good care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long distance to a clinic and poor infrastructure increase deaths.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low income and limited education put some groups at higher risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Heavy bleeding from the womb or birth canal that cannot be controlled after birth is a sign of a serious problem.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection after birth can cause fever, more pain and a bad-smelling discharge.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eclampsia is a dangerous stage of pregnancy high blood pressure that brings fits.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection of the womb or reproductive tract can follow the end of any pregnancy (birth, abortion or miscarriage) and causes fever, increased pain and bad-smelling discharge.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bleeding is a major danger mostly, but not only, after childbirth.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe bleeding after birth needs immediate care because it can kill within hours.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fits in pregnancy linked to high blood pressure are life threatening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe bleeding is mostly, but not only, after childbirth, so heavy bleeding in pregnancy or labour is also an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High blood pressure disorders, along with bleeding and sepsis, can occur in the six weeks after delivery, so a fit after birth is an emergency too.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection after a pregnancy ends causes fever, increased pain and bad-smelling discharge, and needs early recognition and timely treatment.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Perinatal mental health problems can escalate into postpartum depression, psychosis or anxiety, which can be fatal; signs of psychosis or thoughts of self-harm need help at once.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "Severe bleeding after birth can kill a healthy woman within hours if nobody attends her.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A medicine that makes the womb contract, given right after birth, lowers the risk of heavy bleeding.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections after birth can be treated with antibiotics when found early.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Magnesium sulfate can lower the risk of pre-eclampsia turning into eclampsia.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Emergency obstetric care is needed to deal with the major causes of death.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "All women need high-quality care during pregnancy, birth and after birth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Births attended by skilled health professionals can save the lives of mothers and babies.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early and regular prenatal care helps keep pregnancy safer.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Preventing unintended pregnancies helps avoid maternal deaths.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Access to contraception, safe abortion where legal and care after abortion are important.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Good hygiene and early recognition of infection can prevent deaths from infection after birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pre-eclampsia should be found and managed before fits start.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check-ups in the weeks after delivery matter because bleeding, infection and high blood pressure can occur then.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reviewing each maternal death helps find ways to prevent future ones.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Many more women suffer short-term or long-term health problems from pregnancy and birth than die.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Women should get care as early in pregnancy as possible and talk about their health with providers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Providers should listen to women, especially those with factors that raise the risk of problems after birth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mental health problems around pregnancy and after birth can become serious and even fatal.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Delays in deciding to seek care, reaching care and receiving care can all lead to deaths.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lack of knowledge, cost and needing family permission can delay seeking care.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "Southern Asia had about 17 in 100 of global maternal deaths in 2023.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Southern Asia cut its maternal mortality ratio by about 71 percent between 2000 and 2023.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Can maternal deaths be prevented?",
+   "claim": "Most can be prevented with timely good quality care.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the main causes?",
+   "claim": "Heavy bleeding, infection, high blood pressure, delivery complications and unsafe abortion.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is the risk only during labour?",
+   "claim": "Deaths also occur during pregnancy and in the weeks after birth.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "time window",
+   "detail": "WHO-style definitions use about 6 weeks after pregnancy; the CDC pregnancy-related definition cited on one page extends to one year.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "A full list of maternal warning signs is not given; only signs tied to bleeding, infection and eclampsia appear.",
+  "No India-specific national figures or programmes on the supplied pages."
+ ],
+ "aliases": [
+  "maternal death",
+  "maternal mortality ratio"
+ ],
+ "stats": {
+  "claims": 58,
+  "multi_source": 28
+ }
+}

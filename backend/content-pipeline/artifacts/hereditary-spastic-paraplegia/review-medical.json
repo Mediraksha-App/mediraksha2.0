@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "\"Trouble lifting the front of the foot\" is not in the notes, which only mention stumbling and foot position.",
+   "fix": "Could be folded into the tripping bullet."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "\"a second opinion may help\" goes slightly beyond the notes.",
+   "fix": "Could be removed."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Emergency signs are generic; the article says openly that sources list none for this condition.",
+   "fix": "Clinical reviewer to confirm the wording."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "No source gives condition-specific emergency signs."
+ ],
+ "outdated_risk": [
+  "MedlinePlus type 4 page last updated 2020."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: No source gives condition-specific emergency signs."
+ ],
+ "summary": "Faithful to the notes with only small points; uncertainty about inheritance and emergency signs is stated.",
+ "reviewed_at": "2026-12-12T04:33:54.292Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

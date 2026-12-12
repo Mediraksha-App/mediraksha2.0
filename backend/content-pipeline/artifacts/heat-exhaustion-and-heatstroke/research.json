@@ -1,0 +1,745 @@
+{
+ "slug": "heat-exhaustion-and-heatstroke",
+ "name": "Heat Exhaustion and Heatstroke",
+ "category": "infectious",
+ "researched_at": "2026-12-12T06:10:44.255Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Heat exhaustion and heatstroke",
+   "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-05-27T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4334,
+   "content_hash": "942e1f73c3061eed",
+   "published": "2026-05-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;&lt;span class=\"qt2\"&gt;Heat&lt;/span&gt;&lt;/span&gt;&lt;span class=\"qt2\"&gt; Illness&lt;/span&gt;",
+   "url": "https://medlineplus.gov/heatillness.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2024-11-14T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 6786,
+   "content_hash": "bdccff68288bc51f",
+   "published": "2024-11-15",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Heat-related Illnesses (NIOSH)",
+   "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7362,
+   "content_hash": "01ce66a498bbc6b3",
+   "published": "2026-03-03",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Heat exhaustion and heatstroke are illnesses brought on by the body overheating.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated heat exhaustion can turn into heatstroke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heatstroke is the most serious heat illness and can cause death without emergency treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heatstroke must be treated as an emergency.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion usually needs no emergency help if the person cools down within 30 minutes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The body usually cools itself through sweat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In hot and very humid weather, sweat may not cool the body enough and temperature can rise to dangerous levels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In heatstroke the body can no longer control its temperature, which rises fast.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In heatstroke the sweating system fails and the body cannot cool down.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Body temperature in heatstroke can reach about 41 degrees Celsius (106 Fahrenheit) or more within minutes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion is the result of losing too much water and salt, mostly by sweating.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Heatstroke is the severe, life-threatening form.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat cramps are painful spasms in the tummy, arms or legs linked to heavy exertion.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat cramps can also be part of heat exhaustion.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat rash is skin irritation from heavy sweating.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat rash is more common in young children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heat rash shows as red clusters of small spots or blisters, often on the neck, upper chest, groin, under the breasts or in elbow creases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat syncope is brief fainting or dizziness, often after standing long or getting up suddenly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rhabdomyolysis is a fast breakdown of muscle linked to heat and long physical effort, which can harm the kidneys and heart rhythm.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Staying in the heat too long is a usual cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hard exercise or work in high heat can cause heat illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can build up over several days of heat without enough fluid.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not drinking enough and not being used to the heat can contribute to heat fainting.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older people are more at risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Young children are more at risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with long-term illnesses such as diabetes or heart trouble are more at risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Being overweight raises risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol can raise risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines can raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who work in hot places, indoors or outdoors, may be at risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Heat exhaustion can cause tiredness or weakness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can cause dizziness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can cause headache.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can cause nausea or vomiting.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion causes heavy sweating, with pale clammy skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cramps in the arms, legs or tummy can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A raised temperature can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Strong thirst and irritability can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fast breathing and a fast weak pulse can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Passing less urine can be a sign.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms are often alike in children and adults.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin colour change may be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A very high body temperature is a heatstroke sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hot skin that is dry or not sweating is a heatstroke sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with heatstroke sweat heavily, so sweating does not rule it out.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fast heartbeat or a rapid strong pulse can signal heatstroke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fast breathing or shortness of breath can signal heatstroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Confusion or a changed mental state is a heatstroke sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Slurred speech is a heatstroke sign.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Restlessness and poor coordination are heatstroke signs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A seizure is a heatstroke sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of consciousness or coma is a heatstroke sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dizziness and nausea can appear with heatstroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Still being unwell after 30 minutes of rest, cooling and fluids is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Any heatstroke sign needs medical help at once.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "Move a person with heat exhaustion out of the heat to a cool place.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Take off unneeded clothing, including shoes and socks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Give water to drink, with frequent sips.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sports drink or oral rehydration mix can replace lost salt.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cool the skin with cool water, by spraying, sponging or washing the head, face and neck.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fanning helps cool the person.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cold packs or cold compresses help, for example on the neck or armpits.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stay with the person with heat exhaustion until they are better or help arrives.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "For a worker with heat exhaustion, get a medical check at a clinic or emergency department, or call emergency services if no care is available.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For heatstroke, call emergency services and stay with the person until help arrives.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Move a person with heatstroke to a cool shaded place and remove outer clothing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cool a person with heatstroke quickly, ideally in a cold water or ice bath if possible.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other ways to cool in heatstroke are wetting the skin, soaking clothes with cool water, wet cold cloths and moving air over the person.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Put cold wet cloths or ice on the head, neck, armpits and groin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cool wet sheet can be wrapped around the person while waiting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If the person loses consciousness, put them in the recovery position and tell the ambulance service.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check breathing and pulse and start CPR if there are no signs of life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For heat cramps, drink water and take a snack or drink that replaces carbohydrates and salts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Salt tablets should be avoided for heat cramps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For heat fainting, sit or lie in a cool place and slowly drink water, clear juice or a sports drink.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For heat rash, stay somewhere cooler and less humid, keep the area dry and avoid ointments and creams.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Drink plenty of fluids, especially when active.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Replacing lost salt and minerals lowers risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limit time in the heat and avoid the midday sun.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wear loose, light-coloured clothes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid too much alcohol.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid extreme exercise in the heat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "On very hot days close curtains, shut windows when hotter outside, and turn off lights and devices that give heat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check on children, older people and those with long-term illness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Workers and supervisors should be trained about heat illness signs and first aid.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Heat exhaustion can progress to heatstroke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heatstroke can cause lasting disability or death without emergency care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heatstroke can cause seizures or loss of consciousness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rhabdomyolysis can cause irregular heart rhythm, seizures and kidney damage.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if heat exhaustion is hard to manage or you are unsure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency services at once for signs of heatstroke and do not drive yourself to hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek care at once for possible rhabdomyolysis: muscle cramps or pain, very dark urine, weakness or poor exercise tolerance; it can also have no symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "With heat cramps, get medical help if there are heart problems, a low-salt diet, or cramps lasting over 1 hour.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can someone with heatstroke still be sweating?",
+   "claim": "Yes, heatstroke can come with hot dry skin or with heavy sweating.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "How are heat exhaustion and heatstroke different?",
+   "claim": "Heatstroke is the severe emergency form and untreated exhaustion can lead to it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How soon should someone with heat exhaustion improve?",
+   "claim": "Within about 30 minutes of cooling and fluids.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "Older people, young children and those with long-term illness.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Sweating in heatstroke",
+   "detail": "Two pages describe dry or non-sweating hot skin, while the third says the skin may be hot and dry or sweating heavily. Sweating does not rule out heatstroke.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Medical check for heat exhaustion",
+   "detail": "One page says emergency help is usually not needed if the person cools within 30 minutes; the workplace page advises a medical evaluation for any worker with heat exhaustion.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page covers how doctors diagnose the illness.",
+  "No page covers long-term recovery.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "heat illness",
+  "sunstroke",
+  "heat stroke"
+ ],
+ "stats": {
+  "claims": 93,
+  "multi_source": 39
+ }
+}

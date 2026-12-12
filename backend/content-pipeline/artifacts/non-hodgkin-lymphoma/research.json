@@ -1,0 +1,707 @@
+{
+ "slug": "non-hodgkin-lymphoma",
+ "name": "Non-Hodgkin Lymphoma",
+ "category": "cancer",
+ "researched_at": "2026-12-12T05:40:11.353Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Lymphoma (non-Hodgkin, see Non-Hodgkin lymphoma",
+   "url": "https://www.nhs.uk/conditions/non-hodgkin-lymphoma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16692,
+   "content_hash": "c9698b5774ac985e",
+   "published": "2026-03-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Lymphoma",
+   "url": "https://medlineplus.gov/lymphoma.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10696,
+   "content_hash": "14b4344c53326f1e",
+   "published": "2024-12-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Non-Hodgkin Lymphoma Treatment (PDQ) - Patient Version (National Cancer Institute)",
+   "url": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "c7b4fcaedb5af064",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Non-Hodgkin lymphoma: diagnosis and management (NICE NG52)",
+   "url": "https://www.nice.org.uk/guidance/ng52/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "0c30875aeaec828c",
+   "published": "2016-07-20",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Non-Hodgkin lymphoma is a cancer of the lymph system, which is part of the immune system.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It begins in white blood cells called lymphocytes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There are more than 60 types of non-Hodgkin lymphoma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is one of the two main groups of lymphoma, the other being Hodgkin lymphoma.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect any age, including children, but mostly affects older people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can grow slowly or quickly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some types can often be cured, while others need long-term treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The lymph system includes lymph vessels, lymph nodes, spleen, thymus, tonsils and bone marrow.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lymph vessels carry lymphocytes around the body.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most types start in B cells, and others start in T cells or natural killer cells.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An abnormal cell keeps dividing and makes more abnormal cells.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The abnormal cells can spread to almost any part of the body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer can spread through tissue, the lymph system or the blood.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Low grade, or indolent, lymphoma grows slowly and often has few symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High grade, or aggressive, lymphoma grows quickly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Follicular lymphoma is the most common slow-growing type.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diffuse large B-cell lymphoma is a fast-growing type, and it is the most common overall.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other types include mantle cell, marginal zone, Burkitt and T-cell lymphomas.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Marginal zone lymphoma includes a form that starts in the stomach, called gastric MALT lymphoma.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A slow-growing lymphoma can sometimes change into a fast-growing one.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "In most cases the cause is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older age raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men have a higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A weakened immune system raises the risk, for example from HIV or medicines after an organ transplant.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Autoimmune conditions such as psoriasis raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Epstein-Barr virus infection is linked with higher risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some other infections are linked too, such as hepatitis C, Helicobacter pylori or HTLV-1.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having a parent, brother or sister with it raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not everyone with risk factors gets the disease, and people without them can get it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A painless swelling of lymph nodes in the neck, armpit or groin is the most typical sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drenching night sweats can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight loss without a clear reason can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness that does not go away can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itchy skin or a rash can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathlessness or cough can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain in the chest, abdomen or bones, or a feeling of fullness in the tummy, can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever, night sweats and weight loss together are called B symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other symptoms depend on where the lymphoma is, its size and how fast it grows.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A lymphoma behind the breastbone may press on the airways and cause coughing and trouble breathing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trouble breathing or chest pain can be symptoms and need prompt medical attention.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A lymph node biopsy, where all or part of a node is removed, is the main test.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A needle biopsy may be used instead.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Guidance advises removing a whole node as the first test where possible.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors also do a physical examination and blood tests.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests can include hepatitis B, hepatitis C and HIV tests.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scans such as CT, PET or MRI show how far it has spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bone marrow biopsy may be done.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture checks for spread to the brain and spinal cord.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laboratory tests look at cell markers and gene changes to find the exact type.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Finding out how far it has spread is called staging.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There are four stages, stage I to stage IV.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type and whether it grows slowly or quickly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The stage, symptoms, age and general health also guide treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fast-growing lymphoma usually needs treatment straight away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Slow-growing lymphoma without symptoms may be watched closely before treatment, called watch and wait.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chemotherapy uses medicines to kill cancer cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Targeted medicines such as rituximab attack specific features of cancer cells.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Immunotherapy helps the immune system fight the cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiotherapy uses high-energy radiation to kill cancer cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stem cell transplant may be used if the lymphoma comes back or does not respond.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CAR T-cell therapy is an option for some large B-cell lymphomas that come back or do not respond.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gastric MALT lymphoma linked to Helicobacter pylori is treated first with medicines that clear the germ.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people need treatment that removes excess proteins from the blood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aggressive lymphoma during pregnancy is often treated without waiting for the birth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When it cannot be cured, treatment aims to slow it, ease symptoms and extend life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A palliative care team helps manage symptoms in advanced cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Most of the time doctors do not know why someone gets it, so it is not always possible to prevent.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Lymphoma can spread to the brain and spinal cord.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A slow-growing lymphoma can turn into a more aggressive one.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can come back after treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some treatments can affect the ability to have children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment can cause late effects.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "You should have a named specialist contact, often a nurse, during and after treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors are advised to discuss exercise and lifestyle from diagnosis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "At the end of treatment you should get a written summary and learn about late effects.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After curative treatment for diffuse large B-cell lymphoma, regular clinic checks are offered, and routine scans are not used if there are no symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speak to the specialist team before treatment if you want to have children later.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone advised to watch and wait should have this explained and any worry addressed.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have a swollen lymph node, or symptoms such as fever, night sweats or weight loss without a clear reason.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early diagnosis improves the chance of successful treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After treatment, ask for an urgent appointment if symptoms come back or new ones appear.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "These symptoms often have other causes, but they should still be checked.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor about a cough or shortness of breath that could be a symptom of lymphoma.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is non-Hodgkin lymphoma curable?",
+   "claim": "Some types can often be cured, while slow-growing ones are usually controlled for years.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the first sign?",
+   "claim": "Often a painless swollen lymph node.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does everyone need treatment at once?",
+   "claim": "No, some slow-growing lymphomas are watched first.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "The pages give no information specific to India."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 84,
+  "multi_source": 53
+ }
+}

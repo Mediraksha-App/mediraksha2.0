@@ -1,0 +1,547 @@
+{
+ "slug": "albinism",
+ "name": "Albinism",
+ "category": "eye",
+ "researched_at": "2026-12-12T04:08:56.307Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Albinism",
+   "url": "https://www.nhs.uk/conditions/albinism/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7555,
+   "content_hash": "dc721680db328ed6",
+   "published": "2023-09-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Skin Pigmentation Disorders",
+   "url": "https://medlineplus.gov/skinpigmentationdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7358,
+   "content_hash": "7740d4efd3446acd",
+   "published": "2025-09-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Oculocutaneous albinism - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/oculocutaneous-albinism/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10832,
+   "content_hash": "b653157c8e5fd87f",
+   "published": "2024-11-22",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Ocular albinism - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/ocular-albinism/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7665,
+   "content_hash": "ac8fe3b9ac0b48a1",
+   "published": "2017-11-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Albinism is a genetic condition that reduces the pigment melanin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Melanin is the substance that colours the skin, hair and eyes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Albinism lasts for life.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The vision changes linked with albinism do not get worse over time.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with albinism may have little melanin or none at all.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oculocutaneous albinism affects people in every region of the world.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Estimates suggest oculocutaneous albinism affects 1 in 4,000 to 7,000 people in African populations.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Melanin is needed for the retina, the light-sensing layer at the back of the eye, to support normal vision.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gene changes stop cells from making or storing melanin in the usual way.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lack of melanin in the retina leads to the vision problems of albinism.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The two main forms are oculocutaneous albinism and ocular albinism.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oculocutaneous albinism affects the skin, hair and eyes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ocular albinism mainly affects the eyes and is much less common.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oculocutaneous albinism has several subtypes that differ in colouring and in the gene involved.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In type 1 oculocutaneous albinism, hair is white and the skin is very pale.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Type 2 is usually milder than type 1, with light yellow, blond or light brown hair.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Type 3 causes reddish-brown skin and ginger or red hair, often with milder eye problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In ocular albinism, skin and hair colour are usually close to that of other family members.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Albinism is caused by changes in genes that are involved in making melanin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most forms of albinism are inherited from parents.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In oculocutaneous albinism, a child must receive a changed copy of the gene from each parent.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parents who carry one changed copy usually have no signs of the condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If both parents are carriers, each child has a 1 in 4 chance of having albinism.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If both parents are carriers, each child has a 1 in 2 chance of being a carrier.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most ocular albinism is passed on through the X chromosome.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ocular albinism of the X-linked type mainly affects boys, and women who carry it usually have normal vision.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A father with X-linked albinism passes the gene to his daughters, but his sons do not get it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When a mother carries X-linked albinism, each son has a 1 in 2 chance of having albinism and each daughter has a 1 in 2 chance of being a carrier.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of albinism raises the chance of passing it to a child.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Hair is often white or very light blond, though some people have brown or red hair.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin is often very pale, burns easily in the sun and does not usually tan.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vision is often less sharp than usual.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nystagmus, where the eyes move from side to side without control, is common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A squint, where the eyes point in different directions, can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people are sensitive to bright light.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people are short-sighted or long-sighted, or have astigmatism.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have trouble judging depth.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Young children with poor vision may seem clumsy, and this should improve as they grow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some rare forms of ocular albinism may also come with hearing loss.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Albinism is usually noticed from a baby's appearance at birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may check the baby's hair, skin and eyes for missing pigment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An eye specialist may do tests on the baby's eyes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A test using small sensors on the scalp can check the links between the eyes and the brain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genetic counselling can explain how the condition was inherited and the chance of passing it on.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Women who carry ocular albinism may have mild retina colour changes seen during an eye examination.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure for the eye problems caused by albinism.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glasses or contact lenses can help improve vision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low vision aids include magnifiers, small telescopes, large print and screen software.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tinted glasses, sunglasses and a wide-brimmed hat can ease light sensitivity.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nystagmus has no cure, although eye muscle surgery is sometimes an option.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Squint may be treated with glasses, eye exercises, injections into the eye muscles or surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A patch over the stronger eye may help a child who has developed a lazy eye.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Lack of melanin in the skin raises the risk of sunburn and skin cancer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term sun exposure can lead to melanoma, a serious skin cancer.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Sunscreen with an SPF of 30 or more helps protect the skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staying in the shade when the sun is strongest and covering up with clothing help protect the skin.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Children with albinism can usually attend a mainstream school with suitable help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Albinism does not usually stop a person doing well in education or work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular eye tests are needed as a child grows.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It helps to watch the skin for new growths or changes in moles and patches.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor as soon as possible for a new mole, growth or lump.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Report any mole, freckle or skin patch that changes size, shape or colour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parents with a family history of albinism or an affected child can ask about genetic counselling.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does albinism get worse with age?",
+   "claim": "Albinism is lifelong but its eye effects do not worsen over time.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can a child with albinism go to a normal school?",
+   "claim": "With the right support a child with albinism can usually attend mainstream school.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can parents without albinism have a child with it?",
+   "claim": "Carrier parents usually show no signs but can have a child with albinism.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page covers emergency warning signs specific to albinism.",
+  "No page gives India-specific information.",
+  "No page covers social stigma or emotional wellbeing."
+ ],
+ "aliases": [
+  "OCA",
+  "ocular albinism (OA)"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 26
+ }
+}

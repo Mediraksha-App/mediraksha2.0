@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The urgent list is cautious advice inferred from the disease course; the notes give no formal emergency signs.",
+   "fix": "Clinician to confirm the list."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "Prevention steps are derived from risk factors.",
+   "fix": "Keep the framing that they are based on the risk factors."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Grouping young age and poverty as changeable or not is a judgement, and several items rest on one review.",
+   "fix": "No change required."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Global incidence and fatality estimates date from 1998."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The two earlier unsupported details are gone and the article matches the notes.",
+ "reviewed_at": "2026-12-12T04:08:41.646Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

@@ -1,0 +1,695 @@
+{
+ "slug": "acute-bronchitis",
+ "name": "Acute Bronchitis",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T05:18:51.032Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Acute Bronchitis",
+   "url": "https://medlineplus.gov/acutebronchitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5897,
+   "content_hash": "240c0754166b5f36",
+   "published": "2025-09-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Chest Cold (Acute Bronchitis) Basics (CDC)",
+   "url": "https://www.cdc.gov/acute-bronchitis/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7003,
+   "content_hash": "49c3ba16dbf528c2",
+   "published": "2025-07-02",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Bronchitis (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/bronchitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7113,
+   "content_hash": "4a71f50449ed878e",
+   "published": "2022-12-02",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Bronchitis (NHS)",
+   "url": "https://www.nhs.uk/conditions/bronchitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3822,
+   "content_hash": "dd009353c5a3adef",
+   "published": "2026-08-18",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bronchitis means the airways that carry air into the lungs are inflamed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acute bronchitis is often called a chest cold.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acute bronchitis is very common and may spread to other people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people get better within days to a few weeks, often without specific treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The cough can carry on for several weeks after the infection has cleared.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The inflamed airways swell and make mucus, which makes a person cough.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two main kinds of bronchitis, the short-term acute form and the long-term chronic form.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic bronchitis lasts at least three months and comes back for at least two years in a row.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term bronchitis is part of chronic obstructive pulmonary disease (COPD).",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Viruses usually cause acute bronchitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The viruses that cause colds and flu are common causes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacteria are a less common cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "RSV and the COVID-19 virus can also cause it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The germs can spread through coughs and sneezes or contact such as unwashed hands.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing tobacco smoke, polluted air, dust, vapours or fumes can also cause acute bronchitis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking, second-hand smoke, older age, fumes and dust raise the risk of chronic bronchitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of COPD, past lung disease such as asthma, and acid reflux also raise the risk of chronic bronchitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some health problems, such as diabetes, can make a person more vulnerable to bronchitis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A cough, with or without mucus, is the main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wheezing can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have a fever, often a mild one.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest pain or tightness can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness is common.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sore throat can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blocked or runny nose can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mild body aches can occur.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Call emergency services if the person is struggling to breathe, choking, gasping or unable to speak.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call emergency services if the lips or skin turn very pale, blue or grey; on darker skin check the palms, lips, tongue, gums, nail beds or around the eyes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call emergency services if the person suddenly becomes confused.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call emergency services if a baby cannot be woken or feels floppy.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health worker asks about symptoms and medical history and listens to the chest or examines the person.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blood test or chest X-ray may be done to look for infection and check the lungs.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests can help rule out other causes of cough such as pneumonia, COVID-19, reflux or asthma.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Acute bronchitis usually gets better on its own.",
+    "src": [
+     "S2",
+     "S3",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics do not help when a virus is the cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be given only if a doctor finds a bacterial or more serious infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Guidance differs on bacterial chest colds, and one public health source says antibiotics are not advised even then.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics can cause side effects, from rashes to severe allergic reactions and resistant infections.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Whooping cough and pneumonia can look like bronchitis and usually do need antibiotics.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Getting plenty of rest helps.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluids helps.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A clean humidifier or steam may ease symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Honey may soothe a cough or throat, but it must not be given to babies under 1 year.",
+    "src": [
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Throat lozenges can help, but should not be given to children under 4.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Saline nasal spray or drops may help, and a rubber suction bulb can clear mucus in young children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines such as paracetamol (acetaminophen) may be used for fever or pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies under 3 months should not get pain or fever medicines unless a health professional says so.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cough and cold medicines bought without a prescription are not recommended for children under 6 and can cause serious harm.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Such cough and cold medicines may ease symptoms for a while but do not cure the illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe an inhaled medicine to open the airways, especially with wheezing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies from 3 to 6 months should be given only paracetamol (acetaminophen) for pain or fever; ibuprofen is for 6 months or older.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For young children, do not rely on a bowl of hot water for steam; sit with the child in a bathroom filled with steam from a running shower.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wash or sanitise hands often.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cover your mouth and nose when you cough or sneeze.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stay up to date with recommended vaccines such as the flu vaccine.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "COVID-19 and pneumonia vaccines may be advised depending on age and risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not smoke, and avoid second-hand smoke.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid fumes and polluted air.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clean surfaces that are touched often and bring in fresh or filtered air.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bronchitis has been linked with pneumonia, which can bring high fever, fast breathing and a fast heart rate.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated bronchitis has been linked with asthma.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Stay at home and avoid contact with others if you have a high temperature or feel too unwell for normal activities.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell a health professional about all medicines you take before using over-the-counter remedies.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if the cough or other symptoms last more than about 3 weeks.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the cough or symptoms are getting worse or not improving.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get medical advice for shortness of breath or trouble breathing.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get medical advice if you cough up blood or bloody mucus.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for a fever that lasts more than 5 days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor for a fever of 104 F (40 C) or higher.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A baby under 3 months with a temperature of 100.4 F (38 C) or higher needs a health professional right away.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you keep having bouts of bronchitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get prompt advice for chest pain that comes and goes, or that happens on breathing or coughing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get prompt advice if you are over 65 or pregnant.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get prompt advice if you have a long-term heart, lung or kidney condition or diabetes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get prompt advice if your immune system is weak, for example during chemotherapy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get prompt advice if you feel too unwell to do your usual activities.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek advice for a child aged 4 years or under who may have bronchitis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do I need antibiotics for a chest cold?",
+   "claim": "Usually not, because a virus is the usual cause.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does acute bronchitis last?",
+   "claim": "It often clears in about 3 weeks or less, though a cough can linger.",
+   "src": [
+    "S2",
+    "S3",
+    "S4",
+    "S1"
+   ]
+  },
+  {
+   "question": "Is acute bronchitis contagious?",
+   "claim": "The germs that cause it can spread to others.",
+   "src": [
+    "S3",
+    "S4",
+    "S1"
+   ]
+  },
+  {
+   "question": "Can I give honey to a child for cough?",
+   "claim": "Honey can be used from age 1, never for babies under 1.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is it different from chronic bronchitis?",
+   "claim": "Chronic bronchitis lasts months and returns over years.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Antibiotics for bacterial bronchitis",
+   "detail": "CDC says antibiotics are not recommended even when bacteria cause a chest cold; MedlinePlus and NHLBI say antibiotics may be given for a bacterial cause.",
+   "src": [
+    "S2",
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Fever threshold",
+   "detail": "NHLBI lists a low fever below 100.4 F as a symptom; CDC advises care for fever of 104 F or longer than 5 days.",
+   "src": [
+    "S3",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "chest cold"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 39
+ }
+}

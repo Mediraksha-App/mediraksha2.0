@@ -1,0 +1,557 @@
+{
+ "slug": "growing-pains",
+ "name": "Growing pains",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:08:12.664Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Growing pains",
+   "url": "https://www.nhs.uk/conditions/growing-pains/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2078,
+   "content_hash": "25f3cea407e9900d",
+   "published": "2026-06-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Growing pains - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Growing_pains",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8358,
+   "content_hash": "e234f192f506ec7f",
+   "published": "2026-10-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Benign nocturnal idiopathic limb pains - Cambridge University Hospitals NHS",
+   "url": "https://www.cuh.nhs.uk/patient-information/benign-nocturnal-idiopathic-limb-pains/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10208,
+   "content_hash": "2a89321a4dc4e0f7",
+   "published": "2024-09-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Growing pains (recurrent limb pain in children) - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/growingpains(recurrentlimbpaininchildren)/?locale=en",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2606,
+   "content_hash": "dfa48a00cdca80c6",
+   "published": "2025-08-13",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Growing pains is a name for recurring leg pain that is common in children.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The pain is harmless and usually gets better on its own.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children between about 3 and 12 are most often affected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some sources give a wider age range, up to 16.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors also call it benign nocturnal idiopathic limb pain.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The cause is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The pain is not caused by growth itself.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Muscles are where the pain is usually felt.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ideas about causes include tiredness, flexible joints, a lower pain threshold and emotional stress.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "No specific cause has been proven.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is more common in active children.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can follow a lot of sport or exercise.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with very flexible joints are more likely to have it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The pain is usually an ache or throbbing.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually affects both legs.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Calves and thighs are common sites.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The shins may also hurt.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The arms are sometimes affected too.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain comes in the evening or at night.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is usually gone by morning.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may wake a child from sleep.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Episodes come and go over months or years.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The child usually looks well otherwise, with no fever, rash or joint swelling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The child does not limp.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Doctors usually diagnose it from the story of the pain and a physical examination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests are usually not needed when the pattern is typical and the child is well.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may examine joints and muscles to rule out other causes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Gently massaging the legs can ease pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A wrapped hot water bottle or heat pack can help.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children's paracetamol or ibuprofen may be used.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be given to children under 16 unless a doctor prescribes it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A warm bath before bed may help.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gentle stretching can help.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reassuring the child and family that it is not serious helps.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping a diary of when pain happens can show triggers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Supportive, well fitting and securely fastened shoes are advised.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying active and gently strengthening muscles often reduces pain.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "No sure way to prevent it is described, though noting busy days can help predict episodes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "It does not increase the risk of arthritis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not linked to growth problems or serious disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Frequent episodes can affect a child's daily life.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Episodes often become milder and less frequent with time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain can take months to settle.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parents should accept that the pain is real.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if pain is always in only one leg.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if there is pain in the morning or during activity.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the child limps or cannot walk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if a single joint such as a knee or ankle hurts.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for a rash or unusual bruising on the legs.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if leg pain comes with a fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the child is unusually tired or sleepy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the child loses appetite or weight.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if pain wakes the child every night or causes missed school.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain that keeps getting worse is not typical of growing pains.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if the child keeps pointing to one bony spot.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Are growing pains caused by growing?",
+   "claim": "No; the cause is unknown.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Do they wake children at night?",
+   "claim": "They can.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do they go away?",
+   "claim": "Yes, usually on their own over time.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "role of growth",
+   "detail": "NHS says pain is not caused by growing; the Cambridge leaflet says a sudden growth spurt can make muscles tight and sore.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "age range",
+   "detail": "NHS says 3 to 12; Wikipedia says 3 to 16.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information"
+ ],
+ "aliases": [
+  "Benign nocturnal idiopathic limb pains",
+  "Recurrent limb pain in childhood"
+ ],
+ "stats": {
+  "claims": 56,
+  "multi_source": 39
+ }
+}

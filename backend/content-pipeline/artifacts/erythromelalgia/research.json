@@ -1,0 +1,608 @@
+{
+ "slug": "erythromelalgia",
+ "name": "Erythromelalgia",
+ "category": "skin",
+ "researched_at": "2026-12-12T04:22:59.630Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Erythromelalgia",
+   "url": "https://www.nhs.uk/conditions/erythromelalgia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3660,
+   "content_hash": "c5a983d2370d06f4",
+   "published": "2023-08-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Erythromelalgia - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/erythromelalgia/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7788,
+   "content_hash": "0488d13ebae2e739",
+   "published": "February 1, 2016",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Primary erythromelalgia - NIH Genetic and Rare Diseases Information Center",
+   "url": "https://rarediseases.info.nih.gov/diseases/6377/primary-erythromelalgia",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21814,
+   "content_hash": "73b00815ba5c3def",
+   "published": "December 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Erythromelalgia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Erythromelalgia",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "02b2a0a57f3b5117",
+   "published": "30 June 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Erythromelalgia is a rare condition with burning pain, redness and heat in parts of the body.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The feet are affected most, and the hands are often involved too.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Frequent attacks can get in the way of walking, sleep, work or school.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition can be linked to another illness or to an inherited gene change.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Changes in the SCN9A gene can make sodium channels in pain-sensing nerves open too easily.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These overactive channels send stronger pain signals from nerve cells.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is not known why attacks mainly affect the hands and feet.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is often considered a type of peripheral neuropathy, a problem of the nerves outside the brain and spinal cord.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary erythromelalgia happens on its own, without another disease causing it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Secondary erythromelalgia happens because of another condition.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The primary form can run in families or appear in a single person.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Primary forms may start in childhood or in adult life.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Often the exact cause is not clear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some cases are caused by a faulty gene, usually SCN9A.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About 15 percent of cases are linked to SCN9A gene changes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An altered gene from one parent can be enough to cause the condition.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A gene change can also appear for the first time in someone with no family history.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary cases can follow nerve diseases, autoimmune diseases or blood disorders that make too many blood cells.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines, such as certain blood pressure medicines, have been linked to it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mercury poisoning and some poisonous mushrooms have been linked to it.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a parent with an inherited form raises the chance of having it.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptoms are burning pain, redness and warmth in the affected skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling can happen during attacks.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Itching can occur, and it may come before the burning pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people sweat more than usual.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms may come and go in flare-ups or may become constant.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A flare can start slowly or suddenly and may last from minutes to days or longer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Legs, arms, ears and face can also be affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After a flare the skin may feel cold and look blue or grey.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Redness can look different on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Attacks often happen at night and disturb sleep.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms often begin in childhood, though mild cases may start later.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can begin at any age.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flares are often triggered by a rise in body temperature.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exercise is a common trigger.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Warm rooms or hot weather can set off a flare.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tight or warm shoes, socks, gloves or clothes can trigger pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol can trigger a flare.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Spicy food can trigger a flare.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stress can trigger a flare.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not drinking enough fluid can trigger a flare.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor may refer you to a specialist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The specialist asks about symptoms and examines the affected skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genetic testing can look for a gene change.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no single reliable test, so diagnosis can be delayed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many doctors may not know the condition well, and several specialists may be needed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors consider other causes of burning red limbs, such as complex regional pain syndrome.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treating an underlying condition can help secondary cases.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Care mainly aims to prevent flares and ease symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines may be used as creams or gels, tablets, or given into a vein.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some antiseizure, antidepressant or local anaesthetic type medicines have helped some people.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be hard to treat, and several options may need to be tried.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is needed only rarely.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding personal triggers can reduce flares.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loose clothing and footwear can help keep the skin from overheating.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluids can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long or repeated soaking in cold water can soften and injure the skin.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe pain can limit daily activities.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Cooling the limbs with a fan or a cool pack for a short time may ease a flare.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raising the feet or hands can help during a flare.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ice or cold water soaking can damage the skin and should be avoided.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Living with long-term pain can affect mental health, and counselling or talking therapy can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Patient groups can connect people who live with the condition.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Managing stress may help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms of erythromelalgia.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I put my feet in iced water during a flare?",
+   "claim": "Ice and cold water can damage the skin, so gentler cooling is advised.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is erythromelalgia inherited?",
+   "claim": "Some cases are caused by an inherited SCN9A change, but many are not.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What triggers a flare?",
+   "claim": "Heat, exercise, tight footwear, alcohol and spicy food are common triggers.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "cause of symptoms",
+   "detail": "Wikipedia describes episodes of blocked blood vessels; NHS, MedlinePlus and GARD describe nerve and temperature-related attacks without this.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives emergency warning signs specific to erythromelalgia.",
+  "No page covers India or South Asia."
+ ],
+ "aliases": [
+  "erythermalgia",
+  "Mitchell's disease"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 44
+ }
+}

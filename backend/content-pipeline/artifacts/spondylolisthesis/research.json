@@ -1,0 +1,697 @@
+{
+  "slug": "spondylolisthesis",
+  "name": "Spondylolisthesis",
+  "category": "musculoskeletal",
+  "researched_at": "2026-12-12T05:58:45.842Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Spondylolisthesis",
+      "url": "https://www.nhs.uk/conditions/spondylolisthesis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3931,
+      "content_hash": "b9239ae41aa73e84",
+      "published": "2026-03-17",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Spine Injuries and Disorders",
+      "url": "https://medlineplus.gov/spineinjuriesanddisorders.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 7845,
+      "content_hash": "2784ce0ff6a4ed6f",
+      "published": "2025-06-07",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Back Pain: Diagnosis, Treatment, and Steps to Take (NIAMS)",
+      "url": "https://www.niams.nih.gov/health-topics/back-pain/diagnosis-treatment-and-steps-to-take",
+      "org": "National Institutes of Health (NIH)",
+      "host": "niams.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 12305,
+      "content_hash": "49ddb6c0adda5381",
+      "published": "February 2023",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Pars defect and spondylolisthesis (Sheffield Children's NHS Foundation Trust)",
+      "url": "https://library.sheffieldchildrens.nhs.uk/pars-defect-and-spondylolisthesis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "library.sheffieldchildrens.nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 7115,
+      "content_hash": "a0b30b2b14f90542",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S5",
+      "title": "Sciatica (NHS)",
+      "url": "https://www.nhs.uk/conditions/sciatica/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5124,
+      "content_hash": "23809f668cc5460e",
+      "published": "2024-12-03",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S6",
+      "title": "Back pain (NHS)",
+      "url": "https://www.nhs.uk/conditions/back-pain/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5043,
+      "content_hash": "57e39a90415d9850",
+      "published": null,
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Spondylolisthesis means one of the bones of the spine has slipped forward.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The spine bones are called vertebrae.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "It can cause back pain, but not everyone has symptoms.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Treatments and changes to activity can help manage it.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "The slip happens most often low down in the back.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It can happen anywhere along the spine.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A small hairline crack in a part of the vertebra can let the bone slide forward over time.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Bone changes in the spine can press on nerves and cause pain.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The vertebrae protect the spinal cord and let you stand and bend.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "One form is linked to a tiny crack in the bone, often in young people who play sport.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Another form comes with ageing of the spine.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Bones of the spine can weaken with age.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A tiny crack in a spine bone can cause the slip.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The crack is usually developmental and is not usually caused by one injury.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Older age raises the chance.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "It can run in families.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Stress cracks are more common in young athletes and gymnasts.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Sports that bend the spine backwards again and again, such as gymnastics and football, can make it painful.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Lower back pain is a main symptom.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The pain is often worse when standing or walking.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "The pain often eases when sitting or bending forward.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Pain may spread to the buttocks or thighs.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "The muscles at the back of the thighs may feel tight.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Pain, numbness or tingling may run from the lower back down one leg, which is called sciatica.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Some people have no symptoms at all.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Sciatica on both sides needs emergency care.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Pain, tingling, weakness or numbness in both legs with back pain needs emergency care.",
+        "src": [
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Numbness or loss of feeling around the genitals or anus needs emergency care.",
+        "src": [
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Trouble peeing or loss of bladder control that is not normal for you needs emergency care.",
+        "src": [
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Loss of bowel control or not noticing the need to poo needs emergency care.",
+        "src": [
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "claim": "Changes in sexual feeling or function with back pain need emergency care.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Chest pain with back pain needs emergency care.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Back pain that started after a serious accident needs emergency care.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Do not drive yourself to the emergency department.",
+        "src": [
+          "S5",
+          "S6"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "The doctor examines your back.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "You may be asked to lift a leg or bend to see what brings on pain.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The doctor asks about your medical and family history and about the pain.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Reflexes, muscle strength and feeling may be tested.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "An X-ray can show whether a bone in the spine has moved.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "An MRI scan may be done, especially if the legs are painful, numb or weak.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A specialist uses the X-ray or scan to judge how stable the slip is.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "It is a different problem from a slipped disc, where disc tissue pushes out.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "The treatment plan depends on your symptoms and their cause.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Limiting activities that bring on pain can help.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Bending, lifting, athletics and gymnastics may need to be avoided.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Activities that arch the back backwards may need to be limited.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Pain medicines, including anti-inflammatory ones, can be used.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Stronger painkillers may be prescribed by a doctor.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Injections into the back may ease pain or numbness going into the leg.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Physiotherapy can help.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Exercises strengthen the muscles that support the back.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Core and pelvic stability exercises help manage symptoms.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Surgery may be considered if other treatments do not control the problem.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Spinal fusion joins the slipped bone to the one next to it using bone graft and metal parts.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Another operation, called decompression, takes pressure off squeezed nerves.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "The operation is done while you are fully asleep.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Surgery is not right for everyone, even if pain continues.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Talk with your surgeon about the risks and benefits before an operation.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Research and experience show surgery often improves symptoms.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Practising good posture and lifting with the legs can lower back strain.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Regular exercise that keeps back muscles strong helps protect the back.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A healthy weight reduces strain on the back.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Quitting smoking is a healthy habit for people with back pain.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Spine problems can limit movement and daily activities.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The slip can cause ongoing pain.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Many people can carry on with normal activities with some limits.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "If the slip is stable, you may be checked every six months or once a year.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Staying active is advised rather than resting in bed.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Recovery after surgery can take several weeks and depends on the operation and your health.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Try not to be afraid that movement will damage your back.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "During a flare-up, rest from the activity that makes the pain worse until it settles.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Get up and change position often if you sit for long periods.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sleeping on your side with a pillow between the knees may be more comfortable.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if lower back pain lasts more than three to four weeks.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if pain in the thighs or buttocks lasts more than three to four weeks.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if it is hard to walk or stand up straight.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if pain, numbness and tingling down one leg lasts more than three or four weeks.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if back pain comes with a high temperature, night sweats or weight loss you did not plan.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if the pain worries you or you are struggling to cope.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Get urgent medical help for back pain if you feel hot, cold, shivery or unwell.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Get urgent medical help for severe sudden back pain or pain that is quickly getting worse.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "See a doctor if sciatica does not improve with home care, gets worse or stops normal activities.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is spondylolisthesis the same as a slipped disc?",
+      "claim": "No, a slipped disc is disc tissue pushing out, while this is a bone slipping forward.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Can I keep playing sport?",
+      "claim": "Many people can, with fewer backward bending moves and core exercises.",
+      "src": [
+        "S4"
+      ]
+    },
+    {
+      "question": "Will I need surgery?",
+      "claim": "Usually only if physiotherapy and other treatments do not control symptoms.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "bed rest and activity",
+      "detail": "S1 advises avoiding some sports and lifting; S4 encourages staying active in your chosen sport while managing symptoms.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "gaps": [
+    "How common spondylolisthesis is"
+  ],
+  "aliases": [
+    "Slipped vertebra"
+  ],
+  "stats": {
+    "claims": 82,
+    "multi_source": 34
+  }
+}

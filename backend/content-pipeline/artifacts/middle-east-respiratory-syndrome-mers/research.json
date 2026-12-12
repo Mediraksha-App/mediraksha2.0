@@ -1,0 +1,688 @@
+{
+ "slug": "middle-east-respiratory-syndrome-mers",
+ "name": "Middle East respiratory syndrome (MERS)",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T05:33:08.550Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Middle East respiratory syndrome (MERS)",
+   "url": "https://www.nhs.uk/conditions/middle-east-respiratory-syndrome-mers/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4223,
+   "content_hash": "376c57cfa2e79b4d",
+   "published": "2024-11-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "WHO fact sheet: MERS-CoV",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16109,
+   "content_hash": "96043705cb3fb898",
+   "published": "2025-12-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "CDC: About MERS",
+   "url": "https://www.cdc.gov/mers/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8284,
+   "content_hash": "c23a5936e198f987",
+   "published": "2026-09-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Wikipedia: MERS",
+   "url": "https://en.wikipedia.org/wiki/MERS",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "ab4c9ee13a25a833",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "MERS is an infection of the airways and lungs caused by a coronavirus called MERS-CoV.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The illness can be very serious even though it is rare.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "MERS was first identified in 2012 in Saudi Arabia, with early cases also linked to Jordan.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most cases have been found in or near the Arabian Peninsula, especially Saudi Arabia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus has also been found in parts of Africa and South Asia.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For most people the chance of catching MERS is very low.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About a third of people reported to have MERS have died, though mild cases may be missed.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cases found outside the Middle East are usually linked to travel from that region.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "MERS belongs to the same virus family as the viruses that cause SARS and COVID-19.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The virus mainly attacks the respiratory system and often leads to pneumonia.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dromedary camels are the main natural host of the virus.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infected camels do not get sick, so only laboratory tests can show they carry it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The virus can be carried in breathing secretions such as saliva or mucus of infected animals or people.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "People usually catch MERS through close contact with infected camels.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eating raw camel products or drinking raw camel milk or urine may pass on the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MERS can spread from person to person through close contact, such as in a household.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Large outbreaks have happened in hospitals and other health care settings.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sustained spread between people in the general community has not been documented.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A large outbreak in South Korea in 2015 started with a traveller returning from the Middle East.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Recent travel in or near the Arabian Peninsula raises the chance of catching MERS.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact with camels, including touching or grooming them, raises the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Close contact with a person who has MERS raises the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Visiting or working in a health care facility in the affected region can raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People over 65 are more likely to have severe MERS.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with weak immune systems are more likely to have severe MERS.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term kidney, lung or heart disease raises the chance of severe illness.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes and some cancers raise the chance of severe illness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure raises the chance of severe illness.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Fever is a main symptom, sometimes with feeling hot, cold or shivery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cough is a common symptom of MERS.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shortness of breath or trouble breathing is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have diarrhoea.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people feel sick or vomit.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Muscle aches and chills can also happen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people with MERS have only mild symptoms or none at all.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start about 5 to 6 days after exposure.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can begin any time from 2 to 14 days after exposure.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe difficulty breathing, such as gasping, choking or being unable to get words out, is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pale, blue or blotchy skin, lips or tongue is an emergency; on darker skin check the palms or soles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, such as not knowing where you are, is an emergency.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "MERS is confirmed with a laboratory PCR test for the virus on samples from the breathing tract.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms look like many other breathing infections, so laboratory testing is needed to tell them apart.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors need to know about recent travel and any contact with camels.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest X-rays in MERS may show changes in both lungs that fit with viral pneumonia.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no specific medicine or antiviral treatment approved for MERS.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Care is supportive, which means easing symptoms and helping the body while it fights the infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with MERS are usually cared for in isolation in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines may be used to lower fever and ease pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people need help with breathing, including a ventilator or intensive care.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Researchers are working on vaccines and treatments for MERS.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no vaccine to prevent MERS.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash your hands often, especially before and after touching camels or other animals.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People at higher risk (over 65, weak immune system, long-term illness including high blood pressure) should avoid contact with camels, raw camel milk, camel urine and undercooked camel meat.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Travellers to affected areas are advised to avoid camel farms, barns and markets and not to ride camels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drink raw or unpasteurised camel milk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not drink camel urine.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eat camel meat only if it has been properly cooked.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not touch or go near sick animals.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hospitals prevent spread with strict infection control when caring for people with suspected MERS.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Pneumonia is a frequent complication of MERS.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Kidney failure can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe illness can cause breathing failure and failure of other organs.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people develop acute respiratory distress syndrome, a severe form of lung failure.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Severe illness and death are more likely in people who already have other health conditions.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Travellers returning from mass gatherings in countries with MERS cases should watch for breathing symptoms for two weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The World Health Organization does not advise travel or trade restrictions because of MERS.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mass gatherings such as Hajj and Umrah are times to check current health advice before travelling.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek urgent medical advice if you think you may have MERS after travel to a risk area or contact with a case.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact a doctor if you are at higher risk and develop fever, cough or breathing symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell the health care team about your recent travel and any contact with camels.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If you become unwell abroad, get medical help straight away without waiting to return home.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is there a vaccine for MERS?",
+   "claim": "No vaccine is available for MERS.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can MERS spread between people?",
+   "claim": "It can spread through close contact, mostly in households and hospitals.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I catch MERS from camel milk?",
+   "claim": "Raw camel milk may carry the virus, while pasteurised or boiled milk is safer.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How soon do symptoms appear?",
+   "claim": "They usually start after 5 or 6 days, within a range of 2 to 14 days.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is MERS the same as COVID-19?",
+   "claim": "No, both are caused by coronaviruses but they are different viruses.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Death rate",
+   "detail": "Sources give slightly different figures, from about 30 to 40 percent of reported cases.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific figures or guidance."
+ ],
+ "aliases": [
+  "MERS-CoV",
+  "camel flu"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 54
+ }
+}

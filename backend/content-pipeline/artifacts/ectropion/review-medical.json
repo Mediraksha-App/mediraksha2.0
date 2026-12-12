@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The line 'If symptoms are severe or sudden, call your local emergency number' adds a threshold the notes do not state.",
+   "fix": "Tie it to being unable to get urgent care, or remove it."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "Saying a sagging lid cannot spread tears as well is an inference from the notes.",
+   "fix": "Soften the wording."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the notes and lists the urgent eye warning signs, with only minor wording points.",
+ "reviewed_at": "2026-12-12T04:11:55.429Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

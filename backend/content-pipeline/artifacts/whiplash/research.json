@@ -1,0 +1,499 @@
+{
+ "slug": "whiplash",
+ "name": "Whiplash",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T06:03:11.008Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Whiplash",
+   "url": "https://www.nhs.uk/conditions/whiplash/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3182,
+   "content_hash": "54f187bbfd1274ed",
+   "published": "19 August 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Neck Injuries and Disorders",
+   "url": "https://medlineplus.gov/neckinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6559,
+   "content_hash": "f89d3532d9706df0",
+   "published": "August 4, 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Whiplash (medicine) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Whiplash_(medicine)",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "b9de337549aa1811",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Neck pain - NHS",
+   "url": "https://www.nhs.uk/conditions/neck-pain/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2577,
+   "content_hash": "e6850f7553e64e1a",
+   "published": "27 April 2023",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Whiplash is a neck injury linked to a sudden jolting movement of the head and neck.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Whiplash is a soft tissue injury that is also known as neck sprain or strain.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Whiplash is a common cause of neck pain after road accidents and falls.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often improves within two to three months, though some people have symptoms for longer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A sudden forceful backward and forward movement can strain the muscles, ligaments and other structures of the neck.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The exact way the injury happens is not fully understood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rear impact can push the body forward while the head lags behind, bending the neck sharply.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Doctors sometimes grade whiplash from no complaints up to injury with a broken or displaced bone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Higher grades include nerve signs such as weakness or loss of feeling.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Traffic accidents are a main cause of whiplash, especially when a car is hit from behind.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A slip or fall can cause whiplash.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sports injuries can cause whiplash.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being hit, kicked or shaken can also cause it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A car head restraint that is badly adjusted leaves the neck less protected in a rear crash.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Neck pain is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The neck may feel stiff and be hard to move.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headaches are common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain can spread to the shoulders and arms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle spasms can occur in the shoulders and arms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms may not start until hours or days after the injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people feel pins and needles in the arms or legs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people become easily distracted or irritable after whiplash.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "After a neck injury, severe pain that continues despite paracetamol or ibuprofen needs urgent medical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a neck injury, tingling or pins and needles on one or both sides of the body needs urgent help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a neck injury, trouble walking or sitting upright needs urgent help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a neck injury, a sudden electric shock feeling in the neck or back, which may spread to the arms and legs, needs urgent help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a neck injury, weakness in the hands, arms or legs needs urgent help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These warning signs can mean nerves in the neck or back are damaged.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks how the injury happened and examines the head and neck.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-rays or other scans may be used to look for broken bones or other injuries.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Simple pain relievers such as paracetamol or ibuprofen can help with pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping up everyday activities helps recovery, even if it hurts a little.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Resting the neck for long periods is not advised.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A soft collar or neck brace is generally not recommended because keeping the neck moving works better.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe stronger pain medicine when needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Physiotherapy may be offered if symptoms do not improve.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gentle repeated neck exercises may be taught and done at home.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Referral to a pain specialist or for psychological support may help if symptoms persist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery is rarely needed for neck injuries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ice, heat or cold packs may be used to ease neck pain.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A well designed and properly adjusted head restraint can lower the chance of neck injury in a rear crash.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Some people have pain and other symptoms that last for many months.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms lasting more than six months are sometimes called whiplash syndrome.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe forces can also injure the brain, spinal cord or neck bones.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Return to normal daily activities as soon as you can.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not drive or cycle if neck problems would make it dangerous.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor should check on you every few weeks while whiplash continues.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A low, firm pillow may help neck comfort.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid holding the neck in one position for long periods.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if whiplash symptoms have not improved after one week.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if pain relievers have not worked.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried about the pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "General neck pain advice, not about injury: see a doctor about neck pain with pins and needles or a cold arm. After a neck injury, pins and needles needs urgent help.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I wear a neck collar after whiplash?",
+   "claim": "Collars are generally not advised because gentle movement aids recovery.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can symptoms start later?",
+   "claim": "Symptoms may appear hours or days after the injury.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does whiplash last?",
+   "claim": "Many improve within two to three months but some take longer.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Neck collar",
+   "detail": "One page lists wearing a cervical collar among possible neck treatments, while others advise against collars for whiplash.",
+   "src": [
+    "S2",
+    "S1"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India-specific information."
+ ],
+ "aliases": [
+  "neck sprain",
+  "neck strain",
+  "whiplash associated disorders"
+ ],
+ "stats": {
+  "claims": 53,
+  "multi_source": 28
+ }
+}

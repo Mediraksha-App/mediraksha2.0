@@ -1,0 +1,750 @@
+{
+ "slug": "vascular-dementia",
+ "name": "Vascular Dementia",
+ "category": "neurological",
+ "researched_at": "2026-12-12T06:07:37.321Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Dementia (vascular), see Vascular dementia",
+   "url": "https://www.nhs.uk/conditions/vascular-dementia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-06-07T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 16843,
+   "content_hash": "80cde70bdaa49cbd",
+   "published": "2023-06-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt2\"&gt;Dementia&lt;/span&gt;",
+   "url": "https://medlineplus.gov/dementia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2025-03-18T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 13683,
+   "content_hash": "e42146294b1e5bf3",
+   "published": "2025-03-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "NHLBI: Vascular dementia",
+   "url": "https://www.nhlbi.nih.gov/health/vascular-dementia",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": "2022-09-27T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 6498,
+   "content_hash": "0be07bf0d3486ab8",
+   "published": "2022-09-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Signs and symptoms of stroke",
+   "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5371,
+   "content_hash": "82de026ae98488e6",
+   "published": "2026-05-19",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S5",
+   "title": "Symptoms of a stroke",
+   "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2093,
+   "content_hash": "e97c470d1c1d832a",
+   "published": "2024-09-12",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Dementia is a loss of mental abilities serious enough to affect daily life.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dementia is not a normal part of growing older.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vascular dementia is a common type of dementia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is rare before the age of 65.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It tends to worsen over time, though it can sometimes be slowed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It often occurs together with Alzheimer's disease or another dementia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Reduced blood flow leaves brain cells short of oxygen and damages them.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damage to blood vessels in the brain underlies the condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Narrowing or hardening of arteries in the brain can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Small vessel disease is narrowing of tiny vessels deep in the brain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Post-stroke dementia follows a single stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Multi-infarct dementia follows many small strokes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mixed dementia is vascular dementia together with Alzheimer's disease.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A stroke can cause vascular dementia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated mini strokes (transient ischaemic attacks) cause widespread small damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High blood pressure and other vascular diseases contribute.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Problems in the heart's chambers are being studied as another cause.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "High blood pressure raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Atrial fibrillation, an irregular heartbeat, raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being overweight, inactivity and a poor diet raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Older age raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People of South Asian, African or Caribbean background have a higher risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms may start suddenly or gradually.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Thinking becomes slower.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Planning and understanding become harder.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Concentration and attention problems occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mood, behaviour or personality can change.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Memory and language problems can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People may get lost or feel confused.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Finding words may be difficult.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Walking and balance may become difficult, with frequent falls.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of bladder control may occur later.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Everyday tasks such as paying bills or preparing meals become hard.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "One side of the face may droop and smiling may be hard.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Sudden weakness or numbness of an arm, leg or the face, especially on one side of the body, is a stroke sign.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Sudden trouble speaking, slurred speech or trouble understanding speech is a stroke sign.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Sudden confusion is a stroke sign.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Sudden trouble seeing, blurred vision or loss of sight in one or both eyes is a stroke sign.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Sudden dizziness, loss of balance or coordination, trouble walking or falling is a stroke sign.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A sudden severe headache with no known cause is a stroke sign.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Feeling or being sick can be a sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Memory loss can be a sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Call emergency services right away if anyone has any stroke sign.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Get medical help straight away even if stroke symptoms stop after a short time.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Call emergency services if stroke signs occurred in the last 24 hours, even if they have stopped.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Do not drive to hospital yourself or be driven; call an ambulance.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Note the time the symptoms first appeared.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "No single test can diagnose vascular dementia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor asks about symptoms and medical history.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Memory and thinking tests are used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain scans look for changes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A relative or friend may be asked about daily habits.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diagnosis can take time and it can be hard to tell it apart from Alzheimer's disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to a memory clinic or specialist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure and existing damage cannot be reversed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treating the underlying causes may slow the condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A balanced, heart-healthy diet is advised.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular physical activity is advised.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aiming for a healthy weight is advised.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stopping smoking is advised.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limiting alcohol is advised.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines may treat high blood pressure, high cholesterol, diabetes or prevent blood clots.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea may need treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Occupational therapy helps with everyday tasks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speech and language therapy helps communication.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Physiotherapy helps with movement.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Psychological therapies, memory activities and music may help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines for severe aggression or distress are used only sometimes, when there is a risk of harm, with specialist involvement.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no proven way to prevent dementia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healthy living and treating health conditions may lower the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Falls can become frequent.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The condition can shorten life, but this varies and many live with it for years.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Decline may happen in sudden steps with stable periods between.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Help at home is usually needed over time and some need nursing home care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A care plan identifies where help is needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Removing trip hazards, good lighting and grab bars or handrails help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Social contact and leisure activities help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Planning early for future care and legal decisions is useful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Carers can use support and breaks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about early signs of dementia, especially if over 65.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Encourage someone you are worried about to see a doctor and offer to go along.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell a doctor right away if you think you have had a mini stroke, even though it passed.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "People of South Asian background have a higher risk of vascular dementia.",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Is dementia a normal part of ageing?",
+   "claim": "No, it is a serious disorder.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can vascular dementia be cured?",
+   "claim": "No, but treating causes may slow it.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "What if stroke signs go away?",
+   "claim": "Get medical help straight away anyway.",
+   "src": [
+    "S4",
+    "S5"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Alzheimer's memory medicines",
+   "detail": "One page says they are not used to treat vascular dementia alone; another says studies suggest they might help in early cases.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [],
+ "aliases": [
+  "vascular cognitive impairment"
+ ],
+ "stats": {
+  "claims": 88,
+  "multi_source": 53
+ }
+}

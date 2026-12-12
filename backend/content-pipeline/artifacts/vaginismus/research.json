@@ -1,0 +1,573 @@
+{
+ "slug": "vaginismus",
+ "name": "Vaginismus",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T06:03:26.471Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Vaginismus",
+   "url": "https://www.nhs.uk/conditions/vaginismus/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3833,
+   "content_hash": "c675ea87b8d7832d",
+   "published": "13 May 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Sexual Problems in Women",
+   "url": "https://medlineplus.gov/sexualproblemsinwomen.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5806,
+   "content_hash": "98d8662b19f57513",
+   "published": "March 25, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Tackling pain and difficulty with penetrative sex",
+   "url": "https://www.gmmh.nhs.uk/tackling-pain-and-difficulty-with-penetrative-sex-guide/",
+   "org": "NHS (UK National Health Service)",
+   "host": "gmmh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "6c4a6db7bfd7ea9c",
+   "published": "07/01/2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Female genital pain",
+   "url": "https://dynamichealth.nhs.uk/help-and-advice/pelvic-health/female-genital-pain/",
+   "org": "NHS (UK National Health Service)",
+   "host": "dynamichealth.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16537,
+   "content_hash": "4ed1d3b61775cafa",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Vaginismus is when the muscles of the vagina tighten suddenly as something is about to go in.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The tightening happens on its own and cannot be controlled.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be painful and upsetting.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vaginismus can be treated.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anyone with a vagina can have it, at any stage of life.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is more common from the late teens to the early 30s.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sexual problems, including painful sex, are common in women from time to time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medical classification now groups vaginismus and painful sex together as genito-pelvic pain or penetration disorder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many women feel alone with this problem, but they are not.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The pelvic floor muscles around the vagina tense up during attempts at penetration.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When something hurts, the muscles around the area tighten to protect it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The brain remembers pain and may tighten the muscles to guard against it next time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain leads to fear, and fear and stress can make pain easier to trigger, so a cycle forms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The pain is real and is not simply imagined.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The pelvic floor muscles support the bladder and bowel, so overactive muscles can also cause bladder or bowel problems.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "It may be present from the first attempt at sex, or start after a time of pain-free sex.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is not always clear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anxiety or fear about sex can contribute.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A past painful sexual experience can contribute.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sexual assault, abuse or trauma can contribute.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An unpleasant medical examination can contribute.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A difficult childbirth can contribute.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Believing that sex is shameful or wrong can contribute.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A painful condition such as thrush or another infection can contribute.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low hormone levels after childbirth or lack of arousal can lead to pain that starts the cycle.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stress, depression and relationship worries can affect sexual wellbeing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not caused by poor hygiene and it is not catching.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [],
+  "symptoms": [
+   {
+    "claim": "The main symptom is the vaginal muscles tightening when you try to put something inside.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause burning or stinging pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can happen when using a tampon.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can happen during sex with a penis, finger or sex toy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can happen during cervical screening or another internal examination.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fear of penetration can set it off even before anything goes in.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It does not necessarily stop you from getting aroused or enjoying other sexual contact.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about your symptoms and may ask to examine the vagina.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You can ask for a female doctor and bring someone you trust.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You can talk beforehand about how to make the examination comfortable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The examination helps rule out other causes, such as infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other causes of pain during sex include thrush, sexually transmitted infections, menopause and endometriosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin conditions, vaginal dryness, injury and other pelvic problems can also cause painful sex.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "You may be referred to a specialist such as a sex therapist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment helps you manage feelings about penetration and get used to it gradually.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Psychosexual therapy is a talking therapy that looks at feelings about your body and sex.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Relaxation, breathing, mindfulness and gentle touch help the muscles let go.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pelvic floor exercises, tightening and then releasing, help you gain control of the muscles.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vaginal trainers, smooth tampon-shaped tools in growing sizes, help you get used to insertion.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "You usually start under a specialist's guidance and then practise at home.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use plenty of lubricant when working with trainers or having sex.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Go at your own pace and move up a size only when comfortable.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A physiotherapist can help with the pelvic floor muscles.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A numbing ointment is sometimes used to reduce discomfort.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sensate focus exercises can help you relax during sex.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people with genital pain conditions respond well to a combination of treatments over time.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoid perfumed soaps, bubble baths and wipes around the genitals to reduce irritation.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loose clothing and cotton underwear may be less irritating.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The problem can cause significant distress.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painful sex can affect your emotions and relationship.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "You can involve your partner in treatment if you wish.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Talk openly with your partner and find what is comfortable for both of you.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Intimacy does not have to include penetration.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Different positions, supportive cushions and breaks may help with comfort.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular breathing and relaxation practice can ease tension.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor or sexual health clinic if you think you have vaginismus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek care if sexual problems last more than a few months or upset you or your partner.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can vaginismus be treated?",
+   "claim": "Yes, treatment such as therapy, relaxation, pelvic floor exercises and vaginal trainers can help.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is it my fault or am I doing it on purpose?",
+   "claim": "No, the muscles tighten on their own.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it start after years of comfortable sex?",
+   "claim": "Yes, it can begin even after a period of pain-free sex.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will I need an internal examination?",
+   "claim": "A doctor may ask to look, and you can discuss how to make it comfortable or ask for a female doctor.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives emergency warning signs.",
+  "No India-specific information.",
+  "How vaginismus affects pregnancy is not covered."
+ ],
+ "aliases": [
+  "genito-pelvic pain/penetration disorder"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 39
+ }
+}

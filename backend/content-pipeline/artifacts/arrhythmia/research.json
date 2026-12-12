@@ -1,0 +1,521 @@
+{
+ "slug": "arrhythmia",
+ "name": "Arrhythmia",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T04:22:02.744Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Arrhythmia, see Heart rhythm problems (arrhythmia)",
+   "url": "https://www.nhs.uk/conditions/arrhythmia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3370,
+   "content_hash": "e93085b6be7c42fa",
+   "published": "2024-10-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;Arrhythmia&lt;/span&gt;",
+   "url": "https://medlineplus.gov/arrhythmia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13075,
+   "content_hash": "0451db01c8c6aa8d",
+   "published": "2025-06-19",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "An arrhythmia is a problem where the heart beats too fast, too slow or unevenly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some arrhythmias are harmless and others can be serious.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A heart rate that rises with exercise and falls during sleep is an example of a harmless change.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A frequent uneven rhythm may mean the heart is not pumping enough blood around the body.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The heartbeat is controlled by electrical signals, and a fault or change in them causes arrhythmia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A heart beating faster than normal is called tachycardia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A heart beating slower than normal is called bradycardia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rhythm can be irregular, so that the pattern of beats keeps changing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A beat that comes too early is called a premature or extra beat and may feel like a skipped beat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Arrhythmias can affect the upper or the lower chambers of the heart.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Atrial fibrillation is a heart rhythm condition that makes the beat irregular and often fast.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Atrial fibrillation is the most common type of arrhythmia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Supraventricular tachycardia is another heart rhythm condition.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Heart disease, including a past heart attack, can cause an arrhythmia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High blood pressure and heart valve disease can cause heart rhythm problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wolff-Parkinson-White syndrome can cause heart rhythm problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart defects present from birth can affect heart rhythm.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause an abnormal heartbeat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking can affect heart rhythm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Recreational or illegal drugs can cause an abnormal heartbeat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Viruses, caffeine and alcohol can also cause an abnormal heartbeat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stress can affect heart rhythm.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having arrhythmia in the family raises the risk of some types.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Older age raises the risk of some types of arrhythmia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lung disease, kidney disease, obesity and sleep apnoea can raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Recent surgery on the heart, lungs or throat can raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In people with risk factors, strong emotional stress, raised blood pressure or extra strain on the heart may trigger an episode.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The heartbeat may feel very fast or very slow.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The heart may feel as if it is pounding, fluttering or missing beats.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chest pain or discomfort can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling short of breath can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dizziness, light-headedness or fainting can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tiredness or weakness can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sweating can be a symptom.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sensation of the heart racing or fluttering may last from a few seconds to a few minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have no noticeable symptoms, and the problem is found at a routine check-up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having these symptoms does not always mean there is a heart rhythm problem.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Palpitations happening now together with chest pain or breathlessness need emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Palpitations with dizziness, fainting or feeling about to faint need emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anyone who thinks they are having a heart attack should get emergency help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person with these warning signs should not drive themselves to hospital and should take their medicines with them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest pain or shortness of breath needs emergency medical care, even if there are no palpitations.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An electrocardiogram (ECG) records the electrical activity of the heart and is the most common test for arrhythmia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may ask about symptoms, medical history and lifestyle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may examine the person, including checking the heartbeat and pulse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests and other heart tests may be ordered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor may check the legs or feet for swelling and look for conditions such as thyroid disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of arrhythmia and what is causing it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people need no treatment or only regular check-ups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines, for example beta blockers, can be used to control heart rate and rhythm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pacemaker is a small device placed under the skin that helps monitor and correct the rhythm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An implantable cardioverter-defibrillator is another device that may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ablation uses heat or cold on the small area of the heart causing the faulty rhythm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cardioversion uses electrical signals to reset the heart rhythm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery is sometimes used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Conditions that are causing the arrhythmia may also need treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may advise avoiding activities that trigger the arrhythmia.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A heart-healthy lifestyle may help prevent arrhythmia and keep it under control.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating health conditions that can cause arrhythmia may help prevent it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment, arrhythmia can damage the heart, brain and other organs and may be life-threatening.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Some people only need regular check-ups over time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment together with a heart-healthy lifestyle can help control arrhythmia.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you may have a heart rhythm problem.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if palpitations keep returning or are getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If warning symptoms have now stopped, ask for an urgent doctor's appointment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is every arrhythmia dangerous?",
+   "claim": "No, some are harmless while others can be serious.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I have an arrhythmia without feeling anything?",
+   "claim": "Yes, some people have no symptoms and it is found at a check-up.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Which test is used most often?",
+   "claim": "An electrocardiogram is the most common test.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Does everyone need treatment?",
+   "claim": "No, many people need none or only check-ups.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes exercise, driving or travel advice for daily life.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "irregular heartbeat",
+  "heart rhythm problems"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 21
+ }
+}

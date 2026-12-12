@@ -1,0 +1,682 @@
+{
+ "slug": "urinary-incontinence",
+ "name": "Urinary Incontinence",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-12T03:57:42.242Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Incontinence (urinary), see Urinary incontinence",
+   "url": "https://www.nhs.uk/conditions/urinary-incontinence/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "a08dcb4193f8f08a",
+   "published": "2023-06-15",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Urinary Incontinence",
+   "url": "https://medlineplus.gov/urinaryincontinence.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14457,
+   "content_hash": "45621cf3bcc1a5b6",
+   "published": "2024-01-09",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Urinary incontinence means leaking urine without meaning to, because bladder control is lost.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a common problem.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Its effect ranges from a small nuisance to something that strongly affects daily life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Proper treatment can improve it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Incontinence happens when the normal process of storing and passing urine is disrupted.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weak or damaged pelvic floor muscles can leave the urethra unable to stay closed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The detrusor muscles in the bladder wall can contract too often and create a sudden urge to pass urine, often called an overactive bladder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A bladder that does not empty fully can become too full and then leak.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Stress incontinence is leaking when pressure is put on the bladder, such as when coughing, sneezing, laughing, lifting or exercising.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urge incontinence is leaking with a sudden strong need to pass urine before reaching a toilet.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Overflow incontinence is leaking because the bladder cannot empty completely.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mixed incontinence is a combination, usually of stress and urge incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Total incontinence is when the bladder cannot store urine, causing constant or frequent leaking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Functional incontinence is when a physical or mental difficulty stops a person getting to the toilet in time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Transient incontinence is short-term leakage from a temporary cause such as an infection or a new medicine, and it goes away once the cause is removed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bedwetting is leakage during sleep, most common in children but possible in adults.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Some causes are short-term and others are long-lasting.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Childbirth, especially vaginal birth, can damage the muscles that control urine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery near the bladder, such as removal of the womb or prostate, can damage these muscles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Neurological conditions such as multiple sclerosis, spinal cord injury or Parkinson's disease can cause incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A urinary tract infection can cause urge incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Caffeine and alcohol can cause or worsen leaking.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An enlarged prostate can block the bladder and lead to leaking.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bladder or kidney stones are among possible causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tumours can be a cause of bladder symptoms or incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Constipation can contribute to incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking too little can make urine concentrated and irritate the bladder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A bladder problem present from birth can cause incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fistula, a small abnormal channel between the bladder and a nearby area, can cause total incontinence.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines that may disrupt bladder control include certain blood pressure medicines, water tablets, some antidepressants, hormone therapy and sedatives.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older age raises the risk, but incontinence is not an unavoidable part of ageing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The risk goes up as people get older.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnancy and childbirth raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Obesity raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history can raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women are at higher risk, especially after pregnancy, childbirth or menopause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Men with prostate problems are at higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes and long-lasting constipation raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other lower urinary tract symptoms make incontinence more likely.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is passing urine unintentionally.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In stress incontinence the leak is usually small but can be larger if the bladder is very full.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with urge incontinence may have only seconds between the urge and the leak.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A change of position or the sound of running water may trigger an urge.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Overactive bladder can cause very frequent urination, including several times at night.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Overflow incontinence may cause frequent small trickles and a feeling that the bladder is never empty.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lower urinary tract symptoms include a slow stream, straining, stop-start flow and dribbling afterwards.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and medical history.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A bladder diary records how much you drink, how often you pass urine and when leaks happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A physical exam may include a pelvic exam for women or a rectal exam to check the prostate.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urine tests can check for infection or blood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests of bladder function, called urodynamic tests, measure pressure and urine flow.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A scan may measure how much urine stays in the bladder after urinating.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A cystoscopy uses a thin camera tube to look inside the bladder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Imaging tests may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type, cause and severity of incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes and self-care are usually tried first.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutting down on caffeine and alcohol can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking the right amount of fluid, neither too much nor too little, can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Losing excess weight can help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pelvic floor muscle exercises, also called Kegel exercises, strengthen the muscles that hold in urine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bladder training gradually lengthens the time between toilet visits.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A specialist can check whether you are squeezing the right muscles and plan an exercise programme.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Electrical stimulation may be used to help the muscles or nerves that control the bladder.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Biofeedback can show how well exercises are being done, though evidence of extra benefit is limited.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Small weighted vaginal cones may help some women train pelvic floor muscles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines may be offered if other measures do not work well enough.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antimuscarinic medicines may help urge incontinence and can cause dry mouth, constipation and blurred vision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other medicines that relax the bladder muscle may be offered for urge incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery, such as a sling procedure that supports the bladder or urethra, may be considered.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A catheter, a thin tube that drains urine, may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A device placed in the vagina can press on the urethra to reduce leaks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An implanted or electrical nerve stimulation device may be used to control bladder reflexes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bulking agents injected around the bladder opening can reduce leaking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A medicine should not be stopped without a doctor's advice, even if it may be causing leaks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Incontinence cannot always be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight may lower the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pelvic floor exercises may help prevent incontinence, including during pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cutting down on alcohol may lower the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding constipation and not smoking can help reduce leaks.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Incontinence can greatly affect daily life.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Absorbent pads or pants and handheld urinals can help manage leaks while waiting for treatment to work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Incontinence products manage leaks but do not treat the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you wake often at night to pass urine, drinking less before bed may help while still drinking enough in the day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being physically active is part of self-care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have any type of urinary incontinence.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no need to feel embarrassed, as doctors see this problem often.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child who still wets the bed often at age five or older may have a bladder control problem.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is incontinence just a normal part of getting older?",
+   "claim": "It becomes more common with age but is not unavoidable.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Do pelvic floor exercises work?",
+   "claim": "Strengthening pelvic floor muscles helps them hold urine better.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I drink less water?",
+   "claim": "Both too much and too little fluid can make bladder problems worse.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Emergency warning signs are not covered by the supplied pages",
+  "No India-specific information"
+ ],
+ "aliases": [
+  "bladder control problems",
+  "loss of bladder control"
+ ],
+ "stats": {
+  "claims": 89,
+  "multi_source": 45
+ }
+}

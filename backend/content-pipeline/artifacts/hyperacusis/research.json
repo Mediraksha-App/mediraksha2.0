@@ -1,0 +1,585 @@
+{
+ "slug": "hyperacusis",
+ "name": "Hyperacusis",
+ "category": "ent",
+ "researched_at": "2026-12-12T03:58:15.666Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hyperacusis, see Noise sensitivity (hyperacusis)",
+   "url": "https://www.nhs.uk/conditions/hyperacusis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3186,
+   "content_hash": "14d02995800a9e38",
+   "published": "2026-05-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hyperacusis (sound sensitivity) - The Rotherham NHS Foundation Trust",
+   "url": "https://www.therotherhamft.nhs.uk/patients-and-visitors/patient-information/hyperacusis-sound-sensitivity",
+   "org": "NHS (UK National Health Service)",
+   "host": "therotherhamft.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11325,
+   "content_hash": "24051af388c66a20",
+   "published": "2026-01-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Adult hyperacusis and sound sensitivity - Worcestershire Acute Hospitals NHS Trust",
+   "url": "https://www.worcsacute.nhs.uk/leaflets/adult-hyperacusis-and-sound-sensitivity/",
+   "org": "NHS (UK National Health Service)",
+   "host": "worcsacute.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 27543,
+   "content_hash": "37be39531adea84f",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Sound sensitivity in children - Hull University Teaching Hospitals NHS Trust",
+   "url": "https://www.hey.nhs.uk/patient-leaflet/sound-sensitivity-in-children/",
+   "org": "NHS (UK National Health Service)",
+   "host": "hey.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6241,
+   "content_hash": "ad75f59be5c4f20b",
+   "published": "2026-08-31",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hyperacusis means ordinary sounds feel far louder to a person than they ought to.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The loudness can sometimes cause pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "For some people it is a small nuisance, while for others it affects life greatly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people withdraw from social life or daily activities because of it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect people of any age.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "About 2 in every 100 adults are estimated to have it to some degree.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The hearing pathways in the brain usually become more sensitive than normal.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The brain's emotional centre can become overactive and let more sound signals through.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Worry about sounds can sharpen attention to them, which creates more worry in a repeating cycle.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stress or anxiety triggers the body's fight or flight response, which makes hearing more sensitive.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mood, tiredness, illness and stress can make sounds seem louder and more troubling.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding sound altogether can make the hearing system even more sensitive.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Misophonia is a strong dislike or angry reaction to particular sounds such as chewing.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Phonophobia is when certain sounds cause fear or anxiety.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recruitment is when the ears struggle to adjust between quiet and loud sounds.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recruitment is linked with hearing loss.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Often the cause cannot be identified.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can start after exposure to a sudden or loud noise, such as fireworks.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It may begin around a stressful life event.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can follow an infection or heavy cold that changes hearing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can occur along with tinnitus, which is hearing noise that has no outside source.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be linked with a head injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be linked with Meniere's disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be linked with Bell's palsy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be linked with Lyme disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be linked with migraine.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be linked with Williams syndrome.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be linked with autism.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some ear surgery, hearing loss and jaw joint problems are listed as possible causes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children are often more sensitive to loud noise than adults and usually improve with age.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children who have had glue ear may become sensitive to sound.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is very common in autistic people and people with other sensory conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is common in people with tinnitus, though each can occur without the other.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Everyday sounds such as a vacuum cleaner or car engine can feel too loud.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Jingling coins or someone chewing can be troubling sounds.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect one ear or both ears.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can appear suddenly or build up over time.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people find it hard to concentrate, or feel tense or angry, when they hear certain sounds.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sensitive child may cry, become upset or cover their ears.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sensitive child may try to leave or avoid noisy places.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor may refer the person to a hearing specialist for further tests.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A hearing specialist can work out whether a person has tinnitus, hyperacusis or both.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treating an underlying condition may help the sound sensitivity.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sound therapy helps the person get used to everyday sounds again.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sound therapy may use ear level devices or a speaker playing gentle background noise.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sound therapy is not meant to drown out troubling sounds but to shift focus away from them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cognitive behavioural therapy can change unhelpful thinking about sounds and reduce anxiety.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone who finds therapy sounds painful or uncomfortably loud should stop and ask a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Explanation and reassurance often help people manage it on their own.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Counselling with a specialist clinician can be offered.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Ear protection should be kept for potentially damaging or very loud noise.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Fear of sound can lead to isolation, which can make the problem worse.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Wearing earplugs or ear muffs all the time can increase sensitivity to noise.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Completely avoiding noise is not advised.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Relaxation and slow breathing exercises can help lower the reaction to sounds.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mindfulness may help a person notice how they react to stress and sound.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Distraction, such as holding a small object or looking at an image, can lessen the impact of a sound.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sounds can be reintroduced slowly and gently in a controlled way.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parents can reassure a child that the sound is not dangerous.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gentle background sound at home helps make sudden noises less startling for a child.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Letting a child switch noisy appliances on themselves may help them cope.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Warning a child before a loud sound begins can help.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if everyday noises feel too loud or painful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek advice again if symptoms get worse or cause concern.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I wear earplugs all day?",
+   "claim": "No, constant ear protection can make sensitivity worse.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is hyperacusis the same as tinnitus?",
+   "claim": "No, but they often occur together.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do children grow out of it?",
+   "claim": "Sound sensitivity in children often improves with age.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "urgent emergency warning signs",
+  "India-specific information",
+  "formal diagnostic tests",
+  "medicines"
+ ],
+ "aliases": [
+  "noise sensitivity",
+  "sound sensitivity"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 46
+ }
+}

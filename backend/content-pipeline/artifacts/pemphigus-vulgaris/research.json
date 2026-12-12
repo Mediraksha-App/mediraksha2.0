@@ -1,0 +1,673 @@
+{
+ "slug": "pemphigus-vulgaris",
+ "name": "Pemphigus vulgaris",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:41:35.742Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Pemphigus vulgaris",
+   "url": "https://www.nhs.uk/conditions/pemphigus-vulgaris/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5253,
+   "content_hash": "0535cab76d26fb1f",
+   "published": "2026-03-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;&lt;span class=\"qt2\"&gt;Pemphigus&lt;/span&gt;&lt;/span&gt;",
+   "url": "https://medlineplus.gov/pemphigus.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8678,
+   "content_hash": "0c2c8868f1ddec01",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Pemphigus",
+   "url": "https://www.niams.nih.gov/health-topics/pemphigus",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8791,
+   "content_hash": "1fee90101797c064",
+   "published": "2024-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Pemphigus vulgaris",
+   "url": "https://www.pcds.org.uk/clinical-guidance/pemphigus-vulgaris",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15668,
+   "content_hash": "3e89b8a7b8969875",
+   "published": null,
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Pemphigus vulgaris is a rare disease in which blisters form on the skin and moist linings of the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a long-term condition that can be very serious, but treatment can help control it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pemphigus vulgaris is the most common type of pemphigus in the United States.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also the most common type of pemphigus worldwide.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It accounts for about 70% of pemphigus cases worldwide.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no cure, but treatment can control it in many cases.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It is an autoimmune disease in which the immune system attacks healthy skin and lining cells by mistake.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibodies target proteins called desmogleins that hold skin cells together.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When these links break, cells separate and fluid collects, forming blisters.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The blisters form in a deep part of the outer skin layer.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Pemphigus vegetans is a form of pemphigus vulgaris with thick or raised sores mainly in skin folds.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vegetans sores mainly form in the groin, under the arms or on the scalp.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pemphigus foliaceus is a different, separate type that affects only the skin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other rare forms include IgA pemphigus, paraneoplastic pemphigus and drug-induced pemphigus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Paraneoplastic pemphigus is linked with tumours and can also harm the lungs.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact reason the immune system attacks is not clear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It does not spread from person to person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not considered a condition passed directly from parents to children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Both genes and things in the environment are thought to play a part.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In rare cases certain medicines can trigger pemphigus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely a tumour can trigger it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines linked to it include some antibiotics, some blood pressure medicines and medicines with a thiol group.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It most often starts between about 50 and 60 years of age.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect any age, though it is uncommon in children.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is slightly more common in women than in men.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People of Jewish, Indian, southeast European or Middle Eastern descent have a higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Certain gene variants raise the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more common in people who have other autoimmune conditions such as myasthenia gravis or lupus.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Painful blisters and sores in the mouth are very common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blisters often start in the mouth and may later appear on the skin.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin blisters usually appear a few months after the mouth is affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The blisters are fragile, burst easily and leave raw, sore patches.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Burst blisters may crust over.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The nose, throat, eyes and genitals can also be affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The anus or food pipe can also be affected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mouth and throat sores can make swallowing painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin blisters often affect the scalp, face, armpits, groin and pressure points.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blisters can join into large raw areas that ooze fluid and can become infected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin may be so fragile that the top layer comes away with gentle finger pressure.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nails can be affected.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sores usually heal without scarring.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical help if blisters or sore patches are very painful or feel hot.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if yellow or green pus comes from blisters or sore patches.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infected sores can lead to life-threatening problems such as sepsis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A skin specialist called a dermatologist diagnoses and treats it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A skin biopsy, a small sample of skin, is examined in a laboratory.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests can look for the antibodies that cause pemphigus.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The doctor reviews your medical history and medicines and rules out other blistering conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor may gently rub the skin to see if the top layer comes off easily.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can look like more common conditions such as impetigo or hand, foot and mouth disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Two biopsy samples are usually taken, one from a blister and one from the skin next to it.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Corticosteroid medicines are a main treatment, taken by mouth and sometimes also applied to the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other medicines that calm the immune system may be added, such as azathioprine.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A biologic medicine such as rituximab, given into a vein, targets the immune cells involved.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines to prevent or treat infections may also be needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blisters usually take a few weeks to heal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people need medicine for years to keep the disease under control.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment may be stopped if the disease stays inactive and restarted if it flares.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with many sores may need care in hospital.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping sore areas clean and caring for wounds lowers the risk of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no known way to prevent pemphigus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If a medicine triggered it, stopping that medicine may help, but only after talking to a doctor.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Open sores can become infected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain when eating and drinking can cause weight loss and poor nutrition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Painful gums can make tooth care hard and lead to tooth decay and gum disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genital or anal sores can make sex, urinating or passing stool painful.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "See a dentist for regular check-ups.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid foods that irritate mouth sores, such as spicy, acidic or hard foods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Use a soft toothbrush and a mint-free toothpaste.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antiseptic or numbing mouthwash may help, and alcohol-based mouthwashes are best avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid activities that can injure the skin, such as contact sports, when blisters are active.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Washing with a mild soap may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Counselling and support groups can help you cope.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Disease activity generally lessens with time, and most relapses happen in the first two years.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if blisters or sores in the mouth or on the skin do not go away.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if blisters keep coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with suspected pemphigus vulgaris should be referred to a skin specialist, and urgently in clinical guidance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "People of Indian descent have a higher risk of pemphigus vulgaris.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it contagious?",
+   "claim": "No, it cannot be passed from one person to another.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "There is no cure, but treatment can control it.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Why are my mouth sores first?",
+   "claim": "Blisters often start in the mouth before appearing on the skin.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How long is treatment?",
+   "claim": "Many people need medicine for years.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [],
+ "aliases": [
+  "Pemphigus"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 51
+ }
+}

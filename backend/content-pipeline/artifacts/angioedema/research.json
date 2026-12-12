@@ -1,0 +1,656 @@
+{
+ "slug": "angioedema",
+ "name": "Angioedema",
+ "category": "skin",
+ "researched_at": "2026-12-12T04:20:04.257Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Angioedema",
+   "url": "https://www.nhs.uk/conditions/angioedema/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4275,
+   "content_hash": "34063b42f87d7784",
+   "published": "25 August 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hives",
+   "url": "https://medlineplus.gov/hives.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5066,
+   "content_hash": "25807992ad31b382",
+   "published": "6 August 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Angioedema - PCDS",
+   "url": "https://www.pcds.org.uk/clinical-guidance/angioedema",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13893,
+   "content_hash": "c3b1970e3911b105",
+   "published": "Dec 21, 2025",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Angioedema - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Angioedema",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "6e2b24989f0d81e1",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Angioedema is a sudden swelling in the deeper layers of the skin or in the moist linings of the body.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The face, lips, tongue, eyelids, hands, feet and genitals are common places for the swelling.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling in the throat or voice box can block breathing and threaten life.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Angioedema often occurs together with hives.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hives are red, sometimes itchy bumps on the skin.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Doctors divide the swelling by the body chemical driving it, which is usually histamine or bradykinin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In allergic reactions the body releases chemicals that make the skin swell.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Histamine related swelling comes from an allergic reaction to things such as insect bites, foods or medicines.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bradykinin widens blood vessels and lets fluid leak into the tissues.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling usually builds over minutes to hours.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Allergic angioedema is caused by a reaction to certain foods, medicines or other substances.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A non-allergic form can be caused by blood pressure medicines called ACE inhibitors.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Idiopathic angioedema is the name used when no cause can be found.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hereditary angioedema is a rare form that usually runs in families.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acquired angioedema is an uncommon form linked to other illnesses, especially lymphoma.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acquired angioedema can also occur with connective tissue diseases such as lupus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hereditary angioedema is usually linked to low levels or poor working of a blood protein called C1 inhibitor.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Foods and medicines can trigger an allergic attack.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Insect venom or contact allergy can also cause histamine related swelling.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "ACE inhibitors are a well known medicine cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling from ACE inhibitors can appear even after years of taking the medicine without problems.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling from ACE inhibitors often starts within the first few months of treatment, though it can start much later.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hereditary forms are caused by gene changes, and one affected parent can pass the change on.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In hereditary angioedema, minor injury, dental work, infection, surgery or stress can set off an attack.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections and stress can also cause hives.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of the condition raises the chance of the hereditary form.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with other allergies are more likely to get hives.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Older age, female sex and also taking anti-inflammatory painkillers raise the risk of swelling from ACE inhibitors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Black African patients tend to have the most serious reactions to ACE inhibitors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aspirin or ibuprofen may make an attack more likely in some people.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A part of the body suddenly swells up.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling in the bowel can cause tummy pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bowel swelling can look like an emergency such as appendicitis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The swollen area may feel painful, burning or slightly numb.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A raised itchy rash is usual when the cause is an allergy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hereditary angioedema usually comes without hives or itching.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hereditary attacks can bring severe tummy pain with vomiting, weakness or watery diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people with the hereditary form have warning feelings such as tiredness or muscle aches before swelling starts.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden swelling of the lips, mouth, tongue or throat needs emergency help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Struggling to breathe, wheezing, choking or noisy breathing is an emergency.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tight throat or difficulty swallowing is an emergency sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blue, grey or pale skin, sudden confusion, drowsiness, dizziness or fainting are emergency signs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child who is limp, floppy or not responding normally needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital during such an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe throat swelling may need a breathing tube to keep the airway open.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A severe allergic reaction called anaphylaxis needs immediate hospital treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors diagnose angioedema mainly from how it looks and the person's history.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests of complement proteins help check for the hereditary and acquired forms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The hereditary form is suspected when swelling does not improve with antihistamines and steroids.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In angioedema without hives, a new onset in adult life after about age 40, in someone with no history of ACE inhibitor use, raises suspicion of the acquired form.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In angioedema without hives, onset before about age 20, or in childhood or the teenage years, suggests the hereditary form.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The hereditary form often goes unrecognised for a long time because it looks like allergy or colic.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A specialist in allergy or immunity may be needed for testing.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Mild swelling in a small area may not need any treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe swelling, or swelling of the lips, tongue or throat, needs emergency hospital care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antihistamine medicines treat histamine related swelling.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroid medicines may be used for histamine related swelling.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Adrenaline is used for severe allergic reactions.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antihistamines and steroids usually do not work for bradykinin related swelling.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If a medicine is causing the swelling, a doctor will usually stop it or change it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Attacks of hereditary angioedema can be treated with C1 inhibitor concentrate, icatibant or ecallantide.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with hereditary angioedema may need regular medicine to prevent attacks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with severe symptoms such as breathing or circulation problems need specific advice on how and when to use an adrenaline auto-injector.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People taking an ACE inhibitor who develop angioedema must have the medicine stopped and replaced with an alternative.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hereditary angioedema does not respond to adrenaline.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Finding and avoiding the trigger helps prevent further attacks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person who had swelling from an ACE inhibitor should not take any medicine of that group again.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contraceptive pills containing oestrogen should be avoided with bradykinin related swelling.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A different blood pressure medicine group, called ARBs, can rarely cause the same reaction.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Airway swelling can stop breathing and be fatal.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling from ACE inhibitors may take weeks or months to settle after the medicine is stopped.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular reviews may be needed to check that treatment is working.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is not possible to predict when the next hereditary attack will come.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "How often hereditary attacks happen varies widely from person to person.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hereditary attacks usually settle over a few days.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if a hand, foot, genitals or other body part suddenly swells.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Go back to hospital if symptoms do not improve or get worse.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is angioedema the same as hives?",
+   "claim": "Hives affect the upper skin while angioedema is deeper swelling, and they often occur together.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "When is angioedema an emergency?",
+   "claim": "Swelling of the lips, tongue or throat or breathing trouble needs emergency care.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can blood pressure medicine cause it?",
+   "claim": "ACE inhibitor medicines can cause angioedema.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does it run in families?",
+   "claim": "A rare hereditary form can be passed from parent to child.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Quincke's oedema",
+  "Angioneurotic oedema"
+ ],
+ "stats": {
+  "claims": 77,
+  "multi_source": 38
+ }
+}

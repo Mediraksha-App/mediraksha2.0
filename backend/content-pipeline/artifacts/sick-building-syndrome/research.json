@@ -1,0 +1,523 @@
+{
+ "slug": "sick-building-syndrome",
+ "name": "Sick building syndrome",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T06:03:59.853Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sick building syndrome",
+   "url": "https://www.nhs.uk/conditions/sick-building-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-07-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 2920,
+   "content_hash": "f8875b4e466a7e90",
+   "published": "2023-07-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Indoor Air Pollution - MedlinePlus",
+   "url": "https://medlineplus.gov/indoorairpollution.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2024-11-14T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4662,
+   "content_hash": "be9eb4c784888202",
+   "published": "2024-11-15",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Indoor Environmental Quality - NIOSH Science Bulletin",
+   "url": "https://www.cdc.gov/niosh/bulletin/2009/indoor-air.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9474,
+   "content_hash": "65aaad85a9dca06a",
+   "published": "2009-04-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S5",
+   "title": "Carbon monoxide poisoning - NHS",
+   "url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4051,
+   "content_hash": "b7949d6dedae4e43",
+   "published": "2025-12-16",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Many indoor workers report building-related symptoms such as irritated eyes, nose and throat, headache or tiredness.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor indoor air quality at work can cost businesses through sick days and lower performance.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sick building syndrome is a name for symptoms that appear while a person spends time in a particular building.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is most often seen in offices, but it can happen in any building, including homes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Often more than one person in the same building has symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes no specific cause of the illness in the building can be found.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Ozone from outdoors can enter through ventilation and react with chemicals indoors, forming new substances. (From research on work-related asthma, not sick building syndrome.)",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "These new substances may irritate the airways, though more research is needed. (From research on work-related asthma, not sick building syndrome.)",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms tend to grow worse the longer you stay in the building.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually ease or go away after leaving the building.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Building-related illness is different, because it is a diagnosable illness with a known cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Legionnaires' disease is one example of a specific illness caught from a building.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Cleaning, surface finishing and air freshening products are mixtures of many chemicals, some of which evaporate into the air.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Formaldehyde-releasing materials have been getting removed from indoor spaces.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The exact cause is not clear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is probably due to several factors acting together.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor ventilation or poorly maintained air conditioning may contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dust, smoke and fumes in the air may contribute.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fibres from fabrics in the air may contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bright, flickering or poor lighting may contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cleaning problems may contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Crowded work areas and poor layout may contribute.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tobacco smoke is a source of indoor air pollution.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mould and pollen can pollute indoor air.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Household products and pesticides can pollute indoor air.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gases such as radon and carbon monoxide can pollute indoor air.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Building materials such as formaldehyde, asbestos and lead can pollute air indoors.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Carbon monoxide is a poisonous gas that can cause serious illness; fires and gas, wood, oil or coal appliances (boilers, cookers, heaters) that are faulty or poorly maintained, and portable generators, can produce it.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who already have asthma may find it gets worse because of exposures at work.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Open-plan offices are where the problem happens most.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Headaches are a possible symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blocked or runny nose is possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dry, itchy skin can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin rashes can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dry or sore eyes and throat can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cough, wheezing or chest tightness can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tiredness and trouble concentrating can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These symptoms are common and have many other possible causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you have the symptoms all the time or in many different places, sick building syndrome is unlikely.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Carbon monoxide has no colour or smell; its symptoms (headache, dizziness, feeling or being sick, weakness, tiredness, confusion, chest and muscle pain, shortness of breath, flushing, loss of vision) may be worse in an affected building and ease on leaving.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "If carbon monoxide poisoning is possible, stop using suspect appliances if you can, go outside, get medical advice as soon as possible and do not go back in until advised.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Emergency care is needed after possible exposure with difficulty breathing, sudden confusion, loss of consciousness, weakness, or chest or muscle pain; do not drive yourself.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Some of the chemicals formed indoors are missed by usual air sampling methods. (From research on work-related asthma, not sick building syndrome.)",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "No single test proves sick building syndrome, and its symptoms are not specific.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pattern of symptoms in one building that improve after leaving is the main clue.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people with indoor air problems feel better once the source of pollution is removed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ask the building manager or your employer to investigate and fix the problem.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Opening windows to improve ventilation may ease symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping the temperature steady at about 19C may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lowering stress may help ease symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular breaks from computer screens may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Going outside for fresh air during lunch and other breaks may help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Good ventilation improves indoor air quality.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Removing pollutants improves indoor air.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular maintenance of building systems such as air conditioning helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Carbon monoxide alarms and regular servicing of fuel-burning appliances lower the risk of poisoning.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The indoor environment can contribute to work-related asthma.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Work can cause new asthma or make existing asthma worse.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Indoor air problems usually cause only discomfort.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some indoor pollutants can cause diseases such as lung disease or cancer years later.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Natural or green cleaning products with plant oils such as pine can react indoors to form irritants.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Work-related asthma (not sick building syndrome) is probably caused by a mix of chemical exposures rather than one.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Occupants are not alone, as others in the building may share the problem.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Speak to your manager or employer if you have symptoms at work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For another building, speak to the building manager, owner or landlord.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How do I know if the building is the cause?",
+   "claim": "Symptoms get worse in the building and ease after leaving.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What can I do at work?",
+   "claim": "Tell your employer and improve ventilation where possible.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "building-related symptoms"
+ ],
+ "stats": {
+  "claims": 60,
+  "multi_source": 10
+ }
+}

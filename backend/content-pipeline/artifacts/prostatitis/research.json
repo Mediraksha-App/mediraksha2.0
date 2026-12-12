@@ -1,0 +1,784 @@
+{
+  "slug": "prostatitis",
+  "name": "Prostatitis",
+  "category": "kidney-urinary",
+  "researched_at": "2026-12-12T05:51:20.573Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Prostatitis",
+      "url": "https://www.nhs.uk/conditions/prostatitis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3290,
+      "content_hash": "f6daf6cbc11d89b6",
+      "published": "2024-02-19",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Prostate Diseases",
+      "url": "https://medlineplus.gov/prostatediseases.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 8925,
+      "content_hash": "23203fe006f382b4",
+      "published": "2023-12-15",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Prostatitis: inflammation of the prostate",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/prostatitis-inflammation-prostate",
+      "org": "NIDDK (National Institutes of Health)",
+      "host": "niddk.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 23013,
+      "content_hash": "b93c4b5c658705e7",
+      "published": "2014-07",
+      "evidence_level": "public health agency"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Prostatitis is inflammation of the prostate, which can be painful.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The prostate is a small gland just below the bladder in men.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The prostate makes fluid that forms part of semen.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Prostatitis can be serious and may need urgent medical help.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "It is the most common prostate or urinary tract problem in men under 50.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It is also a common urinary problem in men over 50.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "The prostate surrounds the urethra, the tube that carries urine out of the body, near the bladder neck.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "In bacterial prostatitis, germs can travel from the urethra into the prostate.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Inflammation can sometimes affect the areas around the prostate too.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "There are four recognised types of prostatitis.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chronic prostatitis, also called chronic pelvic pain syndrome, is the most common type.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Acute bacterial prostatitis starts suddenly and is caused by a bacterial infection.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Acute bacterial prostatitis is not common.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Chronic bacterial prostatitis is a long-lasting or returning bacterial infection that usually starts slowly.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Asymptomatic prostatitis causes no symptoms and usually needs no treatment.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Asymptomatic prostatitis may be found during tests for other problems.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Prostatitis is often caused by an infection, such as a urinary tract infection.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The cause of long-term prostatitis is not always known.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chronic pelvic pain syndrome may involve infection or inflammation, or both.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "It may be linked to chemicals in urine, an immune response after a past infection, or nerve damage in the pelvis.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "A lower urinary tract infection raises the chance of bacterial prostatitis.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Infections that keep coming back or are hard to treat may lead to chronic bacterial prostatitis.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Nerve damage in the lower urinary tract from surgery or injury can lead to chronic prostatitis.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Emotional stress may raise the chance of chronic prostatitis.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Pain or burning when passing urine is a common symptom.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Difficulty or straining to pass urine can occur.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Needing to pass urine more often is common.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "There may be a sudden, strong need to pass urine that is hard to delay.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pain can be felt in the penis, scrotum, testicles or bottom.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pain may be between the scrotum and anus, in the lower tummy or in the lower back.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Ejaculation can be painful.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A high temperature can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chills and body aches can occur, especially in the sudden bacterial type.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Waking at night to pass urine is possible.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A weak or stop-start urine stream may happen.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Nausea and vomiting can occur with acute bacterial prostatitis.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Blood in the urine, or urine that smells or looks unusual, can occur with prostate problems.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "In chronic pelvic pain syndrome, pain lasts 3 months or more and may come and go.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chronic bacterial prostatitis symptoms are similar to the sudden type but milder.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sudden bacterial prostatitis causes severe symptoms that need immediate care.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Not being able to pass urine at all needs urgent medical care.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Get immediate care for painful, frequent, urgent urination together with fever and chills.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Get immediate care if there is blood in the urine.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Get immediate care for great pain or discomfort in the lower tummy and urinary tract.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sudden confusion, slurred speech or not making sense is an emergency.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Blue, grey, pale or blotchy skin, lips or tongue is an emergency sign.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "On brown or black skin, colour changes may be easier to see on the palms or soles.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A rash that does not fade when a glass is rolled over it is an emergency sign.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Severe difficulty breathing, choking, gasping or being unable to speak is an emergency.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "These emergency signs may mean a serious infection or sepsis.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A health professional asks about symptoms and medical history, including family history.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A physical examination is carried out.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A digital rectal exam, where a gloved finger feels the prostate through the back passage, may be done.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The rectal exam may cause brief discomfort and needs no anaesthetic.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Urine tests look for signs of infection.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Blood tests may be done to look for infection or other prostate problems.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Other causes of similar symptoms need to be ruled out.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Tests of how the bladder holds and releases urine may be used.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A camera test called cystoscopy can look inside the urethra and bladder.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "An ultrasound scan of the prostate may be done.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A biopsy may be used to check for prostate cancer.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A semen test can show signs of infection.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A man may be referred to a urologist, a doctor for urinary and male reproductive problems.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Treatment depends on the type of prostatitis.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Bacterial prostatitis is treated with antibiotics.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "People usually feel better within 2 weeks of starting treatment, but full recovery may take several weeks.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Severe sudden prostatitis may need a short hospital stay with fluids and antibiotics through a drip.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chronic bacterial prostatitis needs a longer course of antibiotics.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A different or combined antibiotic may be used if the infection keeps returning.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Antibiotics do not help nonbacterial prostatitis, though they may be tried until infection is ruled out.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chronic prostatitis may be treated with medicines that ease symptoms.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Medicines called alpha blockers can relax muscles near the prostate and help urine problems.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Anti-inflammatory pain medicines may be used.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Counselling or cognitive behavioural therapy may help with chronic prostatitis.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Stress reduction and mental health treatment may help when stress affects symptoms.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Physiotherapy, including pelvic muscle exercises, may be offered.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Acupuncture is one complementary option that may be offered.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Surgery may be needed for urine retention caused by chronic bacterial prostatitis.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "No single treatment works for everyone with chronic pelvic pain syndrome.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Prostatitis cannot currently be prevented.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Diet has not been shown to cause or prevent prostatitis.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Infection can spread into the bloodstream.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A pocket of pus, called an abscess, can form in the prostate.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sexual problems can follow.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Nearby reproductive organs can become inflamed.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sepsis is a possible danger of a serious infection.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Drinking plenty of fluids is advised to avoid dehydration.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Paracetamol or ibuprofen can help with pain, if suitable for you.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Finish the whole course of antibiotics, even if you feel better.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Warm sitz baths or a heat pad may ease chronic pain.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some doctors suggest cutting down alcohol, caffeine, and spicy or acidic food during bacterial prostatitis.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Tell your doctor about any supplements or complementary therapies you use.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Most cases of sudden bacterial prostatitis clear completely with medicine.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if you have symptoms of prostatitis.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Get urgent help if symptoms have not improved, or have worsened, after 48 hours of antibiotics.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Prostatitis symptoms can also come from other conditions, including prostate cancer, so they should be checked.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Men need immediate medical care for painful, frequent and urgent urination with fever and chills.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Blood in the urine needs immediate medical care.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Great pain or discomfort in the lower abdomen and urinary tract needs immediate medical care.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is prostatitis the same as an enlarged prostate?",
+      "claim": "No, an enlarged prostate is a different condition that becomes more common with age.",
+      "src": [
+        "S2"
+      ]
+    },
+    {
+      "question": "Is prostatitis always caused by bacteria?",
+      "claim": "No, the most common long-term form is often not a bacterial infection.",
+      "src": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Can it come back?",
+      "claim": "Bacterial infection can return and some types keep coming back.",
+      "src": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Can I prevent it?",
+      "claim": "There is no known way to prevent it.",
+      "src": [
+        "S3"
+      ]
+    },
+    {
+      "question": "Do I need a urologist?",
+      "claim": "Long-lasting symptoms may lead to a referral to a urologist.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No page mentions India."
+  ],
+  "aliases": [
+    "prostate inflammation",
+    "chronic pelvic pain syndrome"
+  ],
+  "stats": {
+    "claims": 96,
+    "multi_source": 47
+  }
+}

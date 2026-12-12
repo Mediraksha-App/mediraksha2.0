@@ -1,0 +1,565 @@
+{
+ "slug": "broken-nose",
+ "name": "Broken nose",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:15:50.397Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Broken nose",
+   "url": "https://www.nhs.uk/conditions/broken-nose/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4526,
+   "content_hash": "db9bd620f95a6c17",
+   "published": "2023-08-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Nasal fracture (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nasal_fracture",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11498,
+   "content_hash": "00b42879301ccfdc",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Broken nose (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/Brokennose",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4760,
+   "content_hash": "be312cd5224c458c",
+   "published": "2025-10-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A broken nose is a break in one of the bones of the nose.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A broken nose usually heals well.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually heals on its own within about three weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is one of the most common breaks in the bones of the face.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The break happens when a blow or fall puts force on the face.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The broken bones start to set within about three weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Common causes are sports injuries, fights, falls and road accidents.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Young men are affected more often than others.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In older people, falls from fainting or poor balance are a common cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sports where the face can be hit can cause further injury while the nose is healing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A broken nose causes pain, swelling and bruising.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be hard to breathe through the nose.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The nose may look crooked or a different shape.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A nosebleed can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bruising can appear around the eyes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be a crunching or crackling sound when the nose is touched.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be a cut across the bridge of the nose.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A nosebleed that will not stop needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A large cut, an open wound or something stuck in it needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clear watery fluid from the nose can signal a serious head injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A severe headache with blurred or double vision needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eye pain with double vision needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neck pain or stiffness with numbness or tingling in the arms needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A purple swelling inside the nose needs emergency care and may block breathing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fainting or difficulty speaking after the injury can signal a severe head injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vomiting after the injury can signal a severe head injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blood collection in the wall between the nostrils needs urgent treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis is usually based on symptoms and a physical examination.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "X-rays are generally not needed for a simple break.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scans are needed if other facial injuries are suspected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The examiner checks for a change in shape and for trouble breathing through the nose.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Cold packs help reduce discomfort and swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain-relief medicine can ease the pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Paracetamol can be used for pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe stronger painkillers if needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A nosebleed can be managed by sitting upright, leaning forward and pinching the nose above the nostrils.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extra pillows keep the head raised in bed and reduce swelling.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Minor cuts can be cleaned and covered with a dressing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "You should not try to straighten the nose yourself.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A severe break or a change in shape may lead to referral to a specialist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may straighten the bones, often after the swelling has gone down.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The straightening is done with local anaesthetic to numb the nose.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Straightening often helps but may not restore the exact previous shape.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Large wounds are usually cleaned and closed with stitches or strips.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Injuries to other parts of the face may need surgery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Manual realignment should be done in adults within 10 days of injury, and in children ideally within 4 days because their bones heal faster.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "NHS pages say manipulation should be done within 3 weeks of the injury, before the bones start to set.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wait at least six weeks before sports where your face might be hit.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid hard exercise for the first two weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not pick or blow your nose until it has healed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not wear glasses until swelling settles unless you need them.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A broken nose can come with other facial fractures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood collection inside the nose is a possible complication.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Meningitis is listed as a possible complication.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathing through the nose may stay difficult after swelling goes and should be checked.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Symptoms should start to improve within about three days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The outlook is generally good.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help if the nose is crooked after the injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical help if swelling has not started to go down after three days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical help if painkillers are not working.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical help if breathing is still difficult after the swelling has gone.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical help for repeated nosebleeds.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical help for a very high temperature or shivering.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I straighten my nose myself?",
+   "claim": "No, a changed shape should be assessed by a health professional.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do I need an X-ray?",
+   "claim": "Diagnosis is usually made by examination, and imaging is mainly for suspected other injuries.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does it take to heal?",
+   "claim": "It is usually healed within about three weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "timing of realignment",
+   "detail": "One page gives a window of days for realignment, shorter for children, while the NHS pages say within three weeks.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "topic": "bone fusion",
+   "detail": "One page says full bone fusion takes several weeks longer than the NHS healing estimate.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "nasal fracture"
+ ],
+ "stats": {
+  "claims": 61,
+  "multi_source": 44
+ }
+}

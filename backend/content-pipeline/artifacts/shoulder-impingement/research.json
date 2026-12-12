@@ -1,0 +1,576 @@
+{
+ "slug": "shoulder-impingement",
+ "name": "Shoulder impingement",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:52:33.920Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Shoulder impingement",
+   "url": "https://www.nhs.uk/conditions/shoulder-impingement-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2666,
+   "content_hash": "8cad7b11f55dd8f9",
+   "published": "2024-11-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Rotator Cuff Injuries",
+   "url": "https://medlineplus.gov/rotatorcuffinjuries.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8975,
+   "content_hash": "39b0bbc5ba404961",
+   "published": "2024-01-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Shoulder impingement syndrome - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shoulder_impingement_syndrome",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 28082,
+   "content_hash": "01f5d21ef34defdd",
+   "published": "2026-10-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Shoulder pain - NHS",
+   "url": "https://www.nhs.uk/conditions/shoulder-pain/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5289,
+   "content_hash": "7d5ad0a2947b1213",
+   "published": "2023-05-22",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "In shoulder impingement, a tendon in the shoulder gets irritated and pinched, causing pain when the arm is raised.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rotator cuff is a group of muscles and tendons that holds the upper arm bone in the shoulder socket.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shoulder impingement usually gets better within weeks or months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Impingement is one possible cause of shoulder pain that is worse when using the arm.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The inflamed tendon rubs against nearby tissue or bone.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "When the arm is lifted, the space under the tip of the shoulder blade, called the acromion, gets narrower.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rotator cuff tendon passes through this narrow space.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bursa, a small fluid-filled sac that cushions the joint, can also become swollen and painful.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Rotator cuff problems include tendinitis, which is an irritated and swollen tendon.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bursitis is swelling of the cushioning sac between the rotator cuff and the bone.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rotator cuff tears can be partial or go all the way through the tendon.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Irritation, injury or wear and tear can cause the problem.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doing the same arm movements over and over, especially overhead, can damage the rotator cuff.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bony spurs or the shape of the acromion can narrow the space and lead to impingement.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weak or injured rotator cuff muscles can let the arm bone ride up and pinch the tendon.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Sports with repeated overhead movements, such as swimming or tennis, can raise the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jobs with a lot of overhead reaching or heavy lifting, such as painting or construction, raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rotator cuff damage from wear and tear is more common after age 40.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain is often felt at the top and outer side of the shoulder or upper arm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The pain is often worse when lifting the arm, especially above the head.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain may be worse at night, especially when lying on the affected shoulder.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The arm may feel weak.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain can start suddenly or build up slowly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have clicking, popping or grinding when the shoulder moves.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain may limit how far the shoulder can move.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reaching behind the back may hurt.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical help for sudden or very bad shoulder pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if you cannot move your arm.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if the arm or shoulder has changed shape or is badly swollen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help for pins and needles that do not go away, or no feeling in the arm or shoulder.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if the arm or shoulder is hot or cold to touch.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if the pain started after an injury or accident, such as a fall.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help for severe pain in both shoulders, or if you feel feverish or unwell.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "These signs can point to a serious problem such as a broken or dislocated bone or a torn tendon.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor or physiotherapist can diagnose the problem.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The examination checks where it hurts, how far the shoulder moves and how strong the arm is.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor may move or lift your arm to see whether this brings on the pain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests such as an X-ray, ultrasound or MRI scan may be used.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There are other causes of shoulder pain with similar symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Rest from the activity that caused the pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ice or cold pack on the sore shoulder can ease pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain relievers such as paracetamol or anti-inflammatory medicines like ibuprofen may help.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy exercises can improve movement, build strength and reduce pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep the shoulder gently moving, because stopping completely can slow recovery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroid injections may be offered if other treatments do not ease the pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be considered to make more room around the tendon.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be an option when the shoulder has not improved after 6 to 12 months.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some research does not support decompression surgery for long-lasting shoulder pain without any injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ultrasound therapy may also be used for tendinitis and bursitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding activities that repeatedly lift the arm above the head helps protect a painful shoulder.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early treatment can stop a mild rotator cuff injury from becoming more serious.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doing shoulder exercises for 6 to 8 weeks can help stop pain returning.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without care, a mild rotator cuff injury can become more serious.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Follow the exercises from your doctor or physiotherapist, starting as early as you can.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sit and stand upright and avoid slouching or rolling the shoulders forward.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rest your arm on a cushion in your lap when sitting.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not make up your own hard exercises or use heavy gym equipment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recovery from shoulder pain can take 6 months or longer.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest a suitable pain reliever, such as tablets or a gel.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if shoulder pain is getting worse or has not improved after about 2 weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if shoulder pain stops you doing your usual activities or makes it very hard to move your arm.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor as soon as possible if your arm feels weak right after a sudden shoulder injury.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If certain activities bother your shoulder, stop them and get it checked.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I rest the shoulder completely?",
+   "claim": "No, gentle movement helps, but avoid activities that caused the pain.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does it take to get better?",
+   "claim": "It often gets better in weeks or months, but can take 6 months or longer.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will I need surgery?",
+   "claim": "Most people are treated without surgery first.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "when to see a doctor",
+   "detail": "NHS impingement page says after a few weeks; NHS shoulder pain page says after 2 weeks.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "value of surgery",
+   "detail": "NHS and MedlinePlus list surgery as an option; Wikipedia cites evidence against decompression surgery without trauma.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "subacromial impingement",
+  "painful arc syndrome",
+  "swimmer's shoulder"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 30
+ }
+}

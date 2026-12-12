@@ -1,0 +1,737 @@
+{
+ "slug": "autosomal-recessive-polycystic-kidney-disease",
+ "name": "Autosomal recessive polycystic kidney disease",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-12T04:35:02.347Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Autosomal recessive polycystic kidney disease",
+   "url": "https://www.nhs.uk/conditions/autosomal-recessive-polycystic-kidney-disease-arpkd/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 24434,
+   "content_hash": "12170c4f573fb56f",
+   "published": "2023-01-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Autosomal Recessive Polycystic Kidney Disease (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/polycystic-kidney-disease/autosomal-recessive-pkd",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8508,
+   "content_hash": "4a78e2178f075a26",
+   "published": "2017-01",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Autosomal recessive polycystic kidney disease (GARD)",
+   "url": "https://rarediseases.info.nih.gov/diseases/8378/autosomal-recessive-polycystic-kidney-disease",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 25349,
+   "content_hash": "219e3c2d0db56c53",
+   "published": "December 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Polycystic kidney disease (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/polycystic-kidney-disease/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11287,
+   "content_hash": "5d07a7e41bfc64ad",
+   "published": "2014-05-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "ARPKD is a rare inherited disease in which fluid-filled cysts grow in the kidneys.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The liver is often affected as well as the kidneys.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Kidney function can fail over time.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often causes serious problems soon after birth.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Milder cases may not show until later childhood or even adulthood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often called infantile polycystic kidney disease because it can be found so early in life.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is one of the more common kidney problems in young children despite being rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is estimated to affect about 1 in 20,000 babies.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects boys and girls equally.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is much rarer than the autosomal dominant form of polycystic kidney disease.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Cysts develop in the small tubes of the kidneys and disturb their normal growth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The cysts make the kidneys bigger than normal.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scarring in the kidneys gradually reduces how well they work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The tubes that carry bile out of the liver can develop abnormally and form cysts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The liver can become scarred over time.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Liver scarring slows blood flow and raises pressure in the liver's blood vessels, called portal hypertension.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Raised liver pressure pushes blood into fragile veins, often in the food pipe, which can swell and bleed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The same raised pressure can enlarge the spleen and lower platelet numbers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Big kidneys and low fluid around the baby can stop the lungs from growing properly before birth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Polycystic kidney disease has a recessive form and a dominant form, which differ in usual age of onset and inheritance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The dominant form usually causes symptoms in adulthood.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A change in the PKHD1 gene causes the condition.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "One information source also lists a second gene, DZIP1L, as a cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child usually needs to inherit a changed copy of the gene from both parents.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parents with one changed copy are carriers and usually have no illness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When both parents are carriers, each child has a 1 in 4 chance of having the disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When both parents are carriers, each child has a 1 in 2 chance of being a carrier.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The PKHD1 gene carries instructions for a protein that helps the kidneys form properly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of ARPKD matters because the parents may carry the gene change.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Scans before birth may show large kidneys.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scans before birth may show too little fluid around the baby.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Newborns may have severe breathing difficulty because their lungs are underdeveloped.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A newborn may have a swollen tummy from large kidneys.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe cases with little amniotic fluid can affect the shape of the face, ears and limbs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure is common in affected children.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may pass a lot of urine and feel very thirsty.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may have feeding problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children often grow more slowly than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most affected people lose a significant amount of kidney function.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney failure symptoms can include poor appetite, weight loss, swelling, breathlessness, itching and feeling sick.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Vomiting blood or passing very dark, tar-like stools can mean serious internal bleeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe breathing difficulty in a newborn needs immediate intensive care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Ultrasound scanning is a main way to diagnose the condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The condition can sometimes be seen on routine pregnancy scans, usually from around the mid-pregnancy scan.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ultrasound can also show scarring of the liver.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After birth, checks can include a physical examination, blood pressure monitoring and blood tests of kidney function.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genetic testing for PKHD1 can help confirm the diagnosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parents with a family history can have blood tests to see if they carry the gene change.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The unborn baby can be tested with invasive procedures that carry a risk of miscarriage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Couples who are carriers can discuss embryo testing with IVF with a genetic counsellor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure, but treatments can manage the problems it causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies with breathing trouble may need a machine called a ventilator to help them breathe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid medicine may be given during pregnancy to help the baby's lungs mature.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sometimes one or both kidneys are removed because their size stops the baby breathing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High blood pressure is treated with medicines, often an ACE inhibitor.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding from swollen veins needs urgent treatment through a flexible camera tube.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anaemia from kidney disease can be treated with iron, a hormone injection or blood transfusion.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High phosphate levels can be treated with phosphate binder medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A dietitian or nutrition treatment can help growth, and some children need tube feeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some children may be considered for growth hormone treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Kidney failure is treated with dialysis or a kidney transplant.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe liver disease may need a liver transplant, sometimes combined with a kidney transplant.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A living relative may be able to donate a kidney.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Kidney enlargement cannot be prevented or reversed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic counselling can explain the risks before a family has a baby.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early prenatal care is important for a woman who may pass on the condition.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Underdeveloped lungs can cause death in some newborns soon after birth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "High blood pressure can damage the heart and blood vessels and further harm the kidneys.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Kidney failure often develops during childhood or the teenage years.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Liver problems tend to become more of a concern as the child gets older.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Internal bleeding from swollen veins can be fast and severe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Frequent urination raises the risk of dehydration, especially with fever, vomiting or diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection of the bile ducts can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recurrent urinary infections can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Outlook varies a lot with how severe the disease is.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About 1 in 3 affected babies die from breathing problems in early infancy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies who survive the first weeks have a good chance of living into adulthood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifelong medical care is usually needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact sports may need to be avoided because the kidneys can be injured.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some common painkillers, called NSAIDs, can be harmful, so check with a doctor before giving any new medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Signs of dehydration include dry mouth and lips, sunken eyes, headache, dizziness and irritability.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact the child's kidney specialist if the child may be getting dehydrated, as usual rehydration products may not suit them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek medical advice straight away if worried about the child's symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A woman at risk of passing on the condition should get prenatal care as soon as she knows she is pregnant.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can ARPKD be cured?",
+   "claim": "No, but its problems can be treated.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Will my next child have it?",
+   "claim": "If both parents are carriers, each pregnancy has a 1 in 4 chance.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can children with ARPKD reach adulthood?",
+   "claim": "Many who survive the first weeks do reach adulthood.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How common it is",
+   "detail": "NHS and NIDDK give about 1 in 20,000; MedlinePlus gives 1 in 20,000 to 40,000.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Early death",
+   "detail": "NHS says about 1 in 3 die from breathing problems in the first 4 weeks; NIDDK says about 30 percent die in the first week.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Single-parent inheritance",
+   "detail": "NHS says rarely a child can be affected with only one parent passing on a faulty gene; NIDDK says both parents must pass it on.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Information specific to India"
+ ],
+ "aliases": [
+  "ARPKD",
+  "Infantile polycystic kidney disease"
+ ],
+ "stats": {
+  "claims": 84,
+  "multi_source": 53
+ }
+}

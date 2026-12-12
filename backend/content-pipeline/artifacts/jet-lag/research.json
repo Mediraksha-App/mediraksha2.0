@@ -1,0 +1,559 @@
+{
+ "slug": "jet-lag",
+ "name": "Jet lag",
+ "category": "neurological",
+ "researched_at": "2026-12-12T03:58:51.669Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Jet lag",
+   "url": "https://www.nhs.uk/conditions/jet-lag/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2717,
+   "content_hash": "b48880321d8d5440",
+   "published": "2023-05-31",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Traveler's Health",
+   "url": "https://medlineplus.gov/travelershealth.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7496,
+   "content_hash": "f409daebbab6a0f0",
+   "published": "2021-08-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Jet Lag Disorder (CDC Yellow Book)",
+   "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21652,
+   "content_hash": "5438c2d88537a924",
+   "published": "2025-04-23",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Jet lag",
+   "url": "https://en.wikipedia.org/wiki/Jet_lag",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "32ddf5ff17873c9e",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Jet lag is a disturbed sleep pattern after flying quickly across time zones.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It happens when the body clock does not match the local time.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is temporary and usually improves over several days as the body adjusts.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is classed as a circadian rhythm sleep disorder.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The body has an internal clock that controls when we sleep, wake and eat.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Daylight is the strongest signal that resets the body clock.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Melatonin is a natural hormone released in the dark that signals night time.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people find it easier to adjust after flying west than east.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Organs may adjust at different speeds, which may explain some symptoms.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Travel fatigue is different: it is tiredness from the journey itself and can occur without crossing time zones.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Rapid travel across several time zones causes jet lag.",
+    "src": [
+     "S3",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "North to south travel without a time change does not cause jet lag.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Crossing more time zones makes it worse.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Individual and genetic differences affect how severe it is.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor sleep before travel can make it worse.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use of caffeine or alcohol can affect it.",
+    "src": [
+     "S4",
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older age can make body clock changes harder.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress can make adjusting harder.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Frequent travellers are at special risk from repeated sleep loss.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Trouble falling asleep or waking early can occur.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Daytime sleepiness and tiredness are common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleep quality may be poor.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Concentration and memory can suffer.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stomach and bowel upset such as indigestion or constipation can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Appetite may change.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mild anxiety or irritability may occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people feel generally unwell or have headaches.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Specialists define jet lag disorder as sleep loss or daytime sleepiness after crossing at least two time zones, with daytime problems within a day or two.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Before diagnosing it, other sleep, medical or mental health causes should be ruled out.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people manage occasional jet lag without medicines.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Short-term use of sleep medicines may help some people, because of possible side effects and addiction.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleep medicines can cause effects such as memory loss or confusion.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antihistamines and long-acting sedatives should be avoided because they can impair thinking and raise the risk of falls.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Timed melatonin is used by some specialists to shift the body clock.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Melatonin taken at the wrong time can make jet lag worse.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Melatonin products may not contain the amount shown on the label.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The UK health service does not recommend melatonin for jet lag because evidence is lacking.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Gradually shift your sleep time towards the destination's time for a few days before travel.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get enough rest before travelling.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drink plenty of water during the flight.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limit alcohol and caffeine, which can worsen jet lag.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Try to sleep on the plane if it is night at the destination.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An eye mask and earplugs may help you sleep.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Move around the cabin and stretch during the flight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After arrival, get daylight outdoors to help the body clock adjust.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Adopt the local sleep schedule as soon as possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid long daytime naps after arrival.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Short naps may help you stay alert.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "On very short trips, keeping home sleep times may be better.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The right timing of light depends on direction and number of time zones crossed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Jet lag calculators or apps can suggest when to seek and avoid light.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A flight arrival time that allows well-timed daylight can help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A long flight raises the risk of a blood clot in a deep vein.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor some weeks before foreign travel to check vaccines and preventive medicines.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Repeated jet lag from frequent travel can harm health over time.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In people with bipolar or psychotic illness, crossing many time zones has been linked to relapse.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Jet lag usually gets better on its own.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Athletes and air crew are especially affected.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Travel health clinics can advise travellers on preventing and managing jet lag.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is flying east or west harder?",
+   "claim": "Most people find east harder.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can jet lag be prevented?",
+   "claim": "Not fully, but its effects can be reduced.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I take melatonin?",
+   "claim": "Advice differs; ask a doctor first.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "melatonin",
+   "detail": "NHS does not recommend melatonin for lack of evidence; CDC Yellow Book and specialist guidance include timed melatonin.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No urgent warning signs specific to jet lag",
+  "No advice on jet lag in children"
+ ],
+ "aliases": [
+  "desynchronosis",
+  "circadian dysrhythmia",
+  "jet lag disorder"
+ ],
+ "stats": {
+  "claims": 60,
+  "multi_source": 42
+ }
+}

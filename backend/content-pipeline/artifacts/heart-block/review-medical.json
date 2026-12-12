@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'These are used for heart conditions' is a gloss that goes beyond the notes and is not the only use of beta blockers.",
+   "fix": "Say 'Never stop a prescribed medicine on your own'."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'takes only a short time' is not in the notes.",
+   "fix": "Remove the phrase."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NHLBI conduction disorders page was last updated in 2022."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Supported by the notes with clear emergency signs and only small wording points.",
+ "reviewed_at": "2026-12-12T04:23:13.905Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,601 @@
+{
+ "slug": "retinal-ocular-migraine",
+ "name": "Retinal (ocular) migraine",
+ "category": "eye",
+ "researched_at": "2026-12-12T06:00:13.590Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ocular migraine, see Retinal (ocular) migraine",
+   "url": "https://www.nhs.uk/conditions/retinal-ocular-migraine/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-08-10T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4530,
+   "content_hash": "6485c3b1d90f1d8f",
+   "published": "2026-08-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Migraine (NINDS)",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/migraine",
+   "org": "National Institutes of Health (NIH)",
+   "host": "ninds.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 23480,
+   "content_hash": "3be13294c1bf5ff1",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Migraine (MedlinePlus)",
+   "url": "https://medlineplus.gov/migraine.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11219,
+   "content_hash": "35b0d01882a519ba",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Migraine and other headache disorders (WHO fact sheet)",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/headache-disorders",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14326,
+   "content_hash": "343e02826561ea21",
+   "published": "2025-10-24",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Retinal migraine is a type of migraine that affects vision.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It usually affects one eye only.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is sometimes called ocular migraine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is less common than other types of migraine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is different from migraine with aura, which usually affects both eyes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Migraine causes recurring attacks, often with headache that is throbbing or pulsing.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache disorders, including migraine, are among the most common nervous system conditions.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Migraine is often a lifelong condition with attacks that come and go.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Migraine attacks can disrupt work, school, family and social life.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Changes to nerves and blood vessels in the brain are involved, though the exact cause is not known.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Migraine is thought to involve release of substances that cause pain and inflammation around nerves and blood vessels of the head.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The exact cause of migraine attacks is not fully understood.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress can trigger an attack.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Caffeine and alcohol can trigger attacks in some people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dehydration and low blood sugar can trigger an attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking or tobacco can be a trigger.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure and bending over can be triggers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hormone changes or some hormonal contraception can be triggers.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Too much or too little sleep can trigger migraine.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bright or flashing lights, loud noise and strong smells can trigger migraine.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skipped meals, weather changes and some medicines can trigger migraine.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Women are more likely to have migraine.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A family history of migraine makes it more likely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Migraine most often begins at puberty and mostly affects people aged 35 to 45.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Temporary loss of vision in one eye can happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vision loss usually lasts about 5 to 20 minutes, and sometimes up to 1 hour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blind spot may appear in the vision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vision may be blurred.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There may be flashing lights, zigzag patterns or coloured spots or lines.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A headache may come at the same time or follow.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The headache may start within 1 hour of the eye symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nausea or vomiting may occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sensitivity to light is common.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eye symptoms can happen without a headache.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms often start suddenly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Migraine headache is often one-sided, throbbing and moderate or severe.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden vision loss, blurred vision or double vision is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A sudden, extremely painful headache is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden trouble speaking or remembering things is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden dizziness, drowsiness or confusion is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A seizure or fit is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A high temperature with a stiff neck, pain from bright light, pale blotchy skin or a rash that does not fade under a glass is an emergency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden weakness in the arms or legs on one side, or on one side of the face, is an emergency.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor takes a medical history and does a physical and nervous system examination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other causes need to be ruled out.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain scans are not usually used to diagnose migraine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A diary of attacks can help find triggers and guide treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment is not usually needed if attacks are not frequent.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Finding and avoiding triggers is a key step.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may suggest painkillers such as paracetamol or ibuprofen.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines for nausea may be used.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Preventive medicines, such as some blood pressure medicines, anti-seizure medicines or antidepressants, may be used.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people find acupuncture helpful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If other treatments do not control attacks, a referral to a nerve specialist may follow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is currently no cure for migraine.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifestyle steps such as limiting alcohol, sleeping regularly and staying hydrated can bring relief.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Regular meals and enough water may help prevent attacks.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular sleep and exercise may help.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Managing stress and relaxation may help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight may help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Anxiety and depression are more common in people with migraine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Taking headache medicines too often can itself cause medication-overuse headache.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Sleeping or lying down in a dark room can help during an attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A migraine diary helps track triggers and symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People can feel tired or weak after a migraine attack.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor urgently if eye symptoms such as blind spots, blurring or flashing lights happen for the first time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if attacks are getting worse or happening more often.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if your usual symptoms change.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to the emergency department if you have warning signs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it the same as migraine with aura?",
+   "claim": "No, retinal migraine usually affects one eye, while aura usually affects both.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How long does it last?",
+   "claim": "Vision loss usually lasts 5 to 20 minutes and sometimes up to an hour.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it happen without headache?",
+   "claim": "Yes, eye symptoms can occur without a headache.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is sudden vision loss always migraine?",
+   "claim": "No, sudden vision loss needs emergency care to rule out serious causes.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Do I always need medicine?",
+   "claim": "Not usually if attacks are rare.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information is given."
+ ],
+ "aliases": [
+  "ocular migraine"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 29
+ }
+}

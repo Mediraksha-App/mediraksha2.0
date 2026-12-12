@@ -1,0 +1,704 @@
+{
+ "slug": "hand-foot-and-mouth-disease",
+ "name": "Hand, foot and mouth disease",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:28:50.145Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hand, foot and mouth disease - NHS",
+   "url": "https://www.nhs.uk/conditions/hand-foot-mouth-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8418,
+   "content_hash": "2aaaeb43c073697d",
+   "published": "2024-05-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Hand, Foot, and Mouth Disease - CDC",
+   "url": "https://www.cdc.gov/hand-foot-mouth/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5983,
+   "content_hash": "24aa4b8f8d8b574b",
+   "published": "2024-05-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Symptoms of Hand, Foot, and Mouth Disease",
+   "url": "https://www.cdc.gov/hand-foot-mouth/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5824,
+   "content_hash": "7385f5bc4986184b",
+   "published": "2024-05-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Causes of Hand, Foot, and Mouth Disease",
+   "url": "https://www.cdc.gov/hand-foot-mouth/causes/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5046,
+   "content_hash": "7f63e6a0ee79464c",
+   "published": "2024-05-07",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hand, foot and mouth disease is a common illness that mostly affects children.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is most common in babies and children under 5.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults and people of any age can also get it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It usually gets better on its own in 7 to 10 days.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually mild.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It spreads very easily.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is not the same as foot and mouth disease of farm animals.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Humans do not catch the animal disease and animals do not catch the human one.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The illness is caused by viruses.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The viruses belong to the enterovirus family.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person is infected when the virus gets into the eyes, nose or mouth.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus is found in saliva, nose mucus, blister fluid and stool of sick people.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Coxsackievirus A16 is usually the most common cause in the United States.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coxsackievirus A6 can cause more severe symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Enterovirus A71 has caused cases and outbreaks in east and southeast Asia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Enterovirus A71 is rarely linked to severe disease such as brain swelling.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It spreads through coughs and sneezes.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It spreads through stool, for example during nappy changes.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It spreads through fluid from the blisters.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Touching contaminated surfaces or toys and then the face can spread it.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Kissing, hugging or sharing cups and utensils can spread it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely, swallowing poorly chlorinated pool water can spread it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can spread before symptoms start or in people with no symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People are usually most infectious in the first days of illness.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus can still spread for days or weeks after symptoms go.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person can catch it more than once.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children under 5 are most at risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It spreads quickly in schools and day care centres.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the United States it is most common in summer and autumn but can occur at any time.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Fever is often one of the first signs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sore throat can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The child may not want to eat or drink.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling unwell and flu-like symptoms can come 3 to 5 days after catching the virus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painful mouth sores or ulcers can appear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mouth sores often start as small red spots on the tongue and inside the mouth and then blister.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drooling or wanting only cold drinks can show that swallowing hurts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rash appears on the hands and feet.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash can also appear on the buttocks and sometimes the groin, legs or arms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash is usually not itchy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash has flat or slightly raised spots that can become blisters.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The spots can look pink, red or darker than nearby skin depending on skin tone.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical help if you or your child has a very high temperature or feels hot, cold or shivery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if your child is passing urine less than usual, which may mean dehydration.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if you are worried about your child's symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Viral meningitis causes fever, headache, stiff neck or back pain and may need hospital care.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor can usually identify it by looking at the rash and considering age and other symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Samples from the throat or stool are sometimes tested for the virus.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no medicine that cures it and most people need little or no treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics cannot cure it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking enough fluid prevents dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cool drinks soothe the mouth but acidic drinks such as fruit juice are best avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Soft foods are easier to eat and hot, salty and spicy foods should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Over the counter pain and fever medicines can ease discomfort.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children should never be given aspirin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest mouth gels, sprays or mouthwashes suitable for children.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wash hands often with soap and water, and help children wash theirs.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash hands for at least 20 seconds, especially after nappy changes, toilet use, coughing or sneezing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid touching the face with unwashed hands.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clean and disinfect toys, doorknobs and other shared surfaces.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid close contact with an infected person.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not share towels, cups or cutlery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use tissues for coughs and sneezes and throw them away quickly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wash soiled bedding and clothes on a hot wash.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep blisters clean and do not touch them.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no vaccine in the United States against the viruses that cause it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Complications are rare.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dehydration can happen when mouth sores make swallowing painful.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely a fingernail or toenail falls off within weeks of the illness, mostly in children, and usually grows back.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Very rarely it leads to viral meningitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extremely rarely it leads to brain inflammation or paralysis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant women who may have been exposed should speak to a doctor.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Catching it shortly before birth can mean the baby is born with a mild form.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is usually no risk to the pregnancy or baby.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A child can go to school or nursery once well enough, without waiting for all blisters to heal.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child with fever or uncontrolled drooling from mouth sores should stay home.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Local health departments may sometimes ask affected children to stay home during an outbreak.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping a child away for longer is unlikely to stop spread.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms do not improve after 7 to 10 days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if pregnant and you have it or may have been exposed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if your child cannot drink well and you worry about dehydration.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if your child has fever for more than 3 days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if your child has a weak immune system or severe symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if your child is very young, especially under 6 months.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact the clinic before visiting because it can spread to others.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does it last?",
+   "claim": "Usually 7 to 10 days.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can adults get it?",
+   "claim": "Yes, although it mostly affects young children.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do antibiotics help?",
+   "claim": "No, antibiotics cannot cure it.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can my child go to school?",
+   "claim": "Yes, once well enough, even if blisters have not all healed.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is it the same as foot and mouth disease in animals?",
+   "claim": "No, they are different diseases.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can you get it twice?",
+   "claim": "Yes, you can get it more than once.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India specific information is not given."
+ ],
+ "aliases": [
+  "HFMD"
+ ],
+ "stats": {
+  "claims": 84,
+  "multi_source": 35
+ }
+}

@@ -1,0 +1,548 @@
+{
+ "slug": "disability",
+ "name": "Disability",
+ "category": "neurological",
+ "researched_at": "2026-12-12T03:58:49.642Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Disability",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/disability-and-health",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12840,
+   "content_hash": "7ef95c338b728315",
+   "published": "2026-12-01",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Developmental &lt;span class=\"qt0\"&gt;Disabilities&lt;/span&gt;",
+   "url": "https://medlineplus.gov/developmentaldisabilities.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15071,
+   "content_hash": "916564dc015a22ab",
+   "published": "2024-12-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Disability and Health Overview (CDC)",
+   "url": "https://www.cdc.gov/disability-and-health/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10352,
+   "content_hash": "51fa595a35264863",
+   "published": "2026-11-30",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Disabilities (MedlinePlus)",
+   "url": "https://medlineplus.gov/disabilities.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7499,
+   "content_hash": "d834ea54a9a953bd",
+   "published": "2024-08-30",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A disability is a condition of body or mind that makes some activities and interaction with the world harder.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Disability arises from how health conditions interact with personal and environmental factors.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About 1.3 billion people, or 16% of the world, have a significant disability.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "More than 1 in 4 adults in the United States have some type of disability.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The number of people with disability is growing, partly because people live longer and long-term diseases are rising.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with disabilities are a diverse group with a wide range of needs.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Two people with the same disability can be affected very differently.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some disabilities are hidden and not easy to see.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Disability has three parts: impairment, activity limitation and participation restriction.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Impairment means a loss or significant difference in body structure or in physical or mental function.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Activity limitation means difficulty doing tasks, such as seeing, hearing, walking or solving problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Participation restriction means difficulty joining in life roles such as work, social life or getting health care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Technology, support, services, policies and attitudes can make activities easier or harder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Disabilities can affect vision, hearing or movement.",
+    "src": [
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Disabilities can affect thinking, memory or learning.",
+    "src": [
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Disabilities can affect communication, mental health or social relationships.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Developmental disabilities are usually present at birth and can affect a child's growth and development.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Examples of developmental disabilities include learning disabilities, autism and cerebral palsy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A disability can be progressive, stable or come and go.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Single gene disorders, such as Duchenne muscular dystrophy, can cause disability.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chromosome disorders, such as Down syndrome, can cause disability.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exposure to alcohol or other substances during pregnancy can cause disability.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some infections during pregnancy can cause disability.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being born too early or with low birth weight can cause developmental disability.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injuries such as brain or spinal cord injuries can cause disability.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-term diseases such as diabetes can lead to disability, for example vision or limb loss.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart disease, kidney disease, lung disease and arthritis can also cause disability.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stroke and dementia can cause disability.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cancer and mental health problems can also cause disability.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with disabilities are more likely to smoke, eat poorly, drink alcohol and be inactive.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "One reason is that they are often left out of public health programmes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Signs of a disability can include difficulty seeing, hearing, walking or solving problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children with developmental disabilities may have physical, learning, language or behaviour difficulties.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Daily tasks may be difficult for a child with a developmental disability.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "How a developmental disability is diagnosed depends on the condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Screening during pregnancy or for newborns may help detect some conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Developmental and behaviour screening checks whether a child is developing on schedule.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors may observe behaviour, test learning and ask about family history.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Developmental disabilities are usually lifelong and often have no cure, but treatment can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Physical, speech and occupational therapy may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Special teaching methods and counselling may help children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early treatment can help a child learn important skills and use their strengths.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Assistive devices and mobility aids can make daily tasks easier.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Schools can make plans around the needs of a child with a disability.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Many secondary health conditions linked to disability can be prevented or treated.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "People with disabilities often have poorer health than others.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people with disabilities die up to 20 years earlier than people without them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They have a higher risk of depression, diabetes, stroke, obesity, asthma and poor oral health.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Secondary problems can include bowel or bladder problems, chronic pain and tiredness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Injuries, pressure sores and substance use problems can also occur.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Having a disability does not mean a person cannot be healthy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Health care should look at the whole person, not just the disability.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular physical activity and healthy food help people with disabilities stay well.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not smoking, limiting alcohol and using medicines wisely also help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Protecting skin from the sun is advised.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Staying in touch with family and friends helps.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support groups and disability organisations can offer information and emotional support.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Government programmes may offer benefits, job training and protection against discrimination.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Changes in the community, such as accommodations, help people take part in daily life.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with disabilities face stigma, discrimination and poverty that affect their health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Barriers in health care include negative attitudes and inaccessible buildings and information.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many rely on family members, mostly women and girls, for support.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Countries are expected under international human rights law to give people with disabilities equal access to health care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "If you are unsure whether your child is developing on schedule, a health professional can use screening tests or questionnaires to check.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is a disability?",
+   "claim": "A condition of body or mind that makes some activities and taking part in life harder.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Are all disabilities visible?",
+   "claim": "No, some are hidden.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can a person with a disability be healthy?",
+   "claim": "Yes, with suitable care and healthy habits.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "What causes disability?",
+   "claim": "Causes include genetic conditions, pregnancy exposures, injuries and long-term diseases.",
+   "src": [
+    "S3",
+    "S4",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific laws and schemes",
+  "Emergency warning signs",
+  "When to see a doctor"
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 64,
+  "multi_source": 20
+ }
+}

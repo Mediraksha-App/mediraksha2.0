@@ -1,0 +1,634 @@
+{
+ "slug": "mallet-finger",
+ "name": "Mallet finger",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:38:33.493Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mallet finger",
+   "url": "https://www.nhs.uk/conditions/mallet-finger/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-08-01T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 3100,
+   "content_hash": "ce94d88ea5ee2bfd",
+   "published": "2023-08-02",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Cambridge University Hospitals NHS: Mallet finger injury treatment",
+   "url": "https://www.cuh.nhs.uk/patient-information/mallet-finger-injury-treatment-programme/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": "2025-11-13T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 18882,
+   "content_hash": "b3bad2e5b64d7de2",
+   "published": "2025-11-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Gloucestershire Hospitals NHS: Mallet finger",
+   "url": "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/mallet-finger-ghpi0258/",
+   "org": "NHS (UK National Health Service)",
+   "host": "gloshospitals.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7737,
+   "content_hash": "6330499e07e1bee2",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Hull University Teaching Hospitals NHS: Mallet injury of the finger",
+   "url": "https://www.hey.nhs.uk/patient-leaflet/hand-therapy-mallet-injury-of-the-finger-pifu/",
+   "org": "NHS (UK National Health Service)",
+   "host": "hey.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10306,
+   "content_hash": "5bd478c24640dc00",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mallet finger is an injury at the end joint of a finger that leaves the fingertip drooping.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The person cannot straighten the fingertip on their own.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a common sports injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is usually treated with a splint.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The injury damages the tendon that straightens the end joint of the finger.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When the tendon can no longer pull on the bone, the tip stays bent.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "In one form, the tendon is torn without a broken bone, called a soft tissue mallet injury.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the other form, a small piece of bone breaks away where the tendon attaches, called a bony mallet injury.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It follows an injury to the end of the finger.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Playing sport is a common way to get the injury.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smoking can slow healing.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes can also slow healing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The injury is usually caused by the fingertip being forced to bend further than normal.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The fingertip droops and cannot be straightened without help.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The joint may be straightened by pushing it with the other hand.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The finger may be painful or tender.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bruising may be present.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical advice for an injured finger that will not straighten, is painful, swollen or bruised.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor or nurse assesses the injured finger, often in an emergency department.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The assessment considers whether the tendon alone is torn or a piece of bone has come away.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A splint holds the end joint straight so the tendon or bone can heal.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The splint is usually held with tape and leaves the middle joint free to bend.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The splint is worn all the time for about 6 to 8 weeks, coming off only for careful cleaning.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bony injury is usually splinted for about 6 weeks and a tendon-only injury for about 8 weeks, sometimes longer.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The end joint must not bend at all during this period.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After full-time splinting, the splint may still be needed at night for a while.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If the fingertip does not stay straight, more weeks of splinting may be needed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is rarely needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most mallet injuries heal well with a splint alone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ask a doctor or pharmacist before using pain relief if you have allergies or health conditions.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A hand therapist or physiotherapist can check or replace a splint that does not fit well.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A custom splint may be made if the ready-made one does not fit.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "No specific prevention is described on these pages beyond following the splint advice.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without proper treatment, the fingertip may stay bent permanently.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If the splint comes off too early or the tip bends, the injury may not heal and splinting may need to start again.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people are left with a slight droop even after treatment.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A swan neck shape, where the joints sit in an abnormal position, is another possible problem.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stiffness, swelling and discomfort can last for some time.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keep the finger and splint clean and dry, because wet skin under a splint can become sore.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "To clean the finger, rest it flat on a table so the tip stays straight while the splint is off.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not remove the splint to shower or bathe.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not bend the fingertip to test whether it has healed, and do not alter the splint yourself.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep the middle joint of the injured finger moving while the splint stays on.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After the splint period, night and heavy-activity splinting is weaned off over about 4 more weeks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin over the joint may stay sensitive, and gentle massage with a light moisturiser may help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bony injury may leave a small bump over the end joint.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A slight loss of straightening at the tip does not usually affect how the hand works.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash the finger and splint as advised, then dry both before putting the splint back on.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep moving the other joints of the hand so they do not get stiff.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raising the hand helps reduce swelling.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Remove rings from the injured finger.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain relief from a pharmacy can be used to ease discomfort.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ice wrapped in a cloth can help with pain and swelling in the first few days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Full recovery may take several months.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gentle bending exercises start after the continuous splinting period, as advised by the care team.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stop exercising and put the splint back on if the tip cannot be straightened.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid sport or exercise that uses the hands while the finger heals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact sport is usually delayed for several weeks after bending exercises begin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people may need time off work, depending on their job.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy manual work should wait until the splint is no longer needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Check car insurance rules and drive only when you can control the vehicle safely.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help soon after an injury that leaves the fingertip unable to straighten.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact the clinic if the splint is too tight, loose or uncomfortable.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact the clinic if the skin under the splint becomes broken or sore.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact the clinic if the fingertip droops again or does not stay straight.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact the clinic if there is significant pain, worsening swelling or very limited movement.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact the clinic if you still cannot make a fist or return to usual work or hobbies after the expected recovery time.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I take the splint off to wash?",
+   "claim": "Only to clean the finger and splint, while keeping the tip flat and straight.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long do I wear the splint?",
+   "claim": "Usually 6 to 8 weeks all the time, sometimes longer, then often at night for a while.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will the finger be normal again?",
+   "claim": "Most recover well, though a slight droop can remain.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "night splint length",
+   "detail": "One page advises night wear for 2 more weeks; another describes a longer weaning period of several weeks.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information",
+  "Imaging tests are not described"
+ ],
+ "aliases": [
+  "mallet injury"
+ ],
+ "stats": {
+  "claims": 68,
+  "multi_source": 44
+ }
+}

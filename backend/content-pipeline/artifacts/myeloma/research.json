@@ -1,0 +1,758 @@
+{
+  "slug": "myeloma",
+  "name": "Myeloma",
+  "category": "cancer",
+  "researched_at": "2026-12-12T05:34:31.229Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Myeloma",
+      "url": "https://www.nhs.uk/conditions/myeloma/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 14405,
+      "content_hash": "f007228e1bb06c25",
+      "published": "13 May 2025",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Multiple Myeloma",
+      "url": "https://medlineplus.gov/multiplemyeloma.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 7708,
+      "content_hash": "3965c19b20fa2b58",
+      "published": "December 9, 2024",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ) - Patient Version, National Cancer Institute",
+      "url": "https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "83d20517e02117d9",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Myeloma: diagnosis and management (NG35) recommendations, NICE",
+      "url": "https://www.nice.org.uk/guidance/ng35/chapter/recommendations",
+      "org": "National Institute for Health and Care Excellence (NICE)",
+      "host": "nice.org.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 28640,
+      "content_hash": "9f5100e97f782a1d",
+      "published": "25 October 2018",
+      "evidence_level": "clinical guidance"
+    },
+    {
+      "id": "S5",
+      "title": "Infection and neutropenia during cancer treatment, National Cancer Institute",
+      "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/infection",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5580,
+      "content_hash": "c85ae29565760b1e",
+      "published": "23 January 2020",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Myeloma, also called multiple myeloma, is a cancer of plasma cells in the blood and bone marrow.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Plasma cells are a type of white blood cell that belongs to the immune system.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It can affect the bones, kidneys and immune system.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Myeloma usually cannot be cured, but treatment can manage it.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "It becomes more common as people get older.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Healthy plasma cells make antibodies that help the body fight infection.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Myeloma cells are abnormal plasma cells that collect in the bone marrow and in bones.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "They can crowd the marrow so that it makes fewer healthy red cells, white cells and platelets.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Myeloma cells damage and weaken bone.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The extra antibody protein they make, called M protein, can thicken the blood or harm the kidneys.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Plasma cell conditions include MGUS, plasmacytoma and multiple myeloma.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "MGUS is not cancer, but it can later turn into myeloma or another cancer.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A plasmacytoma is a single tumour of abnormal plasma cells in bone or soft tissue.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Smouldering myeloma is myeloma that causes no signs or symptoms.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "The exact cause of myeloma is not known.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Older age is a main risk factor.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Black people, including African American and African Caribbean people, have a higher risk.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Men are slightly more likely to get it.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Having a close relative with myeloma raises the risk.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Having MGUS or an earlier plasmacytoma raises the risk.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Being overweight may raise the risk.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Pernicious anaemia is linked to a higher risk.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Exposure to radiation or certain chemicals is a risk factor.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Myeloma may cause no symptoms at first and be found on a blood or urine test done for another reason.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Bone pain, often in the back or ribs, is a common symptom.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pain can also be felt in the hips or shoulders.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Bones may break easily.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Feeling very tired or weak is common.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Frequent infections or fevers can happen.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some people feel very thirsty and pass urine more often.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Weight loss without trying may occur.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Shortness of breath or trouble breathing can occur.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Easy bruising or bleeding can occur.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Too much calcium in the blood can cause poor appetite, sickness, constipation, restlessness or confusion.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Headaches can be a symptom.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Suddenly losing feeling in the arms or legs, or being unable to walk or stand, needs emergency help at once.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Suddenly feeling confused needs emergency help.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Suddenly losing control of bladder or bowels needs emergency help.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "These sudden signs may mean the spinal cord is being pressed, which must be treated immediately.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Difficulty breathing or being more breathless than usual needs urgent medical attention.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Do not drive yourself to hospital when you have these sudden spinal signs.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Infections during cancer treatment can be life threatening and need urgent medical care.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Signs of infection include fever of 38 C (100.5 F) or higher, chills, cough, sore throat, diarrhoea, ear, head or sinus pain, stiff or sore neck, rash, mouth sores or white coating, swelling or redness especially at a catheter, and bloody, cloudy or painful urine.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "Doctors use blood and urine tests to look for the abnormal proteins made by myeloma cells.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A single blood or urine protein test is not enough to rule myeloma out.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A bone marrow biopsy takes a small sample of marrow with a needle for testing.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Scans such as MRI or CT look for bone damage.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Whole-body MRI is suggested as the first imaging choice where suitable.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Tests on the genes and chromosomes of the myeloma cells help to judge risk.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A full blood count and blood chemistry tests, including calcium, may be done.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The stage is worked out from the levels of two blood proteins, beta-2 microglobulin and albumin.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Treatment depends on symptoms, how advanced the disease is, age, general health and whether it has come back.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some people without symptoms do not need treatment straight away and are watched closely.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Treatment is often a combination of different medicines.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Chemotherapy medicines kill cancer cells.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Steroid medicines help treat myeloma and help other medicines work better.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Targeted medicines attack cancer cells, including proteasome inhibitors and antibody medicines.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Medicines that act on the immune system, such as lenalidomide or thalidomide, may be used.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A stem cell transplant, often using your own stem cells, may be offered to people well enough for it.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Radiotherapy can ease bone pain in one area.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Bisphosphonates slow bone damage and can reduce bone pain.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A dental check is advised around the start of some bone medicines.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Surgery may be used to support a broken or weak bone.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Plasma exchange can remove extra antibody protein if the blood becomes too thick.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "If myeloma comes back, other medicine combinations or a second transplant may be options.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Clinical trials may be an option.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "If a cure is not possible, treatment aims to control symptoms and help people live longer, with palliative care support.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Myeloma cannot always be prevented.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Losing weight if you are overweight may lower the risk.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Broken bones can result from weakened bone.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Infections are more likely.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Kidney damage can happen.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "High calcium in the blood can affect the kidneys, nerves, heart and muscles.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Myeloma can lead to amyloidosis, where proteins build up in organs and nerves.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Anaemia can cause tiredness.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Nerve damage can be a side effect of some treatments, so report new numbness or tingling straight away.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Regular check-ups and blood tests continue after treatment and for smouldering myeloma.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A yearly flu vaccine is advised for people with myeloma, and a pneumococcal vaccine may be considered.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Report new pain or other new symptoms to your care team.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A team of specialists, often with a specialist nurse, supports care.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Physiotherapy, psychological support and diet advice can form part of care.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Get symptoms of myeloma checked as soon as possible, because early finding can make it easier to treat.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor for bone pain, easy fractures, unexplained fever or repeated infections.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Call your health care team if you have signs of an infection.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Ask a doctor or nurse before taking fever medicine, as it can hide signs of a serious problem.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is myeloma a blood cancer?",
+      "claim": "Yes, it is a cancer of plasma cells, which are white blood cells.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Can myeloma be cured?",
+      "claim": "It usually cannot, but treatment can control it.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Does everyone need treatment straight away?",
+      "claim": "No, people without symptoms may only be monitored.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Is MGUS the same as myeloma?",
+      "claim": "No, MGUS is not cancer but can later become myeloma.",
+      "src": [
+        "S3"
+      ]
+    },
+    {
+      "question": "Why does myeloma cause bone pain?",
+      "claim": "Myeloma cells damage and weaken bone.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "Does myeloma run in families?",
+      "claim": "It can, and having a close relative with it raises the risk.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No page mentions India."
+  ],
+  "aliases": [
+    "Multiple myeloma",
+    "Plasma cell myeloma"
+  ],
+  "stats": {
+    "claims": 85,
+    "multi_source": 48
+  }
+}

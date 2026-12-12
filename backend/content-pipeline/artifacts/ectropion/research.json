@@ -1,0 +1,574 @@
+{
+ "slug": "ectropion",
+ "name": "Ectropion",
+ "category": "eye",
+ "researched_at": "2026-12-12T04:10:33.314Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ectropion",
+   "url": "https://www.nhs.uk/conditions/ectropion/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3117,
+   "content_hash": "e2ad77695458de33",
+   "published": "17 July 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Eyelid Disorders",
+   "url": "https://medlineplus.gov/eyeliddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9089,
+   "content_hash": "1737cc9006452096",
+   "published": "December 1, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Ectropion (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ectropion",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8855,
+   "content_hash": "b5707533c01166b6",
+   "published": "2 April 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Ectropion correction (Cambridge University Hospitals NHS)",
+   "url": "https://www.cuh.nhs.uk/patient-information/ectropion-correction/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11540,
+   "content_hash": "cfa330dbfcb60a83",
+   "published": "01 Dec 2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Ectropion means the lower eyelid turns outwards, away from the eye.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually not serious but can be uncomfortable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is seen more often in older people.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It mainly affects the lower lid and can involve one or both eyes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eyelids protect the eyes and spread tears to wash away dust when we blink.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The eyelid becomes loose or weak and sags away from the eye.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When the lid turns out, its inner surface is exposed, which can cause irritation or watering.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A lump on the eyelid can drag it away from the eye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Age-related ectropion comes from a lax eyelid.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scar-related ectropion happens when damaged skin pulls the lid out.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely the problem is present from birth.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ectropion can follow facial nerve weakness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lump or growth can cause mechanical ectropion.",
+    "src": [
+     "S3",
+     "S4",
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Ageing is the usual cause, as the muscles around the eye weaken.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scarring from burns, injury or earlier surgery can cause it.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin conditions or infection that scar the eyelid can cause it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nerve problems causing facial paralysis, such as Bell's palsy, can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lump, cyst or tumour on the eyelid can cause it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long continuous use of eye drops can be a cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some cancer medicines that block a growth signal called EGFR can cause it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergy is listed as a possible cause.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older age raises the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Previous injury, burns or surgery around the eye raise the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies with a rare skin disorder called harlequin ichthyosis often have it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The lower eyelid droops or sags.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eye and eyelid may be sore, irritated and red.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Redness may be harder to notice on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The eyes may water.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eyes may feel dry and gritty.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may be hard to close the eye fully.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye infections such as conjunctivitis become more likely.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A very red eye needs urgent medical care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye pain needs urgent medical care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changes in vision need urgent medical care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sensitivity to light needs urgent medical care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A headache with nausea or vomiting needs urgent medical care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor can usually diagnose it by examining the eye.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An eye specialist, called an ophthalmologist, may assess it further.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor may ask about medical and family history to find the cause.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the symptoms and the cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mild cases may need no treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lubricating ointment or drops soothe the eye and stop it drying.",
+    "src": [
+     "S1",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the eye cannot close, a specialist may show how to tape the lids with special skin tape to protect the cornea, the clear front of the eye.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed when symptoms are severe.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery tightens the eyelid and returns it to its normal position.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The operation is usually done with local anaesthetic, going home the same day.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin graft or flap may be needed if scarring or tight skin is the cause.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fine stitches are used and they usually dissolve on their own.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The surgery usually takes under an hour, and longer with a skin graft.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A dressing and intermittent ice packs may be used after surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotic drops or ointment may be prescribed after surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood-thinning medicines raise bleeding risk, and should be stopped only if the surgeon advises.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A follow-up visit checks stitches and results.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "The exposed eye can become dry and repeatedly infected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rubbing or wiping the eyes can make ectropion worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery commonly causes swelling and bruising that settles within about two weeks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery carries small risks such as infection, bleeding, allergy and a visible scar.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ectropion can come back after surgery and need another operation.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin graft may fail or look thicker or paler than the nearby skin.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tender lump called a granuloma can rarely form at the wound.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of vision from the surgery is a very rare risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Avoid rubbing the eyes, and dab gently with a clean tissue if needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping the eyelids clean can help prevent irritation and infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After surgery people can usually resume normal activities within a few days.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swimming is best avoided for about two weeks after surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eye may feel gritty and tender while healing.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have ectropion.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is ectropion serious?",
+   "claim": "Usually not, but it can be uncomfortable and raise infection risk.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is surgery always needed?",
+   "claim": "No, mild cases may need none.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it come back after surgery?",
+   "claim": "Yes, it can recur.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "prevention",
+  "India-specific information"
+ ],
+ "aliases": [
+  "outward turning eyelid"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 31
+ }
+}

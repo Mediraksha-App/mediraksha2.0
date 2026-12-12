@@ -1,0 +1,682 @@
+{
+ "slug": "osteomyelitis",
+ "name": "Osteomyelitis",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:40:12.037Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Osteomyelitis",
+   "url": "https://www.nhs.uk/conditions/osteomyelitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4131,
+   "content_hash": "d705c84d5d1da82d",
+   "published": "2023-08-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Bone Infections",
+   "url": "https://medlineplus.gov/boneinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4630,
+   "content_hash": "cd5040f57eb87c74",
+   "published": "2024-09-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Osteomyelitis (GARD)",
+   "url": "https://rarediseases.info.nih.gov/diseases/7286/osteomyelitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13158,
+   "content_hash": "2f79a2efa100ce5d",
+   "published": "December 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Musculoskeletal infection in children (Cambridge University Hospitals NHS)",
+   "url": "https://www.cuh.nhs.uk/patient-information/musculoskeletal-infection-in-children/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12115,
+   "content_hash": "f10ab6bf3579728f",
+   "published": "2026-09-02",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Osteomyelitis is the medical name for an infection in a bone.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Osteomyelitis is usually painful.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early antibiotic treatment usually clears the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Without treatment it can lead to serious long-term problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Any bone in the body can be affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone can get osteomyelitis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Germs can reach bone from infected skin or muscle close by.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Germs can travel to bone through the bloodstream from another part of the body.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people think a recent minor injury may make a bone more open to infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In children the long bones of the arms and legs are infected most often.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In adults the feet, backbone and hips are mainly affected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The legs are a common site of pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Osteomyelitis can happen together with septic arthritis, which is infection of a joint.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Bacteria are the usual cause.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fungi can also cause bone infection.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Diabetes raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A foot ulcer in a person with diabetes adds to the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor blood supply raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A recent injury, such as a broken bone or a wound, raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery, especially surgery on bones, raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, for example from chemotherapy or HIV, raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having had osteomyelitis before raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having had another infection raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hemodialysis, a kidney treatment, may raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injecting drugs raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may be more likely to get it after a chest infection or chickenpox.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Bone pain, often severe, is a main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The affected area may swell.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area may feel warm.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin over the area may turn red.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness may be harder to see on black or brown skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fever is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chills or shivering can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people sweat a lot.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people feel generally unwell.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be an open wound.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A limp can occur, more often in children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child may avoid using an arm or leg.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may be irritable.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may eat less.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Young children do not always have a high temperature.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical help for pain, swelling, redness and warmth over a bone.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent help for a very high temperature, or feeling hot, cold or shivery, while feeling unwell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent help if you had osteomyelitis before and think the symptoms have returned.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For a child being treated at home, watch for a temperature of 38 C (100.4 F) or higher.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "For a child being treated at home, watch for intense bone pain, a warm red swelling, irritability, poor appetite, not using a limb or a rash.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Take a child to a doctor urgently if they will not use an arm or leg and seem irritable, even without a fever.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor examines the painful area.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests are used to look for infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests alone cannot confirm osteomyelitis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early blood tests may identify the bacterium and help choose the antibiotic.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "X-rays are used to look at the bone.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "X-rays are often not useful in the early stage.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An MRI scan may be used.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A young child may need sedation or a general anaesthetic for an MRI scan.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A CT scan may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan may be used to look for fluid in a nearby joint.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A biopsy takes a small sample from the bone to be tested.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics are the main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The antibiotic course lasts several weeks and severe infection can need longer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is important to finish the antibiotic course even if you feel better.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be given in hospital or at home.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children may get antibiotics into a vein through a thin tube called a PICC line.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Community nurses may give a child's vein antibiotics at home.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painkillers can ease the pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A splint may be used to rest an infected arm or leg bone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people need surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may drain a collection of pus, called an abscess, in the bone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed if the infection presses on something else such as the spinal cord.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Damaged bone can be removed in an operation called debridement.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The space left after debridement may need to be rebuilt, sometimes using muscle and skin from elsewhere.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "More than one operation is sometimes needed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "People with diabetes should look after their feet carefully.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poorly controlled diabetes can reduce feeling in the feet, so small cuts go unnoticed and infection can spread to bone.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated infection can permanently damage bone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A long-lasting infection can damage bone and need surgery.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "If treated quickly, within 3 to 5 days of starting, the infection often clears completely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A PICC line must be kept clean and dry.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell the nurse if the PICC line dressing is peeling, dirty or wet, or if the skin where it enters turns red.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child on treatment has regular blood tests and clinic visits.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A children's bone surgeon may need to check the bone's growth over the long term.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can osteomyelitis be cured?",
+   "claim": "It often clears completely when treated quickly.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is surgery always needed?",
+   "claim": "Antibiotics are the main treatment and only some people need an operation.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Why are feet checks important in diabetes?",
+   "claim": "Unnoticed foot cuts can become infected and spread to bone.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can a child have it without a fever?",
+   "claim": "Young children do not always have a high temperature.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Antibiotic length",
+   "detail": "The NHS overview and the children's hospital leaflet give different usual course lengths.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page explains how to prevent osteomyelitis in people without diabetes.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "bone infection"
+ ],
+ "stats": {
+  "claims": 81,
+  "multi_source": 30
+ }
+}

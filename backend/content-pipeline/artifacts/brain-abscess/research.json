@@ -1,0 +1,688 @@
+{
+ "slug": "brain-abscess",
+ "name": "Brain abscess",
+ "category": "neurological",
+ "researched_at": "2026-12-12T05:20:54.768Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Brain abscess",
+   "url": "https://www.nhs.uk/conditions/brain-abscess/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13501,
+   "content_hash": "a05e878f07ae6f31",
+   "published": "2022-10-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Brain abscess - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brain_abscess",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19055,
+   "content_hash": "6ab800c988c58b08",
+   "published": "2026-10-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Brain abscess - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/b/article/brainabscess",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12849,
+   "content_hash": "df4a82b8ff7a739e",
+   "published": "2026-06-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Brain abscess - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/brainabscess/?locale=en",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12849,
+   "content_hash": "df4a82b8ff7a739e",
+   "published": "2026-06-09",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A brain abscess is a collection of pus that causes swelling inside the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is life-threatening and needs diagnosis and treatment as quickly as possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is uncommon, at least in the countries whose health services describe it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can happen at any age, and in young children it is often linked with heart disease present from birth.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It usually starts when bacteria or fungi get into brain tissue after an infection or a serious head injury.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When the immune system cannot kill the germs, it walls them off with healthy tissue, forming an abscess.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The blood-brain barrier normally filters the blood and keeps most germs out of the brain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling from the abscess can cut down the supply of blood and oxygen to the brain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The abscess can also burst.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Within several days of infection a capsule forms around the infected area.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some symptoms come from raised pressure inside the skull, some from infection and some from damage to nearby brain tissue.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Germs can reach the brain by spreading from the skull, through the blood or after an injury that opens the skull.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most are caused by bacteria, though fungi and parasites can also cause them, especially when immunity is weak.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many abscesses contain more than one kind of germ.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "An ear infection, sinusitis or a dental abscess can spread directly to the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection of the bone behind the ear, called mastoiditis, is another source.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Better treatment of ear and sinus infections has made this a rare complication.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pneumonia or other lung infections can spread to the brain through the blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection of the heart lining or valves, called endocarditis, can be a source.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections of the skin, tummy or pelvis can also lead to an abscess.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skull fracture or a wound that enters the head can let germs in.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely it follows brain surgery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sometimes no source of infection is found.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with weakened immunity, for example from HIV, chemotherapy or anti-rejection medicines after a transplant, are at higher risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A heart defect present from birth that leaves the blood short of oxygen raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rare abnormal link between blood vessels in the lungs can let bacteria reach the brain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms may come on quickly or slowly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A severe headache, often in one part of the head and not eased by painkillers, is typical.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The headache may be worse at night and in the morning.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Confusion, irritability or drowsiness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weak muscles, slurred speech or paralysis down one side may appear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A high temperature can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures can happen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling or being sick is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stiff neck may be present.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vision may become blurred, grey or double.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The classic mix of fever, headache and nerve problems appears in only about one in five people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other signs depend on which part of the brain is affected.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Any symptom suggesting a problem with the brain or nerves is a medical emergency.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Slurred speech needs an emergency call right away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle weakness or paralysis needs an emergency call right away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A first ever seizure needs an emergency call right away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A high temperature or vomiting that suggests an infection is getting worse should be reported to a doctor immediately.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors first look at symptoms, medical history, recent infections and immune health.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests check for signs of infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT or MRI scan shows detailed pictures of the brain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CT with contrast often shows a bright ring around the abscess.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A needle guided by CT scan may take a sample of pus for testing.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Testing the blood for germs helps find which organism is responsible.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A brain abscess is treated in hospital as a medical emergency until the person is stable.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment usually combines antibiotic or antifungal medicines with surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics often start before the diagnosis is confirmed, to lower the risk of complications.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The medicines are usually given into a vein through a drip.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors treat both the abscess and the original infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines without surgery may be preferred for several, small or deep abscesses, or when meningitis or fluid on the brain is also present.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Larger abscesses usually need their pus drained, followed by antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Simple aspiration drains the pus through a small hole drilled in the skull, using a CT scan for guidance.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A craniotomy removes a piece of skull bone so the abscess can be drained or removed, and the bone is then put back.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A craniotomy may be advised if aspiration does not work or the abscess comes back.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lowering raised pressure inside the skull is part of early treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Finding and treating the original infection helps stop the abscess returning.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The abscess can come back, more often in people with weak immunity or the oxygen-lowering heart defect.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain damage can happen, and severe damage is likely to be permanent.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Delayed diagnosis and treatment raise the risk of brain damage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated seizures, known as epilepsy, can follow.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Meningitis, a life-threatening infection of the coverings of the brain that needs urgent treatment, can occur and is more common in children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without treatment a brain abscess can cause lasting brain damage and may be fatal.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After a craniotomy, face swelling, bruising and headaches are common, and serious problems are uncommon.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Less common surgery risks include a blood clot in the brain or infection of the wound.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stiff jaw or a clicking skull bone flap can be felt for a while after surgery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People usually stay in hospital for several weeks and have repeat CT scans to check the abscess has gone.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most need another 6 to 12 weeks of rest at home before returning to work or study.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact sports that risk a knock to the head, such as boxing or football, should be avoided afterwards.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After brain surgery, driving may be stopped for a time because of the risk of seizures, and a doctor must confirm it is safe.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outcomes are much better than in the past thanks to better scans, surgery and antibiotics.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek medical advice straight away if you think there is even a small chance the abscess has returned.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Call your local emergency number for any new problem with speech, strength or a seizure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is a brain abscess an emergency?",
+   "claim": "Yes, it needs urgent hospital treatment.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be treated without surgery?",
+   "claim": "Sometimes medicines alone are used, for example when there are several small or deep abscesses.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does recovery take?",
+   "claim": "Hospital care often lasts weeks, followed by 6 to 12 weeks of rest at home.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "abscess size guiding surgery",
+   "detail": "One page uses 2.5 cm as the size dividing medicines alone from drainage, while the other uses 2 cm.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "How to prevent a first brain abscess is barely covered.",
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "cerebral abscess"
+ ],
+ "stats": {
+  "claims": 77,
+  "multi_source": 64
+ }
+}

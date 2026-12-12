@@ -1,0 +1,629 @@
+{
+ "slug": "wilms-tumour",
+ "name": "Wilms tumour",
+ "category": "cancer",
+ "researched_at": "2026-12-12T05:28:04.258Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Wilms Tumor - MedlinePlus",
+   "url": "https://medlineplus.gov/wilmstumor.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5131,
+   "content_hash": "631fede46ba164d1",
+   "published": "2024-10-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Wilms Tumor Treatment - National Cancer Institute",
+   "url": "https://www.cancer.gov/types/kidney/patient/wilms-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "c3669334761f3d52",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Wilms Tumor and Other Childhood Kidney Tumors Treatment (PDQ) - Health Professional Version",
+   "url": "https://www.cancer.gov/types/kidney/hp/wilms-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "3206d03d3e206c06",
+   "published": "04/15/2025",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Wilms tumor (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/wilms-tumor/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11102,
+   "content_hash": "1d6f8aa52a37404c",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Wilms tumour is a kidney cancer that mainly affects children.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is the most common kidney cancer in children.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can happen in adults, but this is rare.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The tumour can grow in one kidney or in both.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the United States about 650 children are diagnosed with it each year.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most affected children are young, often under 5 years old.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is less common in Asian people than in some other groups.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "With treatment, about 9 in 10 children with Wilms tumour survive.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It is linked to changes in how kidney cells grow and divide.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Immature kidney cells left over from before birth, called nephrogenic rests, can turn into a tumour.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The kidneys filter the blood and make urine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The tumour can spread to other places such as the lungs.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Tumour cells are described as favourable or anaplastic by how they look under a microscope.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cystic partially differentiated nephroblastoma is a rare form made of cysts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stage 5 means cancer is in both kidneys when it is first found.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stages 1 to 4 describe how far the cancer has spread.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is often not known.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Changes in genes such as WT1, CTNNB1 and AMER1 are linked to it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most cases do not run in families.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About 9 in 10 cases come from gene changes found only in the tumour.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Some genetic conditions and birth defects raise the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "WAGR syndrome, Denys-Drash syndrome and Beckwith-Wiedemann syndrome raise the risk.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Frasier syndrome is also linked to it.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Missing coloured part of the eye, called aniridia, raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Overgrowth of one side or part of the body, called hemihypertrophy, raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Undescended testicles and hypospadias are urinary and genital problems linked to it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of Wilms tumour raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pesticide exposure of the mother during pregnancy has been linked to it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some children get it without any known risk factor.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A lump or swelling in the tummy is a common sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tummy pain can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood in the urine can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever with no clear reason can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "High blood pressure can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of appetite and weight loss can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low red blood cell count, nausea, vomiting and tiredness can occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cough, blood in coughed-up mucus, chest pain or trouble breathing can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some tumours are found at a routine check-up.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "The doctor takes a history and examines the child.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests and urine tests check how the kidneys work.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Imaging tests look at the kidneys to find the tumour.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ultrasound of the tummy, CT and MRI scans may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chest X-ray, bone scan or PET-CT may be used to see how far it has spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy is often avoided for small early tumours that surgery can remove, so that cells do not spread.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors often confirm the diagnosis by removing the tumour in surgery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A children's cancer specialist leads a team that plans treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery to remove the tumour is a main treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Removing the whole kidney is the most common operation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Removing only part of the kidney may be done, for example when both kidneys are affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy is used for many children.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Radiation therapy may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the tumour cannot be removed, chemotherapy may be given first to shrink it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If both kidneys work poorly, a kidney transplant may be needed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some children receive their own stored stem cells after high-dose chemotherapy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The plan depends on stage, cell type, health and whether the cancer has come back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clinical trials may be an option.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Children at higher risk may have regular checks to find the tumour early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ultrasound every 3 months until at least age 8 may be advised for children at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic counselling and testing can help families understand the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The cancer can come back after treatment.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recurrence risk is between 15 and 50 percent, depending on the tumour.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recurrence usually happens in the first 2 years, in the kidneys or places such as the lungs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment side effects can show up months or years later.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Later problems can include lower kidney function, heart disease and other cancers.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children treated in one kidney can get a new tumour in the other kidney.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Long-term follow-up is needed to watch for late effects.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Follow-up scans are used to look for a new tumour in the remaining kidney in children at risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Parents can ask for a second opinion.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a child has a lump, swelling or pain in the tummy, blood in the urine or high blood pressure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor for unexplained fever or weight loss, loss of appetite, cough or trouble breathing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talk to the doctor if you think your child may be at higher risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can Wilms tumour run in families?",
+   "claim": "A few cases are familial, but most are not.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can adults get Wilms tumour?",
+   "claim": "It is rare in adults.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will my child need a biopsy?",
+   "claim": "It depends on tumour size, stage and whether surgery can remove it.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Is it curable?",
+   "claim": "About 9 in 10 children survive with proper treatment.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Yearly US cases",
+   "detail": "S2 and S3 give about 650 cases a year; S4 gives 500.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No emergency warning signs are given specifically for Wilms tumour.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "nephroblastoma"
+ ],
+ "stats": {
+  "claims": 71,
+  "multi_source": 44
+ }
+}

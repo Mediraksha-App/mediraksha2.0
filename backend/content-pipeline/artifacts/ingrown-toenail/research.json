@@ -1,0 +1,520 @@
+{
+ "slug": "ingrown-toenail",
+ "name": "Ingrown toenail",
+ "category": "skin",
+ "researched_at": "2026-12-12T03:58:33.647Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ingrown toenail",
+   "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3112,
+   "content_hash": "88ec4aa38ca8c785",
+   "published": "2025-06-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt2\"&gt;Nail&lt;/span&gt; Diseases",
+   "url": "https://medlineplus.gov/naildiseases.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6366,
+   "content_hash": "8bfa548db4fa8582",
+   "published": "2025-06-22",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Ingrown nail - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ingrown_nail",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 24738,
+   "content_hash": "a94f8cac7a44d799",
+   "published": "2026-11-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Ingrown toenail - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/ingrowntoenail/?locale=en",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3724,
+   "content_hash": "1b53240105cdc907",
+   "published": "2025-10-13",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "An ingrown toenail happens when the nail grows into the toe.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a common nail problem.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is often painful.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ingrown nails are one of the nail problems that sometimes need treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The nail edge may curve and cut into the flesh beside it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Extra skin at the sides of the nail that bulges with walking can also be part of the problem.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Toenails protect the tissues of the toes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The big toe is affected most often, but any toe can be.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Cutting the nail too short can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cutting down the edges or rounding the tip instead of cutting straight across can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tight or badly fitting shoes can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Injury, such as stubbing the toe or dropping something on it, can cause it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Broken toenails can lead to it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Tight stockings that press on the foot may add to the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damp air inside closed shoes can soften the nail and add to the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unusual nail shape or family tendency may raise the chance.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The toe may be painful.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The toe may look red and swollen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The nail may be seen curving into the toe.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tight footwear or any pressure can make the pain worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The toe can become infected.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pus coming from the toe is a sign of infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling hot or shivery can be a sign of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor can examine the toe to check whether the nail is ingrown.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Soaking the foot in warm water, often salted, is a common first step for milder cases.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Warm salt water soaks soften the skin and lower the chance of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After soaking, keep the foot dry for the rest of the day.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear wide, comfortable shoes or sandals.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Common painkillers such as paracetamol or ibuprofen can ease pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on easing pain and preventing infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may give antibiotics if the toenail is infected.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe cases or those that do not improve with simple care may need surgery or a foot specialist.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A specialist may cut away the part of the nail that is digging in.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes the whole nail is removed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The toe is numbed with a local anaesthetic injection for nail surgery.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If it keeps coming back, the side of the nail root may be destroyed so it does not regrow there.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery works better than non-surgical care at stopping the nail growing inwards again.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nail braces can gently lift the nail edges as an option other than surgery.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not cut toenails too short.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cut toenails straight across and not down the edges.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid shoes that are too tight or do not fit well.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep feet and nails clean and dry.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping nails trimmed can help avoid some nail problems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not remove the cuticle, as this can cause infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "An ingrown toenail can become infected, especially if not treated early.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Foot problems can be more serious in people with diabetes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The problem can come back after treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Do not cut the affected nail and let it grow out.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not pick at the toe or nail.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not wear tight or pointed shoes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if home care is not helping.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if the toe is painful and swollen with pus coming out.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a very high temperature or feel hot or shivery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have diabetes and an ingrown toenail.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I cut out an ingrown toenail myself?",
+   "claim": "Do not cut the affected nail; let it grow out and seek help if it does not improve.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How should I cut my toenails?",
+   "claim": "Cut straight across and not too short.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Why is diabetes important here?",
+   "claim": "Foot problems can be more serious with diabetes, so see a doctor.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No emergency warning signs are listed.",
+  "Recovery time after nail surgery is not covered.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "ingrown nail",
+  "onychocryptosis",
+  "ingrowing toenail"
+ ],
+ "stats": {
+  "claims": 54,
+  "multi_source": 39
+ }
+}

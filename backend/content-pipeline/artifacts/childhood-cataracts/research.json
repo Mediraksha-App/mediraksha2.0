@@ -1,0 +1,907 @@
+{
+ "slug": "childhood-cataracts",
+ "name": "Childhood cataracts",
+ "category": "eye",
+ "researched_at": "2026-12-12T06:36:39.968Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Childhood cataracts",
+   "url": "https://www.nhs.uk/conditions/childhood-cataracts/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-09-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4465,
+   "content_hash": "a1aa52d4addac1bf",
+   "published": "2026-09-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Types of Cataract",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/types-cataract",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": "2025-08-05T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4437,
+   "content_hash": "6309a982d36f341b",
+   "published": "2025-08-06",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Childhood cataract - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Childhood_cataract",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": "2026-06-16T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 15808,
+   "content_hash": "026358e093496160",
+   "published": "2026-06-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Children with cataracts",
+   "url": "https://www.gosh.nhs.uk/conditions-and-treatments/conditions-we-treat/children-cataracts/",
+   "org": "NHS (UK National Health Service)",
+   "host": "gosh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "a20180e55265f3f1",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Cataracts in babies and children (Alder Hey Children's Hospital)",
+   "url": "https://www.alderhey.nhs.uk/conditions/patient-information-leaflets/cataracts-in-babies-and-children-piag-354/",
+   "org": "NHS (UK National Health Service)",
+   "host": "alderhey.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11239,
+   "content_hash": "8a74c97495130410",
+   "published": "2026-02-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Childhood cataract (Cambridge University Hospitals NHS)",
+   "url": "https://www.cuh.nhs.uk/patient-information/childhood-cataract/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 22620,
+   "content_hash": "b6400fd3bbe8b613",
+   "published": "2026-07-15",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S7",
+   "title": "Childhood cataract surgery (Alder Hey Children's Hospital)",
+   "url": "https://www.alderhey.nhs.uk/conditions/patient-information-leaflets/childhood-cataract-surgery-piag-356/",
+   "org": "NHS (UK National Health Service)",
+   "host": "alderhey.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13355,
+   "content_hash": "150383754d822c64",
+   "published": "2026-02-16",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A childhood cataract is a cloudy lens in one or both eyes of a child.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Some children are born with it and others develop it later.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "It is uncommon.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects vision and often needs treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cataracts are a major cause of childhood blindness worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "About 5 to 6 in every 10,000 babies and young children are affected.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A cloudy lens stops a clear image reaching the retina at the back of the eye.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without clear images early in life, the brain's vision areas cannot develop normally.",
+    "src": [
+     "S4",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Late removal of a dense cataract can leave lasting reduced vision.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A cataract present at birth is called congenital.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "A cataract that appears later is called acquired.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "One eye or both eyes can be affected.",
+    "src": [
+     "S1",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "A cataract can be dense, blocking almost all vision, or partial and mild.",
+    "src": [
+     "S4",
+     "S2",
+     "S6"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Often no cause is found.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Cataracts can be inherited in families.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Infections in pregnancy such as rubella or cytomegalovirus can cause them.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Injury to the eye can cause them.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Genetic conditions such as Down syndrome are linked.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Eye inflammation called uveitis can lead to cataract.",
+    "src": [
+     "S2",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Steroid medicines and radiation can cause them.",
+    "src": [
+     "S2",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Galactosaemia, a problem in processing a milk sugar, is often linked with cataracts present at birth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chickenpox caught by the mother in pregnancy is listed as a possible cause.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A parent or relative who had childhood cataracts raises the risk.",
+    "src": [
+     "S1",
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "A mother's infection such as German measles during pregnancy raises the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-term steroid use and repeated eye inflammation raise the risk.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "One or both pupils may look white or cloudy.",
+    "src": [
+     "S1",
+     "S3",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "A baby may have trouble following moving objects.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby may have trouble focusing on faces or making eye contact.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The eyes may wobble or move quickly from side to side.",
+    "src": [
+     "S1",
+     "S3",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "A child may have a squint.",
+    "src": [
+     "S1",
+     "S3",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Older children may have blurred or distorted vision or difficulty reading.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older children may see poorly in dim light, see halos around lights or bump into things.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children may bring things very close or struggle to see the class board.",
+    "src": [
+     "S3",
+     "S6"
+    ]
+   },
+   {
+    "claim": "A baby's two eyes may look different, such as one being smaller or a slightly different colour, though this can be subtle.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "A child may struggle with glare or bright light outdoors.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Children may have difficulty recognising people or objects.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "If an eye with a contact lens looks red, watery, half closed or not right, take the lens out at once because sight can be lost.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact the hospital if the eye becomes redder or you are worried after surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After surgery, ring the emergency eye clinic or a doctor if worried about the eye, or if it gets redder and the child stops feeding, starts vomiting or seems in pain.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "An infection after surgery can make the eye very red and the front of the eye cloudy or white, and the child may not want to open it.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Glaucoma can make the front of the eye look cloudy and the eye extremely watery.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Swelling inside the eye after surgery can make it painful, bright red and sensitive to light.",
+    "src": [
+     "S7"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An eye doctor may use drops to widen the pupils and look in with a light.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vision is assessed with simple tests suited to the child's age.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The doctor asks about family history, pregnancy and injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parents and brothers or sisters may also have their eyes examined.",
+    "src": [
+     "S4",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Blood tests or genetic advice may be used to look for a linked condition.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the UK, newborns are checked for cataract as part of the newborn physical exam.",
+    "src": [
+     "S1",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Brothers and sisters, including ones not yet born, and later the affected person's own children should be checked.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Surgery to remove the cloudy lens is the main treatment when the cataract affects vision.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Surgery is done with the child asleep under general anaesthetic.",
+    "src": [
+     "S1",
+     "S4",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "No eye drop or medicine can clear a cataract.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early surgery gives the best chance of good sight.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very small cataracts may only need regular watching.",
+    "src": [
+     "S2",
+     "S4",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "An artificial lens may be placed in older children.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Young babies usually do not get an artificial lens at first.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After surgery the child uses glasses or contact lenses to focus.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glasses may still be needed even with an artificial lens.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with cataracts in both eyes may have the operations on separate days.",
+    "src": [
+     "S1",
+     "S4",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Eye drops after surgery help healing and reduce infection and swelling.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A shield may be worn over the eye at night.",
+    "src": [
+     "S1",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Do not let the child rub or press on the eye after surgery.",
+    "src": [
+     "S1",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "A sticky or crusty eye can be gently cleaned with cooled boiled water and a clean tissue.",
+    "src": [
+     "S1",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Babies may stay in hospital overnight, while older children often go home the same day.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Patching the stronger eye makes the weaker eye work and may be needed for years.",
+    "src": [
+     "S4",
+     "S6",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "For cataracts at birth that block sight, surgery is preferably done before three months of age, earlier if only one eye is affected; children operated later may still develop reasonable sight.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some redness and stickiness for a few days, sensitivity to bright light and a larger pupil can happen after surgery, but the child should on the whole be comfortable and open the eye.",
+    "src": [
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Avoid swimming for one month after surgery.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Untreated cataract can cause lazy eye or lasting loss of sight.",
+    "src": [
+     "S2",
+     "S4",
+     "S1",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Glaucoma can develop after childhood cataract surgery.",
+    "src": [
+     "S3",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Scar tissue can cloud vision again after surgery and may need laser treatment or another operation.",
+    "src": [
+     "S2",
+     "S3",
+     "S4",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Contact lenses raise the risk of eye infection, especially if not cleaned well.",
+    "src": [
+     "S4",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Glaucoma is high pressure inside the eye that damages the optic nerve and tends to appear years after surgery.",
+    "src": [
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Glaucoma is rare in children who are over about 6 to 7 months old at surgery.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "The clinic measures the eye pressure regularly; glaucoma found early can be treated with drops, though some children need an operation.",
+    "src": [
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Infection inside the eye after surgery is very rare but can badly damage sight.",
+    "src": [
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "The retina at the back of the eye can rarely come away after surgery.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular follow-up visits are needed to check vision and update lenses.",
+    "src": [
+     "S4",
+     "S3",
+     "S5",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Children should wear prescribed glasses or lenses as much as possible so vision can develop.",
+    "src": [
+     "S4",
+     "S3",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Contact lenses need clean dry hands and proper cleaning solution, never water.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact lenses should not be worn while swimming or washing with tap water.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Results vary and cannot be predicted at the start.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vision may be blurred at first and improves as the eye heals.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Bright toys and patterns help stimulate a baby's vision.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Patching for a lazy eye may need to continue until about eight years of age.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Most children with cataract attend mainstream school and lead full lives, though some need support at school.",
+    "src": [
+     "S5",
+     "S7"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help if you think your child may have a cataract.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family doctor can refer the child to an eye specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact the hospital sooner if vision seems worse between visits.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "All children who have had cataracts removed need long-term eye follow-up.",
+    "src": [
+     "S7"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "Rubella, a cause of cataract at birth, has been noted as occurring more often in India.",
+    "src": [
+     "S3"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Can drops cure the cataract?",
+   "claim": "No, drops and medicines do not clear it; surgery removes the lens.",
+   "src": [
+    "S4",
+    "S1"
+   ]
+  },
+  {
+   "question": "Will my child need glasses after surgery?",
+   "claim": "Glasses or contact lenses are usually needed.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does every child cataract need surgery?",
+   "claim": "Small ones that do not affect vision can be watched.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Why does timing matter?",
+   "claim": "Vision develops early, so delay can leave lasting loss.",
+   "src": [
+    "S4",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "age for surgery",
+   "detail": "One page suggests around six to eight weeks of age; another says preferably before three months.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "how often glaucoma happens after surgery",
+   "detail": "Wikipedia gives 10 to 25 percent of children; the Cambridge page calls it rare, especially when surgery is after 6 to 7 months.",
+   "src": [
+    "S3",
+    "S6"
+   ]
+  },
+  {
+   "topic": "age for an artificial lens",
+   "detail": "Cambridge places a lens from about 7 months; Alder Hey usually from 2 years.",
+   "src": [
+    "S6",
+    "S7"
+   ]
+  },
+  {
+   "topic": "signs in babies",
+   "detail": "Alder Hey says babies have no symptoms; NHS lists a white or cloudy pupil and trouble following objects.",
+   "src": [
+    "S1",
+    "S5"
+   ]
+  },
+  {
+   "topic": "eye shield",
+   "detail": "NHS says at night; Alder Hey says day and night for the first week, then at night.",
+   "src": [
+    "S1",
+    "S7"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives clear prevention advice.",
+  "No page lists warning signs of the retina coming away after surgery."
+ ],
+ "aliases": [
+  "congenital cataract",
+  "pediatric cataract"
+ ],
+ "stats": {
+  "claims": 91,
+  "multi_source": 61
+ }
+}

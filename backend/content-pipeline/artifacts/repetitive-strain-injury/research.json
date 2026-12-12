@@ -1,0 +1,550 @@
+{
+ "slug": "repetitive-strain-injury",
+ "name": "Repetitive strain injury",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:53:15.083Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Repetitive strain injury (RSI)",
+   "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4190,
+   "content_hash": "06b8432c680eea01",
+   "published": "2026-05-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Ergonomics risk factors (CDC NIOSH)",
+   "url": "https://www.cdc.gov/niosh/ergonomics/ergo-programs/risk-factors.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12249,
+   "content_hash": "e5d90e05e950007f",
+   "published": "2026-10-29",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Repetitive strain injury (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/r/article/repetitivestraininjury/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4173,
+   "content_hash": "07a176e867a26ebb",
+   "published": "2025-11-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Ergonomics and musculoskeletal disorders (CDC NIOSH)",
+   "url": "https://www.cdc.gov/niosh/ergonomics/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5811,
+   "content_hash": "e04b22de8b0982fe",
+   "published": "2026-10-30",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Repetitive strain injury, or RSI, is a name for pain caused by moving part of the body again and again.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It often improves by itself.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Work-related problems of muscles, joints and nerves can happen to anyone.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Disorders of muscles, nerves and tendons can result from force, vibration, repeated movement or awkward positions.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physical strain at work comes from how much force a task needs, how often it is repeated and the body position it requires.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Awkward positions make muscles, tendons and nerves work harder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Holding one position for a long time can tire muscles and disturb blood flow.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Related work disorders include carpal tunnel syndrome and tendinitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long use of vibrating tools is linked to a condition called hand-arm vibration syndrome.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Repeated use of the shoulder, elbow, forearm, wrist or hand can cause RSI.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Typing can lead to RSI.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hairdressing, decorating and assembly line work are examples of repetitive activities.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sports with many repeated movements, such as tennis or golf, can contribute.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poor posture while sitting or standing can contribute.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Using hand-held or vibrating tools regularly raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repetitive or hard work does not always cause the problem.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain in an arm often has a mix of causes, including getting older.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Tasks needing force, high repetition or long duration carry more risk.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Awkward postures are a risk factor.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Overhead work is a risk factor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifting, pushing, pulling or carrying loads can strain the body.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact stress, where part of the body presses against something, can add strain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Working in cold temperatures can make work-related problems worse.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress at work, such as heavy workload or lack of control, can affect these problems.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Personal factors such as health can also play a part.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having more than one risk factor at once is common.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "RSI often affects the shoulders, elbows, forearms, wrists, hands or fingers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually come on gradually.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain is a main symptom and may burn, ache or throb.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stiffness can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tingling or numbness can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle cramps can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The area may swell.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early warning signs at work include muscle tiredness, discomfort or pain that does not go away with rest.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "An occupational therapist can help work out what is causing the problem.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "At work, questions about tasks and posture help find risk factors.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people can manage symptoms and recover without further treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painkillers such as paracetamol or anti-inflammatory medicines may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painkillers can be taken as tablets or used as gels on the sore area.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cold pack wrapped in a towel can ease symptoms, used for up to 20 minutes every 2 to 3 hours.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "NHS Wales also suggests a heat pack wrapped in a towel, with the same limit of up to 20 minutes every 2 to 3 hours.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A physiotherapist may be needed if symptoms do not improve.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A physiotherapist can teach exercises to strengthen muscles and improve posture.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroid injections are sometimes used to reduce pain and swelling.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is rarely needed and only for very severe cases.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An occupational therapist can suggest exercises, equipment or workspace changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on painkiller tablets and gels.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Ergonomics means designing tasks and workplaces to fit the people doing them.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The aim of ergonomics is to prevent discomfort and injury from work.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Checking tasks for force, repetition and posture helps spot risks early.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lifting aids can help prevent injuries.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tools, lighting and equipment are all part of a well-designed workspace.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Employers and workers can work together to reduce work-related strain.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Watching how different people do the same task can reveal better ways of working.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Muscle and joint disorders can cause occasional or long-lasting pain and may lead to disability.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Stay active, starting with less if needed and building up slowly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not rest the painful part for more than a few days, as this can weaken and stiffen it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talk to your employer about changing how you work or reducing hours.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms do not go away or are getting worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "question": "Do I need to stop using the arm completely?",
+   "claim": "No, keep active and avoid resting it for more than a few days."
+  },
+  {
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "question": "Does RSI need surgery?",
+   "claim": "Surgery is rare and used only for very severe cases."
+  },
+  {
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "question": "Which activities raise the risk?",
+   "claim": "Repeated movements, poor posture and vibrating tools can all contribute."
+  }
+ ],
+ "conflicts": [
+  {
+   "src": [
+    "S1",
+    "S3"
+   ],
+   "topic": "Heat or cold packs",
+   "detail": "The England NHS page suggests a cold pack; the Wales NHS page suggests hot or cold."
+  }
+ ],
+ "gaps": [
+  "No page describes tests to diagnose RSI.",
+  "No page describes emergency warning signs for RSI.",
+  "No page describes RSI in India."
+ ],
+ "aliases": [
+  "RSI"
+ ],
+ "stats": {
+  "claims": 60,
+  "multi_source": 43
+ }
+}

@@ -1,0 +1,657 @@
+{
+ "slug": "stye",
+ "name": "Stye",
+ "category": "eye",
+ "researched_at": "2026-12-12T06:05:37.778Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Stye",
+   "url": "https://www.nhs.uk/conditions/stye/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2024-04-17T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4302,
+   "content_hash": "e6cbcda41b6506dc",
+   "published": "2024-04-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Eyelid Disorders",
+   "url": "https://medlineplus.gov/eyeliddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2025-11-30T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9089,
+   "content_hash": "1737cc9006452096",
+   "published": "2025-12-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Blepharitis (National Eye Institute)",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/blepharitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7835,
+   "content_hash": "c528da3f0c44ff54",
+   "published": "2024-12-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Stye (Moorfields Eye Hospital NHS)",
+   "url": "https://www.moorfields.nhs.uk/eye-conditions/stye",
+   "org": "NHS (UK National Health Service)",
+   "host": "moorfields.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15033,
+   "content_hash": "53d6bfd09cd1f8b1",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Blepharitis, a condition that makes the eyelids red, swollen and itchy, can lead to a stye.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stye is a small, painful lump on the eyelid.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Styes are common.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stye is also called a hordeolum.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Styes are rarely a sign of anything serious, though they can hurt until they heal.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A stye can be caused by a blocked oil gland.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blepharitis often happens when there are too many bacteria at the base of the eyelashes, or oil glands become clogged.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stye forms when bacteria infect an eyelash root or an oil gland in the eyelid.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Staphylococcus bacteria, found in the nose, are the usual cause and easily reach the eye by touch.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection of the eyelash follicle can block ducts, so oil backs up and the eyelid swells.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A chalazion is a related hard, painless lump from a blocked oil gland.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stye can form on the outside or the inside of the eyelid.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stye inside the eyelid can be more serious and may need surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stye usually affects one eye, but there can be more than one, including in both eyes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Styes are caused by a bacterial infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Dandruff raises the risk of blepharitis, which can lead to styes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oily skin and allergies affecting the eyelashes raise the risk of blepharitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term blepharitis, which is eyelid inflammation, raises the risk of a stye.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rosacea raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some skin conditions such as dermatitis raise the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes can raise the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Using old cosmetic products can raise the risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Blepharitis causes itchy, burning eyes and crusty eyelids or eyelashes, rather than a single lump.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A chalazion can make the eyelid swell and turn red.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stye causes a red, painful or tender lump.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The stye may hold yellow pus or have a yellow spot in the middle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin around the stye may be swollen and red.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eye may be red and watery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness may be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eyelid drooping or discharge can occur before the lump develops.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stye should not affect your vision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swelling and redness without a lump is more likely to be conjunctivitis or blepharitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A hard lump that is not very painful is more likely to be a chalazion.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A chalazion may form after a stye.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A stye that is very painful or swollen needs urgent medical advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stye that affects your vision needs urgent medical advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pus coming from the eye needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection that has spread to the eye or eyelid needs urgent medical advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An eyelid infection that spreads behind the eye needs immediate medical care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "For blepharitis, an eye doctor looks closely at the eyes, lids and lashes, sometimes with a bright light or magnifying tool.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An eye care specialist may diagnose eyelid problems with an eye examination.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may ask about medical and family history to find the cause.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A chalazion often goes away on its own.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For blepharitis, gently cleaning the eyelids every day with warm water and a mild cleanser removes crusts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash your hands before cleaning your eyelids.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pressing a warm damp cloth on the closed eye for a few minutes loosens crusts and helps keep oil glands from clogging.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe antibiotic drops, ointment or tablets if bacteria are causing blepharitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most styes heal on their own within days or weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some styes burst and release pus within three or four days.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Holding a clean cloth soaked in warm water against the eye helps the stye drain and heal.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Each warm compress is held for 5 to 10 minutes, repeated several times a day.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painkillers such as paracetamol or ibuprofen can ease the pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children under 16 should not be given aspirin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not try to burst a stye yourself because this can spread the infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not pull out an eyelash yourself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may drain the stye with a sterile needle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may remove the eyelash nearest the stye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may give antibiotics for a stye.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to an eye specialist.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keeping eyelids and eyelashes clean helps prevent styes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Remove eye make-up before going to bed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Replace eye make-up products every six months.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash your hands before putting in or taking out contact lenses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not share towels or face cloths with someone who has a stye.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not rub your eyes with unwashed hands.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treating blepharitis can help stop styes coming back.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Blepharitis can also lead to dry eye and, in severe cases, damage to the clear front of the eye.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Squeezing or bursting a stye can spread infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An eyelid infection called periorbital cellulitis can affect the eyelid and nearby skin.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Blepharitis usually does not go away completely, so daily eyelid cleaning may be needed long term.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blepharitis is not contagious.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid contact lenses and eye make-up until the stye has healed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Washing your hands regularly helps stop the infection spreading.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Talk to an eye doctor about what is causing blepharitis and how to manage it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if a stye does not get better within a few weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I squeeze a stye?",
+   "claim": "No, bursting it yourself can spread the infection.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does a stye last?",
+   "claim": "It usually heals on its own within days or weeks.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I wear contact lenses with a stye?",
+   "claim": "Avoid contact lenses and eye make-up until it has healed.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is the difference between a stye and a chalazion?",
+   "claim": "A chalazion is usually hard and not very painful, while a stye is painful.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Why do styes keep coming back?",
+   "claim": "Long-term blepharitis can raise the risk, so treating it helps.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How long a stye lasts",
+   "detail": "NHS says a stye should go away within a week; Moorfields says most heal in a few days or weeks.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "sty",
+  "hordeolum"
+ ],
+ "stats": {
+  "claims": 75,
+  "multi_source": 37
+ }
+}

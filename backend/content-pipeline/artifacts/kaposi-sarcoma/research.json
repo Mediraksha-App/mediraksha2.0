@@ -1,0 +1,580 @@
+{
+  "slug": "kaposi-sarcoma",
+  "name": "Kaposi sarcoma",
+  "category": "cancer",
+  "researched_at": "2026-12-12T05:28:51.598Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Kaposi Sarcoma - MedlinePlus",
+      "url": "https://medlineplus.gov/kaposisarcoma.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 7369,
+      "content_hash": "6d5d4c6393346136",
+      "published": "2023-10-18",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Kaposi Sarcoma Treatment - National Cancer Institute",
+      "url": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/kaposi-treatment-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 26252,
+      "content_hash": "e6f8e75aa4f24907",
+      "published": "May 17, 2023",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Kaposi Sarcoma Treatment (PDQ) - Health Professional Version",
+      "url": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/kaposi-treatment-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "78ee31a7e256cf08",
+      "published": "05/07/2025",
+      "evidence_level": "clinical guidance"
+    },
+    {
+      "id": "S4",
+      "title": "Infectious Agents and Cancer (NCI)",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 11861,
+      "content_hash": "39c834a3604094dd",
+      "published": "March 4, 2019",
+      "evidence_level": "public health agency"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Kaposi sarcoma is a cancer that causes abnormal patches or lumps to grow.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "They can appear in the skin, the lining of the mouth and nose, lymph nodes and other organs.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "The patches are usually red or purple and can start in several places at once.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "The patches contain cancer cells, new blood vessels and blood cells.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "It is caused by a virus called human herpesvirus 8, also known as KSHV.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Most people with the virus never get this cancer.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A weak immune system makes the cancer more likely in people with the virus.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Classic Kaposi sarcoma mostly affects older men of Mediterranean or Eastern European Jewish background.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Epidemic Kaposi sarcoma is linked to HIV.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Transplant-related Kaposi sarcoma happens in people taking medicines that suppress immunity.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Endemic Kaposi sarcoma is seen in parts of Africa, often in younger people.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Classic disease usually gets worse slowly over many years.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Children with the African type can have a more aggressive illness.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "HHV-8 infection is the underlying cause.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The virus spreads mainly through saliva.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "It can also pass through organ or bone marrow transplants, sexual contact and possibly blood transfusion.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "HIV infection raises the risk.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Medicines taken after an organ transplant raise the risk.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Older age and male sex are linked to the classic type.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Transplant recipients have a much higher risk than others.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Red, purple or brown patches or lumps on the skin, often on the legs, ankles or soles.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Classic disease lesions often cause no symptoms.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Lesions may later spread to other parts of the body.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Blocked lymph and blood flow can cause painful swelling of the legs.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Lesions in the stomach or bowel can bleed.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Bowel lesions may cause tummy pain and diarrhoea.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Lesions in the lungs can bleed and cause shortness of breath.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Kaposi sarcoma may be found in the mouth during a dental check-up.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Shortness of breath from lung lesions needs prompt medical attention.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Bleeding from the gut needs prompt medical attention.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "The doctor takes a history and examines you.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A skin biopsy checks a sample for cancer.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A chest X-ray looks for disease in the lungs.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Endoscopy checks the gut and bronchoscopy checks the airways.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Blood and scan tests check whether it has spread.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A CD4 cell count shows how strong the immune system is.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "For slow classic disease, checking the skin and lymph nodes is usually enough.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Doctors stage HIV-related disease using tumour extent, immune strength and general illness.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Treatment depends on the type, number and place of lesions and your health.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "For HIV-related disease, HIV medicines may be enough on their own.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "For transplant-related disease, lowering or changing immune-suppressing medicine can help.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Radiation therapy treats lesions.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Surgery can remove small skin lesions.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Cryosurgery freezes lesions.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chemotherapy is used, especially when the disease is widespread.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Immunotherapy may be used.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Creams, gels or injections into a lesion may treat local spots.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some targeted medicines are being studied or may be used.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Clinical trials may be an option.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "HIV treatment lowers the risk of Kaposi sarcoma in people with HIV.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "There is no vaccine against the virus and no treatment to clear it.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Avoiding oral-anal contact may be advised for men who have sex with men.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Anyone at risk of HIV can ask a doctor to be tested.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "People with classic disease may develop a second cancer, often non-Hodgkin lymphoma.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Swelling of the legs can follow blocked lymph flow.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It can still occur while taking HIV treatment.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Regular follow-up watches for second cancers.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Tests may be repeated to see how well treatment is working.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Classic disease often stays fairly mild for many years.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Most people with HIV-related disease do not die from this cancer itself.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor about new purple, red or brown skin patches, especially with a weak immune system.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Lung lesions can cause shortness of breath, so new or worsening breathlessness needs a prompt check.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Gut lesions can bleed, so any blood in the stool needs a prompt check.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Does everyone with the virus get cancer?",
+      "claim": "No, most do not.",
+      "src": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "question": "Can HIV medicine treat it?",
+      "claim": "Often it can, sometimes on its own.",
+      "src": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Where does it usually start?",
+      "claim": "On the legs and feet.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Is there a vaccine?",
+      "claim": "No.",
+      "src": [
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No India-specific information.",
+    "No specific emergency warning signs are listed."
+  ],
+  "aliases": [
+    "KS"
+  ],
+  "stats": {
+    "claims": 61,
+    "multi_source": 40
+  }
+}

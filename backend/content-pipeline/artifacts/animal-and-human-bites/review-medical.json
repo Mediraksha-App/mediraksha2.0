@@ -1,0 +1,35 @@
+{
+ "verdict": "revise",
+ "issues": [
+  {
+   "severity": "major",
+   "section": "risk_factors",
+   "problem": "'Adult women, for cat bites' and 'older children' are not in the research notes.",
+   "fix": "Remove them."
+  },
+  {
+   "severity": "major",
+   "section": "types",
+   "problem": "'Rabies is rare in pet rodents' and dog bites being the most common kind are not in the notes.",
+   "fix": "Say rodent bites can cause bacterial infections; do not rank dog bites."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "Children feeling afraid of animals is not in the notes.",
+   "fix": "Remove."
+  }
+ ],
+ "unsupported_claims": [
+  "Adult women have more cat bites",
+  "Rabies rare in pet rodents"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Safety advice is clear; remove unsupported statements.",
+ "reviewed_at": "2026-12-12T05:24:51.429Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

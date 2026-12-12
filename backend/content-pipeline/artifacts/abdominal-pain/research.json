@@ -1,0 +1,586 @@
+{
+ "slug": "abdominal-pain",
+ "name": "Abdominal Pain",
+ "category": "digestive",
+ "researched_at": "2026-12-12T05:21:45.298Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Abdominal Pain",
+   "url": "https://medlineplus.gov/abdominalpain.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5413,
+   "content_hash": "62676e924a96efa7",
+   "published": "2025-09-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Stomach ache (NHS)",
+   "url": "https://www.nhs.uk/symptoms/stomach-ache/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3348,
+   "content_hash": "992190545dafcfa5",
+   "published": "2026-10-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Symptoms & Causes of Gas in the Digestive Tract (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9086,
+   "content_hash": "74f4fa0f1ecbd56e",
+   "published": "2021-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Abdominal pain (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Abdominal_pain",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "35f16f3837816428",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Abdominal pain, or stomach ache, is pain felt in the area between the chest and the groin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a symptom with many possible causes rather than a single disease.",
+    "src": [
+     "S2",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many causes are not serious, but some need urgent treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "How strong the pain is does not always show how serious the cause is.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The abdomen holds many organs, and pain can come from any of them.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain felt in the abdomen may start somewhere else, such as the chest.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Pain can begin suddenly, build over minutes or grow slowly over hours or days.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cramping pain comes in waves that build and then ease off.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dull aching pain can come from the stretching of a hollow organ or of the liver or spleen covering.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Doctors describe the pain by where it is, how it started and what it feels like.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden severe abdominal pain that needs immediate attention is often called an acute abdomen.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Indigestion can cause pain with feeling full, bloated, heartburn or nausea.",
+    "src": [
+     "S2",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trapped wind or gas can cause bloating and discomfort.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Constipation can cause stomach ache.",
+    "src": [
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stomach bug or food poisoning can cause pain with loose stools or vomiting.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Irritable bowel syndrome can cause ongoing cramps, bloating and changes in bowel habit.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Appendicitis often causes pain in the lower right side of the abdomen.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Kidney stones can cause severe pain that may spread to the groin, sometimes with nausea or pain on passing urine.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gallstones can cause severe pain in the upper abdomen that may last for hours.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Period pain and endometriosis can cause abdominal pain.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems digesting some sugars, such as lactose intolerance, can cause bloating, pain and loose stools.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coeliac disease can cause gas and abdominal symptoms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blockage in the bowel can cause pain and is serious.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other causes include urinary infections, inflamed stomach lining, pancreas problems, inflamed bowel pouches and pregnancy outside the womb.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a fair share of cases no clear cause is found.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart, lung or metabolic problems can sometimes be felt as abdominal pain.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Swallowing more air, for example by eating fast, chewing gum, fizzy drinks or smoking, can lead to more gas.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some serious blood-vessel causes of abdominal pain are more common in older people.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain may be accompanied by bloating or a feeling of fullness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nausea or vomiting may occur with abdominal pain.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoea or constipation may occur with abdominal pain.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Belching and passing gas are common with gas problems.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever can occur with some causes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get emergency help for abdominal pain that starts suddenly and is severe or sharp.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get emergency help if pain comes with pain in the chest, neck or shoulder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help if you vomit blood or the vomit looks green or like coffee grounds.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get emergency help if there is blood in the stool, much bleeding from the back passage, or black sticky stool.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get emergency help if the abdomen is stiff, hard and tender to touch.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get emergency help if you cannot pass stool or wind, especially with vomiting.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get emergency help if you cannot pass urine at all.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get emergency help for a rash or spots that do not fade when pressed, which can be harder to see on darker skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get emergency help if you are struggling to breathe.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about the pain, other symptoms and health history.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A physical examination of the abdomen and other body parts is done.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood and urine tests may be used.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scans such as ultrasound or CT may be used.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A camera test of the gut (endoscopy or colonoscopy) may be needed.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pregnancy test may be done for women.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause of the pain.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on likely causes and on medicines for constipation or indigestion.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Eating slowly and chewing food well may help prevent some pain.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Resting after meals and avoiding stress just after eating may help.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Stomach ache is not always a sign of anything serious, and some go away after a few days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some causes of abdominal pain are serious and need prompt medical help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Pain that keeps coming back should be checked, even if mild.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if mild pain lasts a week or more.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if stomach pain, bloating or indigestion does not go away or keeps coming back.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a lump in your abdomen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if pain comes with other symptoms such as constipation, diarrhoea or weight loss.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if a stomach ache suddenly gets much worse.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for abdominal pain in pregnancy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for unusual vaginal bleeding or discharge with stomach ache.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if diarrhoea or vomiting has not stopped after a few days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are unsure or worried about your symptoms.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does severe pain always mean something serious?",
+   "claim": "No, and mild pain can sometimes still be serious.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Where is appendicitis pain felt?",
+   "claim": "Often in the lower right side.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can gas cause stomach pain?",
+   "claim": "Yes, gas and bloating can cause discomfort.",
+   "src": [
+    "S3",
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I diagnose myself?",
+   "claim": "No, see a doctor if worried.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "When is it an emergency?",
+   "claim": "Sudden severe pain, vomiting blood, black stool or a hard tender abdomen need emergency care.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Urgency of blood in stool",
+   "detail": "MedlinePlus lists blood in stool as needing immediate help; NHS lists blood in poo as urgent advice and heavy bleeding or black sticky stool as emergency.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "stomach ache",
+  "stomach pain",
+  "bellyache",
+  "tummy ache"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 39
+ }
+}

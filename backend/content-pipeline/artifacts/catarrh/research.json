@@ -1,0 +1,432 @@
+{
+ "slug": "catarrh",
+ "name": "Catarrh",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T04:38:57.063Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Catarrh",
+   "url": "https://www.nhs.uk/conditions/catarrh/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3567,
+   "content_hash": "832c18faf34f84c3",
+   "published": "2026-06-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Catarrh (Wikipedia, background only)",
+   "url": "https://en.wikipedia.org/wiki/Catarrh",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5998,
+   "content_hash": "2cc4af874ad496f4",
+   "published": "2024-10-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Catarrh (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/catarrh/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4127,
+   "content_hash": "8c94d7182df668d9",
+   "published": "2025-07-24",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Catarrh is a problem of excess mucus in the nose, sinuses and throat.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mucus collecting in the throat is often called phlegm.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually goes away without treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The mucus itself is not harmful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The word is used in the UK but is less common in American medicine today.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is now seen as a symptom or group of symptoms rather than a disease of its own.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The name comes from an old Greek word meaning to flow down.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The lining of the nose, sinuses and throat swells and makes more mucus than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "This is the body's natural response to things such as infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Making extra mucus is one way the body clears an infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The blockage from catarrh can sometimes become long-lasting, or chronic.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A cold can cause catarrh.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu can cause catarrh.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sinusitis, an inflammation of the sinuses, is linked with catarrh.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pollution and cigarette smoke can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergies to things such as pollen, dust or animals can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nose conditions such as nasal polyps, which are soft growths inside the nose, can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can also occur with sore throat infections, chesty coughs, adenoid problems, ear infections or tonsillitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [],
+  "symptoms": [
+   {
+    "claim": "The nose may feel constantly blocked or keep running.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be a feeling of a lump stuck in the throat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person may often need to swallow or cough to clear the throat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mucus may seem to drip slowly down the back of the throat, called postnasal drip.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be a crackling feeling in the ears.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms often last only a few days but can sometimes go on longer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The swelling and mucus can cause discomfort in the ears when air pressure changes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor may want to check for other conditions, such as nasal polyps, that could be causing symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Drinking plenty of water may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sipping very cold water instead of coughing or swallowing hard can help when the throat needs clearing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gargling with salt water may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rinsing the nose with salt water may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Salt water nose rinses come as sprays, bottles and sachets.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on decongestants and other medicines for catarrh.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may suggest decongestant medicines or salt water rinses.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A humidifier may help loosen mucus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleeping with an extra pillow so the head is raised may help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For catarrh caused by nasal polyps, a doctor may prescribe a steroid spray or nose drops.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery to remove polyps may be needed if those medicines do not work.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steam from a hot shower may loosen mucus.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "A blockage that does not clear can become chronic.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Catarrh can be annoying but usually settles by itself.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone making a homemade rinse should boil and cool the water first and use clean hands.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fresh rinse solution should be made each day.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if catarrh lasts more than a few weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor about new symptoms such as a sore throat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor about new trouble swallowing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor about loss of the sense of smell.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is catarrh harmful?",
+   "claim": "The mucus itself is not harmful.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "When should I see a doctor?",
+   "claim": "See a doctor if it lasts more than a few weeks or new symptoms appear.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What is postnasal drip?",
+   "claim": "It is the feeling of mucus dripping down the back of the throat.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Who is more at risk",
+  "Emergency warning signs",
+  "How to prevent it",
+  "Information specific to India"
+ ],
+ "aliases": [
+  "Catarrhal inflammation",
+  "Phlegm",
+  "Postnasal drip"
+ ],
+ "stats": {
+  "claims": 46,
+  "multi_source": 32
+ }
+}

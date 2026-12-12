@@ -1,0 +1,539 @@
+{
+ "slug": "breast-abscess",
+ "name": "Breast abscess",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T04:14:05.812Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Breast abscess",
+   "url": "https://www.nhs.uk/conditions/breast-abscess/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3051,
+   "content_hash": "de6fa89a4e47bff3",
+   "published": "2023-06-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Understanding breast changes and conditions - National Cancer Institute",
+   "url": "https://www.cancer.gov/types/breast/breast-changes",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9583,
+   "content_hash": "b482f86c3fac65a4",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Breast abscess - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Breast_abscess",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "1f47067f56bf2f93",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Mastitis - NHS",
+   "url": "https://www.nhs.uk/conditions/mastitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4183,
+   "content_hash": "372c3bed6b96a771",
+   "published": "2023-03-17",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A breast abscess is a painful collection of pus in the breast.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually caused by an infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It mainly affects women who are breastfeeding.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually not serious, but it needs treatment in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Only about 0.4 to 0.5 in every 100 breastfeeding women develop an abscess.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mastitis, which is inflammation of the breast, can lead to an abscess.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mastitis is a painful breast condition seen most often during breastfeeding.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Milk that is not removed well can build up and block flow in the breast.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacteria can enter the breast through cracks in the nipple skin or through the nipple opening.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacterium Staphylococcus aureus is a common cause of breast infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mastitis can happen when a milk duct becomes blocked or infected.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Breast abscesses can be linked to breastfeeding or can happen without it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An abscess not linked to breastfeeding often sits under the areola, the darker skin around the nipple.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Non-breastfeeding abscesses come back more often than breastfeeding ones.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "An abscess can form when mastitis is not treated quickly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection is a main cause of breast abscess.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Recent mastitis raises the chance of an abscess.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having had a breast abscess before raises the chance of another.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breastfeeding makes mastitis more likely.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cracked or sore nipples raise the risk of breast infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking can damage breast tissue and raise the risk of breast inflammation.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nipple piercing raises the risk of breast infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A breast implant can raise the risk of mastitis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes or a weak immune system can raise the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor attachment of the baby at the breast can raise the risk of mastitis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tight bras or clothing may restrict milk flow.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A lump or swelling in the breast is a common sign.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The breast may be painful, warm or red.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness can be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A high temperature can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may feel generally unwell or have flu-like aches and tiredness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mastitis usually affects one breast and can start quickly.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mastitis can cause nipple discharge that is white or streaked with blood.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Feeling very unwell or symptoms that quickly get worse need urgent medical help.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors usually assess the breast with a physical examination.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan of the breast is used to check for an abscess.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sample of milk or pus may be tested to find the germ and choose an antibiotic.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other tests may be done to rule out a rare type of breast cancer that can look similar.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The pus usually needs to be drained.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drainage can be done with a needle, sometimes more than once.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drainage can also be done through a small cut in the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A local anaesthetic numbs the area before drainage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people can go home the same day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics are often given along with drainage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The abscess should heal within a few days or weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breastfeeding from both breasts should continue if possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Expressing milk by hand or pump can help if feeding is too painful.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not squeeze or cut a swelling yourself, because broken skin can become infected.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "An abscess can return, especially when it is not linked to breastfeeding.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Getting mastitis treated early can lower the risk of an abscess.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Good feeding technique and frequent breastfeeding may help prevent mastitis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Stopping breastfeeding suddenly is not advised when the breast is inflamed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A midwife or breastfeeding specialist can help with positioning and attachment.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor urgently for a painful, warm or red breast.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor urgently for a new lump or swelling in the breast.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Go back to the doctor if symptoms do not start improving within 2 days of antibiotics.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if mastitis symptoms do not start improving after 12 to 24 hours of home care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you get mastitis while not breastfeeding.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I keep breastfeeding with a breast abscess?",
+   "claim": "Feeding can usually continue and will not harm the baby.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can someone who is not breastfeeding get a breast abscess?",
+   "claim": "Breast infection and abscess can happen without breastfeeding, though less often.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does a breast abscess need hospital care?",
+   "claim": "Draining an abscess is done in hospital.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "use of warm or cold compresses",
+   "detail": "S3 advises cold compresses for mastitis; S2 says warm compresses help some women and worsen others.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "need for antibiotics",
+   "detail": "S2 and S4 say evidence is limited on whether antibiotics are needed after drainage and in mild mastitis; S1 says antibiotics may be given.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information.",
+  "No official page lists emergency signs specific to breast abscess."
+ ],
+ "aliases": [
+  "abscess of the breast"
+ ],
+ "stats": {
+  "claims": 58,
+  "multi_source": 33
+ }
+}

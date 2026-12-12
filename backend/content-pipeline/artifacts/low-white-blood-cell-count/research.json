@@ -1,0 +1,578 @@
+{
+ "slug": "low-white-blood-cell-count",
+ "name": "Low white blood cell count",
+ "category": "blood",
+ "researched_at": "2026-12-12T05:30:35.255Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Low white blood cell count",
+   "url": "https://www.nhs.uk/conditions/low-white-blood-cell-count/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2799,
+   "content_hash": "825ffdaaaebf6984",
+   "published": "2023-07-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt2\"&gt;Blood&lt;/span&gt; Disorders",
+   "url": "https://medlineplus.gov/blooddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8235,
+   "content_hash": "7176c866b84280da",
+   "published": "2024-10-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "CDC: Neutropenia and risk for infection",
+   "url": "https://www.cdc.gov/cancer-preventing-infections/patients/neutropenia.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4206,
+   "content_hash": "ae4af4164445e940",
+   "published": "2025-02-13",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "NCI: Infection and neutropenia during cancer treatment",
+   "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/infection",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5580,
+   "content_hash": "c85ae29565760b1e",
+   "published": "2020-01-23",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A low white blood cell count means there are fewer infection-fighting cells in the blood than there should be.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having too few white blood cells raises the chance of getting an infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually happens because the body is not making enough white blood cells.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "White blood cells are a key part of the body's defence against infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "White blood cells are one of the solid parts of blood, along with red blood cells and platelets.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Neutropenia is the medical word for a fall in the number of white blood cells.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neutropenia is a state in which the number of neutrophils, a type of white blood cell, is low.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Chemotherapy medicines lower white blood cell numbers, which leaves the body less able to fight infection.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chemotherapy works by killing fast-growing cells, and healthy white blood cells are destroyed along with cancer cells.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After chemotherapy there is a period when the count is especially low and infection is more likely.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The low point often comes 7 to 12 days after a chemotherapy dose, though this varies with the treatment used.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Neutropenia is one condition that causes a low white blood cell count.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Agranulocytosis is another condition that causes a low white blood cell count.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Cancer treatment such as chemotherapy is a common cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Radiotherapy can lower the white blood cell count.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antipsychotic medicines can lower the white blood cell count.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines used for an overactive thyroid can lower the white blood cell count.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some cancers, such as leukaemia, can cause a low count.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infections such as HIV or hepatitis can cause a low count.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Autoimmune conditions such as rheumatoid arthritis can cause a low count.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People receiving chemotherapy have a higher chance of neutropenia.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor nutrition, stress and too little sleep can weaken the immune system and make infection more likely.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A low white blood cell count may cause no symptoms at all.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The main sign is getting infections often.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A high temperature or feeling hot, cold or shivery can be a sign of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sore throat can be a sign of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin rash can be a sign of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mouth sores, or a white coating in the mouth, can be signs of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Toothache can be a sign of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tiredness and flu-like symptoms can be signs of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A cough can be a sign of infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can be a sign of infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ear pain, headache, sinus pain or a stiff or sore neck can be signs of infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling or redness, especially where a catheter enters the body, can be a sign of infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bloody or cloudy urine, or pain when passing urine, can be a sign of infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A temperature of 38 C (100.5 F) or higher is a sign of infection that needs attention during cancer treatment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections during cancer treatment can threaten life and need urgent medical care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infection can sometimes lead to sepsis, which can threaten life.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A blood test shows whether the white blood cell count is low.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People having chemotherapy are given blood tests to watch for neutropenia.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor or nurse tells the person when the count is likely to be at its lowest.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on what is causing the low count.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics are often part of treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If a medicine or treatment is the cause, a doctor may need to stop it or change the dose.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people are given medicine to raise the number of white blood cells.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicine may sometimes be given to help prevent infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person having cancer treatment should talk to a doctor or nurse before taking any medicine for fever, including paracetamol, aspirin or ibuprofen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever medicines can lower the temperature and hide signs of a serious problem.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is little that can be done to stop neutropenia itself during chemotherapy, but the chance of infection can be lowered.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing hands often with soap and warm water helps prevent infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Staying away from people who are sick lowers the chance of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Storing, preparing and cooking food safely helps prevent food poisoning.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding raw or undercooked meat and eggs lowers the chance of infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raw shellfish should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people are advised to eat only fruit and vegetables that can be peeled, or to wash raw produce very well.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An electric shaver is safer than a razor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shared hot tubs should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Food, cups, cutlery, toothbrushes and make-up should not be shared.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cat litter, animal droppings and nappies should not be handled.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Walking barefoot outside and swimming in ponds, lakes or rivers should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Crowds and people who have recently had a live vaccine are best avoided during cancer treatment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cleaning the teeth well and checking the mouth daily for sores helps catch problems early.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cuts and scrapes should be cleaned well.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin around a catheter should be kept clean and dry.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The main danger of a low count is infection, which can become serious.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sepsis is an occasional life-threatening result of infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Watching carefully for signs of infection is important while the count is low.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A soreness or bleeding around the bottom should be reported to a doctor or nurse, as it can raise infection risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Anyone at risk of a low count who gets signs of infection should contact a doctor or their care team.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor should be seen if infections keep coming back.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can a low white blood cell count be found without symptoms?",
+   "claim": "A blood test can show a low count, and the condition does not always cause symptoms.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "When is the count lowest after chemotherapy?",
+   "claim": "It is often lowest 7 to 12 days after a dose, but this differs between treatments.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I take medicine for a fever during cancer treatment?",
+   "claim": "Ask the doctor or nurse first, because fever medicines can hide signs of serious infection.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives normal or low count numbers",
+  "No page covers India-specific information",
+  "No page gives detail on lymphocytes"
+ ],
+ "aliases": [
+  "Neutropenia",
+  "Low white blood cell count",
+  "Agranulocytosis"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 22
+ }
+}

@@ -1,0 +1,459 @@
+{
+ "slug": "boils",
+ "name": "Boils",
+ "category": "skin",
+ "researched_at": "2026-12-12T03:56:54.940Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Boils",
+   "url": "https://www.nhs.uk/conditions/boils/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4096,
+   "content_hash": "e060750096efbcac",
+   "published": "2023-06-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Staphylococcal Infections",
+   "url": "https://medlineplus.gov/staphylococcalinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8700,
+   "content_hash": "25a3ecd2d21baff0",
+   "published": "2023-11-08",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A boil is a painful lump in the skin that contains pus.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A boil is usually hard to the touch.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most boils clear up without medical treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staphylococcus, or staph, is a group of bacteria that can cause skin infections that look like boils.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin infections are the most common kind of staph infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Some people carry staph bacteria on the skin or in the nose without being ill.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staph bacteria can get into the body through a cut or wound and cause infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A boil often begins as a tender or itchy spot.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A group of boils joined together is called a carbuncle.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Carbuncles are less common than single boils and mostly affect middle-aged men.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Staph bacteria can spread from one person to another.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staph bacteria can also spread on shared objects such as towels and clothing.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "One type, Staphylococcus aureus, causes most staph infections.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with diabetes are more likely to get these skin infections.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, for example from HIV, raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin conditions such as eczema raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain medicines that weaken the immune system, such as steroids, raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Close contact with someone who has boils raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Men are more likely to get boils.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Obesity and poor nutrition raise the risk of boils.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People in hospital, after surgery, on dialysis or with tubes or implanted devices are more likely to get staph infections.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contact sports and shared sports equipment can raise the risk of staph infection.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A boil or staph skin infection is painful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pus may leak or drain from the spot.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staph skin infections can be red and swollen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Boils can appear anywhere on the body.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A boil on the face needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hot, painful and swollen skin around a boil needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling feverish, cold or shivery with a boil needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with a weakened immune system, including from diabetes or steroids, should get urgent advice for a boil.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health care provider can often recognise a staph skin infection by examining it and asking about symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For some staph infections a sample such as a swab or skin scraping is sent for culture.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A doctor may make a small procedure to drain the pus from a boil or infected wound.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics for staph may be a cream or ointment, medicine taken by mouth, or medicine given into a vein.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Holding a clean cloth soaked in warm water against the boil several times a day is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If pus comes out, clean the area with antibacterial soap and cover it with a dressing or gauze until it heals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Common pain relievers such as paracetamol or ibuprofen can ease the pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You should not pick, squeeze or pierce a boil.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some staph infections, such as MRSA, resist many antibiotics, but some antibiotics still work against them.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Washing hands often helps stop staph spreading.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not share towels with others while you or they have the infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keep cuts, wounds and draining boils covered.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bathe or shower every day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wash towels and bedding at least weekly in hot water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not share clothing or sports equipment with someone who has a staph infection, or clean and dry shared equipment first.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stay away from swimming pools and gyms until the boil has gone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with a staph infection should not prepare food for others.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If you are very overweight and get boils in skin folds, losing weight may help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A staph skin infection can turn into cellulitis, where an area of skin becomes swollen, red and hot.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A staph skin infection can turn into impetigo, which forms a crust on the skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Staph can also infect the blood, which can lead to sepsis, a very serious immune reaction.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People who keep getting boils should be checked by a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a boil has lasted two weeks and self-care is not helping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if boils keep coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a carbuncle.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I squeeze a boil?",
+   "claim": "No, a boil should not be picked, squeezed or pierced.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can boils spread to other people?",
+   "claim": "Staph bacteria can spread between people and on objects such as towels.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Will a boil go away by itself?",
+   "claim": "Most boils clear on their own.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What is a carbuncle?",
+   "claim": "It is a group of boils that form together.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "how long a boil takes to heal"
+ ],
+ "aliases": [
+  "furunculosis"
+ ],
+ "stats": {
+  "claims": 56,
+  "multi_source": 14
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "slug": "ultraviolet-radiation-health-effects",
+ "name": "Ultraviolet radiation health effects",
+ "category": "skin",
+ "researched_at": "2026-12-12T03:59:08.891Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ultraviolet radiation",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12435,
+   "content_hash": "f57f5945d5145467",
+   "published": "21 June 2022",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Ultraviolet Radiation (CDC)",
+   "url": "https://www.cdc.gov/radiation-health/features/uv-radiation.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6796,
+   "content_hash": "b557de52a52e1e9a",
+   "published": "July 6, 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Radiation: the known health effects of ultraviolet radiation (WHO)",
+   "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-known-health-effects-of-ultraviolet-radiation",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 20871,
+   "content_hash": "c1b7199bbb6767e3",
+   "published": "16 July 2024",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Ultraviolet radiation comes from the sun and from artificial sources such as tanning beds.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It cannot be seen or felt.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A small amount of UV helps the body make vitamin D.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Too much UV damages the skin and eyes and can cause cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "UV exposure is the main cause of skin cancers.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "UVA goes deeper into the skin and eye than UVB.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "UVA reaching deeper skin gradually reduces elasticity and ages the skin early.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "UVB is the main cause of sunburn.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "UV causes damage to the DNA in skin cells.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "UV can weaken the immune system's defences.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A tan is a sign that the skin has been damaged and is trying to protect itself.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child's eye lets more UV reach the back of the eye than an adult's eye.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "UV is grouped into UVA, UVB and UVC by wavelength.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most UV reaching the ground is UVA, with some UVB.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The ozone layer and atmosphere absorb UVC.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "UV levels are higher when the sun is high, such as around midday.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "UV is stronger near the equator and at higher altitude.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "UV can still be high on cloudy days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Water, sand and fresh snow reflect UV and raise exposure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thinner ozone lets more UV reach the ground.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Artificial sources include sunbeds, germicidal lamps and some lasers.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Fair-skinned people burn more easily and have a higher risk of skin cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with darker skin can also get skin cancer and eye damage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children and teenagers are especially vulnerable.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sunburns in childhood raise the risk of skin cancer later.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of skin cancer raises risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having many moles raises risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines and other substances make skin and eyes more sensitive to UV.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who work outdoors have more exposure and higher skin cancer risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Age over 50 is linked with higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Conditions that suppress the immune system raise skin cancer risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Sunburn makes the skin red and swollen, and bad burns can blister.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sunburn is a sign of too much exposure over a short time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "UV can cause painful inflammation of the front of the eye within hours, a bit like sunburn of the eye.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Snow blindness is a severe, painful form that happens with intense UV, for example at high altitude on snow.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people get itchy red patches or bumps after sun exposure, often called sun allergy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Certain medicines, cosmetics and plants can cause rashes or severe sunburn when followed by sunlight.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A melanoma may show as a new mole or a change in the colour, shape or size of an existing spot.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Vitamin D deficiency should be diagnosed and treated by a doctor.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Acute UV eye inflammation usually heals without lasting damage but may need medical care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cataracts can be treated with surgery that replaces the cloudy lens.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin cancers found early have a good chance of successful treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Squamous cell cancers can usually be removed by surgery before they become serious.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Stay in the shade, especially around midday.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wear clothes that cover the arms and legs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wear a broad-brimmed hat to shade the face, ears and neck.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wear wraparound sunglasses that block UVA and UVB.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Use a broad-spectrum sunscreen on skin that clothes do not cover.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Choose sunscreen with SPF 15 or higher.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Shade and clothing protect better than sunscreen, and sunscreen should not be used to stay out longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid sunbeds and indoor tanning.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Indoor tanning begun in youth raises melanoma risk.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Protect children with these measures.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Take sun protection when the UV index is 3 or higher.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Long-term exposure can cause melanoma, the most dangerous skin cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause basal cell carcinoma, a slow-growing skin cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause squamous cell carcinoma, which can sometimes spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It causes early skin ageing and wrinkles.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "UV exposure raises the risk of cataract, which can lead to blindness.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is linked with pterygium, a fleshy growth on the eye.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is linked with cancers in and around the eye.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "UV can trigger cold sores to return.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People with very little sun exposure may lack vitamin D and may need supplements under medical advice.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tanning beds should never be used to get vitamin D.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "A new or changing mole or spot should be checked early, because early treatment of melanoma works better.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do people with dark skin need sun protection?",
+   "claim": "Yes, risk of skin cancer is lower but eye damage, skin ageing and immune effects still happen.",
+   "src": [
+    "S3",
+    "S1"
+   ]
+  },
+  {
+   "question": "Is a tan healthy?",
+   "claim": "No, a tan is a sign of skin damage.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I burn on a cloudy day?",
+   "claim": "UV can still be high under cloud.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do I need sun for vitamin D?",
+   "claim": "Some exposure makes vitamin D, but it should be balanced against harm.",
+   "src": [
+    "S1",
+    "S3",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information.",
+  "No first aid instructions for sunburn.",
+  "No emergency warning signs are listed."
+ ],
+ "aliases": [
+  "UV radiation",
+  "UV rays",
+  "sun damage"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 43
+ }
+}

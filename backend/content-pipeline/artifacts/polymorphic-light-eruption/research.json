@@ -1,0 +1,642 @@
+{
+ "slug": "polymorphic-light-eruption",
+ "name": "Polymorphic light eruption",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:44:18.378Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Polymorphic light eruption",
+   "url": "https://www.nhs.uk/conditions/polymorphic-light-eruption/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4290,
+   "content_hash": "a64a0f17fbbdbc2c",
+   "published": "2025-06-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Polymorphic light eruption and juvenile spring eruption (PCDS)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/polymorphic-light-eruption-and-juvenile-spring-eruption",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11786,
+   "content_hash": "8510623f9d3cbd3a",
+   "published": "2022-05-28",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Polymorphous light eruption (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Polymorphous_light_eruption",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21624,
+   "content_hash": "ee1032da3ae05c04",
+   "published": "2026-08-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Photodermatoses: an overview (PCDS)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/photodermatoses",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18155,
+   "content_hash": "c8bfe86040dea83e",
+   "published": "2023-09-03",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Polymorphic light eruption is a skin rash brought on by sunlight.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It belongs to a group of skin problems that only happen because of light.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is the most common condition in that group.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is seen mostly in spring and summer in temperate climates.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash tends to return after later sun exposure or in later years.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It does not threaten life but can cause real distress.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The cause is not fully understood, but a delayed immune reaction to something formed in sunlit skin is suspected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash appears after a delay, usually some hours, rather than at once.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ultraviolet A light can trigger it, and ultraviolet B can too.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Juvenile spring eruption is a related form that affects only the ears.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Juvenile spring eruption mostly affects boys aged 5 to 14.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Juvenile spring eruption causes small blisters on the ears that itch or feel uncomfortable.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have an early form that starts as soon as 30 minutes after the first exposure.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The rash is a reaction of the skin to sunlight.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more likely when skin meets strong sun for the first time in a while, such as in spring or on a sunny holiday.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Artificial ultraviolet light, such as tanning units, can also set it off.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sunlight coming through window glass can trigger it in some people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people only get the rash after two or three days of repeated sun.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is more common in women.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is more often seen in younger people, especially teenagers and young adults.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect people of any age.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with white skin are more likely to get it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can occur in all skin types.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "About half of people with it have a family history of the condition.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The rash can have small raised spots, sometimes with small blisters.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also form larger blotchy patches.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash is often itchy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may cause a burning feeling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The colour may be red or pink and can be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually shows up within hours to a few days after being in the sun.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It mainly affects sun-exposed skin, though covered skin can also be affected.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The arms, legs and chest or neckline are common places.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The face and backs of the hands are often spared, probably because they get sun all year.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash often settles in about a week if further sun is avoided.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It may last anywhere from a day to two weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In severe cases very little light triggers it and the skin can be red and swollen.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "See a doctor if the rash is swollen or if joint and muscle pain or extreme tiredness come with it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor usually asks about the timing of the rash in relation to sun and season and examines the skin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done to rule out lupus, another illness that reacts to light.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Porphyria is another condition that may need to be ruled out.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Light testing by a skin specialist can help when the diagnosis is unclear.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can look similar to heat rash, also called prickly heat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Solar urticaria, which gives weals that fade quickly, is one condition it must be told apart from.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rash that gets worse after putting on sunscreen may point to an allergy to the sunscreen instead.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The condition often needs no treatment and settles by itself.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Moisturisers and calamine lotion can cool the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antihistamines may be used for itch.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid creams may be advised if the rash is troublesome.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may sometimes give steroid tablets, for example to prevent a flare on holiday.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin specialist may offer phototherapy, a supervised light treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Supervised phototherapy is often given before the sunny season so the skin builds tolerance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines that calm the immune system have been used for cases that resist other treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Sun protection is the main way to stop the rash coming back.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stay out of the sun especially between 11am and 3pm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use sunscreen with a sun protection factor of 50 or more and reapply it every 2 hours.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Put sunscreen on 15 to 30 minutes before going out and reapply it after swimming.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear protective clothing and a sun hat.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sunscreen that protects against ultraviolet A as well as ultraviolet B is advised.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ultraviolet-blocking films can be used on car and home windows.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Careful, gradual exposure to spring sun can help the skin become used to light.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The rash generally heals without leaving scars.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people with the condition report emotional distress, anxiety or low mood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Because people avoid the sun, their vitamin D level may fall and a doctor may advise a supplement.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The skin often becomes used to sunlight as summer goes on, so flares become less likely.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash usually looks much the same each time it returns in one person.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you or your child have or might have this condition and the rash is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if the rash is no better after 1 week.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest moisturisers and antihistamines.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does the rash last?",
+   "claim": "It often clears within about a week if the skin is kept out of the sun.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can children get it?",
+   "claim": "Children can get it, and boys may get a form on the ears.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it happen through a window?",
+   "claim": "Some people react to light that passes through glass.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will it get better as summer goes on?",
+   "claim": "Skin often grows used to light and flares become less likely.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is it the same as heat rash?",
+   "claim": "It can look like heat rash, but it is triggered by sunlight.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Does it leave scars?",
+   "claim": "It generally heals without scarring.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Link with prickly heat",
+   "detail": "The NHS page says it can look like prickly heat; the PCDS overview lists prickly heat as another name.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Usual delay before the rash",
+   "detail": "One PCDS page gives 6 to 24 hours; another says about 24 hours with a range of 2 hours to 5 days.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No information specific to India.",
+  "No page states whether it can pass to other people."
+ ],
+ "aliases": [
+  "polymorphous light eruption",
+  "PLE"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 39
+ }
+}

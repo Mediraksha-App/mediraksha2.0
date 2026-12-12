@@ -1,0 +1,673 @@
+{
+ "slug": "bronchiectasis",
+ "name": "Bronchiectasis",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T05:28:23.878Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bronchiectasis - NHS",
+   "url": "https://www.nhs.uk/conditions/bronchiectasis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7875,
+   "content_hash": "bdf877013e6359ea",
+   "published": "2025-06-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Bronchiectasis - NHLBI",
+   "url": "https://www.nhlbi.nih.gov/health/bronchiectasis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5511,
+   "content_hash": "5b3221208b8c8a72",
+   "published": "2023-10-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Bronchiectasis: symptoms (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/bronchiectasis/symptoms",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5078,
+   "content_hash": "a0e7dafe1606b318",
+   "published": "2023-10-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Bronchiectasis: treatment (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/bronchiectasis/treatment",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8092,
+   "content_hash": "d0a9be3f87511d61",
+   "published": "2023-10-29",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bronchiectasis is a long-term condition in which the airways of the lungs are damaged.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Damaged airways become wider than normal and mucus builds up.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bronchiectasis usually cannot be cured, but treatment helps manage it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "With step-by-step treatment most people can enjoy a good quality of life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can affect one part of a lung or many parts of both lungs.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Injury or inflammation damages the walls of the airways.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The injured airways lose their ability to clear mucus, and the walls become loose and scarred.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Built-up mucus lets germs grow and leads to repeated chest infections.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Each infection causes more airway damage, creating a vicious cycle.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The early airway damage often starts in childhood, though symptoms may appear much later.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Infections and other conditions that injure the airways can lead to bronchiectasis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe infections such as pneumonia, tuberculosis, measles, whooping cough or COVID-19 can damage airways.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Asthma or chronic obstructive pulmonary disease (COPD) can occur with bronchiectasis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems with the immune system can be a cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rheumatoid arthritis and inflammatory bowel disease are possible causes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breathing in something that damages the lungs can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In many people the cause is not clear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "In children it often occurs with cystic fibrosis or primary ciliary dyskinesia.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In adults it may occur with immune deficiency conditions, severe COPD or severe asthma.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A cough that does not go away is a main symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The daily cough is one that has gone on for at least 8 weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coughing up a lot of mucus or sputum is a main symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The mucus may be clear, white, yellow or green.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The sputum can contain mucus, trapped particles and pus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shortness of breath is common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wheezing or unusual breathing noises such as crackles and whistles can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest pain can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling very tired is common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people cough up blood or bloody mucus.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People get frequent chest infections with symptoms worsening for a time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever or chills can occur with infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clubbing, a change in the shape of the fingertips and nails, can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children may lose weight or grow more slowly.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Coughing up more than a few spots or streaks of blood is an emergency and may mean serious bleeding in the lungs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe difficulty breathing, such as gasping, choking or being unable to get words out, is an emergency.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor listens to the chest for abnormal sounds such as wheezes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A phlegm sample is tested for infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A chest X-ray may be arranged.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A breathing test called spirometry checks how well the lungs work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A CT scan arranged by a specialist confirms the diagnosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Further tests may be needed to find the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early diagnosis and treatment of bronchiectasis and its causes improve the chance of preventing more lung damage.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment aims to manage symptoms, prevent infections and stop the condition getting worse.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Any underlying condition that caused it also needs treatment.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Airway clearance techniques help loosen and clear mucus from the lungs.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A specialist physiotherapist teaches breathing techniques to clear mucus, usually done every day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A handheld breathing device that creates vibrations can help clear the chest.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A nebuliser may be used to breathe in medicine or salt solution to loosen mucus before clearing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest physical therapy involves clapping on the chest and back to loosen mucus.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inflatable vests that vibrate are another option for clearing the chest.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exercise helps keep the lungs clear and is part of management.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics are used to treat chest infections.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people are given antibiotics to keep at home for flare-ups, with instructions on when to take them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If someone gets more than 3 chest infections a year, a specialist may advise long-term antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hard-to-treat infections may need antibiotics given into a vein.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inhaled antibiotics may be used for chronic infection to reduce flare-ups.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inhaled medicines such as bronchodilators can open the airways and ease breathing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mucus-thinning medicines and expectorants make mucus easier to cough up.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inhaled corticosteroids should be used only if asthma or COPD is also present.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluid helps stop mucus becoming thick and sticky.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pulmonary rehabilitation, a course of exercise and advice, may be offered for breathlessness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oxygen therapy may be used in severe cases.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may be considered if other treatments have not helped.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may also be used if damage is limited to one part of the lung or there is major bleeding.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lung transplant is an option in rare, very severe cases.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Washing hands regularly helps prevent infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Staying away from people with colds and flu lowers the chance of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Flu, pneumococcal and COVID-19 vaccines are advised as recommended by a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking steps to lower the chance of lung infection is important.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with bronchiectasis should not smoke.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Serious problems can include respiratory failure, collapsed lung and heart failure, especially with other conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people's condition worsens and causes serious breathing problems that affect daily life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In rare cases it can be life-threatening.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Check-ups and tests are needed at least once a year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The care team helps make a personal management plan.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A healthy balanced diet and healthy weight can help breathing and prevent infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "How bronchiectasis affects daily life depends on symptom severity and how often infections occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups can help people living with bronchiectasis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you may have bronchiectasis or have had a cough for more than 3 weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if the cough is very bad or quickly gets worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for small spots or streaks of blood when coughing, or blood in phlegm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you feel short of breath or more breathless than usual.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you have bronchiectasis and signs of a chest infection, such as fever or chest pain on breathing or coughing, get urgent advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can bronchiectasis be cured?",
+   "claim": "It usually cannot be cured, but treatment can control symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why do I need to clear my chest?",
+   "claim": "Clearing mucus lowers the risk of chest infections and helps breathing.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is coughing up blood an emergency?",
+   "claim": "More than a few spots or streaks is an emergency.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Which part of the lung is affected?",
+   "claim": "It can be one part or many parts of both lungs.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [],
+ "aliases": [
+  "Non-cystic fibrosis bronchiectasis"
+ ],
+ "stats": {
+  "claims": 84,
+  "multi_source": 32
+ }
+}

@@ -1,0 +1,662 @@
+{
+ "slug": "warts-and-verrucas",
+ "name": "Warts and Verrucas",
+ "category": "skin",
+ "researched_at": "2026-12-12T06:02:53.668Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Verrucas, see Warts and verrucas",
+   "url": "https://www.nhs.uk/conditions/warts-and-verrucas/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7396,
+   "content_hash": "4f7c6505623a1b32",
+   "published": "25 July 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Genital &lt;span class=\"qt0\"&gt;&lt;span class=\"qt3\"&gt;Warts&lt;/span&gt;&lt;/span&gt;",
+   "url": "https://medlineplus.gov/genitalwarts.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6259,
+   "content_hash": "b9faf690637f7ddb",
+   "published": "May 12, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Warts patient leaflet - PCDS",
+   "url": "https://www.pcds.org.uk/patient-info-leaflets/warts",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16087,
+   "content_hash": "8e81b5c96dd69a60",
+   "published": "Jan 31, 2025",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Warts - MedlinePlus",
+   "url": "https://medlineplus.gov/warts.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4111,
+   "content_hash": "5fbbd9cfb8be2e44",
+   "published": "January 3, 2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Warts are small raised growths that form on the skin.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people get at least one wart during their lifetime.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A verruca is a wart on the foot.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Warts are generally harmless.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people who get warts first do so before age 20.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Warts often clear without any treatment, though this can take months or years.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The human papillomavirus, or HPV, causes warts.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The virus infects the outer layer of skin, usually getting in through small breaks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin that is damaged picks up the virus more easily.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A wart may not show up until months after contact with the virus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HPV is not very contagious, and it is unclear why only some people get warts.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Common warts often appear on the hands and fingers.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Plantar warts, or verrucas, grow on the soles of the feet.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flat warts, also called plane warts, are small and smooth and can appear in large numbers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mosaic warts are clusters of warts joined over a patch of skin, often on the feet or hands.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Filiform warts have finger-like projections and are mostly found on the face and neck.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital warts are a sexually transmitted infection caused by some types of HPV.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Warts spread from person to person through close skin contact.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The virus can be picked up from contaminated surfaces, such as floors around pools and showers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital warts spread through oral, vaginal or anal sex with an infected partner.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In rare cases genital warts pass from mother to baby during birth.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Wet or damaged skin makes it easier to catch or spread a wart.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with a weak immune system are more likely to have many warts that are hard to treat.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone who is sexually active can get genital warts.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Warts often feel rough and firm.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Verrucas and warts on the feet can be painful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small black dots may be visible in a wart or verruca.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Warts can be skin coloured, and may look darker on black or brown skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some warts itch, hurt or cause embarrassment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genital warts are often painless and may go unnoticed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genital warts can sometimes itch, burn, bleed or cause discomfort.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genital warts may be single or grouped bumps that look flat or like cauliflower.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A wart that bleeds or changes in appearance should be checked by a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Genital warts are usually diagnosed by looking at them during a physical or pelvic examination.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A magnifying glass may show small black dots in a wart.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Warts that cause no trouble do not need treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment is an option if warts hurt, bother you, multiply or keep returning.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pharmacies sell creams, gels, paints, plasters and sprays for warts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Salicylic acid is a common pharmacy treatment for warts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Home treatment can take up to three months and needs to be kept up.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wart treatments can irritate the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "No wart treatment is certain to work.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pharmacy wart treatments such as salicylic acid should not be used on the face.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with diabetes or poor circulation should use salicylic acid only on a doctor's advice.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Soaking and gently filing thick skin can ease pain and help treatment, without scraping healthy skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Files or boards used on a wart should not then be used on healthy skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Covering warts with duct tape may be worth trying, although evidence is limited.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may freeze a wart with liquid nitrogen, often over several visits.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Freezing can hurt and may not suit young children or people with poor circulation.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Freezing can cause blisters, scars, colour change or lasting nail damage.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery or laser treatment can remove some warts.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Warts can grow back even after surgery.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genital warts can be treated with medicines, creams, freezing, burning or cutting.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "HPV remains in the body after genital warts are treated, so they can return and still spread.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not share towels if you have warts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not share socks or shoes if you have a verruca.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cover warts with a waterproof plaster when swimming.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid scratching or picking warts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not bite your nails or suck fingers that have warts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Change socks every day if you have a verruca.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wear footwear in public or communal wet areas if you have a verruca.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash your hands after touching a wart.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Take care not to cut warts while shaving.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HPV vaccines can help prevent some infections that cause genital warts, ideally given before sexual activity starts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Correct condom use lowers but does not remove the risk of spreading HPV.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A large or very painful verruca can affect the way you walk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Warts can spread to other parts of your own body.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Children can keep swimming when they have warts if the warts are covered.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "About half of children with warts see them clear within a year without treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "About two-thirds of children's warts are gone within two years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Warts tend to last longer in adults and in people with weak immunity.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you are worried about any growth on your skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for a wart that keeps coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for a very large or painful wart.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if a wart is on your face or genitals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if home treatment has failed and the warts are causing real problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to a skin or foot specialist if needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with a condition that puts their feet at high risk may be able to see a foot specialist for a verruca.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do warts go away on their own?",
+   "claim": "Many warts clear without treatment over months or years.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can a child with a verruca go swimming?",
+   "claim": "Yes, with the wart covered by a waterproof plaster.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I use wart treatment on my face?",
+   "claim": "Pharmacy wart treatments should not be used on the face.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Are genital warts the same as hand warts?",
+   "claim": "Genital warts are a sexually transmitted HPV infection and are managed separately.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page mentions India-specific information."
+ ],
+ "aliases": [
+  "verruca",
+  "plantar warts",
+  "common warts"
+ ],
+ "stats": {
+  "claims": 77,
+  "multi_source": 43
+ }
+}

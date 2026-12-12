@@ -1,0 +1,609 @@
+{
+ "slug": "bulimia",
+ "name": "Bulimia",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T05:21:46.742Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bulimia",
+   "url": "https://www.nhs.uk/mental-health/conditions/bulimia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7636,
+   "content_hash": "9445990d92b62d17",
+   "published": "2024-11-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt1\"&gt;Eating Disorders&lt;/span&gt;",
+   "url": "https://medlineplus.gov/eatingdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12327,
+   "content_hash": "93a9642e3ce2bbf8",
+   "published": "2024-05-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Eating Disorders: What You Need to Know - NIMH",
+   "url": "https://www.nimh.nih.gov/health/publications/eating-disorders",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nimh.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16965,
+   "content_hash": "23af5b578d9845d4",
+   "published": "2024",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Eating disorders: recognition and treatment (NG69) - NICE",
+   "url": "https://www.nice.org.uk/guidance/ng69/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "a839117ccf0ce405",
+   "published": "2020-12-16",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bulimia nervosa is an eating disorder and a serious mental health condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It involves repeated binge eating followed by ways of trying to get rid of the food or prevent weight gain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect anyone, of any age, sex, background or body weight.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recovery is possible with treatment, though it may take time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating disorders are medical conditions and not a lifestyle choice.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating disorders can be life-threatening.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "People with bulimia may be at an average weight, a little under or overweight, so it can be hidden.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being sick, laxatives and dehydration can upset the body's mineral balance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stomach acid from repeated vomiting can harm teeth and the throat lining.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A mix of genetic, biological, behavioural, psychological and social factors is thought to play a part.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Eating disorders are more common in women.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "They often begin in the teenage years or young adulthood, but can start at other ages.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Risk is highest around ages 13 to 17.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Activities such as professional sport, dance, fashion or modelling are linked with higher risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Losing control and eating a very large amount in a short time is a main sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Purging can mean vomiting, using laxatives or water tablets, or going long periods without food.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people exercise excessively to burn off food.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating fast, eating when not hungry and eating until uncomfortably full can happen during binges.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating alone or in secret, with shame or guilt afterwards, is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fear of weight gain and harsh self-criticism about weight and shape are typical.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mood changes such as tension, irritability, anxiety or low mood can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tiredness, weakness, dizziness and trouble sleeping may be noticed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sore throat from being sick is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swollen glands can make the cheeks and jaw area look puffy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bloating, tummy pain or acid reflux may occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Periods may become irregular or stop.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Worn tooth enamel, sensitive teeth and decay can develop.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs others may notice include hiding food, secret eating and going to the bathroom after meals.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A mental health crisis or emergency, including thoughts of suicide, needs urgent help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People whose physical health is badly affected or who are at risk of suicide may need emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about eating habits, feelings and physical symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A physical check, weight and blood or urine tests may be used to look for other causes and effects.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart tracing and kidney tests may check for harm caused by the disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "You can ask not to be told your weight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A quick screening questionnaire or body mass index alone should not decide the diagnosis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A suspected eating disorder should be referred promptly to an age-appropriate specialist service.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Care is usually given by a team that may include doctors, dietitians, nurses and therapists.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment is shaped to the person and may last months or years.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults are often first offered a guided self-help programme based on cognitive behavioural therapy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If self-help does not work, individual cognitive behavioural therapy for eating disorders may be offered.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children and young people are usually offered family therapy focused on bulimia.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Talking therapy helps people notice and change unhelpful thoughts, feelings and behaviour around food.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A dietitian or nutrition counsellor helps with regular, healthy eating.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines such as antidepressants may help, especially with anxiety or depression.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine should not be the only treatment for bulimia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people with severe illness or risk of self-harm need hospital or residential care.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Psychological treatment has only a limited effect on body weight.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exercise-style or physical therapies such as yoga are not recommended as treatment for the eating disorder itself.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Early detection and treatment improve the chance of recovery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe dehydration and imbalance of minerals can lead to heart attack or stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart or kidney problems can develop.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seizures can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Constipation and other bowel problems may follow laxative overuse.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bones may weaken over time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety and substance use problems often occur alongside.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eating disorders raise the risk of suicide.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Try not to check your body in mirrors often or weigh yourself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid websites or social media that push weight loss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An absorbing activity after meals can distract from the urge to purge.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After vomiting, rinse with water or a non-acidic mouthwash and see a dentist regularly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid acidic food and drink around binges and purging, and do not smoke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking to trusted people or a support group can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Family support can play an important part in recovery.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell your midwife and doctor if you are pregnant and have or had an eating disorder.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you might have bulimia, even with only some signs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Go back to your doctor or specialist if treatment is not helping.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If worried about someone, encourage them to see a doctor.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can you recover from bulimia?",
+   "claim": "Yes, recovery is possible with treatment, though it can take time.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do you have to be underweight to have bulimia?",
+   "claim": "No, people with bulimia are often of average weight or above.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can medicine alone treat bulimia?",
+   "claim": "Medicine should not be used as the only treatment.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "How to prevent bulimia from starting is not covered in detail.",
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "bulimia nervosa"
+ ],
+ "stats": {
+  "claims": 68,
+  "multi_source": 46
+ }
+}

@@ -1,0 +1,969 @@
+{
+ "slug": "liver-disease",
+ "name": "Liver disease",
+ "category": "digestive",
+ "researched_at": "2026-12-12T06:45:45.476Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Liver disease",
+   "url": "https://www.nhs.uk/conditions/liver-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-08-08T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 3355,
+   "content_hash": "7518117daebd94fd",
+   "published": "2023-08-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Steatotic &lt;span class=\"qt0\"&gt;&lt;span class=\"qt2\"&gt;Liver&lt;/span&gt;&lt;/span&gt;&lt;span class=\"qt2\"&gt; &lt;/span&gt;&lt;span class=\"qt1\"&gt;&lt;span class=\"qt2\"&gt;Disease&lt;/span&gt;&lt;/span&gt;",
+   "url": "https://medlineplus.gov/steatoticliverdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2026-07-09T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9931,
+   "content_hash": "58d7e705b061ec83",
+   "published": "2026-07-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Symptoms and causes of cirrhosis",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/symptoms-causes",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5479,
+   "content_hash": "254e86d6d9e11c61",
+   "published": "2023-06",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Liver diseases",
+   "url": "https://medlineplus.gov/liverdiseases.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2026-07-26T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 10470,
+   "content_hash": "cbb8e28d0c483f1b",
+   "published": "2026-07-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Cirrhosis",
+   "url": "https://www.nhs.uk/conditions/cirrhosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6071,
+   "content_hash": "3c0cecd5c9047e77",
+   "published": "2025-02-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Sudden confusion (delirium)",
+   "url": "https://www.nhs.uk/symptoms/confusion/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2977,
+   "content_hash": "3234069bc84df05a",
+   "published": "2024-05-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S7",
+   "title": "Stomach ulcer",
+   "url": "https://www.nhs.uk/conditions/stomach-ulcer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5188,
+   "content_hash": "11593c0878ef8ea2",
+   "published": "2025-08-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S8",
+   "title": "When to call 999 (North West Ambulance Service NHS Trust)",
+   "url": "https://www.nwas.nhs.uk/services/urgent-and-emergency-care-999/when-to-call-999/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nwas.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7487,
+   "content_hash": "94bec73ff7c11236",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S9",
+   "title": "Alcohol-related liver disease (ARLD)",
+   "url": "https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7438,
+   "content_hash": "f72c2dbfc7d925fd",
+   "published": "2026-07-15",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Liver disease is not one illness; there are many different kinds.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The liver is the largest organ inside the body.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The liver helps digest food, store energy and remove harmful substances.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Liver disease often causes no symptoms in its early stages.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Fatty liver disease linked to metabolism is the most common long-term liver disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cirrhosis is severe liver damage that can threaten life, but treatment and lifestyle changes can help stop it getting worse.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Steatotic liver disease happens when too much fat builds up in the liver.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The body makes harmful substances while breaking down alcohol, and these can damage liver cells and cause inflammation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ongoing damage can scar the liver, and serious scarring is called cirrhosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In one cause of cirrhosis, chronic heart failure slows blood flow out of the liver.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Alcohol-related liver disease is caused by drinking too much alcohol.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fatty liver disease not caused by alcohol is linked to obesity.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hepatitis is one form of liver disease and can be caused by viruses.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Haemochromatosis is an inherited liver-related disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Primary biliary cholangitis is a condition linked to the immune system that affects the liver and bile ducts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wilson disease is another inherited liver disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Liver cancer is also a type of liver disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Metabolic fatty liver disease ranges from simple fatty liver with little damage to a form with inflammation and liver damage called MASH.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Autoimmune hepatitis is a disease in which the immune system attacks the liver.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Regularly drinking too much alcohol can cause liver disease.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Viral infections such as hepatitis B and C can cause liver disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Being very overweight can cause fat to build up in the liver.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some liver diseases are caused by genes passed from parents to children.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some medicines can damage the liver.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poisons can cause liver disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alpha-1 antitrypsin deficiency is an inherited cause of cirrhosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diseases that damage or block the bile ducts can lead to cirrhosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High doses of vitamin A taken over a long time can cause cirrhosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sometimes the cause of cirrhosis is not known, and some people have more than one cause.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Type 2 diabetes raises the chance of fatty liver disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Metabolic syndrome is linked with fatty liver disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol or triglycerides and high blood pressure make fatty liver disease more likely.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fatty liver disease is more common in middle-aged or older people, although children can get it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rapid weight loss, hepatitis C and exposure to certain harmful substances are other risks for fatty liver disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heavy drinkers have a higher risk of alcohol liver disease if they are women, have obesity or carry certain gene changes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking only a little over recommended alcohol limits, on a regular basis, can still harm health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inherited genes may affect how badly some conditions damage the liver.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Feeling very tired or weak can be a sign of cirrhosis.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Loss of appetite and weight loss can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Itchy skin can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Feeling or being sick can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Jaundice, which is yellowing of the skin and whites of the eyes, is a sign of liver trouble.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Loss of sex drive or sexual problems can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling of the legs, ankles or feet can occur.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Swelling of the belly from fluid can occur.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Bruising easily can be a sign.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Changes in urine colour, such as darker urine, can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The colour of the stool may change.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be discomfort or mild pain in the upper right side of the belly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle loss and cramps can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "As the liver gets worse, confusion, memory loss, personality changes or sleep problems can develop.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early cirrhosis may cause tummy pain, visible blood vessels on the skin or blotchy red palms.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Yellow skin and red palms can be harder to see on brown or black skin.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Worsening cirrhosis may cause bleeding easily, trembling hands, finger or nail changes, slurred speech, confusion or trouble concentrating.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Worsening cirrhosis may cause vomiting blood or very dark or black stool.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Men with worsening cirrhosis may get bigger breasts or smaller testicles.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Finger and nail changes in cirrhosis can include white nails, or fingertips that become wider and curved.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Enlarged veins in the food pipe, stomach or intestines can burst and bleed inside the body.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person with cirrhosis who is vomiting blood needs emergency care straight away.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A person with cirrhosis whose stool is very dark or black needs emergency care straight away.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A person with cirrhosis who suddenly becomes confused or has slurred speech needs emergency care straight away.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Anyone who suddenly becomes confused needs emergency care straight away.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Anyone vomiting bright red blood, or vomit that looks like ground coffee, needs emergency care.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Anyone whose stool has blood in it, or is black, sticky and very smelly, needs emergency care.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Severe (serious) bleeding is a life-threatening emergency: call an ambulance for anyone who has it.",
+    "src": [
+     "S8"
+    ]
+   },
+   {
+    "claim": "Loss of consciousness (someone who has passed out) is a life-threatening emergency: call an ambulance.",
+    "src": [
+     "S8"
+    ]
+   },
+   {
+    "claim": "A person worried that alcohol may be affecting their liver needs emergency care if they vomit blood, pass black sticky poo, have tummy pain, have difficulty breathing or shortness of breath, feel suddenly confused or dizzy, or have difficulty staying awake.",
+    "src": [
+     "S9"
+    ]
+   },
+   {
+    "claim": "Breathing difficulties are a life-threatening emergency for anyone: call an ambulance.",
+    "src": [
+     "S8"
+    ]
+   },
+   {
+    "claim": "Alcohol withdrawal is one possible cause of sudden confusion, which needs emergency care.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Liver function blood tests can check for liver damage.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Imaging tests can look for fat, scarring or other damage in the liver.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor asks about medical history, alcohol use and medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A physical exam may check for an enlarged liver or jaundice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes a biopsy, a small sample of liver, is taken.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fatty liver is often first suspected from abnormal liver test results.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type of liver disease and how severe it is.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stopping alcohol is key for alcohol-related liver disease and may help it improve.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Losing weight is usually the first step for metabolic fatty liver disease and can reduce fat, inflammation and scarring.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some types, such as certain kinds of hepatitis, may need medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Counselling, recovery programmes or medicines can help a person stop drinking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If a medicine is causing fatty liver, a doctor may stop or change it, but do not stop medicines on your own.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A liver transplant may be needed for severe cirrhosis or liver failure.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Problems caused by cirrhosis may be treated with medicines, surgery or other procedures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cirrhosis cannot be cured, but treatment can slow it or stop it getting worse.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Treating the cause, such as antiviral medicines for hepatitis B or C, is part of cirrhosis care.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Medicines can help remove toxins, reduce bleeding and swelling, and treat infections.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "If you regularly drink too much alcohol it can be very dangerous to suddenly quit; medical help is needed before trying to stop.",
+    "src": [
+     "S9"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keeping a healthy weight helps protect the liver.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not drinking too much alcohol lowers the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccines are available against hepatitis A and hepatitis B.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Scarring can sometimes lead to cirrhosis or liver cancer.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "People with long-term liver disease are more likely to get infections.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Cirrhosis can lead to poor nutrition, weak bones, infections and sepsis.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Cirrhosis can cause fluid in the belly, internal bleeding, brain changes with confusion, and liver failure.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Cirrhosis can cause a blood clot in the vessel that takes blood to the liver.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Eat a healthy diet with plenty of fruit, vegetables and whole grains, and limit salt and sugar.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Regular exercise can help with weight loss and lower liver fat.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Ask a doctor before taking supplements, vitamins or herbal remedies, because some can damage the liver.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may advise vaccines against hepatitis A and B, flu and pneumococcal disease.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Many people with cirrhosis can feel well and live for many years.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "People with cirrhosis should not drink alcohol and should not smoke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "With cirrhosis, check with a pharmacist or doctor before taking any medicine, including herbal ones.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "If you regularly drink too much alcohol it can be very dangerous to suddenly quit; medical help is needed before trying to stop.",
+    "src": [
+     "S9"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you might have liver disease or cirrhosis.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A person with cirrhosis needs an urgent doctor appointment or advice if the skin or whites of the eyes look yellow.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A person with cirrhosis needs an urgent doctor appointment or advice if they have trouble breathing or are more short of breath than usual.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A person with cirrhosis needs an urgent doctor appointment or advice if the tummy, legs, ankles or feet are swollen.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "In an emergency, do not drive yourself to hospital; have someone take you or call an ambulance, and bring your medicines.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Anyone who suddenly becomes confused needs emergency care straight away.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Anyone vomiting bright red blood, or vomit that looks like ground coffee, needs emergency care.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Anyone whose stool has blood in it, or is black, sticky and very smelly, needs emergency care.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Anyone with severe bleeding, or who has lost consciousness, needs an ambulance.",
+    "src": [
+     "S8"
+    ]
+   },
+   {
+    "claim": "A person worried that alcohol may be affecting their liver needs emergency care if they vomit blood, pass black sticky poo, have tummy pain, have difficulty breathing or shortness of breath, feel suddenly confused or dizzy, or have difficulty staying awake.",
+    "src": [
+     "S9"
+    ]
+   },
+   {
+    "claim": "If you regularly drink too much alcohol it can be very dangerous to suddenly quit; medical help is needed before trying to stop.",
+    "src": [
+     "S9"
+    ]
+   },
+   {
+    "claim": "Breathing difficulties are a life-threatening emergency for anyone: call an ambulance.",
+    "src": [
+     "S8"
+    ]
+   },
+   {
+    "claim": "Alcohol withdrawal is one possible cause of sudden confusion, which needs emergency care.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can liver disease have no symptoms?",
+   "claim": "Yes, most types cause no symptoms early on.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is alcohol the only cause?",
+   "claim": "No; infections, excess weight, inherited genes and some medicines can also cause it.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can liver disease be prevented?",
+   "claim": "Many types are less likely with a healthy weight, limited alcohol and hepatitis vaccines.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Are herbal remedies safe for the liver?",
+   "claim": "Not always; some can damage the liver, so ask a doctor first.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "The pages give no separate emergency list for people who have not been diagnosed with cirrhosis."
+ ],
+ "aliases": [
+  "hepatic disease"
+ ],
+ "stats": {
+  "claims": 109,
+  "multi_source": 42
+ }
+}

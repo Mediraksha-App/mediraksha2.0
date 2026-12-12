@@ -1,0 +1,575 @@
+{
+ "slug": "laryngitis",
+ "name": "Laryngitis",
+ "category": "ent",
+ "researched_at": "2026-12-12T05:20:55.408Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Laryngitis",
+   "url": "https://www.nhs.uk/conditions/laryngitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3723,
+   "content_hash": "ef7f2ec83add98cb",
+   "published": "2024-01-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Throat Disorders",
+   "url": "https://medlineplus.gov/throatdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6524,
+   "content_hash": "0a137fca8301d0f6",
+   "published": "2025-11-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Hoarseness - NIDCD",
+   "url": "https://www.nidcd.nih.gov/health/hoarseness",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13123,
+   "content_hash": "cd7056aa11342539",
+   "published": "2017-03-06",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Voice Disorders - MedlinePlus",
+   "url": "https://medlineplus.gov/voicedisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6889,
+   "content_hash": "acae8ca6a59c1a02",
+   "published": "2025-12-08",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Laryngitis is swelling or irritation of the voice box or vocal cords.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It often causes a hoarse voice or loss of voice.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually gets better by itself in one to two weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Laryngitis is one of the most common causes of hoarseness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most throat problems are minor and go away on their own.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The voice box holds two vocal cords that vibrate as air passes to make sound.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling of the vocal cords changes how the voice sounds.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The voice box sits in the throat above the windpipe.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "A viral infection such as a cold or flu is a usual cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergies, for example to dust or fumes, can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stomach acid coming back up into the throat can irritate the voice box.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coughing for a long time can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clearing the throat again and again can cause it or injure the vocal cords.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Overusing the voice, such as shouting, talking a lot or singing loudly, can cause hoarseness.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking can cause hoarseness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bacteria such as strep can also infect the throat.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who use their voice for work, such as teachers and singers, may have lasting hoarseness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoky or dusty places can irritate the throat.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A hoarse, raspy or croaky voice is the main sign.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The voice may sound weak, breathy, strained or lower than usual.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "You may lose your voice.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A nagging cough can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A constant need to clear your throat can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sore, scratchy or raw throat is common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speaking may take more effort.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually starts suddenly and worsens over the first three days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children may have a temperature of 38 C or higher and eat or drink less.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hoarseness from acid reflux is often worse in the morning.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Difficulty breathing in an adult or child is an emergency: get emergency help at once.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital in this emergency; have someone take you or call an ambulance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Painful or difficult swallowing needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coughing up blood needs a doctor promptly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden voice loss during strenuous voice use such as yelling may be bleeding in a vocal fold; it needs immediate total voice rest and a doctor.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks how long you have been hoarse and about your health.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may look in your throat with a small mirror.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A throat swab or blood test may be done.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be referred to an ear, nose and throat specialist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A thin flexible tube with a light can be used to view the vocal cords.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Special tests of the voice may sometimes be done.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people recover with self care and do not need a doctor.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Resting the voice and speaking less helps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluids helps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the cause.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain relief such as paracetamol or ibuprofen may ease a sore throat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest cough syrup, gargles or lozenges.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gargling warm salt water can soothe the throat in adults, spitting it out afterwards.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping indoor air moist can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Allergy medicines may help if allergy is the cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe antibiotics if the laryngitis is caused by an infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reflux is treated with diet changes and medicines that reduce stomach acid.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Voice therapy with a speech specialist may help people with repeated hoarseness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A flu vaccine helps prevent flu, a common cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid shouting and straining the voice.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not smoking protects the voice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Repeated voice strain or injury can lead to growths or sores on the vocal cords.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people keep getting laryngitis or voice problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Do not whisper, as it also strains the voice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limit caffeine and alcohol, which can dry you out.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children should not gargle with salt water.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most voice problems can be treated well when found early.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms have not improved after two weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you keep getting laryngitis or voice problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you feel a lump in your neck.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have pain when speaking or swallowing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you lose your voice completely for more than a few days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long lasting hoarseness can sometimes be a sign of voice box cancer, so it needs checking.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does it last?",
+   "claim": "Usually one to two weeks.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Should I whisper to rest my voice?",
+   "claim": "No, whispering strains the voice too.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Do I need antibiotics?",
+   "claim": "A doctor may prescribe them for some infections; laryngitis usually clears on its own.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "how long before seeing a doctor for hoarseness",
+   "detail": "NHS says see a doctor after two weeks without improvement; NIDCD says more than three weeks of hoarseness.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "hoarse voice from laryngitis"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 30
+ }
+}

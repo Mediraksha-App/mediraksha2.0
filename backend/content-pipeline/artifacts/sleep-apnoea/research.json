@@ -1,0 +1,728 @@
+{
+ "slug": "sleep-apnoea",
+ "name": "Sleep apnoea",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T05:55:37.688Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sleep apnoea",
+   "url": "https://www.nhs.uk/conditions/sleep-apnoea/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5921,
+   "content_hash": "4e1b9e3e975ac39f",
+   "published": "11 May 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Sleep apnea symptoms (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3906,
+   "content_hash": "b7edb8829e542d78",
+   "published": "January 09, 2025",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Sleep apnea causes and risk factors (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/causes",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8318,
+   "content_hash": "f63ca09a4fe07f41",
+   "published": "January 09, 2025",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Sleep apnea treatment (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/treatment",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7574,
+   "content_hash": "352d7ec30f3a0c5a",
+   "published": "January 09, 2025",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Sleep apnoea makes breathing stop and start during sleep.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Obstructive sleep apnoea is the most common type.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea needs treatment because it can lead to more serious problems.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In obstructive sleep apnoea the upper airway narrows or gets blocked during sleep.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The tongue falling backwards can block the airway.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol can relax the mouth and throat muscles, which may close the upper airway.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking can inflame the upper airway and affect breathing.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Central sleep apnoea happens when the brain does not control breathing properly during sleep.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Obstructive sleep apnoea and central sleep apnoea are two forms of the condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Sleep apnoea happens when the airway becomes too narrow or blocked during sleep.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Obesity raises the risk of sleep apnoea.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fat deposits in the neck can block the upper airway.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A large neck is linked to sleep apnoea.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Large tonsils raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Large adenoids are linked to sleep apnoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A large tongue can narrow or block the airway.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Risk rises with age, but sleep apnoea can happen at any age, including in children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having family members with sleep apnoea raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking alcohol raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleeping on your back is linked to sleep apnoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic obstructive pulmonary disease is linked to sleep apnoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Men are more likely than women to have sleep apnoea, to have serious forms and to be diagnosed younger.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polycystic ovary syndrome, low thyroid hormone and high insulin or growth hormone raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart or kidney failure can cause fluid to build up in the neck and block the airway.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetic conditions such as Down syndrome or cleft palate can lead to sleep apnoea.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart failure, stroke, motor neurone disease (ALS) and myasthenia gravis can raise the risk of central sleep apnoea.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term use of opioid pain medicines or opioid use disorder can cause central sleep apnoea.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies born before 37 weeks have a higher risk of breathing problems during sleep, which usually eases as they grow.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Breathing stops and starts while the person sleeps.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loud snoring is a common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The person may gasp during sleep.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Snorting or choking noises can happen during sleep.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The person may wake up often during the night.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very tired or sleepy in the daytime is a common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea can make it hard to concentrate.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mood swings can be a symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headache, often on waking, can be a symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A dry mouth can be a symptom.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Trouble falling or staying asleep can happen, more often in women.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fatigue and headache are more common symptoms in women.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loud snoring is more common in men.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need to pass urine often at night.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lower sex drive or sexual problems can happen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Children with sleep apnoea may be overactive, wet the bed, have worse asthma or struggle to pay attention at school.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "You may not know you have these symptoms until someone who has watched you sleep tells you.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A sleep study is used to help diagnose sleep apnoea.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to a specialist sleep clinic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Devices worn overnight check breathing and heartbeat during sleep.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The test can usually be done at home, but some people stay overnight in the clinic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severity is measured with the apnoea-hypopnoea index, which counts how often breathing is disturbed during sleep.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An index of 5 to 14 is mild, 15 to 30 is moderate and above 30 is severe.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Healthy lifestyle changes such as losing weight, quitting smoking and limiting alcohol help treat sleep apnoea.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A CPAP machine is the most common device treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CPAP gently pushes air through a mask to keep the airway open during sleep.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CPAP can improve sleep, reduce tiredness and lower the risk of problems such as high blood pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "CPAP works best when used every night, even if it feels strange at first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell your doctor if the CPAP is uncomfortable or hard to use.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other positive pressure machines can change the pressure for breathing in and out or adjust it automatically.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "CPAP side effects can include a blocked or runny nose, dry eyes or mouth and nosebleeds.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stop using the machine and contact your doctor if it causes stomach discomfort or bloating.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A custom mouth device can hold the jaw or tongue forward to keep the airway open.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A dentist or orthodontist may fit the mouth device.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tongue muscle stimulator used while awake can tone the tongue.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exercises for the mouth and face muscles may help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hypoglossal nerve stimulation uses an implanted device to stimulate the nerve that controls the tongue.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery such as removing large tonsils may help some people.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery can remove throat tissue or move the jaws forward to enlarge the airway.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weight-loss surgery may be used when obesity contributes and other treatments have not worked.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A weight-loss injection has been approved in the United States for adults with moderate to severe sleep apnoea and obesity.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The weight-loss injection can cause serious side effects, and the doctor should be told of any personal or family history of depression, thyroid tumours, kidney disease or diabetic retinopathy.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Healthy lifestyle changes may help prevent obstructive sleep apnoea.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A healthy weight, not smoking and limiting alcohol lower the risk.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated sleep apnoea can lead to high blood pressure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It raises the chance of stroke.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is linked to type 2 diabetes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is linked to heart disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can lead to depression or mood changes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tiredness from sleep apnoea raises the chance of a serious accident, such as a car crash.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Daytime sleepiness can affect work, school, learning and reaction time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea can be hard on a partner and strain the relationship.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Sleeping on your side rather than your back can help keep the airway open.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular exercise and keeping a healthy weight help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Good sleep habits, such as a regular sleep and wake time, help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid drinking much alcohol, especially shortly before sleep.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not take sleeping pills unless a doctor recommends them, because they can make sleep apnoea worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limiting caffeine may also help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "If excessive sleepiness is confirmed, do not drive until the tiredness is under control, and check the local driving rules.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if your breathing stops and starts while you sleep.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you make gasping, snorting or choking noises during sleep.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you always feel very tired during the day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If someone has seen your symptoms, bring them to the appointment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How can I tell if I have sleep apnoea?",
+   "claim": "It can be hard to tell yourself, so someone watching you sleep can help spot the signs.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is sleep apnoea serious?",
+   "claim": "It can be serious if it is not diagnosed and treated.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can children get sleep apnoea?",
+   "claim": "Yes, children and young adults can get it.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do I always need a CPAP machine?",
+   "claim": "Lifestyle changes may be enough for mild sleep apnoea, but many people need CPAP.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes emergency warning signs for sleep apnoea.",
+  "No page mentions India or South Asia."
+ ],
+ "aliases": [
+  "Sleep apnea",
+  "Obstructive sleep apnoea",
+  "OSA"
+ ],
+ "stats": {
+  "claims": 92,
+  "multi_source": 36
+ }
+}

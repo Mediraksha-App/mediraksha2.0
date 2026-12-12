@@ -1,0 +1,483 @@
+{
+ "slug": "broken-collarbone",
+ "name": "Broken collarbone",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:13:49.608Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Broken collarbone",
+   "url": "https://www.nhs.uk/conditions/broken-collarbone/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3562,
+   "content_hash": "45a340836d53e7e7",
+   "published": "2023-08-02",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Shoulder Injuries and Disorders",
+   "url": "https://medlineplus.gov/shoulderinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7333,
+   "content_hash": "89b53f3842deba57",
+   "published": "2025-06-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Clavicle fracture - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clavicle_fracture",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "9a35430c9e184c98",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A broken collarbone, also called a clavicle fracture, is a partial or complete break of the collarbone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The collarbone is one of three bones that make up the shoulder joint area.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is usually caused by an injury to the shoulder.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a common fracture in both adults and children.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The most common cause is a fall straight onto the shoulder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fall onto an outstretched arm can also break the bone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A direct blow to the collarbone can cause the break.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The collarbone works as a strut joining the arm to the trunk of the body.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Breaks are grouped by where along the bone they happen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The middle part of the collarbone is where most breaks occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breaks near the shoulder end are less common, and breaks near the breastbone end are the least common.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Road crashes, cycling accidents, falls and contact sports can lead to the injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby's collarbone can break during a difficult birth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely, a seizure or a small knock on a weakened bone can cause a break.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The injury is most common in young people and in older adults.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Among younger people, males are affected more often than females.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact sports carry a risk of this injury.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The injured area is usually very painful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling or bruising may appear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The shoulder or collarbone area may change shape.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be hard to use or move the affected arm.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bone may stick out through the skin or push the skin up into a tent shape.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people feel a crack at the time of injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe pain can sometimes cause nausea or dizziness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Go to emergency care if the shoulder has changed shape or swelled very quickly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bone sticking out through the skin needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy bleeding needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing, chest pain or coughing up blood after the injury needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rare complication is air collecting around the lung, which can cause fast breathing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness in the arm can mean that nerves or blood vessels have been damaged.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health professional asks about the injury and examines the shoulder.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-rays are used to confirm whether the bone is broken.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT scan is sometimes used to check joint surfaces or nearby nerves and blood vessels.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ultrasound may be used to check for the break in children.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A broken collarbone should be treated in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "While waiting to be seen, support the arm in a sling made from a towel or bandage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Press on any bleeding wound with a clean cloth or dressing and do not touch exposed bone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most simple breaks are treated with a sling while the bone heals on its own.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painkillers are used to ease pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is needed only in a minority of cases, such as very bad breaks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be considered if bone breaks the skin, nerves or blood vessels are injured, or the bone does not join.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may fix the pieces with a metal plate and screws or a rod inside the bone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shoulder and arm exercises are usually given to help recovery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not clear whether surgery or treatment without surgery gives better results for many breaks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "The broken ends sometimes fail to join, which is called non-union.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A lump or change in appearance may remain after healing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nerves or blood vessels nearby can be injured.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery can lead to infection, skin numbness or irritation from metalwork.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Healing takes weeks and often longer for adults than for children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sling is usually worn for a few weeks, followed by more rest and exercises.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do usual daily activities as much as you can without using the injured shoulder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid lifting and sport while recovering, and ask a doctor when it is safe to return.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Full bone strength can take several months or longer to return.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People in contact sports may need longer rest to avoid breaking the bone again.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Follow-up visits are used to check that the bone is healing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical advice as soon as possible if you think the collarbone is broken.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek urgent advice after an injury if the shoulder is very painful, badly swollen or bruised, or the arm cannot be used normally.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do I always need surgery?",
+   "claim": "Most broken collarbones heal without surgery.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long will healing take?",
+   "claim": "Children usually recover faster than adults, and recovery takes weeks to months.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I play sport while it heals?",
+   "claim": "Lifting and sport should be avoided during recovery.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "healing time",
+   "detail": "NHS gives 6 to 8 weeks for most people (3 to 4 weeks in children); Wikipedia says complete healing and full strength can take several months or longer.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Prevention of the injury",
+  "India-specific information"
+ ],
+ "aliases": [
+  "clavicle fracture",
+  "fractured collarbone"
+ ],
+ "stats": {
+  "claims": 57,
+  "multi_source": 15
+ }
+}

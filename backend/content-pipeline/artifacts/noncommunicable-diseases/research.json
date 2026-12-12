@@ -1,0 +1,612 @@
+{
+ "slug": "noncommunicable-diseases",
+ "name": "Noncommunicable diseases",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T04:08:27.525Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Noncommunicable diseases",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11878,
+   "content_hash": "11ee3b59d40a6609",
+   "published": "2026-12-08",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Chronic and Noncommunicable Diseases (NIH Fogarty International Center)",
+   "url": "https://www.fic.nih.gov/ResearchTopics/Pages/ChronicDiseases.aspx",
+   "org": "National Institutes of Health (NIH)",
+   "host": "fic.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7304,
+   "content_hash": "6abc6c1f4906604b",
+   "published": "2026-02-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Non-communicable disease (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Non-communicable_disease",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 28382,
+   "content_hash": "0cd3476f028b1f3e",
+   "published": "2026-05-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Noncommunicable diseases in India (WHO India)",
+   "url": "https://www.who.int/india/health-topics/noncommunicable-diseases",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3156,
+   "content_hash": "869d8f68d827b121",
+   "published": null,
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Noncommunicable diseases, or NCDs, are diseases that do not pass directly from one person to another.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "They tend to last a long time.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They cause a large majority of deaths worldwide, about three quarters in recent estimates.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The four main groups are heart and blood vessel diseases, cancers, long-term lung diseases and diabetes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart and blood vessel diseases cause the most NCD deaths, followed by cancers, lung diseases and diabetes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most NCD deaths happen in low- and middle-income countries.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "NCDs place a heavy social and economic burden on families and nations.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The number of people affected is rising.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "NCDs arise from a mix of genes, body processes, behaviour, environment and social conditions.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unhealthy habits can lead to high blood pressure, excess weight, high blood sugar and unhealthy blood fats.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney disease, diabetes and heart disease are closely linked and often occur together.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Cardiovascular diseases include heart disease and stroke.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cancer is one of the main NCD groups.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic respiratory diseases include asthma and chronic obstructive pulmonary disease (COPD).",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetes is one of the main NCD groups.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other NCDs include chronic kidney disease, osteoarthritis, osteoporosis, Alzheimer's disease, Parkinson's disease, autoimmune diseases and cataracts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some NCDs come on suddenly while many are long-term.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Tobacco use raises the risk of NCDs.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Unhealthy diets raise the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Harmful alcohol use raises the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Too little physical activity raises the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Air pollution, indoors and outdoors, is a major environmental cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Second-hand smoke also does harm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diets high in salt, sugar and unhealthy fats add to the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diets low in whole grains and fruit are an important dietary risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some infections can cause certain cancers, such as human papillomavirus and cervical cancer.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Age raises the risk, though many deaths happen before age 70.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genes and family background can play a part.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sex can affect risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure is a leading risk factor for NCD deaths.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood sugar raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Excess body weight and obesity raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poverty and social disadvantage are closely linked with NCDs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rapid unplanned growth of cities and globalisation contribute to the rise of NCDs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Occupational exposures and allergens are risks for long-term lung disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "NCDs affect people of all ages and regions.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "NCDs cover many different diseases, some sudden and some long-term, so there is no single set of symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term lung diseases can cause shortness of breath.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "NCDs can cause pain, hardship and disability.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Finding NCDs early through screening and detection is a key part of the response.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early detection through primary health care can reduce the need for costlier treatment later.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Management includes screening, treatment and palliative care, which is care to ease suffering.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many NCD deaths could be prevented if more people got effective treatment for high blood pressure and sugar.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetes care aims to keep blood sugar near normal through diet, activity and medicines.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term lung diseases usually cannot be cured, but treatment can improve quality of life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment is most useful when given early.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Reducing the common risk factors is an important way to control NCDs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many NCDs can be prevented or delayed because key risk factors can be changed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Healthier diets and more physical activity help control NCDs.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding tobacco and limiting harmful alcohol use lower risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not all cases can be prevented, since genes and age also matter.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Public policies such as tobacco taxes, smoke-free laws and less salt in foods are suggested measures.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Governments and many sectors such as health, education, transport and farming need to work together.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "NCDs can cause disability, pain and early death.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Care costs can push households further into poverty.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early death and illness from NCDs lower productivity and national income.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes can damage the kidneys.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Patient education and taking part in care matter for diabetes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People whose blood sugar is well controlled have fewer and milder complications.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many NCDs need care over a long period.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Screening and early detection help find NCDs so care can start in time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Primary health care is a route for early detection and timely treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "WHO India says NCDs caused about 5.2 million deaths in India in 2008, an old figure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The NCD burden in India is expected to rise.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "India has a national multisectoral action plan to prevent and control NCDs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The Indian Ministry of Health and WHO have worked together on NCD information.",
+    "src": [
+     "S4"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Are noncommunicable diseases infectious?",
+   "claim": "No, they do not pass directly between people.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "What are the main NCDs?",
+   "claim": "Heart and blood vessel diseases, cancers, long-term lung diseases and diabetes.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can NCDs be prevented?",
+   "claim": "Many can be prevented or delayed by reducing risk factors, but not all.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Which habits raise the risk?",
+   "claim": "Tobacco, unhealthy diet, harmful alcohol use and inactivity.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "death estimates",
+   "detail": "S1 gives 45 million deaths in 2023 (74%); S3 gives 43 million in 2021 and an older figure of 36 million.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "share in poorer countries",
+   "detail": "S1 says 73%, S2 and S3 say about 80 percent.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "symptoms",
+  "emergency warning signs",
+  "when to see a doctor",
+  "current India figures"
+ ],
+ "aliases": [
+  "NCDs",
+  "chronic diseases"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 36
+ }
+}

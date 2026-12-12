@@ -1,0 +1,847 @@
+{
+ "slug": "mitral-valve-prolapse",
+ "name": "Mitral valve prolapse",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T06:07:54.977Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mitral Valve Prolapse - MedlinePlus",
+   "url": "https://medlineplus.gov/mitralvalveprolapse.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2024-05-19T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 8472,
+   "content_hash": "034fbefc3cba4bad",
+   "published": "2024-05-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Problem: Mitral Valve Prolapse - American Heart Association",
+   "url": "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-mitral-valve-prolapse",
+   "org": "heart.org",
+   "host": "heart.org",
+   "authoritative": true,
+   "publication_date": "2026-07-26T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 15018,
+   "content_hash": "864ffa6a9e7554aa",
+   "published": "2026-07-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Heart valve diseases: types (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/heart-valve-diseases/types",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": "2022-03-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7630,
+   "content_hash": "030d0666ccec4977",
+   "published": "2022-03-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Heart valve disease (NHS)",
+   "url": "https://www.nhs.uk/conditions/mitral-valve-problems/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2025-01-21T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5414,
+   "content_hash": "15dd8afcd4e3a009",
+   "published": "2025-01-22",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Mitral valve prolapse (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mitral_valve_prolapse",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "829bf35b055a7210",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Symptoms of a stroke (NHS)",
+   "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2093,
+   "content_hash": "e97c470d1c1d832a",
+   "published": "2024-09-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S7",
+   "title": "Heart attack (NHS)",
+   "url": "https://www.nhs.uk/conditions/heart-attack/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6629,
+   "content_hash": "df0a05fb77133ba9",
+   "published": "2026-03-31",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mitral valve prolapse is a condition where the flaps of the mitral valve do not close properly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Most people with the condition have no health problems from it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people do not know they have it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart valves have flaps that open and close so blood flows in the right direction.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The mitral valve lies between the left upper chamber and the left lower chamber of the heart.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "When the lower left chamber squeezes, a healthy mitral valve closes tightly to stop blood going backwards.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In prolapse one or both flaps bulge back into the left upper chamber.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If the valve does not seal tightly, blood can leak backwards, which is called regurgitation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people with prolapse do not have any backward leak.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A large leak can stop the heart pushing enough blood out to the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Backflow can get worse over time.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The valve can become soft, thick and stretchy, called myxomatous valve disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Prolapse means the valve flaps move back into the left upper chamber when the heart squeezes.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some people have prolapse without backflow and others have prolapse with a leak.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Echocardiography can further classify the prolapse by how thick and how shaped the leaflets are.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Most people who have the condition are born with it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It tends to run in families, but the exact cause is not known.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ageing affects the valve and raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rheumatic fever can damage heart valves.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone can have mitral valve prolapse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Connective tissue disorders such as Marfan syndrome or Ehlers-Danlos syndrome are linked with it.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Graves' disease, a thyroid condition, is linked with a higher chance.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Scoliosis or other bone differences are linked with a higher chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some types of muscular dystrophy are linked with a higher chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Prolapse with a leak is most common in men and people with high blood pressure.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people with the condition have no symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Palpitations, a fluttering, fast or skipping heartbeat, can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest pain or discomfort can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dizziness can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cough, anxiety or migraines can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart valve disease in general can cause swollen ankles and feet.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "With heart valve disease, struggling to breathe, such as choking, gasping or being unable to speak, needs emergency care at once.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden chest pain that spreads to the arms, back, neck or jaw, or lasts more than 15 minutes, needs emergency care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest pain with shortness of breath or palpitations needs emergency care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In an emergency, someone else should drive or an ambulance should be called; the person should not drive.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with this condition are advised to know the warning signs of heart attack and stroke.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The main stroke signs can start suddenly and include one side of the face drooping or difficulty smiling.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A stroke can cause weakness or numbness in one arm, so both arms cannot be fully lifted and held up.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A stroke can cause slurred speech or confused-sounding speech.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A stroke can cause weakness or numbness down one side of the body.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A stroke can cause blurred vision or loss of sight in one or both eyes.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A stroke can make it hard to speak or think of words, or cause confusion and memory loss.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A stroke can cause dizziness or falling, a severe headache, or nausea and vomiting.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Stroke signs can stop after a short time, but medical help is still needed straight away.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Emergency help is needed if you think someone is having or has had a stroke, including signs in the last 24 hours that have now stopped.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A person with stroke signs should not drive themselves to hospital.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Heart attack pain may feel like crushing or squeezing in the chest and may spread to the arm, neck and jaw.",
+    "src": [
+     "S7",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A heart attack can cause shortness of breath.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "A heart attack can cause nausea or vomiting.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "A heart attack can feel like indigestion, with a burning, full or bloated feeling.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "A heart attack can cause sweating.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "A heart attack can turn the skin pale, blue or grey, which on brown or black skin may be easier to see on the palms.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Emergency help is needed for tight or squeezing chest pain, or chest pain spreading to the arms, neck or jaw.",
+    "src": [
+     "S7",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe difficulty breathing, with gasping, choking or being unable to get words out, is an emergency.",
+    "src": [
+     "S7",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pale, blue or grey lips or skin are an emergency sign.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "It is an emergency if someone has passed out and is not responding normally.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "While waiting for help with a possible heart attack, sit and rest on the floor with knees bent and back supported, or on a chair.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Keep checking that the person is responding and breathing, and start CPR if they stop responding and stop breathing.",
+    "src": [
+     "S7"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "It is often found during a routine check-up when a doctor listens to the heart.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may hear a clicking sound or a murmur with a stethoscope.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An echocardiogram, an ultrasound scan of the heart, is the main test.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A heart MRI is sometimes used for more detailed pictures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests may be advised after a murmur even without symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A chest X-ray or an electrocardiogram may also be used to check the heart.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Many people need no treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with symptoms but little or no leak may only need medicine to relieve discomfort.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With a significant leak, treatment may be needed to prevent other heart problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular check-ups are used to see whether a valve condition is getting worse.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines for valve disease may include ones that slow the heart rate, such as beta blockers.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines that reduce the risk of blood clots, called anticoagulants, may be needed for some people with valve disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery can repair or replace the valve.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed if symptoms get worse or the leak becomes severe.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An enlarged left heart chamber, rhythm problems or weaker pumping can also lead to surgery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Repair is generally preferred over replacement when possible.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repair is less likely than replacement to weaken the heart muscle or cause infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Take any prescribed medicine as directed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Mitral valve prolapse itself cannot be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Brushing and flossing teeth helps lower the rare risk of heart infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The American Heart Association does not advise antibiotics before dental work for prolapse alone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ask a doctor whether antibiotics are needed, mainly after valve repair or replacement or with another high-risk heart condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart-healthy habits help prevent other heart disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Problems are rare and are mostly caused by backflow.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Irregular heart rhythms can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Endocarditis, an infection of the heart lining and valves, can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart failure can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A severe leak strains the heart and can enlarge the left upper chamber.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Atrial fibrillation can raise the risk of blood clots and stroke.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Untreated valve disease can lead to stroke.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Getting regular check-ups helps manage the condition.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with valve disease may be advised to make lifestyle changes and avoid strenuous exercise.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnant women, or those planning pregnancy, with valve disease should get specialist advice.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnancy can make valve disease symptoms worse, though it is usually safe with extra monitoring.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for breathlessness, tiredness, weakness or dizziness during normal activities.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for palpitations that keep coming back, last more than a few minutes or are getting worse.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor for swollen ankles or feet, or chest pain that comes and goes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you think you may have a heart valve problem.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if you are suddenly more short of breath than usual.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for chest pain with nausea or vomiting.",
+    "src": [
+     "S7"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it risky?",
+   "claim": "Most people have no health problems from it.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do I need antibiotics before dental work?",
+   "claim": "Not usually for prolapse alone.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Which test confirms it?",
+   "claim": "An echocardiogram is the main test.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Chest pain with a racing or fluttering heart",
+   "detail": "One page treats chest pain with palpitations or breathlessness as an emergency; the heart attack page lists chest pain with a racing or fluttering heart under urgent advice. The stricter emergency advice should be used.",
+   "src": [
+    "S4",
+    "S7"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives exercise advice specific to mitral valve prolapse without significant valve disease.",
+  "No page gives India-specific information.",
+  "Pregnancy advice and some emergency signs come from a page about heart valve disease in general."
+ ],
+ "aliases": [
+  "MVP",
+  "Barlow's syndrome",
+  "floppy valve syndrome",
+  "click-murmur syndrome"
+ ],
+ "stats": {
+  "claims": 100,
+  "multi_source": 43
+ }
+}

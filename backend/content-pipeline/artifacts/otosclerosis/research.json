@@ -1,0 +1,639 @@
+{
+ "slug": "otosclerosis",
+ "name": "Otosclerosis",
+ "category": "ent",
+ "researched_at": "2026-12-12T05:48:07.120Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Otosclerosis",
+   "url": "https://www.nhs.uk/conditions/otosclerosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-08-26T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 2969,
+   "content_hash": "7d07ecf737b3ed43",
+   "published": "2026-08-27",
+   "evidence_level": "patient information\r"
+  },
+  {
+   "id": "S2",
+   "title": "Ear Disorders",
+   "url": "https://medlineplus.gov/eardisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2026-08-25T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9284,
+   "content_hash": "34e47e531ee9856a",
+   "published": "2026-08-26",
+   "evidence_level": "patient information\r"
+  },
+  {
+   "id": "S3",
+   "title": "Otosclerosis (NIDCD)",
+   "url": "https://www.nidcd.nih.gov/health/otosclerosis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcd.nih.gov",
+   "authoritative": true,
+   "publication_date": "2022-03-15T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 10887,
+   "content_hash": "b8f314df7c680a6e",
+   "published": "2022-03-16",
+   "evidence_level": "public health agency\r"
+  },
+  {
+   "id": "S4",
+   "title": "Hearing loss (NHS)",
+   "url": "https://www.nhs.uk/conditions/hearing-loss/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5139,
+   "content_hash": "81fe416099846d00",
+   "published": "2025-05-30",
+   "evidence_level": "patient information\r"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Otosclerosis is a problem with bone in the ear that causes hearing loss.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The hearing loss can become severe over time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is a common cause of hearing loss in younger adults.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The name comes from words meaning ear and abnormal hardening of body tissue.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment with hearing aids or surgery usually improves hearing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ear disorders are conditions that change or harm the shape or structure of the ear.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The middle ear has three small bones that carry sound vibrations to the inner ear.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "One of these small bones is called the stapes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The stapes can become fixed in place so that it cannot vibrate.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When the stapes cannot move, sound does not travel properly to the inner ear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Otosclerosis involves abnormal bone growth or remodelling in the middle ear.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bone remodelling is the normal lifelong replacement of old bone with new.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The inner ear turns vibrations into nerve signals that the brain reads as sound.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The inner ear also helps with balance.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The exact reason otosclerosis happens is not known.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can run in families.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scientists think a past measles infection may be linked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small stress fractures in the bone around the inner ear may be linked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Immune system disorders may be linked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An imbalance of immune chemicals called cytokines may affect bone remodelling.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a close relative with otosclerosis raises your chance of getting it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "White, middle-aged women are most at risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start between ages 30 and 50.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Hearing loss comes on gradually, often over several years.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hearing loss can affect one or both ears.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often starts in one ear and later affects the other.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people first have trouble hearing low-pitched sounds.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people first notice they cannot hear a whisper.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have tinnitus, which is ringing, buzzing or other noise in the ears or head.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people feel dizzy.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have balance problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common signs of hearing loss include difficulty following speech, especially in noisy places.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with hearing loss may ask others to repeat themselves or turn up the TV or music.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Phone calls and group conversations can become hard to follow.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Concentrating to hear can leave a person tired or stressed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other people may notice the hearing problem first.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical help for sudden hearing loss in one or both ears.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help if hearing has been getting worse over the last few days or weeks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical help for hearing loss with other symptoms such as earache or discharge from the ear.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor usually looks inside the ears.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing tests are used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An audiologist is a professional who tests and treats hearing problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may be referred to an ear, nose and throat specialist.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other causes of the same symptoms are ruled out first.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An audiogram measures how well you hear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A tympanogram measures how sound passes through the middle ear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT scan or other imaging is sometimes used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss has many possible causes, so it should not be self-diagnosed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Earwax build-up or ear infection are other causes of hearing loss that may be treatable.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The two main treatments are hearing aids and surgery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing aids make sounds louder.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hearing aids do not stop hearing from getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mild otosclerosis can be managed with a hearing aid, but surgery is often needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery can remove the stapes and put a plastic or metal implant in its place.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "This operation is called a stapedectomy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is usually very successful at improving hearing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is currently no effective medicine for otosclerosis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Researchers are studying bone remodelling to find new treatments.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ear specialist can help you decide which treatment suits you.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A hearing aid does not make hearing perfect but makes sounds louder and clearer.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A specialist often recommends hearing aids for permanent hearing loss.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Most ear disorders a person is born with cannot be prevented.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wearing ear protection around loud noise helps avoid further damage to hearing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keeping music at a comfortable volume helps protect hearing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not put fingers or objects such as cotton buds into the ears.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Surgery has risks that the surgeon should explain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some hearing loss may remain after stapedectomy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In rare cases surgery makes hearing loss worse.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Without treatment hearing can keep getting worse over time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reduce background noise or move somewhere quieter when talking.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Face the person speaking so you can see their mouth, expressions and gestures.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ask people to repeat, speak slowly and clearly, or write things down.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ask about tools such as phone or TV amplifiers, flashing or vibrating alarms and phone apps.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if your hearing seems to be slowly getting worse.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have tinnitus often or all the time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if tinnitus is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if tinnitus affects your sleep or concentration or makes you anxious or low.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can otosclerosis run in families?",
+   "claim": "Yes, it can run in families.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do hearing aids stop it getting worse?",
+   "claim": "No, they help you hear but do not stop the loss from progressing.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is there a medicine for it?",
+   "claim": "No effective drug treatment exists at present.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Is surgery safe?",
+   "claim": "It usually works well but has risks, including rarely worse hearing.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Urgent warning signs come from a general hearing loss page, not one specific to otosclerosis.\r",
+  "No page describes a way to prevent otosclerosis itself.\r",
+  "No India-specific information.\r"
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 77,
+  "multi_source": 28
+ }
+}

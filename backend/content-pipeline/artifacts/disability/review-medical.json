@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "The notes say little about assessment in adults, and 'a physical examination' in the children's list is not named in the notes.",
+   "fix": "Optionally drop the physical examination item unless confirmed in the source."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'The chance of disability is linked to the causes listed above' adds no information.",
+   "fix": "Optionally delete the sentence."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Patient-facing text follows the notes and no drafting remarks remain.",
+ "reviewed_at": "2026-12-12T05:07:10.502Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

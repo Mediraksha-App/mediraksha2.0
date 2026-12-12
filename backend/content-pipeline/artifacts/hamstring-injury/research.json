@@ -1,0 +1,526 @@
+{
+ "slug": "hamstring-injury",
+ "name": "Hamstring injury",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:15:52.430Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hamstring injury",
+   "url": "https://www.nhs.uk/conditions/hamstring-injury/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4381,
+   "content_hash": "a7f094808b439f58",
+   "published": "2025-07-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hamstring strain (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hamstring_strain",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15994,
+   "content_hash": "c1031c339d94515e",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Hamstring injury (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/HamstringInjury/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5015,
+   "content_hash": "f1d90b059db75e82",
+   "published": "2026-02-26",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "The hamstrings are the muscles at the back of the thigh.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A hamstring injury is a strain or tear of these muscles.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It often happens during sport or exercise.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hamstring strains are very common in athletes, especially sprinters.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The muscle is overstretched or overloaded, often during fast, explosive movement.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sprinting puts high demands on the hamstrings as the leg swings forward.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Strains are often grouped into three grades by severity.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A mild strain causes cramp or tightness with slight pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A moderate strain causes immediate, sharper pain with swelling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The most severe injury is a complete tear of the muscle.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Explosive movements in sport can overload the muscle.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A previous hamstring injury raises the risk of another one.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exercising when tired raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not warming up properly raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weak or imbalanced muscles may raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Older age is linked with a higher risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sports such as football and sprinting carry a higher risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "There may be sudden sharp pain at the back of the leg.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A severe injury may cause a snapping feeling or a popping sound.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The back of the thigh may swell.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bruising may appear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The area may be tender to touch.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Standing or walking can be difficult.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A complete tear may leave a lump of muscle above a dip.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Severity is judged from pain, swelling, weakness and ability to walk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Rest is part of early treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ice wrapped or applied as a pack helps in the first days.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A compression bandage helps limit swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Raising the leg helps limit swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Protect the leg from further injury in the first two to three days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Take the bandage off before sleep, and keep it snug but not tight.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid heat, massage and alcohol for the first three days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gentle movement once pain allows helps stop the muscle becoming stiff.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mild to moderate injuries can usually be treated at home.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on pain relief.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A physiotherapist can teach exercises that may speed recovery and help prevent another injury.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A complete tear may need surgery to repair it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recovery after a severe injury involves rehabilitation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Active rehabilitation begins after a period of rest.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Build fitness gradually after a break from exercise.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Warm up before exercise.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stop activity if you start to feel pain in the hamstring.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid exercising when very tired.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Strengthening exercises are used to lower the risk of further injury.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The injury can happen again, especially if rushed back to activity.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A poorly rested mild strain can easily become worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Mild injuries usually get better within a few days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe injuries can take weeks or months to heal.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recovery after surgery takes several months.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical advice if the pain is very bad or getting worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical advice for large or worsening swelling or bruising.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical advice if it hurts to walk or stand on the leg.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical advice if the leg is very stiff or hard to move.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get medical advice if it is not improving with home care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A very high temperature with shivering could mean infection and needs advice.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a physiotherapist if healing is slow or the injury keeps returning.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I use heat on a new injury?",
+   "claim": "Avoid heat for the first three days because it can add to swelling.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will I need surgery?",
+   "claim": "Surgery is mainly for complete tears.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it happen again?",
+   "claim": "Yes, a past injury raises the chance of another one.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "early rest period",
+   "detail": "One page suggests rest for up to five days before rehabilitation, while the NHS pages describe two to three days of early care and gentle movement when pain allows.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency signs needing an ambulance.",
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "pulled hamstring",
+  "hamstring strain"
+ ],
+ "stats": {
+  "claims": 56,
+  "multi_source": 41
+ }
+}

@@ -1,0 +1,616 @@
+{
+ "slug": "leading-causes-of-death",
+ "name": "Leading Causes of Death",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T04:10:34.061Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "The top 10 causes of death",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16995,
+   "content_hash": "044c51a83468b944",
+   "published": "2026-10-02",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "CDC FastStats: Leading causes of death",
+   "url": "https://www.cdc.gov/nchs/fastats/leading-causes-of-death.htm",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5561,
+   "content_hash": "d937f1b29b55f038",
+   "published": "2026-09-29",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "WHO: Noncommunicable diseases",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11878,
+   "content_hash": "11ee3b59d40a6609",
+   "published": "2026-12-08",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "CDC: Signs and symptoms of stroke",
+   "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5371,
+   "content_hash": "82de026ae98488e6",
+   "published": "2026-05-19",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "The ten biggest causes made up 54% of deaths worldwide in 2023, about 33 million out of 61 million.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Noncommunicable (long-term, non-infectious) diseases dominate the list of top causes of death.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eight of the ten leading causes of death globally in 2023 were noncommunicable diseases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Noncommunicable diseases killed 45 million people in 2023, about 74% of all deaths worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart disease is the leading killer both globally and in the United States.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Knowing why people die helps identify health risks and preventable deaths and set priorities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many countries, especially low-income ones, still lack complete and reliable data on causes of death.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stroke is among the leading causes of death both worldwide and in the United States.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stroke is also a major cause of serious disability in adults.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart disease and stroke are both among the biggest killers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term diseases, not infections, make up most of the leading causes of death in richer settings such as the United States.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chronic diseases such as heart disease, cancer and diabetes are a major public health concern.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Deaths from noncommunicable diseases have become a global priority for health planning.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many stroke and other noncommunicable disease deaths can be prevented or treated.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [],
+  "types": [
+   {
+    "claim": "Causes of death are grouped into communicable conditions, noncommunicable diseases and injuries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The communicable group includes infections along with maternal, newborn-period and nutritional conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Noncommunicable diseases usually last a long time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The main noncommunicable killers are cardiovascular diseases, cancers, chronic lung diseases and diabetes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ischaemic heart disease, meaning reduced blood supply to the heart, was the top global cause of death in 2023, with 16% of all deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stroke ranked second globally in 2023, at about 11% of deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic obstructive pulmonary disease, a long-term lung disease, ranked third in 2023, at about 6% of deaths.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lower respiratory infections ranked fourth and were the deadliest communicable disease in 2023.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alzheimer disease and other dementias ranked fifth, and most of those who died of them were women.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diabetes ranked sixth globally, and deaths from it have more than doubled since 2000.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancers of the windpipe, airways and lungs ranked seventh.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney diseases rose to ninth place.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "COVID-19 dropped out of the global top ten in 2023, after ranking first in 2021.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart disease, cancer, stroke, chronic lower respiratory diseases, Alzheimer disease and diabetes all appear among the top ten causes in the United States in 2024.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Accidents, kidney disease, chronic liver disease and suicide also appear in the United States top ten.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In low-income countries, communicable diseases made up seven of the top ten causes in 2023.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Malaria, tuberculosis and HIV remain among the top ten causes in low-income countries, though deaths from them have fallen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In lower-middle-income countries, the top three causes are ischaemic heart disease, stroke and chronic obstructive pulmonary disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In lower-middle-income countries, diabetes rose to fifth place, and tuberculosis and diarrhoeal diseases remain important.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In high-income countries, nine of the top ten causes are noncommunicable diseases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic lung disease is a leading cause of death both worldwide and in the United States.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diabetes is among the top ten causes of death both worldwide and in the United States.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alzheimer disease and related dementias rank among the top causes both worldwide and in the United States.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Kidney disease is among the top ten causes both worldwide and in the United States.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancer is a major cause of death, and lung cancer is one of the biggest cancer killers globally.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cardiovascular diseases, which include heart disease and stroke, account for a very large share of deaths.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Noncommunicable diseases come from a mix of genetic, body, behaviour, environmental, social and economic factors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Population ageing is a main reason deaths from many diseases are rising in high-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poverty is closely linked with noncommunicable diseases.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Tobacco use, including second-hand smoke, raises the risk of dying from a noncommunicable disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unhealthy diets high in salt, sugar or fat raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Harmful alcohol use and too little physical activity raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure, excess body weight, high blood sugar and abnormal blood fats raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure is the leading body-related risk factor for these deaths worldwide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Air pollution, indoors and outdoors, is the largest environmental risk factor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People of every age and region are affected, and many of these deaths happen before age 70.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People in low- and middle-income countries have a higher risk of early death from these diseases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Disadvantaged people tend to get sicker and die sooner, partly because of limited access to health care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Population-level data show that low- and middle-income countries carry a heavy burden of deaths.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Top causes of death are different diseases, so there is no single set of symptoms; stroke, one leading cause, has sudden warning signs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden numbness or weakness of the face, arm or leg, especially on one side, can signal a stroke.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden confusion or trouble speaking or understanding speech can signal a stroke.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden trouble seeing can signal a stroke.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden trouble walking, dizziness or loss of balance or coordination can signal a stroke.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sudden severe headache with no known cause can signal a stroke.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A drooping face, an arm that drifts down or slurred or strange speech are reasons to call emergency services at once.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stroke symptoms need emergency care immediately, because fast treatment can limit brain damage.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Early detection and screening are key parts of managing noncommunicable diseases.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Managing noncommunicable diseases includes detecting, screening and treating them, plus palliative (comfort) care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Basic services close to the community (primary health care) can deliver early detection and timely treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early treatment can reduce the need for more costly treatment later.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Reducing risk factors is an important way to control noncommunicable diseases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many deaths linked to high blood pressure and high blood sugar could be prevented if more people got effective treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cutting risks needs action from many sectors, such as health, finance, transport, education and agriculture.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Deaths from HIV and from diarrhoeal diseases have fallen substantially since 2000.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stroke can be prevented in many cases and can be treated.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Prompt treatment of conditions such as stroke and high blood pressure can reduce harm.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Knowing which diseases kill most people helps direct prevention efforts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "Call for an ambulance straight away if anyone has signs of a stroke, and note when symptoms first began.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell a health care team promptly even if stroke-like symptoms go away, as this may have been a mini-stroke (transient ischaemic attack).",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early detection, screening and treatment matter for noncommunicable diseases such as heart disease, cancer and diabetes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is the top cause of death in the world?",
+   "claim": "Ischaemic heart disease.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Are most deaths due to infections?",
+   "claim": "No, noncommunicable diseases cause most deaths worldwide.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does the ranking differ between countries?",
+   "claim": "Yes, it differs by country income level.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can risk be lowered?",
+   "claim": "Reducing tobacco, alcohol, unhealthy diet, inactivity and air pollution exposure helps lower risk.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "claim": "Stroke warning signs are sudden and need emergency care.",
+   "src": [
+    "S4"
+   ],
+   "question": "Which warning signs need emergency care?"
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific causes of death",
+  "Warning signs for causes of death other than stroke",
+  "United States figures use a different year and different category names from WHO figures",
+  "The WHO page text does not clearly name the causes ranked eighth and tenth worldwide in 2023"
+ ],
+ "aliases": [
+  "top causes of death",
+  "leading causes of mortality"
+ ],
+ "stats": {
+  "claims": 75,
+  "multi_source": 19
+ }
+}

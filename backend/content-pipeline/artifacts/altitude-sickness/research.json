@@ -1,0 +1,677 @@
+{
+ "slug": "altitude-sickness",
+ "name": "Altitude sickness",
+ "category": "infectious",
+ "researched_at": "2026-12-12T04:15:51.311Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Altitude sickness",
+   "url": "https://www.nhs.uk/conditions/altitude-sickness/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4608,
+   "content_hash": "5ce3c82c911adaf6",
+   "published": "2023-07-31",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Travel to High Altitudes (CDC Travelers' Health)",
+   "url": "https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "wwwnc.cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6415,
+   "content_hash": "f0428daf54d2a0d0",
+   "published": "2022-08-16",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Altitude sickness (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Altitude_sickness",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "17196a152a06294f",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "High-Altitude Travel and Altitude Illness (CDC Yellow Book)",
+   "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "fc13c6af853f74ae",
+   "published": "2025-04-23",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Altitude sickness happens when a person reaches a high place and the body has not yet adjusted to the lower oxygen there.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It often settles within days with rest, but it can sometimes threaten life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually occurs above about 2,500 metres, though some people are affected lower down.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The risk starts for unadjusted travellers sleeping at about 2,450 metres or higher, and sometimes lower.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Lower air pressure at height means less oxygen reaches the blood.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The body needs several days to adjust to the thinner air, mostly in the first three to five days.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing faster and deeper is part of how the body adjusts.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The more serious forms involve fluid building up in the brain or the lungs.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The three main forms are acute mountain sickness, high-altitude cerebral oedema (brain) and high-altitude pulmonary oedema (lungs).",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acute mountain sickness is the mildest and most common form.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A separate long-term illness called chronic mountain sickness can follow long stays at height.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Going up too fast is the main trigger.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A faster climb and a higher altitude raise the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having had altitude sickness before is a useful warning of future risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being physically fit does not protect against it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children are as likely to get it as adults, and sex makes little difference.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genes partly explain why some people are more prone than others.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heavy activity and some heart, lung, nervous system or blood conditions may raise the risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Headache is the main symptom of the mild form.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea or vomiting can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of appetite is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dizziness and poor sleep can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin about 2 to 12 hours after arrival, often during or after the first night.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Another source gives the usual start as 6 to 10 hours after being at altitude.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Small children who cannot talk may seem fussy, pale or off their food.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The mild illness feels much like a hangover.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor sleep and pauses in breathing rhythm at night are common at height even without illness.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Confusion is a danger sign suggesting the brain is affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor balance or coordination is a danger sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Unusual sleepiness or being hard to wake is a danger sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathlessness while resting is a danger sign of fluid in the lungs.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cough, possibly with frothy or blood-stained spit, can signal lung involvement.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blue or grey lips, skin, tongue or nails need urgent help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seeing or hearing things that are not there needs urgent help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A headache that pain relief does not ease, with unsteady walking, can signal brain swelling.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness with cough and shortness of breath can be an early sign of the lung form.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The lung form often starts with chest congestion, cough, unusually strong breathlessness on exertion and reduced exercise performance; breathlessness at rest comes later in its progression.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Extreme tiredness and drowsiness can be signs of brain swelling.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis rests mainly on symptoms and a recent climb to altitude.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fingertip oxygen meter can help in assessing the lung form.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dehydration, exhaustion, a hangover, carbon monoxide poisoning and infections can look similar.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Mild illness is treated by resting at the same altitude and not going higher.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain relievers and anti-sickness medicine can ease mild symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms that get worse call for going down to a lower altitude.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Danger signs call for moving down immediately.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Extra oxygen is used for serious illness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A portable pressure chamber can help when going down is not possible.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors may use steroid medicine or acetazolamide, and medicines that lower lung blood pressure for the lung form.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Going down about 300 metres or more quickly improves the mild form.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Descent and oxygen work much better than medicines for severe disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Climbing slowly gives the body time to adjust and is the main protection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Spending a few days at a middle altitude before going higher helps.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Once high up, the sleeping height should be raised only a little each day, with rest days.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not travel from low ground straight to a very high sleeping altitude in one day.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid alcohol during the first one or two days at height.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep exercise light for the first two days.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Day trips higher with a return to sleep lower are easier on the body.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor can advise on preventive medicine, especially after past illness or when a fast ascent cannot be avoided.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking enough fluid helps, but drinking far too much gives no benefit and can be harmful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Herbal and traditional remedies lack reliable proof.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without descent and treatment, the brain and lung forms can cause death.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The lung form can progress quickly.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Symptoms of mild illness usually clear in one to three days.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not go higher until the symptoms have gone.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with heart or lung disease should see a doctor before going to altitude.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with diabetes may find blood sugar harder to manage at height.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnant women should ask a doctor first and may be advised not to sleep above about 3,000 metres.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with sickle cell anaemia or severe high blood pressure in the lungs should not travel to high altitude at all.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help immediately if a person at altitude feels very unwell or has any danger sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Act if symptoms do not improve after a day or become worse, by going lower and seeking help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor before a trip if you have had altitude sickness before.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does fitness protect me?",
+   "claim": "No, fit people can get it too.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I keep climbing with a mild headache from altitude?",
+   "claim": "No, rest until symptoms go.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is the most important treatment for severe illness?",
+   "claim": "Going down at once.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "onset",
+   "detail": "One page says symptoms start 6 to 10 hours after arrival, another 2 to 12 hours.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "daily ascent",
+   "detail": "Pages give slightly different daily limits for raising sleeping altitude.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific guidance; one image caption refers to the Indian army only."
+ ],
+ "aliases": [
+  "altitude illness",
+  "mountain sickness",
+  "high-altitude sickness"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 51
+ }
+}

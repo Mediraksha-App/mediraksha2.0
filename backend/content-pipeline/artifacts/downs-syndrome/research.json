@@ -1,0 +1,962 @@
+{
+ "slug": "downs-syndrome",
+ "name": "Down's syndrome",
+ "category": "blood",
+ "researched_at": "2026-12-12T05:20:05.558Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Down's syndrome",
+   "url": "https://www.nhs.uk/conditions/downs-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17231,
+   "content_hash": "01dfa9503982af4e",
+   "published": "27 October 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Down Syndrome (CDC)",
+   "url": "https://www.cdc.gov/birth-defects/about/down-syndrome.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10329,
+   "content_hash": "45b715529f5ccaa4",
+   "published": "December 9, 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Down Syndrome (MedlinePlus)",
+   "url": "https://medlineplus.gov/downsyndrome.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9821,
+   "content_hash": "32c8ed0f19d2b83e",
+   "published": "January 26, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Down Syndrome (NICHD)",
+   "url": "https://www.nichd.nih.gov/health/topics/factsheets/downsyndrome",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "985dcf7f5dbf847f",
+   "published": null,
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Down's syndrome is a condition in which a person is born with an extra chromosome.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The extra material is a full or partial extra copy of chromosome 21.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The extra chromosome changes how the body and brain develop.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition is also called trisomy 21.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can bring both physical and learning challenges through life.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people have some level of learning disability.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The learning disability is usually mild to moderate.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe intellectual disability is rare.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Abilities differ greatly from one person to another.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people live quite independently and have jobs, while others need regular care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With supportive care many people live healthy and happy lives.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Life expectancy rose from about 25 years in 1983 to about 60 years today.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is the commonest chromosome cause of mild to moderate intellectual disability.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It occurs in all ethnic and income groups.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition is named after John Langdon Down, the doctor who first described it systematically.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Chromosomes are packages of genes that guide how the body forms and works.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most body cells hold 46 chromosomes, but people with full trisomy 21 have 47.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The extra chromosome disrupts the usual course of development.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are three types: trisomy 21, translocation and mosaic.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In trisomy 21, every cell has three separate copies of chromosome 21.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Trisomy 21 is by far the most common type.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About 95 in 100 people with the condition have trisomy 21.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In translocation, extra chromosome 21 material is stuck onto another chromosome.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Translocation accounts for about 3 in 100 cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In mosaic Down's syndrome, only some cells have the extra copy.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mosaic Down's syndrome accounts for about 2 in 100 cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with the mosaic type may have fewer or different features.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Translocation type does not differ much from full trisomy 21 in features.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The extra chromosome usually arrives by chance through an error when cells divide.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The error is called nondisjunction, where a pair of chromosomes fails to separate.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The error usually happens while the egg or sperm is forming.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nothing a parent did before or during pregnancy is known to cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition is usually not inherited.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A parent without the condition can carry a translocation and pass it on.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Testing the parents' chromosomes can show whether a translocation was inherited.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In most cases the extra chromosome comes from the mother's egg.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Why the error happens is not fully known.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The chance of having a baby with Down's syndrome rises as the mother gets older.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The chance is notably higher from age 35.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person of any age can have a baby with Down's syndrome.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most babies with the condition are born to mothers younger than 35, because younger women have more babies.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Parents who already have a child with the condition have a higher chance of another.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A parent who has the condition or a chromosome change has a higher chance too.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Physical signs are usually visible at birth.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A flattened face, especially at the bridge of the nose, is common.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eyes that slant upward are common.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A short neck is common.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The ears may be small.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The tongue may tend to stick out, and the mouth may be small.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hands and feet are often small.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is often a single crease across the palm.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low muscle tone is common.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Joints may be loose.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small or short fingers can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Height is often shorter than average.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There may be small white spots on the coloured part of the eye.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be a deep crease between the first and second toes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children often learn to talk later than other children.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children may be slower to turn over, sit, stand and walk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A short attention span, impulsive behaviour or poor judgement can occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems differ from person to person and can change at different stages of life.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Infections such as pneumonia or flu can become serious.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can be hard to tell when a baby or toddler is seriously ill, so get medical help if you are worried.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parents know their child best and should act when something seems wrong.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Screening tests in pregnancy are offered to estimate how likely the baby is to have the condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A screening test shows a higher or lower chance but cannot confirm the condition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diagnostic tests in pregnancy can show whether the baby has the condition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diagnostic tests carry more risk than screening, including a small risk of miscarriage.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having screening is the parent's own choice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Neither kind of test can predict how much the condition will affect a child.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After birth, a doctor may suspect the condition from the physical signs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blood test called a karyotype, which looks at chromosomes, confirms it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "No single standard treatment exists, and care is planned around each person's needs and strengths.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early support helps children develop as fully as possible.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speech and language therapy can help with talking and communication.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can help with movement and walking.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Occupational therapy can help with development and daily skills.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vision and hearing specialists can help, and glasses or a hearing aid may be needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A heart problem may get better on its own, but some need surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular medical care and extra health checks are needed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early, ongoing speech help is especially useful.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no known action by parents that causes or prevents the chromosome error.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A genetic counsellor can explain the chance of the condition in future pregnancies after a translocation.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Many people are born with a heart defect.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About half of children with the condition are born with a heart condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hearing loss is more common.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eye and vision problems are more common.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea, where breathing keeps stopping during sleep, is more common.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ear infections are more common.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Glue ear, a build-up of fluid behind the eardrum, may need a specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Digestive problems, upper spine problems and obesity can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hormone and gland problems are more common.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Autism can occur alongside the condition.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The immune system is often weaker, so infections can be serious and recovery slower.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults can develop dementia at a younger age than other people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alzheimer's disease risk is raised.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Newborns with the condition eat, sleep, cry and need love like any baby.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some babies need extra help, for example with feeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Every child has their own personality and learns at their own pace.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Praising new skills, speaking clearly and playing, singing and reading together can help development.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Showing how to do something can be easier to follow than spoken instructions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sign-based communication systems such as Makaton or Signalong may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Routines for waking and meals can help a child feel settled.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Encouraging an active and healthy life helps.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Watch for changes in mood or behaviour, as a child may not be able to say they feel unwell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk directly to the person with Down's syndrome and not only to their carers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many children attend mainstream schools, with extra support when needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some children and young people attend special schools or colleges.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults may need help with cooking, cleaning, shopping and appointments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults may live with family, in their own home or with others.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many adults can work or volunteer with the right support.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exercise helps adults stay fit and make friends.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parent groups, charities and other families can support carers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Caring can be both rewarding and challenging.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "People with Down's syndrome should have a health check with a doctor once a year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby's heart is checked soon after birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sight and hearing should be checked regularly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults should be checked for signs of dementia from around age 30.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trouble remembering new things, more confusion or difficulty understanding speech should be discussed with a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These memory signs often have causes other than dementia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Recommended vaccinations are important.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Did something I did cause it?",
+   "claim": "No parental behaviour or environmental factor is known to cause it.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is it inherited?",
+   "claim": "Usually it is not, though a translocation can sometimes be passed on by a parent.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be found before birth?",
+   "claim": "Screening estimates the chance and diagnostic tests can confirm it.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can people with Down's syndrome go to school and work?",
+   "claim": "Many attend mainstream school and many adults can work or volunteer with support.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is it curable?",
+   "claim": "There is no single treatment; care focuses on each person's needs and health.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Share of babies born to older mothers",
+   "detail": "The CDC page says most babies with the condition are born to mothers under 35, while the NICHD page says about half are born to mothers over 35.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific figures."
+ ],
+ "aliases": [
+  "trisomy 21",
+  "Down syndrome"
+ ],
+ "stats": {
+  "claims": 121,
+  "multi_source": 57
+ }
+}

@@ -1,0 +1,620 @@
+{
+  "slug": "neuroendocrine-tumours",
+  "name": "Neuroendocrine tumours",
+  "category": "cancer",
+  "researched_at": "2026-12-12T05:28:54.087Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Carcinoid Tumors - MedlinePlus",
+      "url": "https://medlineplus.gov/carcinoidtumors.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5677,
+      "content_hash": "be9b6b426f1c39ee",
+      "published": "2024-12-13",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Gastrointestinal Neuroendocrine Tumors Treatment - National Cancer Institute",
+      "url": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/gi-neuroendocrine-treatment-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "797c908db1bcf4dd",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Pancreatic Neuroendocrine Tumors Treatment (PDQ) - Patient Version",
+      "url": "https://www.cancer.gov/types/pancreatic/patient/pnet-treatment-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 20897,
+      "content_hash": "cf4e9a6ff1427b57",
+      "published": "posted july 31, 2026",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Gastrointestinal Neuroendocrine Tumors Treatment (PDQ) - Health Professional Version",
+      "url": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "2981b76321a530f6",
+      "published": "05/09/2025",
+      "evidence_level": "clinical guidance"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Neuroendocrine tumours start in cells that are like nerve cells and also make hormones.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "These tumours are rare.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Many of them grow slowly.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Carcinoid tumour is another name used for those in the gut.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The average age at diagnosis is around 60 years.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Worldwide about 2 in 100,000 people get one each year.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Neuroendocrine cells make hormones that help control digestion and gut movement.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some tumours release extra hormones that cause symptoms.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The liver usually breaks down these hormones, so carcinoid syndrome mostly occurs when the tumour has spread to the liver.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "They usually start in the digestive tract or the lungs.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "In the gut they are most often found in the small intestine, appendix and rectum.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some form in the pancreas, called pancreatic neuroendocrine tumours.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Pancreatic types that make hormones include gastrinoma, insulinoma, glucagonoma, VIPoma and somatostatinoma.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pancreatic tumours that make no extra hormones are called nonfunctioning.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Most insulinomas are not cancer.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Stomach tumours are of three types with different behaviour.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Some are linked to inherited syndromes such as MEN1 and NF1.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Most cases occur without any inherited syndrome.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "A family history of MEN1 or NF1 raises the risk.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Stomach conditions such as atrophic gastritis or pernicious anaemia raise the risk of stomach tumours.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Zollinger-Ellison syndrome is linked to some of these tumours.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Early tumours often cause no symptoms.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "They are often found during tests or operations done for another reason.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Tummy pain can occur.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Nausea, vomiting and diarrhoea can occur.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Constipation, bloating, tiredness, weight loss with no reason or heartburn can occur.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Blood in the stool or pain in the back passage can occur with rectal tumours.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Yellow skin and eyes can occur with a tumour in the duodenum.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Carcinoid syndrome causes flushing of the face, diarrhoea and breathing trouble or wheeze.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Carcinoid syndrome can cause a fast heartbeat.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Carcinoid syndrome affects fewer than 1 in 5 people with these tumours.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some pancreatic tumours cause low or high blood sugar, stomach ulcers or a skin rash.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Severe diarrhoea can cause dehydration and salt imbalance.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Sometimes a tumour is found during emergency surgery for appendicitis, gut bleeding or a hole in the gut.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "The doctor takes a history and does a physical examination.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Blood tests can measure hormones and the marker chromogranin A.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A 24-hour urine test for 5-HIAA helps diagnose carcinoid syndrome.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "CT, MRI and special scans such as PET or MIBG help find tumours.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Endoscopy and colonoscopy let doctors see the gut and take samples.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A capsule with a tiny camera can view the small intestine.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A biopsy checks the tissue for cancer.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "A bone scan may be used to check for spread to bone.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Surgery is the main and most common treatment.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Surgery can cure tumours that have not spread and can be fully removed.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Small tumours may be removed through an endoscope or by limited surgery.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Small or low-grade pancreatic tumours may be watched with regular tests.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Somatostatin analogue medicines can reduce hormone symptoms and may slow growth.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Chemotherapy is used in some cases.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Radiation therapy, including radioactive drugs that target tumour cells, may be used.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Blocking the blood supply to liver tumours, called embolisation, may be used.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Heat or freezing treatments can destroy some tumours.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Targeted medicines are used or being studied.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Palliative care to ease symptoms can be given at any stage alongside other treatment.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "The plan depends on the tumour's site, size, spread and whether it can be removed.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Clinical trials may be an option.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Small gut tumours are usually treated by removing them.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "No prevention method is given, but people with risk factors should talk to a doctor.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Carcinoid syndrome can damage the heart valves.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people with heart damage from it may need a valve replaced.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "The tumour can come back after treatment.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It can spread to the liver, lymph nodes and other places.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "People with small bowel tumours can also have other cancers.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A small intestine tumour can cause bowel blockage, loss of blood supply to the bowel or bleeding.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Alcohol, nuts, certain cheeses and chilli can trigger flushing, so avoiding them may help.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Avoiding stress and some kinds of activity may help control carcinoid syndrome.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Follow-up tests check how treatment is working and whether the tumour has returned.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "People having anaesthesia may need medicine beforehand if they have carcinoid syndrome.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Small frequent meals can help with low blood sugar from some pancreatic tumours.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if you have tummy pain, blood in the stool, yellow skin or unexplained weight loss.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "See a doctor about repeated flushing, diarrhoea, wheeze or a racing heart.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "See a doctor about nausea, vomiting, bloating, heartburn, constipation, tiredness, rectal pain or a change in stool colour.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Can surgery cure it?",
+      "claim": "Often, if the tumour has not spread and can be fully removed.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "What is carcinoid syndrome?",
+      "claim": "Symptoms from extra hormones such as flushing and diarrhoea.",
+      "src": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "question": "Are there early symptoms?",
+      "claim": "Often not.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "Are all pancreatic types cancer?",
+      "claim": "No, most insulinomas are benign.",
+      "src": [
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No prevention methods are described.",
+    "No emergency warning signs are listed by the patient pages.",
+    "No India-specific information."
+  ],
+  "aliases": [
+    "carcinoid tumours",
+    "NETs"
+  ],
+  "stats": {
+    "claims": 68,
+    "multi_source": 43
+  }
+}

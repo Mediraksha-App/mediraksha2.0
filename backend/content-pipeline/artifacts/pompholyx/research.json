@@ -1,0 +1,651 @@
+{
+ "slug": "pompholyx",
+ "name": "Pompholyx",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:44:49.628Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Pompholyx (dyshidrotic eczema)",
+   "url": "https://www.nhs.uk/conditions/pompholyx/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5035,
+   "content_hash": "5a37ecad03034bb5",
+   "published": "2026-07-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Eczema: hand and foot eczema (PCDS)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/eczema-hand-dermatitis",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14803,
+   "content_hash": "0fdadb87bbfef1c9",
+   "published": "2025-07-18",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Dyshidrosis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dyshidrosis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "0d7fd97e7124d2df",
+   "published": "2026-10-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Hand and foot eczema patient leaflet (PCDS)",
+   "url": "https://www.pcds.org.uk/patient-info-leaflets/eczema-hand-and-foot",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18158,
+   "content_hash": "acff8cfe5a5a9e8f",
+   "published": "2025-01-31",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Pompholyx is a type of eczema that causes itchy blisters on the hands or feet.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is also called dyshidrotic eczema.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It tends to come back in repeated flares.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can last a long time, and treatment controls it rather than curing it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "An early theory linked it to sweat glands, but later research has not supported that link.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "It is one form of hand eczema, which can also affect the feet.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other forms of hand eczema are dry and scaly, or have very thick skin.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is often unknown.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Soaps, detergents and other cleaning chemicals can bring on symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Getting the hands wet often can bring it on.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Metals such as nickel or cobalt may cause a reaction in some people.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress is a suspected trigger.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat and sweat are thought to trigger it in some people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An allergy to house dust mites and some foods have been suggested as triggers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergy to something that touches the skin, such as perfume, rubber or leather, can play a part.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A family or inherited tendency to eczema can contribute.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Hairdressers and others whose work keeps their hands wet are at higher risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cleaners, carers, chefs, mechanics, nurses, florists and construction workers face a higher chance of hand eczema.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who have had atopic eczema are more likely to get eczema on the hands or feet.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hand eczema is most common in teenagers and adults.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main sign is very itchy, small fluid-filled blisters.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The blisters mostly appear on the palms, sides of the fingers and soles.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The first sign is often itching with a burning or prickling feeling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The blisters may weep or leak fluid.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes larger blisters form.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After the blisters settle, the skin can be dry, cracked or peeling.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cracked skin may sometimes bleed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Colour changes can look darker or be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A flare usually lasts 2 to 3 weeks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Very painful blisters, yellow or green pus, or a yellow-brown crust are signs of infection that need a doctor.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor usually diagnoses it from your history and by looking at the skin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may ask about your job and hobbies to find possible causes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swabs or skin scrapings may be taken to check for infection, including fungus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fungal infections can look similar and may need to be ruled out.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Psoriasis can also look similar.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fungal infection of the feet can set off a reaction on the hands, so the feet should be checked.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Allergy tests such as patch testing may be arranged if a contact allergy is suspected.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Moisturisers used every day are a key part of treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroid creams or ointments reduce inflammation and itch.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stronger steroid creams are often needed because mild ones may not work on thick skin.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long use of steroid creams can thin the skin, so they should go only on active eczema.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Potassium permanganate soaks may be advised to dry weeping blisters.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Potassium permanganate that is not diluted properly can burn the skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be given if the skin is infected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Short courses of steroid tablets may be used for severe flares.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin specialist may offer ultraviolet light treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alitretinoin, a retinoid tablet, may be used for stubborn cases under specialist care.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Retinoid tablets can harm an unborn baby, so women who could become pregnant need a pregnancy prevention plan.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other medicines that calm the immune system are sometimes used.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antihistamines that cause drowsiness may help with sleep when itching is bad.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wash with lukewarm water and use a soap substitute instead of soap.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear protective gloves for wet work and when handling chemicals.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cotton linings or cotton inner gloves can help with sweating.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear gloves for as short a time as possible, ideally no more than 20 minutes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid the things you notice bring on your flares.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Handling foods such as potatoes, tomatoes, citrus fruit, garlic or chillies can irritate the skin.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dry hands carefully, especially between the fingers, and then apply moisturiser.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Taking rings off before washing stops soap and water being trapped under them.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cotton or silk socks and leather shoes may be better than nylon, plastic or rubber.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The blisters or broken skin can become infected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated flares can lead to cracks and thickened skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hand eczema can have a strong effect on daily life and mental health.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Do not burst the blisters.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep nails short and clean to limit damage from scratching.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Moisturiser-soaked skin can be slippery, so take care before driving or using machines.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Emollient moisturisers can catch fire easily, so keep away from naked flames.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep using moisturisers even when the skin has settled.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have pompholyx.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried about skin changes or home care is not working.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tell a health professional if hand eczema is affecting your mental health.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can it be cured?",
+   "claim": "Treatment usually controls it but does not cure it.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does a flare last?",
+   "claim": "A flare usually lasts 2 to 3 weeks.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Should I pop the blisters?",
+   "claim": "Do not burst them.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it be caused by work?",
+   "claim": "Jobs with frequent wet work or chemicals raise the risk.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What else looks like it?",
+   "claim": "Psoriasis and fungal infections can look similar.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Bursting blisters",
+   "detail": "NHS says not to burst blisters; PCDS says large blisters may be drawn off with a sterile needle by a clinician or as advised.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Flare length",
+   "detail": "NHS says 2 to 3 weeks; Wikipedia says about 3 to 4 weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No information specific to India.",
+  "No page gives clear advice on spread to other people."
+ ],
+ "aliases": [
+  "dyshidrotic eczema",
+  "dyshidrosis"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 43
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "The reason given for the name 'sixth disease' is a gloss that the notes do not spell out.",
+   "fix": "Keep only that it is also called sixth disease, if edited later."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'Some children have a fever without the rash' is not listed in the notes, although the CDC page says HHV-7 can cause fever with or without rash.",
+   "fix": "Add a matching research note."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'A change in these can matter more than the rash itself' is editorial advice not stated in the notes.",
+   "fix": "Soften or remove if edited later."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Emergency signs, including an unexpected seizure, thresholds and medicine cautions match the notes; only minor wording points remain.",
+ "reviewed_at": "2026-12-12T06:26:10.896Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

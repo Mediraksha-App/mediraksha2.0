@@ -1,0 +1,564 @@
+{
+ "slug": "skin-abscess",
+ "name": "Skin abscess",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:53:33.694Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Skin abscess",
+   "url": "https://www.nhs.uk/conditions/skin-abscess/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3594,
+   "content_hash": "a713bd0d98a2c81e",
+   "published": "2026-10-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt1\"&gt;Abscess&lt;/span&gt;",
+   "url": "https://medlineplus.gov/abscess.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6084,
+   "content_hash": "b43a47d5a9c9b531",
+   "published": "2024-10-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Boils - PCDS",
+   "url": "https://www.pcds.org.uk/clinical-guidance/boils",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8176,
+   "content_hash": "75a93290a49efa69",
+   "published": "2021-07-09",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Boils - NHS",
+   "url": "https://www.nhs.uk/conditions/boils/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4096,
+   "content_hash": "e060750096efbcac",
+   "published": "2023-06-20",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A skin abscess is a painful lump in the skin filled with pus.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Abscesses can form almost anywhere on the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some abscesses and boils clear up on their own.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A boil is a hard, painful, pus-filled lump.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "When an area gets infected, the immune system sends white blood cells to fight it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pus forms as white blood cells, germs and dead tissue collect.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacteria can get into the skin through a cut or along a hair follicle.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is normal to have bacteria on the skin without any infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A boil is one kind of pus-filled skin lump.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cluster of boils joined together is called a carbuncle.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Carbuncles are less common and mostly affect middle-aged men.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Abscesses can also form inside the body, where they are harder to notice.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Skin abscesses are usually caused by infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bacteria are a common cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Viruses, parasites and swallowed objects can also lead to abscesses.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Diabetes raises the chance of abscesses and boils.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Obesity raises the chance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin conditions such as eczema raise the chance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking raises the chance of skin abscesses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People aged 15 to 40 are more likely to get skin abscesses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, for example from HIV, raises the chance of boils.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines, such as steroids, can raise the chance of boils.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Close contact with someone who has boils raises the chance.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men are more likely to get boils.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor nutrition can raise the chance of boils.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The lump is usually painful.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may feel warm or hot.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area may look red, though this can be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The middle of the lump may feel soft.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pus may leak from the lump.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A high temperature can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A boil often begins as an itchy or tender spot.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical advice if a lump is painful, red or hot.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if you feel hot, cold or shivery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if redness or swelling is spreading away from the lump.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if a boil is on your face.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for a boil if the skin around it is hot, painful and swollen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for a boil if you have a weakened immune system, such as with diabetes or steroid treatment.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor can check what is causing the lump and whether it needs treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin abscesses are usually easy to recognise.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Abscesses inside the body are not obvious and can damage organs.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type and size of the abscess.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The abscess may need to be drained to remove the pus.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Draining usually means a small cut made by a doctor.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A local anaesthetic may be used so draining does not hurt.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be given when there is infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Small abscesses with little pus may be treated with antibiotics without surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A clean cloth soaked in warm water can be held on a boil several times a day.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain relievers such as paracetamol or ibuprofen can ease boil pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Clean around the boil with antibacterial soap if pus comes out.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cover a leaking boil with a dressing or gauze until it heals.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not pick, squeeze or pierce a boil.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash your hands often and bathe or shower every day.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash towels and bedding at least once a week at a high temperature.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not share towels until the boil has gone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stay away from swimming pools and gyms until a boil has gone, to avoid spreading infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing weight may help if you are very overweight and get boils in skin folds.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Redness or swelling that spreads from the lump needs urgent attention.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Abscesses inside the body can damage organs such as the brain or lungs.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Boils that keep coming back need a medical check.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The outlook for many boils is good, as most go away by themselves.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if a lump is getting bigger.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if a lump is hard and does not move.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a lump or swelling in the breast.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a lump and a weakened immune system or a condition such as diabetes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if a lump does not go away or worries you.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if a boil has not improved after 2 weeks of self-care.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you keep getting boils or have a carbuncle.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I squeeze a boil?",
+   "claim": "No, do not pick, squeeze or pierce it.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Do all abscesses need surgery?",
+   "claim": "No, some clear on their own and small ones may be treated with antibiotics.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can boils spread to others?",
+   "claim": "Yes, so avoid sharing towels and using pools or gyms until healed.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information.",
+  "The PCDS page only points to another chapter and gave no clinical facts."
+ ],
+ "aliases": [
+  "boil",
+  "carbuncle"
+ ],
+ "stats": {
+  "claims": 68,
+  "multi_source": 20
+ }
+}

@@ -1,0 +1,608 @@
+{
+ "slug": "epiglottitis",
+ "name": "Epiglottitis",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T04:20:45.186Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Epiglottitis",
+   "url": "https://www.nhs.uk/conditions/epiglottitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3788,
+   "content_hash": "52996bcfd00c12da",
+   "published": "27 March 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Throat Disorders",
+   "url": "https://medlineplus.gov/throatdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6524,
+   "content_hash": "0a137fca8301d0f6",
+   "published": "17 November 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "About Haemophilus influenzae disease - CDC",
+   "url": "https://www.cdc.gov/hi-disease/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6920,
+   "content_hash": "5fb6cc8f76c2d888",
+   "published": "27 October 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Epiglottitis - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Epiglottitis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 29986,
+   "content_hash": "d662982bad44f9a1",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Epiglottitis is swelling of the epiglottis, the flap that covers the windpipe during swallowing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The swollen flap can block the windpipe and make breathing hard.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a medical emergency that needs hospital treatment at once.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is one of the serious infections caused by Haemophilus influenzae bacteria.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The epiglottis normally stops food going into the windpipe.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Because it sits in the upper airway, swelling there can affect breathing even between swallows.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The bacteria usually live harmlessly in the nose and throat but can spread elsewhere and cause infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The bacterium called Hib has a protective coat that helps it escape the body's defences.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Doctors often call the condition in adults supraglottitis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A severe form called necrotising epiglottitis damages the tissue.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Infection with Haemophilus influenzae, especially type b or Hib, is a well known cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hib spreads through droplets from coughs and sneezes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who carry the bacteria without feeling ill can still pass them on.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Since the Hib vaccine arrived, other bacteria such as streptococci and staphylococci have become frequent causes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Injury to the throat or burns can also cause it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking illegal drugs such as crack cocaine is linked with the condition.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hitting the throat or swallowing very hot liquids can injure it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A weakened immune system raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Young children and very old people are especially vulnerable.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is now more often seen in older children and adults than in young children.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Age and some medical conditions raise the risk of Haemophilus influenzae disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Breathing difficulty is a key sign, and it often comes on quickly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very sore throat is common.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever is common.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The voice may become hoarse or changed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swallowing may be painful and difficult.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drooling can happen because swallowing is hard.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing in may make a high pitched, harsh noise.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leaning forward may make breathing easier.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin or lips may look blue, grey or pale.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may be very tired or very restless and irritable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breathing may be unusually fast or slow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child may refuse to lie down and sit leaning forward with the neck stretched out.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Adults often have less dramatic breathing signs and mainly a severe sore throat and trouble swallowing.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Any suspicion of epiglottitis needs emergency help right away.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Noisy breathing or bluish skin means the airway is in danger.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The person should stay upright until help arrives because lying down can make things worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A severe sore throat with painful or difficult swallowing, often the main signs in adults, needs emergency help when epiglottitis is possible.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may look at the throat with a thin tube carrying a camera, called a laryngoscopy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pressing the tongue down to look inside is discouraged because it may trigger airway spasm.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The examination is safest where breathing support is ready, such as an operating theatre.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A throat swab and blood tests can help find the cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An X-ray or CT scan may be used.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A normal neck X-ray does not rule it out.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment should not be delayed for scans.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Haemophilus influenzae infection is usually confirmed with tests on blood or spinal fluid.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Keeping the airway open is the most important part of treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A breathing tube may be placed down the throat.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes an opening is made in the neck to allow breathing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oxygen is usually given through the nose or a face mask.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics are used when an infection is the cause, often given into a vein.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroids are often used, although proof that they help is weak.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with serious infections may need care in hospital.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "The Hib vaccine protects against the Hib cause of this illness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hib vaccination is advised for young children.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who missed the vaccine as children can ask a doctor about it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not smoking lowers the chance of getting it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Washing hands often and keeping away from sick people helps prevent infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some close contacts of a person with Hib disease may be given preventive antibiotics.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The Hib vaccine does not prevent disease caused by other types of these bacteria.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can get Haemophilus influenzae disease more than once.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A blocked airway can cause death without quick treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people develop pneumonia or joint infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Serious Haemophilus influenzae infections can leave lasting health problems.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people recover fully with treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A hospital stay of a few days may be needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With proper treatment the risk of death is low.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call for emergency help as soon as you think you or your child may have epiglottitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is epiglottitis an emergency?",
+   "claim": "Yes, it can block breathing and needs hospital care at once.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "The Hib vaccine protects against a major cause.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What causes it?",
+   "claim": "Bacterial infection is a common cause and throat injury is another.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Do people recover?",
+   "claim": "Most people recover fully with treatment.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Typical onset",
+   "detail": "One page says symptoms come on quickly, while another notes onset is typically over a day and can be subtle at first.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Current main cause",
+   "detail": "One page names Hib as the usual cause, another says other bacteria are now more common since vaccination.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Supraglottitis"
+ ],
+ "stats": {
+  "claims": 68,
+  "multi_source": 32
+ }
+}

@@ -1,0 +1,606 @@
+{
+ "slug": "keratosis-pilaris",
+ "name": "Keratosis pilaris",
+ "category": "skin",
+ "researched_at": "2026-12-12T06:12:00.953Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Keratosis pilaris",
+   "url": "https://www.nhs.uk/conditions/keratosis-pilaris/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2024-07-03T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4238,
+   "content_hash": "5df298af56b27656",
+   "published": "2024-07-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Skin Conditions",
+   "url": "https://medlineplus.gov/skinconditions.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2024-04-22T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 15587,
+   "content_hash": "ed3dc661bc17e431",
+   "published": "2024-04-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Keratosis pilaris (Primary Care Dermatology Society)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/keratosis-pilaris",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": "2024-10-24T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 11931,
+   "content_hash": "7a50d009f1698d0d",
+   "published": "2024-10-25",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Acne vulgaris: management - recommendations (NICE guideline NG198), used for retinoid cream safety in pregnancy and breastfeeding",
+   "url": "https://www.nice.org.uk/guidance/ng198/chapter/recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "3d041f97c508aa5a",
+   "published": "2026-08-03",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S5",
+   "title": "Keratosis pilaris (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Keratosis_pilaris",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": "2026-12-05T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 19147,
+   "content_hash": "e75bdee3e3340252",
+   "published": "2026-12-06",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Keratosis pilaris is a very common skin condition.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It shows up as many small rough bumps at the openings of hairs.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It is harmless and does not carry known long-term health risks.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It is especially common in children and teenagers.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It can affect people of any age.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Hair follicles become blocked by a build-up of keratin.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Keratin is a protein found in skin, hair and nails.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The plug can trap the hair so that it curls inside the follicle.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are several variants, some with marked redness of the face.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A rare form with shrinking of the skin can leave small pitted scars and patchy hair loss.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A form called erythromelanosis follicularis faciei et colli affects the cheeks and neck.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Why keratin builds up is not fully understood.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It often runs in families.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It is not infectious and cannot be caught or passed on.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is linked with dry skin conditions such as ichthyosis vulgaris.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It has been linked with type 1 (insulin-dependent) diabetes and obesity.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It is more common in people with allergic conditions such as eczema.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "It has been linked with Down syndrome.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The bumps are most often on the outer upper arms and thighs.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The buttocks can also be affected.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The face, back and forearms can be involved.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The skin feels rough and dry.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The bumps may be skin coloured, red on lighter skin or darker on brown and black skin.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The bumps are usually painless.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itching can happen, although many people have no discomfort.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "There can be redness around the bumps.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It may look better in summer and worse in colder months.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It may get worse during pregnancy or after childbirth.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor can usually recognise it from how the skin looks.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A magnifying skin examination called dermoscopy can help if the diagnosis is unclear.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause a rash that looks similar.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "No treatment fully cures it.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Treatments may improve how the skin looks.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Creams that moisturise can help.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Creams containing urea or salicylic acid are used to soften the plugs.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Creams with lactic acid, glycolic acid or retinoids are also used.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Steroid creams are sometimes used, mainly to calm redness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroid creams should not be used regularly for this condition because they can thin the skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laser treatment is another option.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Steroid creams and laser are not proven to work well and laser can be costly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Improvement with creams often takes months and the bumps tend to come back.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Retinoid creams and gels put on the skin must not be used during pregnancy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who are planning a pregnancy should also not use retinoid creams or gels.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Someone who could become pregnant needs effective contraception while using a retinoid, or should choose another treatment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An acne gel combining tretinoin, a retinoid, with an antibiotic is not to be used while breastfeeding.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An acne gel combining adapalene, a retinoid, with benzoyl peroxide needs caution while breastfeeding.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Mild soaps and cleansers are kinder to the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Showers or baths that are not hot help avoid drying the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular use of moisturiser helps prevent dry skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Perfumed soaps and bathing products can dry the skin and are best avoided.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Scratching the bumps can cause redness and inflammation.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Widespread forms can cause emotional distress.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Gently exfoliating with a soft washcloth or mitt may help.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Harsh scrubbing should be avoided.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scratching, picking or rubbing the skin should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limiting how long you shower can help.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "It often improves with age and may eventually clear.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "In some people it continues into adulthood.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Ask for professional advice if the bumps bother you and self-care is not helping.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Get advice if the skin becomes itchy or inflamed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get a child's rash checked if you are not sure what it is.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is keratosis pilaris contagious?",
+   "claim": "It cannot be caught or passed on.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "No treatment fully cures it, but the look of the skin can improve.",
+   "src": [
+    "S1",
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "question": "Does it go away?",
+   "claim": "It often improves with age and may clear by itself.",
+   "src": [
+    "S1",
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "question": "Why is it worse in winter?",
+   "claim": "It tends to be worse in the colder months.",
+   "src": [
+    "S1",
+    "S5"
+   ]
+  },
+  {
+   "question": "Can I use retinoid creams if I am pregnant?",
+   "claim": "No. Retinoids put on the skin must not be used in pregnancy or when planning one.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Frequency of genetic origin",
+   "detail": "PCDS says 30 to 50 percent of cases have a genetic origin; Wikipedia describes it as an autosomal dominant genetic condition.",
+   "src": [
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "topic": "Who it affects by age",
+   "detail": "Wikipedia quotes high adult prevalence estimates while PCDS describes it mainly as a childhood and adolescent condition.",
+   "src": [
+    "S3",
+    "S5"
+   ]
+  },
+  {
+   "topic": "Itching",
+   "detail": "NHS says skin can feel itchy; PCDS describes the spots as without symptoms.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No emergency warning signs.",
+  "No India-specific information.",
+  "The retinoid safety advice comes from an acne guideline, not from a keratosis pilaris page."
+ ],
+ "aliases": [
+  "KP",
+  "follicular keratosis",
+  "lichen pilaris",
+  "chicken skin"
+ ],
+ "stats": {
+  "claims": 61,
+  "multi_source": 38
+ }
+}

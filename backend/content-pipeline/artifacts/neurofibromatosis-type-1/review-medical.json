@@ -1,0 +1,40 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'Genetic tests, which are useful when the picture is unclear or during pregnancy': the pregnancy part is on the NINDS page (S3) but not in the research notes.",
+   "fix": "Add the pregnancy point to the research notes, or drop 'or during pregnancy'."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Many people never need long treatment for any one symptom' is on the NINDS page (S3) but not in the research notes.",
+   "fix": "Add it to the research notes or remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "The watching of a child with only one sign, that other conditions can cause skin patches, and (in complications) that optic gliomas often cause no symptoms are on S3 but not in the notes.",
+   "fix": "Record these S3 points in the research notes."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'It stops cells from growing and dividing too quickly' is slightly firmer than the notes, which say the protein helps stop this.",
+   "fix": "Write 'It helps stop cells...'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The selumetinib statement follows the NINDS page and covers children only; regulatory approvals for NF1 medicines may since have widened, including to adults. Recheck at the next review."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the source pages, urgent signs are complete, the reader is clearly told to get a new or changing lump checked, and the two-sided skin sign rule is correct; only minor note-coverage and wording points remain.",
+ "reviewed_at": "2026-12-12T06:54:17.748Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

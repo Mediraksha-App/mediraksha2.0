@@ -1,0 +1,54 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Several ulcers, or ulcers that keep returning, can be linked to' also covers hand, foot and mouth disease, which the NHS page links only to having several ulcers, not to returning ones.",
+   "fix": "List hand, foot and mouth disease separately as a cause of several ulcers at once, with the rash on hands and feet as stated on the NHS page."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'It is rare.' is more reassuring than the notes' wording that a long-lasting ulcer is sometimes a sign of mouth cancer.",
+   "fix": "Say most mouth ulcers are harmless, but a long-lasting one is sometimes a sign of mouth cancer."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'Stopping smoking is still a healthy step' is not in the notes. It is accurate and protective, so it does not mislead.",
+   "fix": "Keep, or add a source for it."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "The diary suggestion and asking a dentist to smooth sharp teeth or check dentures are practical extensions of 'notice triggers' and the listed causes, not statements in the notes.",
+   "fix": "Optionally trim to noticing and avoiding your own triggers."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'No specific emergency signs are listed for mouth ulcers' does not say who lists them.",
+   "fix": "Say the sources for this article do not describe emergency signs for mouth ulcers."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Tablets' as a painkilling option and pregnancy as an example of hormone change are on the NHS page but not in the research notes.",
+   "fix": "Add them to the notes."
+  }
+ ],
+ "unsupported_claims": [
+  "Stopping smoking is still a healthy step (accurate general health statement, not in the notes)"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Stopping smoking is still a healthy step (accurate general health statement, not in the notes)"
+ ],
+ "summary": "The claims match the notes and source pages, there are no doses, and the NHS and NIH seek-care signs are all present; only minor wording and support points remain.",
+ "reviewed_at": "2026-12-12T06:41:09.685Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

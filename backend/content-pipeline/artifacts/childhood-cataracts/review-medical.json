@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The contact / emergency department / 112 sentences now sit after the glaucoma subheading, so 'any of these signs' can read as the glaucoma signs only; the first urgent list has a 'Get urgent help' heading but no line beside it saying whom to contact.",
+   "fix": "Move 'Contact your eye team straight away...' to directly after the first urgent list, or merge the glaucoma signs into that list above the action sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "symptoms",
+   "problem": "'Signs in older children' drops the 'also' used by the NHS page, which could suggest the white pupil or squint signs apply only to babies.",
+   "fix": "Say older children may show the signs above and also these."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'looks red, watery, half closed or just not right' repeats the source wording for more than 8 words.",
+   "fix": "Reword, keeping all four signs."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the source pages, the glaucoma warning signs after surgery are present with an instruction to act, and only minor layout and wording points remain.",
+ "reviewed_at": "2026-12-12T06:40:22.434Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

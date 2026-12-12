@@ -1,0 +1,523 @@
+{
+ "slug": "hypoparathyroidism",
+ "name": "Hypoparathyroidism",
+ "category": "endocrine",
+ "researched_at": "2026-12-12T03:58:51.427Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hypoparathyroidism",
+   "url": "https://www.nhs.uk/conditions/hypoparathyroidism/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4798,
+   "content_hash": "3b10951332922ee4",
+   "published": "2025-04-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Parathyroid Disorders",
+   "url": "https://medlineplus.gov/parathyroiddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7155,
+   "content_hash": "0ff79a97a36f06d8",
+   "published": "2024-12-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Hypoparathyroidism: symptoms - NICHD",
+   "url": "https://www.nichd.nih.gov/health/topics/hypopara/conditioninfo/symptoms",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 20246,
+   "content_hash": "ba9340ee9b09aa44",
+   "published": "2019-06-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Hypoparathyroidism: causes - NICHD",
+   "url": "https://www.nichd.nih.gov/health/topics/hypopara/conditioninfo/causes",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21261,
+   "content_hash": "dce1f53763b43059",
+   "published": "2019-06-26",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hypoparathyroidism is a condition where the parathyroid glands do not make enough parathyroid hormone or do not work properly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It leads to low calcium in the blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can affect bones, muscles and nerves.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can usually be treated with supplements.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The parathyroid glands are small glands in the neck.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people have four of them, each about the size of a pea, on the thyroid gland.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "They are different from the thyroid gland despite the similar name.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Parathyroid hormone, called PTH, helps control the level of calcium in the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "PTH also helps balance phosphorus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without enough PTH, blood phosphorus becomes too high.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Calcium is needed for bones, muscles and nerves to work well.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some children have a form present from birth or early childhood, often due to a gene change.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The inherited form may occur alone or as part of a syndrome.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The most common cause is damage to the glands during neck or head surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Thyroid surgery is an example of surgery that can damage the glands.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery for head or neck cancer can also damage them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Injury to the glands can cause it.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems where the immune system attacks healthy tissue can cause it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rare genetic conditions can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In adults it usually follows neck surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In children it is most often due to an inherited disorder.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rare inherited immune disease called APS-1 includes hypoparathyroidism.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having had neck or head surgery raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Tingling or burning in the fingers, toes and face or lips is a symptom.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle pain, cramps and spasms can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The painful spasms are called tetany.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle weakness and tiredness can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tummy pain can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nails can become brittle, with dry hair and dry skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Teeth problems, including weak enamel, can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cataracts, a clouding in the eye, can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An irregular heartbeat can occur.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A first seizure, or one lasting longer than usual or more than 5 minutes, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very low calcium can cause seizures and serious heart problems that need hospital care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Blood tests measure the calcium level.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with the condition have low or undetectable PTH and low blood calcium.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests are also used to rule out other causes of symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done soon after neck surgery to check for gland damage.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Calcium supplements are used to raise calcium.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vitamin D supplements help the body use calcium.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment aims to restore the balance of calcium and phosphorus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment is usually lifelong.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Supplements may be offered even without symptoms if tests show gland damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular blood tests check calcium levels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Extra medicines may be needed if supplements do not work well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A diet with calcium-rich foods such as dairy, green leafy vegetables, soy and tofu may be advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cutting down on red meat and starchy foods may be advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very low calcium is treated in hospital with calcium given into a vein.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Low calcium can cause seizures.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause serious heart problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Calcium can build up in the brain or kidneys.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is a higher risk of kidney problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cataracts can develop.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Health professionals support people through treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular blood checks are part of long-term care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you might have the condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People having neck surgery should know whom to contact about complications.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it the same as hyperparathyroidism?",
+   "claim": "No, hyperparathyroidism means too much hormone and high calcium.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can surgery cause it?",
+   "claim": "Yes, neck surgery is the most common cause.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is treatment lifelong?",
+   "claim": "Usually yes.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can children have it?",
+   "claim": "Yes, often due to an inherited disorder.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Prevention",
+  "India-specific data",
+  "Details of newer hormone replacement treatment"
+ ],
+ "aliases": [
+  "hypopara"
+ ],
+ "stats": {
+  "claims": 60,
+  "multi_source": 22
+ }
+}

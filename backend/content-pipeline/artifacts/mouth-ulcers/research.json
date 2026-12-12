@@ -1,0 +1,592 @@
+{
+ "slug": "mouth-ulcers",
+ "name": "Mouth ulcers",
+ "category": "digestive",
+ "researched_at": "2026-12-12T05:34:04.057Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mouth ulcers",
+   "url": "https://www.nhs.uk/conditions/mouth-ulcers/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4721,
+   "content_hash": "b2ecd6eb7fbf0744",
+   "published": "2024-03-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Fever Blisters and Canker Sores (NIDCR)",
+   "url": "https://www.nidcr.nih.gov/health-info/fever-blisters-canker-sores",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcr.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9624,
+   "content_hash": "38bea5fde7d7cae2",
+   "published": "2026-08",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Mouth ulcers (PCDS)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/mouth-ulcers",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8210,
+   "content_hash": "9a0cc85840a18102",
+   "published": "2021-01-20",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Aphthous stomatitis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Aphthous_stomatitis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "43e411772501e1f7",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mouth ulcers are very common sores that are rarely a sign of anything serious.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most clear up on their own within one to two weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aphthous ulcers, also called canker sores, are a common type that forms only inside the mouth.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mouth ulcers of this kind cannot be caught from or passed to other people.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About one in five people get recurring aphthous ulcers to some degree.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Aphthous ulcers are thought to involve the immune system's T cells damaging the mouth lining.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Minor aphthous ulcers are the most common type, small and usually healing in seven to ten days without a scar.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Major aphthous ulcers are larger than about 10 mm, deeper, take weeks to heal and may scar.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Herpetiform ulcers are many tiny ulcers that may join together and are not caused by the herpes virus.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of recurring canker sores is not known.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Accidental biting of the cheek or lip and other mouth injuries can trigger ulcers.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Badly fitting dentures, braces, rough fillings or a sharp tooth can cause ulcers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stress, tiredness and hormone changes can trigger ulcers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food allergies or intolerances may be a trigger.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Irritating toothpaste, including those with sodium lauryl sulphate, may cause ulcers in some people.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low levels of iron, folic acid or vitamin B12 are linked to mouth ulcers.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people first get ulcers after they stop smoking.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause mouth ulcers, such as some NSAID painkillers, beta blockers and nicorandil.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coeliac disease and inflammatory bowel diseases such as Crohn's disease can be linked to repeated ulcers.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weakened immunity, for example from HIV, or lupus can cause several ulcers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hand, foot and mouth disease, oral lichen planus and Behcet's disease can also cause mouth ulcers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Ulcers can run in families.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Canker sores are most common around puberty.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "They often start in childhood or the teen years and become less common with age.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Ulcers usually appear on the inside of the lips or cheeks, or on the tongue.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "They can also appear on the gums.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A canker sore is a round white, yellow or grey sore with a red border.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Burning or tingling may be felt before the sore appears.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can be painful, especially when eating, drinking or talking.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "You may have more than one ulcer at a time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cold sores are different: they form on or around the lips, are caused by a virus and spread to others. They can also appear inside the mouth as a small group of pinhead-sized ulcers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor or dentist can usually diagnose an ulcer by looking at it and asking about your history.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests are rarely needed but may be done if ulcers are severe, do not heal or keep coming back.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may check for anaemia, low iron, folate or vitamin B12, or coeliac disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Patch testing may be used if allergy is suspected.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A biopsy is not usually needed unless another condition, such as mouth cancer, must be ruled out.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A small sample is sometimes taken for laboratory testing.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most mild ulcers need no special treatment.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "No treatment cures recurring ulcers or stops them for good, but it can ease pain and help healing.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist or doctor can suggest antimicrobial or antiseptic mouthwash to help prevent infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painkilling gels, mouthwashes or sprays can ease soreness.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroid medicines placed on the ulcer, such as lozenges or sprays, may be used.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rinsing with warm salt water and spitting it out may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor or dentist may prescribe stronger medicine for severe, persistent or infected ulcers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatments applied in the mouth are tried first, and whole-body medicines are kept for severe cases.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treating a vitamin or mineral shortage may help the ulcers settle.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cutting out the ulcer surgically is not effective or appropriate.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Use a soft-bristled toothbrush and brush with care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid very spicy, salty, acidic or hot foods and drinks.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid rough or crunchy foods that can scratch the mouth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not use mouthwash that contains alcohol, as it can irritate sores.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If a toothpaste with sodium lauryl sulphate seems to cause ulcers, try one without it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Try to notice your own triggers and avoid them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular dental check-ups and a healthy balanced diet help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe ulcers can make eating hard enough to cause weight loss and poor nutrition.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bleeding, or an ulcer becoming redder and more painful, can be a sign of infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A long-lasting mouth ulcer can sometimes be a sign of mouth cancer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Softer foods can be easier to eat while an ulcer heals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking cool drinks through a straw can reduce discomfort.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who get ulcers often can ask a doctor about tests for coeliac disease or nutrient shortages.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a dentist or doctor if an ulcer lasts longer than three weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a dentist or doctor if an ulcer is different from usual, such as bigger or near the back of the throat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get help if an ulcer bleeds or becomes more painful and red.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if canker sores keep coming back often.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if sores make eating or drinking difficult.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you also have ulcers elsewhere, such as on the skin or genitals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you also have painful, red or swollen joints.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Are mouth ulcers contagious?",
+   "claim": "Ordinary mouth ulcers and canker sores do not spread to others, unlike cold sores.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long do they last?",
+   "claim": "Most heal within one to two weeks.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can they be cured for good?",
+   "claim": "No treatment stops them returning for good.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can a mouth ulcer be cancer?",
+   "claim": "Rarely, so any ulcer lasting over three weeks should be checked.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Which foods should I avoid?",
+   "claim": "Very spicy, salty, acidic, hot or rough foods can irritate ulcers.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific information or emergency warning signs."
+ ],
+ "aliases": [
+  "Canker sores",
+  "Aphthous ulcers",
+  "Aphthous stomatitis"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 35
+ }
+}

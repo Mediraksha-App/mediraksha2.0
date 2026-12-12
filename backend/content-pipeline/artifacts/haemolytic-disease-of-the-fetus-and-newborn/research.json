@@ -1,0 +1,663 @@
+{
+ "slug": "haemolytic-disease-of-the-fetus-and-newborn",
+ "name": "Haemolytic disease of the fetus and newborn",
+ "category": "blood",
+ "researched_at": "2026-12-12T04:24:39.484Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Haemolytic disease of the fetus and newborn (HDFN)",
+   "url": "https://www.nhs.uk/conditions/rhesus-disease-hdfn/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3994,
+   "content_hash": "eed0bfb857e530c7",
+   "published": "2026-03-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Rh Incompatibility (MedlinePlus)",
+   "url": "https://medlineplus.gov/rhincompatibility.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5571,
+   "content_hash": "5ddfdf4689eabcaa",
+   "published": "2025-07-02",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Hemolytic disease of the newborn (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hemolytic_disease_of_the_newborn",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "252374745a9a9010",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Blood Groups and Red Cell Antibodies in Pregnancy (Hull University Teaching Hospitals NHS)",
+   "url": "https://www.hey.nhs.uk/patient-leaflet/blood-groups-and-red-cell-antibodies-in-pregnancy/",
+   "org": "NHS (UK National Health Service)",
+   "host": "hey.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14233,
+   "content_hash": "bbe241ca524fa0b5",
+   "published": "2022",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "In this condition, antibodies from the mother attack the red blood cells of her unborn or newborn baby.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can begin during pregnancy or around the time of birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Its severity ranges from mild to life-threatening.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The form caused by Rh D difference, often called Rh disease, can be prevented.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Trouble can arise when the mother is Rh negative and the baby is Rh positive.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rh is a protein on red blood cells, and its type is inherited.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The baby's blood can enter the mother's circulation, especially during birth.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Her immune system may then make antibodies against that blood type.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The antibodies can cross the placenta and destroy the baby's red blood cells.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Once made, the antibodies and immune memory stay, so later pregnancies are at more risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A first pregnancy is usually not affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of red cells raises bilirubin, which the newborn cannot clear well after birth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In most pregnancies with antibodies the baby is not harmed.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The Rh D type is the best known and can be severe.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other blood group antibodies, such as Kell, c and E, can also cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An ABO blood group difference can cause a form that is usually mild.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anti-D is the antibody that most often causes the disease, and anti-c and anti-Kell can also cause it.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Earlier contact with a different blood type leads to the antibodies.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A previous pregnancy with an Rh positive baby is a risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An earlier blood transfusion can cause sensitisation.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Miscarriage, abortion, ectopic pregnancy, abdominal injury and some pregnancy procedures can allow blood to mix.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Anaemia, a shortage of red blood cells, is a main effect.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Jaundice, a yellow colour of the skin and eyes, can appear after birth.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A newborn with jaundice may have dark urine or pale stools.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An affected baby may be sleepy and feed poorly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anaemia can make a baby look pale and breathe faster than usual.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe disease can cause widespread fluid build-up, called hydrops, with heart failure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The liver and spleen can become enlarged.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Signs of jaundice or anaemia in a baby known to be at risk need urgent medical contact.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In affected babies jaundice increases within 24 hours after birth.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A blood test early in pregnancy checks the mother's blood group and Rh type.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The same early testing looks for antibodies.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If the mother is Rh negative, the baby's blood type can be checked from a sample of the mother's blood.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When antibodies are present, their level is followed with repeat blood tests.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Extra scans watch the baby, including ultrasound of blood flow in the brain to look for anaemia.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After birth, tests may include antibody tests on the baby's blood, haemoglobin and bilirubin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The father's blood type is sometimes checked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A test of the baby's blood group type is possible for some antibodies but not all.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Severe anaemia before birth can be treated by transfusing blood to the baby in the womb.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early delivery, sometimes by caesarean, may be needed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Light therapy is used for jaundice in the newborn.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An exchange transfusion replaces the baby's blood with donor blood in more serious cases.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Newborns may need a blood transfusion for anaemia.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibody infusions into a vein may reduce the need for exchange transfusion.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some mothers with severe disease are offered antibody infusion or plasma exchange during pregnancy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A very unwell baby may need care in a newborn intensive care unit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment usually works well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Often no treatment is needed, and monitoring is mainly a precaution.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blood transfusion in the womb is needed very rarely and is done in specialist units.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "An anti-D injection can stop an Rh negative mother from making antibodies.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anti-D is offered during the later part of pregnancy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Another dose is given after delivery if the baby is Rh positive.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is also given after events such as miscarriage, ending a pregnancy, vaginal bleeding, amniocentesis, abdominal injury or turning a breech baby.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anti-D does not work once antibodies have already formed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no similar preventive injection for other blood group antibodies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Missing early pregnancy care can mean missing the chance to prevent it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anti-D injections are made from donated blood plasma and have been used for decades.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Soreness is common after the injection, and fever, headache, rash or allergic reaction are less common.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anti-D occasionally fails to prevent antibodies.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Injections are not needed when the unborn baby is known to be Rh D negative.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vaginal bleeding, abdominal injury, miscarriage and amniocentesis are reasons to seek anti-D promptly.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fetal blood can cross to the mother during an ectopic pregnancy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The routine pregnancy dose is usually given at 28 and 34 weeks, or as one larger dose at 28 weeks.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After birth or a sensitising event the injection should be given within 3 days; after an event it can still work up to 10 days later.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "One page gives a limit of 48 hours after delivery.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated severe disease can cause death of the baby.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very high bilirubin can damage the brain.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A newborn can develop late anaemia that lasts for weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Iron should not be given for this anaemia without checking iron levels.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A woman with antibodies may face a higher risk of reaction to future transfusions and should tell her doctors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being Rh negative does not harm the woman's own health.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies at risk continue to be monitored after birth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Women with antibodies need blood that is matched to their antibodies if they need a transfusion.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Attend antenatal care early so that blood tests can be done.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact a doctor or midwife urgently if a baby at risk shows jaundice or anaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contact a midwife or doctor quickly after bleeding or a blow to the abdomen in pregnancy if you are Rh negative.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does being Rh negative make me ill?",
+   "claim": "No, but it can matter in pregnancy.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "The Rh D form usually can with anti-D.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will anti-D help if I already have antibodies?",
+   "claim": "No.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "time limit for anti-D",
+   "detail": "Pages give different time limits for anti-D after birth or after an incident.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information in the pages."
+ ],
+ "aliases": [
+  "rhesus disease",
+  "HDFN",
+  "erythroblastosis fetalis",
+  "hemolytic disease of the newborn"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 35
+ }
+}

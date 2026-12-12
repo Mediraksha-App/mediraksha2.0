@@ -1,0 +1,497 @@
+{
+ "slug": "wilson-disease",
+ "name": "Wilson disease",
+ "category": "digestive",
+ "researched_at": "2026-12-12T05:29:26.449Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Wilson Disease - MedlinePlus",
+   "url": "https://medlineplus.gov/wilsondisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5153,
+   "content_hash": "d81881b1ad8c19ff",
+   "published": "2024-12-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Wilson Disease - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6275,
+   "content_hash": "07b636b5584d6edc",
+   "published": "2018-10",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Wilson disease - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/wilson-disease/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7763,
+   "content_hash": "4c86025627ae0f1b",
+   "published": "2022-07-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Diagnosis of Wilson Disease - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/diagnosis",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6080,
+   "content_hash": "594ad7311220e81a",
+   "published": "2018-10",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Wilson disease is an inherited disorder in which the body cannot get rid of extra copper.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Copper builds up mainly in the liver, brain and eyes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The disease is rare, affecting about 1 in 30,000 people.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without treatment the copper can cause life-threatening organ damage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The body needs a little copper from food, but too much is poisonous.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A healthy liver sends extra copper out into bile.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In Wilson disease copper builds up in the liver and then spills into the blood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A faulty transport protein stops the body removing extra copper.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Copper carried in the blood can damage the brain, kidneys and eyes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The disease may first affect the liver, the nervous system and mental health, or both.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Changes (mutations) in a gene called ATP7B cause Wilson disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person must have the gene change in both copies to get the disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parents who carry one changed copy usually have no symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of Wilson disease is important because it is inherited.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The disease is present from birth, but symptoms usually start later, between about 5 or 6 and 35 or 45 years.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms most often begin in the teenage years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Liver disease can cause yellow skin or eyes (jaundice).",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness and loss of appetite can be signs of liver disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The tummy may swell.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The legs, ankles or feet may swell.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nervous system signs include clumsiness, tremor and trouble walking.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speech can be affected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thinking ability may be affected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety and mood swings can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rusty or brownish ring around the cornea, the Kayser-Fleischer ring, is a typical sign.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eye movements may be affected, such as difficulty looking upward.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children and young adults usually show liver problems first.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People diagnosed as adults often have nervous or mental health problems first.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Doctors use your medical and family history and a physical exam.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A slit-lamp eye exam looks for Kayser-Fleischer rings.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests are part of diagnosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blood test may check ceruloplasmin, a copper-carrying protein that is often low but not always.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A 24-hour urine collection measures copper, which is often high.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A liver biopsy may be needed if blood and urine tests do not give a clear answer.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A genetic test may be used if other tests are unclear.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "MRI or CT scans of the brain may be used for nervous system symptoms.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Liver tests called ALT and AST may be abnormal.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may check for anaemia.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Medicines remove extra copper from the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment uses chelating agents, which remove copper, and zinc.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment is needed for the whole of life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lifelong treatment reduces or prevents organ damage.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A liver transplant may be needed for sudden liver failure or cirrhosis with liver failure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A low-copper diet is needed for the rest of life, along with medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People should avoid shellfish and liver.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "At the start of treatment, chocolate, mushrooms and nuts are also avoided.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking water should be checked for copper.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Multivitamins containing copper should not be taken.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Copper damage can lead to cirrhosis of the liver.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The disease can cause acute liver failure.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "With early diagnosis and proper treatment, people can enjoy good health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term care includes attention to copper in food and drink.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Talk to your doctor about your diet and foods that contain copper.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is Wilson disease inherited?",
+   "claim": "Yes, it is passed on when a changed gene comes from both parents.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be treated?",
+   "claim": "Yes, lifelong medicine removes extra copper and protects organs.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "What foods should I avoid?",
+   "claim": "Shellfish and liver are high in copper.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do I need to take medicine forever?",
+   "claim": "Yes, treatment is lifelong.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age when symptoms start",
+   "detail": "S1 says 5 to 35 years; S3 says 6 to 45.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives emergency warning signs",
+  "No page mentions India",
+  "No page describes prevention"
+ ],
+ "aliases": [
+  "copper storage disease",
+  "hepatolenticular degeneration"
+ ],
+ "stats": {
+  "claims": 53,
+  "multi_source": 26
+ }
+}

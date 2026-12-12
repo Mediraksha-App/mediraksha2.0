@@ -1,0 +1,651 @@
+{
+ "slug": "giardiasis",
+ "name": "Giardiasis",
+ "category": "infectious",
+ "researched_at": "2026-12-12T03:58:32.989Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Giardia, see Giardiasis",
+   "url": "https://www.nhs.uk/conditions/giardiasis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4114,
+   "content_hash": "a3ba108e8fbc8a1f",
+   "published": "2026-08-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Giardia Infections",
+   "url": "https://medlineplus.gov/giardiainfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5308,
+   "content_hash": "dedcb2bdc3f4a37e",
+   "published": "2024-11-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Giardiasis - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Giardiasis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "39226e2f1b0b84c9",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Giardiasis - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/giardiasis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4353,
+   "content_hash": "597af9ca0ec71308",
+   "published": "2025-09-29",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Giardiasis is an infection of the gut that causes diarrhoea, gas and bloating.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is caused by a tiny parasite called Giardia.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "With treatment it usually clears in about a week, but it can last much longer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is usually not serious, but it can be for some people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It occurs all over the world and is one of the most common human parasite infections.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is especially common in children and travellers.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Swallowed cysts change into a feeding form that attaches to the lining of the small intestine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The damaged lining absorbs water and nutrients poorly, which leads to diarrhoea.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The parasite turns back into cysts that leave the body in stool.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swallowing only a few cysts can cause infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "You catch it by swallowing the parasite.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking water contaminated with stool from infected people or animals spreads it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food washed in dirty water or handled by an infected person can spread it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swallowing water while swimming in lakes, rivers or pools can spread it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Touching contaminated surfaces or close contact with an infected person can spread it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sexual contact that involves contact with stool can spread it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Animals, including pets, can carry and pass on the infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The cysts can survive for up to about three months in cold water.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Travellers to places with poor sanitation or where it is common are at higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People in childcare settings are at higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking untreated water from springs, lakes or rivers raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with weak immune systems are at higher risk of long-lasting infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changing nappies raises the risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Diarrhoea is the main symptom and is often smelly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stools may be greasy and fatty.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tummy pain or cramps can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Passing a lot of gas is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Burps may smell like eggs.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bloating can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea or an upset stomach can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight loss can happen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of body fluid can cause dehydration.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have no symptoms but can still pass it on.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms often start one to three weeks after exposure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without treatment, symptoms often last two to six weeks or longer.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Bloody diarrhoea or bleeding from the bottom needs urgent medical advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoea lasting more than seven days needs urgent medical advice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoea that quickly gets worse needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A stool sample is tested to confirm the infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Several stool samples may be needed because the parasite is not shed all the time.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tests that detect parasite proteins in stool are more sensitive than looking under a microscope.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell the doctor about any recent travel abroad.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "It is usually treated with antibiotic or antiparasite medicines.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Several different medicines can be used.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Metronidazole or tinidazole are commonly used.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms should stop in about a week of treatment, although sometimes it takes longer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Household members may also need testing and treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Return to the doctor if symptoms continue a week after starting treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "More medicine or a specialist referral may be needed if it does not clear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Resistance to some of these medicines is being reported more often.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some infections clear without medicine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant people need a medicine chosen specifically for safety in pregnancy.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wash hands often with soap and water.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not drink water that may be contaminated.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash or peel fresh fruit and vegetables and prepare food hygienically.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Boiling water kills the cysts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chlorine alone does not reliably destroy the cysts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash possibly soiled clothes and bedding separately on a hot wash.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Clean toilet seats, flush handles, taps, surfaces and door handles regularly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not share towels, cutlery or utensils.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid preparing food for others while infected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stay out of swimming pools until two weeks after symptoms stop.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stay off school or work until symptoms have stopped for two days.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no vaccine for people.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Some people develop temporary lactose intolerance after the infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-lasting infection can reduce absorption of fats and vitamins.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In children, long infection can affect weight gain and growth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have irritable bowel symptoms after the infection has cleared.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Drink plenty of fluids to prevent dehydration.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution from a pharmacy helps replace fluids.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid alcohol while taking the antibiotics, as it can react with the main ones used.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep breastfeeding or bottle feeding a baby who has the infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent advice if you have symptoms and have been in close contact with someone diagnosed with it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask a pharmacist about signs of dehydration, such as peeing less or dark, strong-smelling urine.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can you spread it without feeling ill?",
+   "claim": "Yes, people without symptoms can pass it on.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When can I swim again?",
+   "claim": "Only after two weeks without symptoms.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "By testing a stool sample.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information"
+ ],
+ "aliases": [
+  "beaver fever",
+  "giardia infection"
+ ],
+ "stats": {
+  "claims": 74,
+  "multi_source": 49
+ }
+}

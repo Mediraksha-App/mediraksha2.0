@@ -1,0 +1,699 @@
+{
+ "slug": "clostridioides-difficile-c-diff-infection",
+ "name": "Clostridioides difficile (C. diff) infection",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:33:33.694Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Clostridioides difficile (C. diff) infection",
+   "url": "https://www.nhs.uk/conditions/c-difficile/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2025-07-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4350,
+   "content_hash": "2fbbc23866875482",
+   "published": "2025-07-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "C. diff &lt;span class=\"qt2\"&gt;Infections&lt;/span&gt;",
+   "url": "https://medlineplus.gov/cdiffinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2023-12-12T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7350,
+   "content_hash": "81478d4a82d6556c",
+   "published": "2023-12-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "About C. diff (CDC)",
+   "url": "https://www.cdc.gov/c-diff/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-05-12T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9602,
+   "content_hash": "4b7c71166b66f4b8",
+   "published": "2026-05-13",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Clostridioides difficile infection: antimicrobial prescribing, recommendations (NICE NG199)",
+   "url": "https://www.nice.org.uk/guidance/ng199/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12108,
+   "content_hash": "46ceb9a314ebad39",
+   "published": "2021-07-23",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "C. diff is a bacterium that causes diarrhoea.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can inflame the large bowel, which is called colitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The infection can be serious and even life-threatening.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is often linked to taking antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bacteria can live in the bowel without causing harm.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics can kill helpful gut germs, letting C. diff grow.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The effect of antibiotics on gut germs can last several months.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outside the body the germ forms hardy spores that can survive on surfaces for a long time.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some people carry the germ without any symptoms, which is not the same as an infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An infection that returns after treatment is called recurrent.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A further episode within 12 weeks of getting better is called a relapse, and a later one a recurrence.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It spreads through germs from the stool of a person who carries it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Touching contaminated surfaces or objects can pass it on.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The germ is also often found in the environment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most healthy people who swallow spores do not become ill.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Taking antibiotics now or recently raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Longer antibiotic courses raise the risk further.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being 65 or older raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying in a hospital or care home raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A weak immune system raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A past C. diff infection or contact with the germ raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines that reduce stomach acid, such as proton pump inhibitors, raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term kidney disease raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cancer treatment or an organ transplant can weaken defences.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can get it with none of these risk factors.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Diarrhoea, often watery, is the main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A high temperature can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of appetite can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling sick is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tummy pain or tenderness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe diarrhoea can lead to loss of fluid and dehydration.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical advice for diarrhoea while taking or soon after antibiotics.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for bloody diarrhoea or bleeding from the bottom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for diarrhoea lasting more than seven days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very severe tummy pain or serious complications may need surgery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The infection can lead to sepsis, the body's extreme reaction to infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone who is severely unwell or worsens rapidly or significantly should be referred to hospital.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A life-threatening infection needs urgent hospital referral.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs of a life-threatening infection include low blood pressure, a bowel that stops moving, and a dangerously widened colon.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors test a stool sample.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor asks about symptoms and recent antibiotics.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scans such as X-ray or CT may check for complications.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not all diarrhoea during antibiotics is due to C. diff.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severity is judged using blood tests, temperature, signs of colitis and scans.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A temperature above 38.5 degrees Celsius is one sign of severe infection.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Specific antibiotics are used to treat the infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The antibiotic that may have triggered it is stopped or changed if safe.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vancomycin or fidaxomicin are commonly used.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Finish the prescribed course even if you feel better, or symptoms may return.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drink plenty of fluids to avoid dehydration.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe infection may need hospital care.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hospital care may include fluids and a private room to stop spread.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms often improve within days, but full recovery can take one to two weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stool transplant from a healthy donor may help repeated infections.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery to remove part of the bowel may be needed in very severe cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not take anti-diarrhoea medicines such as loperamide on your own, as they may stop the infection clearing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors review whether stomach acid medicines, laxatives and some other medicines should continue.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some blood pressure medicines, water tablets and anti-inflammatory painkillers may cause problems if a person is dehydrated, so doctors review them.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children are treated with specialist advice.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stool transplant may be considered for adults who have had two or more earlier episodes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wash hands with soap and water after the toilet and before eating.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Alcohol hand sanitiser does not kill C. diff.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clean the toilet and nearby surfaces with disinfectant, such as bleach solution.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wash soiled clothes and bedding separately at a high temperature.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not share towels or flannels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stay home until at least two days after the diarrhoea stops.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Using antibiotics only when truly needed lowers the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ask a health professional about your risk when you start an antibiotic.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics are not given just to prevent C. diff.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Prebiotic or probiotic supplements are not advised for preventing it while on antibiotics.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A past C. diff diagnosis should be recorded so it is considered before future antibiotics.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Dehydration is a common complication.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Toxic megacolon, a dangerous widening of the bowel, is a rare complication.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The infection can cause death.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The infection can come back after treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repeated infections may need repeat treatment or hospital care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with C. diff are reassessed if symptoms do not improve as expected.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have diarrhoea and have recently taken antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Go back if symptoms get worse or you feel very unwell after starting treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact a doctor if symptoms come back.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can hand gel protect me?",
+   "claim": "No, use soap and water.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "Yes, repeat infections are common.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is it catching?",
+   "claim": "It can spread through contaminated hands and surfaces.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I stop my antibiotic if I get diarrhoea?",
+   "claim": "Speak to a doctor, who may stop or change it if safe.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Clostridium difficile infection",
+  "C. diff infection",
+  "pseudomembranous colitis"
+ ],
+ "stats": {
+  "claims": 80,
+  "multi_source": 46
+ }
+}

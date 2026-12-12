@@ -1,0 +1,645 @@
+{
+ "slug": "blepharitis",
+ "name": "Blepharitis",
+ "category": "eye",
+ "researched_at": "2026-12-12T05:27:16.561Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Blepharitis - NHS",
+   "url": "https://www.nhs.uk/conditions/blepharitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3063,
+   "content_hash": "5fe328c221a64a03",
+   "published": "2025-06-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Blepharitis - National Eye Institute",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/blepharitis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7835,
+   "content_hash": "c528da3f0c44ff54",
+   "published": "2024-12-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Eyelid Disorders (MedlinePlus)",
+   "url": "https://medlineplus.gov/eyeliddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9089,
+   "content_hash": "1737cc9006452096",
+   "published": "2025-12-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Blepharitis - parent information (Cambridge University Hospitals NHS)",
+   "url": "https://www.cuh.nhs.uk/patient-information/blepharitis-parent-information/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12688,
+   "content_hash": "ece4645fa6917f5a",
+   "published": "2026-08-11",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Blepharitis is a common condition in which the eyelids become inflamed.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It makes the eyelids red, swollen, itchy or irritated.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually not serious.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It cannot be passed from one person to another.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It usually causes no lasting harm to the eyes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect both children and adults.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a long-term condition that usually does not go away completely.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Too many bacteria at the base of the eyelashes is a common reason for the inflammation.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blocked or irritated oil glands in the eyelids can bring on blepharitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eyelid glands that make too little oil can be a cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oil and flakes can collect in the tear film and leave the eyes dry or watery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Anterior blepharitis affects the outer front edge of the eyelid where the lashes grow.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Posterior blepharitis affects the inner edge of the eyelid that touches the eye.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person can have one type or both at the same time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Posterior blepharitis happens when eyelid oil glands become clogged.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Skin bacteria on the eyelids can cause blepharitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin conditions such as dandruff or seborrhoeic dermatitis can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rosacea is linked to blepharitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergies or tiny mites can rarely cause the anterior type.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Dandruff on the scalp or face raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rosacea raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oily skin raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Allergies that affect the eyelashes raise the risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Eyelids can be sore.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eyes can itch.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A gritty feeling or a sense of something in the eye is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flakes or crusts can form on the eyelashes.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eyelids may be stuck or crusted on waking.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The eyes may burn or sting.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eyes may water.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The eyes may be sensitive to light.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eyelids or eyes may look red and swollen.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tears may look foamy or contain small bubbles.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The eyes may feel dry.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vision may be blurry.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms often come and go.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children usually have symptoms in both eyes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Eye pain needs an urgent doctor's appointment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changes in vision, such as vision loss or blurring, need urgent medical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very red eyes need urgent medical help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child with painful watery eyes, strong light sensitivity or reduced vision should be seen by an eye specialist.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "If a skin and eyelid infection spreads behind the eye, it needs immediate medical care.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An eye doctor can diagnose blepharitis with an eye examination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor looks closely at the eyes, eyelids and lashes, sometimes with a bright light or magnifying tool.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor may ask about medical and family history to find the cause.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Keeping the eyelids clean and free of crusts is the main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A warm compress on the closed eyelids helps loosen crusts.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gently rubbing or massaging the eyelids helps clean them and clear the oil glands.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The lid edges can be wiped with a cotton pad or bud, sometimes with a little diluted baby shampoo.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can suggest eye pads, wipes or eyedrops.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotic creams or ointments may be prescribed if cleaning is not enough.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotic eyedrops or tablets may be used in some cases.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe steroid eye drops to control redness and swelling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Artificial tear drops may be advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating rosacea or dandruff that is behind the problem helps.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A severe case or other eye symptoms may lead to referral to an eye specialist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Cleaning the eyelids every day helps keep symptoms from returning.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep cleaning even after symptoms settle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid wearing contact lenses while there are symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid eye makeup, especially eyeliner and mascara, while there are symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A stye, a painful bump on the eyelid, can develop.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A chalazion or meibomian cyst, usually a painless eyelid lump, can develop.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blepharitis can lead to dry eye.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In severe cases the cornea, the clear front of the eye, can be damaged.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eyelashes can fall out or grow in the wrong direction.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The white of the eye can stay red for a long time.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In children, corneal ulcers and scarring can uncommonly reduce vision.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infected eyelid cyst may need antibiotic tablets.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cyst that will not go away may need a small operation.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people need to keep up a lid cleaning routine for the long term.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no cure, but treatments can control the symptoms.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children often have flare-ups with long symptom-free spells until they outgrow it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "For a child, clean the eyelids every night even without symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use a fresh clean cloth or swab for each eye.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms do not improve or get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to an eye doctor about the cause and the best way to manage it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is blepharitis contagious?",
+   "claim": "No, it does not spread between people.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can blepharitis be cured?",
+   "claim": "It usually cannot be cured but can be controlled with daily lid care.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I wear contact lenses?",
+   "claim": "Do not wear them while you have symptoms.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page mentions India or South Asia."
+ ],
+ "aliases": [
+  "meibomianitis (posterior blepharitis)"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 39
+ }
+}

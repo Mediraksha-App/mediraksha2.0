@@ -1,0 +1,716 @@
+{
+ "slug": "chronic-myeloid-leukaemia",
+ "name": "Chronic myeloid leukaemia",
+ "category": "blood",
+ "researched_at": "2026-12-12T03:57:37.398Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Chronic myeloid leukaemia",
+   "url": "https://www.nhs.uk/conditions/chronic-myeloid-leukaemia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14112,
+   "content_hash": "d5198f0826c2a7b5",
+   "published": "2023-09-27",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Chronic Myelogenous Leukemia Treatment (PDQ) - Patient Version (NCI)",
+   "url": "https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 24367,
+   "content_hash": "9669a9d00e1f5e11",
+   "published": "2025-04-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Chronic myeloid leukemia (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/chronic-myeloid-leukemia/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9757,
+   "content_hash": "c2d37af2e6ebd14a",
+   "published": "2016-09-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Chronic Myeloid Leukemia (MedlinePlus)",
+   "url": "https://medlineplus.gov/chronicmyeloidleukemia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11357,
+   "content_hash": "c99a7b61a0e43da0",
+   "published": "2023-11-09",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Chronic myeloid leukaemia (CML) is a cancer of the bone marrow and blood cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CML usually develops slowly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CML is rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can occur at any age but is mainly a disease of older adults.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "CML is rare in children.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CML is also called chronic myelogenous leukaemia.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CML is usually treatable.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bone marrow makes too many white blood cells.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Immature white cells called blasts build up in the blood and bone marrow.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The extra abnormal cells crowd out healthy blood cells.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone marrow normally makes red cells that carry oxygen, white cells that fight infection and platelets that help clotting.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A change called the Philadelphia chromosome is formed when parts of chromosomes 9 and 22 swap places.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "This creates a joined gene called BCR-ABL1.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The joined gene makes an abnormal tyrosine kinase protein that drives uncontrolled growth of the cells.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "CML has three phases: chronic, accelerated and blast (blastic) phase.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The phase depends largely on how many blast cells are in the blood and bone marrow.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the chronic phase there are relatively few blasts, and symptoms are often mild or absent.",
+    "src": [
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people are diagnosed during the chronic phase.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the accelerated phase there are more blasts and symptoms tend to get worse.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blast phase is the most severe phase and is harder to treat.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blast crisis involves tiredness, fever and an enlarged spleen during the blast phase.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Most people with CML have the Philadelphia chromosome.",
+    "src": [
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The genetic change happens during a person's life and is not passed from parent to child.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is usually not clear why the change happens.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The risk goes up with older age.",
+    "src": [
+     "S1",
+     "S4",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CML is slightly more common in men.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exposure to high doses of radiation can raise the risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Some people have no symptoms, especially early on.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CML may be found by a blood test done for another reason.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness or weakness is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Losing weight without trying can happen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drenching night sweats can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever can occur.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The tummy may feel swollen or full, often below the left ribs, sometimes because the spleen is enlarged.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of appetite can happen.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding or bruising may happen more easily.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Frequent infections or slow recovery from illness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone pain or aching bones can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Looking paler than usual can be a sign, and on darker skin it may be easier to see on the palms or inner eyelids.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swollen glands in the neck, armpits or groin and headaches can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Less common symptoms include blurred vision, swollen joints and painful erections that do not go down.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "An erection lasting more than 2 hours needs emergency hospital treatment to avoid permanent damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Serious infections and uncontrolled bleeding in the blast phase can be life-threatening.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor examines you and checks for signs such as bruising or swelling, including an enlarged spleen.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests, including a complete blood count, are used.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bone marrow sample is taken with a needle and examined.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin is numbed for a bone marrow test.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic tests look for the Philadelphia chromosome or the BCR-ABL gene.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scans such as ultrasound may be done after diagnosis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Test results are used to work out the phase, which guides treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blood specialist called a haematologist usually carries out further tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the phase of CML, the person's age and general health.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Targeted medicines called tyrosine kinase inhibitors are the main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "These medicines block the abnormal protein signal that makes leukaemia cells grow.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Examples include imatinib, dasatinib, nilotinib, bosutinib and asciminib.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If one tyrosine kinase inhibitor causes side effects or stops working, the specialist may try another.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people need chemotherapy.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stem cell transplant may be used to replace blood-forming cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A transplant may be considered if targeted medicines stop working or the disease is in an advanced phase.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Interferon, a type of immunotherapy, is sometimes used.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Donor lymphocyte infusion may be used after a stem cell transplant.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery to remove the spleen is sometimes done.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Supportive care can include antibiotics for infections, blood transfusions and vaccines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Clinical trials of new treatments may be an option.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment may not be needed straight away for some people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bariatric (weight-loss) surgery may reduce how well oral tyrosine kinase inhibitors are absorbed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Low red cell counts (anaemia) can develop.",
+    "src": [
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infections and easy bleeding can develop as healthy cells are crowded out.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CML can return after treatment.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular check-ups and repeat tests are needed to see how treatment is working.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A team of specialists, often including a specialist nurse, supports people during and after treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Side effects or worrying symptoms should be discussed with the specialist without waiting for the next check-up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Signs and symptoms reducing or disappearing is called remission.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some treatment tests continue from time to time even after treatment ends.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms that could be CML, even though they are often due to other causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finding leukaemia early may make it easier to treat.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is CML inherited?",
+   "claim": "No, the genetic change is acquired during life and is not passed to children.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can CML have no symptoms?",
+   "claim": "Yes, some people have none and it is found on a blood test.",
+   "src": [
+    "S3",
+    "S1"
+   ]
+  },
+  {
+   "question": "What is the main treatment?",
+   "claim": "Targeted medicines called tyrosine kinase inhibitors.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "What are the phases of CML?",
+   "claim": "Chronic, accelerated and blast phase.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "blast percentage thresholds",
+   "detail": "S2 and S4 put accelerated phase at 10 to 19 percent blasts and blast phase at 20 percent or more; S3 (older, 2016) uses 10 to 29 percent and 30 percent or more.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "prevention",
+  "India-specific information"
+ ],
+ "aliases": [
+  "chronic myelogenous leukaemia",
+  "chronic granulocytic leukaemia",
+  "chronic myelocytic leukaemia",
+  "CML"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 54
+ }
+}

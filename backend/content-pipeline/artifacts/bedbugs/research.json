@@ -1,0 +1,672 @@
+{
+ "slug": "bedbugs",
+ "name": "Bedbugs",
+ "category": "skin",
+ "researched_at": "2026-12-12T04:38:44.605Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bedbugs",
+   "url": "https://www.nhs.uk/conditions/bedbugs/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5633,
+   "content_hash": "b59cb85cf8b9d26d",
+   "published": "2026-05-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Bed Bugs",
+   "url": "https://medlineplus.gov/bedbugs.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4897,
+   "content_hash": "397e2ddd794a2d44",
+   "published": "2023-05-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "About Bed Bugs - CDC",
+   "url": "https://www.cdc.gov/bed-bugs/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7501,
+   "content_hash": "6f34e06d0625d329",
+   "published": "2026-11-23",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Bed bug - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bed_bug",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "7ced9b49df02602a",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bedbugs are small insects that bite people and feed on their blood.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Their bites can itch but usually do not cause other health problems.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bedbugs are not known to spread diseases to people.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They usually bite at night while people sleep.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bedbugs are found all over the world, including Asia.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can be found even in clean homes and expensive hotels.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infestations have become more common since the 1990s.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "When biting, bedbugs inject fluid that stops you from feeling the bite.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bite marks may take from minutes to several days to appear.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bedbugs can live for months without feeding.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They spread by hiding in luggage, clothes, bedding and furniture that people move.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They move to nearby places by crawling.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Two species mainly bite people, and one of them is found mostly in tropical regions.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Bedbugs often arrive on secondhand furniture.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They often travel home in luggage and clothing after a trip.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infestation is rarely due to poor hygiene.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Frequent travel raises the chance of picking up bedbugs.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sharing sleeping places that others have used raises the chance.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "They are more common where many people live close together.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Bites can be raised and itchy.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bites may appear in a line or a group.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bites are often on uncovered skin such as the face, neck and arms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have no reaction or no visible marks.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bites look red or pink on white skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "On brown or black skin, bites may look brown, red or purple and be harder to see.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bites can look like mosquito or flea bites.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people get painful swelling or larger reactions.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Itching can disturb sleep.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A severe allergic reaction called anaphylaxis is possible but rare.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Bite marks alone cannot prove bedbugs, so the insects or their signs need to be found.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Spots of blood on bedding can be a sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small brown spots of droppings on bedding or furniture can be a sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shed skins of the insects are another clue.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A large infestation can give a sweet musty smell.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Adult bedbugs are small, flat, oval and reddish brown.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Young bedbugs are smaller and lighter in colour.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Check mattress seams, bed frames, headboards and cracks near the bed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can also hide behind pictures or loose wallpaper.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seams of sofas and chairs and folds of curtains are other hiding places.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other conditions such as scabies or other insect bites can look similar.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Bites usually clear without treatment in about one to two weeks.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cool damp cloth can ease itching and swelling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep the bitten area clean and try not to scratch.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A mild steroid cream may help with the itch.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An antihistamine may help if itching is strong.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children and pregnant women should ask a doctor before using a steroid cream.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A professional pest control service is the recommended way to clear an infestation.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bedbugs are very hard to get rid of.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many bedbugs are resistant to some insecticides.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Washing bedding and clothes on a hot wash and drying on high heat helps kill them.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Items that cannot be washed can be bagged and frozen for a long period.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular vacuuming helps find and reduce bedbugs.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mattress and pillow covers can trap bedbugs and help detect them.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pest control services may use insecticide sprays or heat.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Insect fogger bombs do not work against bedbugs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Repeated treatments may be needed.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Check secondhand furniture carefully before bringing it indoors.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Check luggage and clothing carefully after travel.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash or dry travel clothes soon after returning.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When staying away, check the mattress and headboard for signs.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep suitcases on a raised rack, not the floor or bed.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reduce clutter so there are fewer hiding places.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sealing cracks and gaps removes hiding places.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Scratching can lead to a skin infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infestations can cause anxiety and poor sleep.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very heavy, long-lasting infestation may rarely lead to low blood count.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular cleaning helps you spot bedbugs early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early detection makes an infestation easier to control.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removing bedbugs from a home can be costly and inconvenient.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if bites stay very painful, swollen or itchy after pharmacy treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if pain or swelling is spreading, as an infection may need antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speak with a doctor if you think you are having an allergic reaction.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do bedbugs spread disease?",
+   "claim": "They are not known to spread diseases to people.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does having bedbugs mean my home is dirty?",
+   "claim": "No, cleanliness does not decide whether bedbugs are present.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I get rid of them myself?",
+   "claim": "It is very hard, so professional pest control is advised.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long do bites last?",
+   "claim": "They usually clear in about one to two weeks.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Survival without food",
+   "detail": "S2 says over a year; S3 says several months; S4 gives differing figures.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Size",
+   "detail": "Pages give somewhat different adult size ranges.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "bed bugs",
+  "cimicosis"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 54
+ }
+}

@@ -1,0 +1,789 @@
+{
+  "slug": "craniosynostosis",
+  "name": "Craniosynostosis",
+  "category": "neurological",
+  "researched_at": "2026-12-12T06:35:53.263Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Craniosynostosis",
+      "url": "https://www.nhs.uk/conditions/craniosynostosis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": "2023-07-24T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 5403,
+      "content_hash": "5cd9cdd06c6a9c90",
+      "published": "2023-07-25",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Craniosynostosis",
+      "url": "https://www.cdc.gov/birth-defects/about/craniosynostosis.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": "2026-12-08T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 9988,
+      "content_hash": "aed22d51aa71f547",
+      "published": "2026-12-09",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Craniofacial Abnormalities",
+      "url": "https://medlineplus.gov/craniofacialabnormalities.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 9143,
+      "content_hash": "dd561131c5c19660",
+      "published": "2025-11-30",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Craniosynostosis - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Craniosynostosis",
+      "org": "Wikipedia",
+      "host": "en.wikipedia.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "eaa0c2f57e33f99f",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S5",
+      "title": "Sagittal craniosynostosis (Great Ormond Street Hospital)",
+      "url": "https://www.gosh.nhs.uk/conditions-and-treatments/conditions-we-treat/sagittal-craniosynostosis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "gosh.nhs.uk",
+      "authoritative": true,
+      "publication_date": "2019-06-30T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 7657,
+      "content_hash": "ab9b412cc106fb56",
+      "published": "2019-07-01",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S6",
+      "title": "ICP monitoring: symptoms and signs of raised intracranial pressure in children (NHS Greater Glasgow and Clyde)",
+      "url": "https://www.clinicalguidelines.scot.nhs.uk/ggc-paediatric-guidelines/ggc-paediatric-guidelines/intensive-and-critical-care/icp-monitoring-sop/",
+      "org": "NHS (UK National Health Service)",
+      "host": "clinicalguidelines.scot.nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 11806,
+      "content_hash": "de335f85ec96fc32",
+      "published": "2024-11-04",
+      "evidence_level": "clinical guidance"
+    },
+    {
+      "id": "S7",
+      "title": "Hydrocephalus symptoms - NHS (signs of raised pressure around the brain)",
+      "url": "https://www.nhs.uk/conditions/hydrocephalus/symptoms/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3752,
+      "content_hash": "14ca4c54e818d0fb",
+      "published": "2023-02-06",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Craniosynostosis is a condition where bones in a baby's skull join together too early.",
+        "src": [
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "It can give the head an unusual shape.",
+        "src": [
+          "S1",
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "It is usually treated with surgery.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "In the United States about 1 in every 2,500 babies is estimated to have it.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Most affected babies are otherwise healthy.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "It usually occurs on its own, and is part of a syndrome in only some children.",
+        "src": [
+          "S4",
+          "S5"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Seams called sutures lie between the skull bones and let the skull grow as the brain grows.",
+        "src": [
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "When a suture closes early, the skull stops growing there and grows elsewhere, changing its shape.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "If more than one suture closes early, the brain may not have enough room to grow.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Lack of room can lead to a build-up of pressure inside the skull.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Sagittal synostosis affects the seam along the top and makes the head long and narrow.",
+        "src": [
+          "S1",
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Sagittal synostosis is the most common type.",
+        "src": [
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Coronal synostosis can flatten one side of the forehead.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "When both coronal sutures close, the head is broad and short.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Metopic synostosis makes the forehead pointed or triangular.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Lambdoid synostosis flattens one side of the back of the head.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Syndromic craniosynostosis affects several areas and can involve other parts of the body.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "In most babies the cause is not known.",
+        "src": [
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Some cases are due to a change in a single gene.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Many cases are thought to come from a mix of genes and other factors.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It runs in families in a small number of cases.",
+        "src": [
+          "S4",
+          "S5"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Certain medicines before or in early pregnancy might raise the risk.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some gene changes raise the risk.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sagittal synostosis seems to affect more boys than girls.",
+        "src": [
+          "S4",
+          "S5"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "An unusual head shape is usually the first sign.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The soft spot on top of the head may be missing or disappear before the first birthday.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A hard ridge may be felt along a closed suture.",
+        "src": [
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Head size may grow slowly or not at all.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Mild cases may not be noticed until the child is older.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Some children have problems with sight or hearing.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Some children have learning difficulties or delays.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some have difficulty breathing through the mouth, snoring or poor sleep.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some have missing or crowded teeth.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Some children with sagittal synostosis start talking later than others.",
+        "src": [
+          "S1",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Raised pressure inside the skull can cause headaches.",
+        "src": [
+          "S4",
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "claim": "Raised pressure inside the skull can cause vomiting.",
+        "src": [
+          "S4",
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "claim": "Raised pressure in a baby can cause a full or bulging soft spot.",
+        "src": [
+          "S4",
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "claim": "Raised pressure in a baby can cause irritability.",
+        "src": [
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "claim": "Raised pressure can cause changes in vision such as blurred or double vision.",
+        "src": [
+          "S4",
+          "S7"
+        ]
+      },
+      {
+        "claim": "Raised pressure can cause unusual sleepiness or lack of energy.",
+        "src": [
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "claim": "Raised pressure can change alertness or mental state, including confusion.",
+        "src": [
+          "S4",
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "claim": "In babies, raised pressure can make the eyes turn downward so the child cannot look up.",
+        "src": [
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "claim": "In babies, raised pressure can cause irregular breathing or pauses in breathing.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "In babies, raised pressure can make the head grow large as the sutures spread.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "In older children, raised pressure can cause worsening concentration.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Raised pressure can change the pupils, for example fixed, uneven or wide pupils, which is worrying.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Headache from pressure may be worse on waking in the morning.",
+        "src": [
+          "S7"
+        ]
+      },
+      {
+        "claim": "Raised pressure does not always cause symptoms, and swelling at the back of the eye may be the only sign.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Raised pressure inside the skull can cause a cranial nerve palsy, including a sixth nerve palsy, which affects eye movement.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Raised pressure inside the skull can cause feeling sick (nausea).",
+        "src": [
+          "S6",
+          "S7"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "A decrease in consciousness is a sign of raised pressure inside the skull.",
+        "src": [
+          "S6",
+          "S7"
+        ]
+      },
+      {
+        "claim": "Worrying pupil changes can be a sign of raised pressure.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Irregular breathing or breathing pauses in a baby can be a sign of raised pressure.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "A full, bulging soft spot and eyes that cannot look up are listed as signs of raised pressure in infants, with no lower urgency given.",
+        "src": [
+          "S6"
+        ]
+      },
+      {
+        "claim": "Unusual sleepiness or lethargy is a sign of raised pressure inside the skull.",
+        "src": [
+          "S6",
+          "S7"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A health professional examines and feels the baby's head for ridges and unusual soft spots.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The head may be measured.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "X-rays or a CT scan can confirm the diagnosis and show the type.",
+        "src": [
+          "S1",
+          "S2",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Sagittal synostosis can often be recognised from its appearance.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "A child may be referred to a specialist centre.",
+        "src": [
+          "S1",
+          "S4",
+          "S5"
+        ]
+      },
+      {
+        "claim": "The back of the eye is examined to look for swelling caused by raised pressure.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sometimes a specialist places a monitor through the skull to measure the pressure.",
+        "src": [
+          "S6"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Many types need surgery to reshape the skull and give the brain room to grow.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Surgery is often done in the first year of life.",
+        "src": [
+          "S2",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Surgery usually involves a cut across the top of the head, with affected bones reshaped and fixed back.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "The child is asleep under general anaesthetic and may stay in hospital for up to a week.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Some children have keyhole surgery followed by a special helmet.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Very mild cases may only need monitoring.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "The plan depends on the type, symptoms and age.",
+        "src": [
+          "S1",
+          "S5"
+        ]
+      },
+      {
+        "claim": "A specialist team may include skull and brain surgeons, eye specialists, gene experts and speech therapists.",
+        "src": [
+          "S2",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Some children need hearing and eye tests, glasses, speech therapy, dental care, counselling or further surgery.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "prevention": [],
+    "complications": [
+      {
+        "claim": "Untreated raised pressure can lead to blindness, seizures or brain damage.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Raised pressure seems to develop in a very small number of children with sagittal synostosis, between ages three and five.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Raised pressure can occur even after skull reshaping surgery.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Some types can lead to long-term learning, hearing or sight problems such as lazy eye.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some children feel self-conscious about looking different.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Some syndromic types carry a risk of breathing pauses during sleep.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Many children have no lasting health problems.",
+        "src": [
+          "S1",
+          "S5"
+        ]
+      },
+      {
+        "claim": "Regular check-ups are needed, often at first and less often later.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A surgery scar is usually hidden by hair.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "In some types surgery cannot fully correct head shape.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Speech delay usually improves with speech and language therapy.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Parent support groups can help families.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if you are concerned about your child's head shape or size.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor if a child with signs of the condition has vision or hearing problems, late speech, or trouble breathing and sleeping.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Contact a doctor if a child may have symptoms of excess pressure or fluid around the brain.",
+        "src": [
+          "S7"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is every odd head shape craniosynostosis?",
+      "claim": "No, many unusual head shapes improve as a baby grows.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Can raised pressure happen after surgery?",
+      "claim": "It can occur in a small number of children even after surgery.",
+      "src": [
+        "S5"
+      ]
+    },
+    {
+      "question": "Will the scar show?",
+      "claim": "Hair usually hides it.",
+      "src": [
+        "S1"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "How common it is",
+      "detail": "One page estimates 1 in 2,500 births in the United States; another gives 1 in 2,000 births.",
+      "src": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "topic": "How often raised pressure occurs",
+      "detail": "One page gives 4 to 20 percent for single suture cases; another says a very small number of children with sagittal synostosis.",
+      "src": [
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "topic": "Timing of surgery",
+      "detail": "One page says usually in the first year; another says in many cases within the first months.",
+      "src": [
+        "S2",
+        "S5"
+      ]
+    }
+  ],
+  "gaps": [
+    "No prevention advice.",
+    "No page states which signs need emergency care specifically for craniosynostosis.",
+    "The lists of raised pressure signs come from general intensive care guidance, a hydrocephalus page and an encyclopedia."
+  ],
+  "aliases": [
+    "craniostenosis",
+    "scaphocephaly",
+    "synostosis"
+  ],
+  "stats": {
+    "claims": 85,
+    "multi_source": 53
+  }
+}

@@ -1,0 +1,722 @@
+{
+ "slug": "acute-lymphoblastic-leukaemia",
+ "name": "Acute lymphoblastic leukaemia",
+ "category": "cancer",
+ "researched_at": "2026-12-12T05:20:03.941Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Acute lymphoblastic leukaemia",
+   "url": "https://www.nhs.uk/conditions/acute-lymphoblastic-leukaemia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16289,
+   "content_hash": "d7f729645ddc74d3",
+   "published": "2023-07-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Acute Lymphocytic Leukemia",
+   "url": "https://medlineplus.gov/acutelymphocyticleukemia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10628,
+   "content_hash": "933150404f41938b",
+   "published": "2023-11-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Acute Lymphoblastic Leukemia Treatment, adult (NCI)",
+   "url": "https://www.cancer.gov/types/leukemia/patient/adult-all-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "01c4bd2ccd9fe08b",
+   "published": "2025-05-12",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Childhood Acute Lymphoblastic Leukemia Treatment (NCI)",
+   "url": "https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "a064f1d5c4cf57eb",
+   "published": null,
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Acute lymphoblastic leukaemia (ALL) is a cancer of the blood and bone marrow.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "ALL usually develops quickly and gets worse if not treated promptly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "ALL is the most common cancer in children.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It occurs most often in young children, especially around ages 1 to 4.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Adults can also get ALL.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "ALL is often treatable.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bone marrow makes too many immature or abnormal lymphocytes, a type of white blood cell.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These leukaemia cells cannot fight infection well.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Leukaemia cells crowd out healthy blood cells, leading to infection, anaemia and easy bleeding.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The cancer can spread to the brain and spinal cord.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also spread to lymph nodes, spleen, liver, testicles and other organs.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "ALL can start from B-type or T-type lymphocytes.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some cases carry a gene change called the Philadelphia chromosome, which affects treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors place children with ALL into standard, high or very high risk groups to plan treatment.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Instead of stages, adult ALL is described as untreated, in remission or come back.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "ALL happens when changes in bone marrow cells affect how they grow and divide.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The exact cause of these changes is often unknown.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Past chemotherapy raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Past radiotherapy or high radiation exposure raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genetic conditions such as Down syndrome raise the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In children, other inherited conditions such as Fanconi anaemia or neurofibromatosis type 1 can raise the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "High exposure to the chemical benzene may raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, for example from HIV, may raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In adults, being male, white or over 70 is linked with higher risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people with a risk factor never get ALL, and some without any known factor do.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Feeling very tired or weak is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bruising or bleeding easily can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiny flat red or dark spots under the skin from bleeding can appear.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Looking paler than usual can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever is a common sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Night sweats can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Frequent infections, or infections that are slow to clear, can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painless swollen glands in the neck, armpit or groin can appear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone or joint pain can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of appetite or weight loss can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tummy pain, swelling or a feeling of fullness below the ribs can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Less common signs include headache, being sick, blurred vision, fits or cough.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get emergency help if a swollen and red face, neck, arms or hands comes on suddenly; redness can be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help if swollen veins in the neck or chest appear suddenly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if a child is bleeding or bruising easily or for no reason.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and health history and examines the body.",
+    "src": [
+     "S2",
+     "S3",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests, including a full blood count, are used to look for ALL.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sample of bone marrow is taken with a needle and checked in a laboratory.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area is numbed for the bone marrow test, and young children may be put to sleep.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genetic tests look for changes in the leukaemia cells.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture checks the fluid around the spinal cord for leukaemia cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scans or a chest X-ray may be done to look for spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment usually needs to start quickly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemotherapy is the main treatment, usually a combination of medicines.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Steroid medicines are often part of treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Targeted medicines may be used for certain types of ALL.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Immunotherapy, including CAR T-cell therapy, helps the immune system attack the cancer in some cases.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stem cell or bone marrow transplant may be used, especially if the cancer returns or is likely to.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Radiotherapy may be used in some cases.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The first phase of treatment aims to clear leukaemia cells and reach remission.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Later phases aim to kill any remaining cells to stop the cancer returning.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children often have a third maintenance phase with lower doses.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment to protect the brain and spinal cord, such as medicine injected into the spinal fluid, is usually given.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Supportive care includes antibiotics and blood or platelet transfusions.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Growth factors and vaccines may also be given to support the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The treatment plan depends on the type of ALL, age and general health.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Clinical trials may be an option for some people.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If ALL cannot be cured, palliative care helps control symptoms and improve comfort.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Treatment can cause side effects, some of which appear or last long after treatment ends.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Late effects can include a higher risk of second cancers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "ALL can return after treatment, which is called relapse.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular check-ups and tests continue during and after treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell the care team about worrying symptoms or side effects without waiting for the next visit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Taking medicines exactly as prescribed during long-term treatment lowers the chance of the cancer returning.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A team of specialists, often with a key nurse, supports the patient and family.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people choose to get a second opinion.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you or your child have symptoms of ALL.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early symptoms can look like flu or other common illnesses, so it is important to get them checked.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is ALL curable?",
+   "claim": "It is often treatable, but some cases are very hard to treat.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is ALL only a childhood disease?",
+   "claim": "No, adults can get it too, though it is most common in young children.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is ALL inherited?",
+   "claim": "Some genetic conditions raise the risk, and genetic counselling can help families.",
+   "src": [
+    "S4",
+    "S1"
+   ]
+  },
+  {
+   "question": "How is ALL diagnosed?",
+   "claim": "With blood tests and a bone marrow test.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Why is treatment given into the spinal fluid?",
+   "claim": "Leukaemia cells can hide in the brain and spinal cord.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age risk",
+   "detail": "NHS and NCI childhood pages say ALL is most common in young children; adult pages list age over 70 as a risk factor in adults.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Ways to prevent ALL",
+  "India-specific information"
+ ],
+ "aliases": [
+  "acute lymphocytic leukaemia",
+  "ALL"
+ ],
+ "stats": {
+  "claims": 74,
+  "multi_source": 58
+ }
+}

@@ -1,0 +1,540 @@
+{
+ "slug": "health-anxiety",
+ "name": "Health anxiety",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T04:19:29.447Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Health anxiety",
+   "url": "https://www.nhs.uk/mental-health/conditions/health-anxiety/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3832,
+   "content_hash": "1bd17c86b724fd26",
+   "published": "8 November 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hypochondriasis - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hypochondriasis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "6cad35923e3d5f22",
+   "published": "6 December 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Hypochondria (or health anxiety) - South London and Maudsley NHS",
+   "url": "https://slam.nhs.uk/hypochondria-health-anxiety",
+   "org": "NHS (UK National Health Service)",
+   "host": "slam.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10195,
+   "content_hash": "628262d01756b55b",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Health anxiety - Birmingham and Solihull Mental Health NHS",
+   "url": "https://www.bsmhft.nhs.uk/our-services/birmingham-healthy-minds/health-anxiety/",
+   "org": "NHS (UK National Health Service)",
+   "host": "bsmhft.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7736,
+   "content_hash": "998b6c6c50861a1c",
+   "published": "23 August 2023",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Health anxiety means worrying so much about being or becoming ill that the worry begins to control daily life.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with this condition worry about serious illness even when there is no medical reason that explains the worry.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "This condition has a link with obsessive compulsive disorder, often called OCD.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The older name for this condition is hypochondriasis or hypochondria.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "About 5 in 100 people are estimated to have it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It usually starts in early adulthood.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Anxiety can itself produce body sensations, which a person may then read as signs of disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Checking the body again and again can make a person notice more odd feelings and feed the worry.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Worry often runs in a cycle of unwanted thoughts followed by checking, much like OCD.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reassurance from a doctor often does not convince the person, or helps only for a short time.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Newer psychiatric manuals split the old diagnosis into illness anxiety disorder and somatic symptom disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The international disease classification called ICD-11 places it among obsessive compulsive and related disorders.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A past period of poor health can leave someone worried about their health afterwards.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stressful time in life that brought worrying symptoms may set off health anxiety.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Illness or death of a relative or friend can trigger this kind of worry.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Growing up around heavy worry or close focus on health and illness may play a part.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genes probably make a moderate contribution.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stories about serious illness in the media or online may add to fear of illness for a while.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having another anxiety disorder, such as generalised anxiety disorder, raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Major disease outbreaks can increase fear of illness.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A common sign is constant worry about health.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People often check their body over and over for signs such as lumps, tingling or pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people repeatedly ask others to reassure them that they are not ill.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may fear that a doctor or a test has missed something.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people search for health information online or in the media again and again.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people avoid anything connected with serious illness, including medical programmes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people behave as though they are already ill, for example by avoiding physical activity.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people visit doctors very often, sometimes in an obsessive way.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Others stay away from doctors altogether because they fear being reminded of illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anxiety can cause headaches and a racing heart that may be mistaken for illness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anxiety can also cause dizziness, sweating, stomach discomfort, muscle tension and tingling.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physical feelings can include chest tightness, breathing changes and needing the toilet often.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Emotions can include dread, tension, fear, panic and feeling detached or unreal.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people imagine the worst, such as being told they have a serious disease, and dwell on it.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor can diagnose health anxiety and then suggest treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A formal diagnosis looks for worry that lasts at least six months and disturbs daily functioning.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The fear continues even after a doctor has checked the person and found no medical cause, or the worry is far greater than an existing illness explains.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A talking therapy called cognitive behavioural therapy, or CBT, is a main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may offer a medicine for anxiety, such as a type of antidepressant.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Research trials support CBT, and its benefits usually last.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "CBT can be given face to face, in groups, by phone, online or as guided self-help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A type of antidepressant called a selective serotonin reuptake inhibitor may reduce symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Writing down how often you check, seek reassurance or look up health information can help you track the habit.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It helps to cut down these checking habits slowly over about a week.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Writing a health worry next to a more balanced thought can help you question the worry.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When the urge to check comes, doing something else such as walking or calling a friend can help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Slowly returning to activities you have been avoiding, such as sport or social life, is advised.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing and relaxation exercises may help you feel calmer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "The worry can grow until it stops a person leading a normal life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be a heavy burden for family and friends as well as the person.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It often occurs alongside depression or other anxiety disorders.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people who fear doctors may neglect a real health problem that then goes undiagnosed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "One large study linked the condition with a shorter life expectancy.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Many people respond to CBT, and about half no longer have the condition after treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping up normal activities and hobbies is part of managing the worry.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if health worries are stopping you from living a normal life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if self-help methods are not working.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is health anxiety real?",
+   "claim": "Health anxiety is a recognised condition in which illness worry takes over daily life.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can anxiety cause physical symptoms?",
+   "claim": "Anxiety can cause real body sensations such as headache or a racing heart.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What treatment helps?",
+   "claim": "Cognitive behavioural therapy is a main treatment and medicine may also be offered.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What can I do myself?",
+   "claim": "Tracking and slowly reducing checking habits can help.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Diagnostic naming",
+   "detail": "One page says newer manuals replaced hypochondriasis with two other diagnoses, while other pages keep the term health anxiety.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives emergency warning signs specific to health anxiety.",
+  "No page describes ways to prevent it.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Hypochondria",
+  "Hypochondriasis"
+ ],
+ "stats": {
+  "claims": 57,
+  "multi_source": 30
+ }
+}

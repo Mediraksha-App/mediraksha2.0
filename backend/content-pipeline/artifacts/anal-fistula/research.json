@@ -1,0 +1,769 @@
+{
+ "slug": "anal-fistula",
+ "name": "Anal fistula",
+ "category": "digestive",
+ "researched_at": "2026-12-12T05:27:48.224Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Anal fistula - NHS",
+   "url": "https://www.nhs.uk/conditions/anal-fistula/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10261,
+   "content_hash": "5ff6e621bd890d41",
+   "published": "2023-02-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Colonic and Anorectal Fistulas - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/colonic-anorectal-fistulas",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10603,
+   "content_hash": "da3b2880e03ce79d",
+   "published": "August 2019",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Anal fistula (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Anal_fistula",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 29059,
+   "content_hash": "5696a4ca947146fe",
+   "published": "1 November 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Anal fistula treatment (Guy's and St Thomas' NHS Foundation Trust)",
+   "url": "https://www.guysandstthomas.nhs.uk/health-information/anal-fistula-treatment",
+   "org": "NHS (UK National Health Service)",
+   "host": "guysandstthomas.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19746,
+   "content_hash": "1262e98aa940102d",
+   "published": "December 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "An anal fistula is a small tunnel joining the inside of the bowel near the anus to the skin around it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anal fistulas rarely heal without treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is the usual treatment for an anal fistula.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Studies in Europe found that about 1 or 2 in every 10,000 people have an anorectal fistula.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Anal fistulas are more common in men than in women.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anal fistulas can affect any age but are often seen in people around their 30s or 40s.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Anal fistulas often start in the small glands inside the anus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blocked or infected anal gland can form a collection of pus called an abscess.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fistula can form when an anal abscess drains or does not heal properly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An abscess may return if the fistula seals over and pus builds up again.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some fistulas are a single simple tunnel and others branch in several directions.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some fistulas pass through the sphincter muscles that open and close the anus.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors group fistulas by how the tunnel runs in relation to the sphincter muscles.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rectovaginal fistula is a tunnel between the anus or rectum and the vagina.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The most common cause of an anal fistula is an abscess near the anus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Crohn's disease can cause anal fistulas.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections such as tuberculosis and HIV can lead to anal fistulas.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery near the anus can sometimes lead to a fistula.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injury, childbirth, radiation therapy or cancer can also cause an anorectal fistula.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diverticulitis, an infection of small pouches in the large bowel, is a less common cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hidradenitis suppurativa, a long-term skin condition causing abscesses and scars, is a less common cause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who have had an anal abscess are more likely to get a fistula.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with Crohn's disease are more likely to get an anorectal fistula.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pus may drain from an opening in the skin near the anus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The discharge may contain blood.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The discharge may smell unpleasant.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin around the anus may become irritated, sore or itchy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain near the anus is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The pain may be throbbing and worse when sitting, moving, passing stool or coughing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swelling around the anus may occur, especially with an abscess.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Redness or fever may occur when there is infection or an abscess.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have trouble controlling their bowel movements.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The end of the fistula may be visible as a small hole near the anus, though it can be hard to see yourself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swelling and pain may come and go.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rectovaginal fistula may let stool or gas pass through the vagina.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain may ease when pus leaks out of the fistula.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "After fistula surgery, get urgent care if you have a high temperature.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After fistula surgery, get urgent care if you feel generally unwell.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After fistula surgery, get urgent care if you cannot pass urine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After fistula surgery, get urgent care if you have heavy bleeding that does not stop.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about your symptoms and any bowel conditions.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The doctor checks the skin around the anus for openings and signs of infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor may gently feel inside the bottom with a gloved finger.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A proctoscopy uses a lit instrument to look inside the anus and rectum.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ultrasound, CT or MRI scans may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fistulography is an X-ray taken after contrast dye is put into the fistula.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes the fistula is examined while the person is under anaesthesia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extra tests may look for causes such as Crohn's disease or cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to a colorectal surgeon to confirm the diagnosis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The type of surgery depends on where the fistula is and whether it has branches.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a fistulotomy, the surgeon cuts the tunnel open so it can heal as a flat scar.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fistulotomy is mainly suited to fistulas that involve little sphincter muscle.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A seton is a surgical thread placed through the fistula to keep it draining.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A loose seton helps avoid cutting the sphincter muscles.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A loose seton lets the fistula drain but does not cure it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A tighter seton may be used to cure a fistula by slowly cutting through it, sometimes over several procedures.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A seton may stay in place for weeks or months.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people need more than one operation.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An advancement flap covers the inner opening with a flap of tissue from inside the rectum.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The LIFT procedure ties off the tunnel between the sphincter muscles.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laser treatment can be used to seal some fistulas.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fibrin glue can be injected to seal a fistula.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fibrin glue generally works less well than fistulotomy for simple fistulas and may not last.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A plug can be used to block the inner opening of a fistula.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A camera-guided method can seal the tunnel from inside.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is usually done under general anaesthetic.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people go home the same day.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An abscess is drained first if one is present.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be used to treat infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "After surgery, keeping stool soft with water and high-fibre food and not straining may help comfort and recovery.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Surgery can damage the sphincter muscles and cause loss of bowel or wind control.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fistula can come back after surgery.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection is a risk of fistula surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other risks of surgery include pain, bleeding, slow wound healing and trouble passing urine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fistulas can cause repeated abscesses and infections around the anus.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely, cancer may develop in an anorectal fistula.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keep the wound clean and bathe it gently in warm water each day after surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid soap, salt or perfumed products in the bath water until the wound has healed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not pull on a seton, and contact the hospital if it falls out.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A wound may take several weeks to heal fully.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people take a few days off work after surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid heavy lifting and hard exercise for about the first week, and do not swim until the wound heals.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wearing a pad can help if fluid leaks from the wound.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms of an anal fistula.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "After surgery, contact the care team if bleeding keeps happening.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After surgery, contact the care team if pain worsens and painkillers do not help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After surgery, contact the care team if the wound becomes red, hot or swollen or leaks bad-smelling pus.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can an anal fistula heal on its own?",
+   "claim": "Anal fistulas rarely heal without surgery.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What causes an anal fistula?",
+   "claim": "Most start from an abscess near the anus.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will surgery affect bowel control?",
+   "claim": "There is a risk of damage to the sphincter muscles, so surgeons choose methods to limit it.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What is a seton?",
+   "claim": "A thread placed through the fistula. A loose one drains it without curing it; a tighter one may be used to cut slowly through it.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will I need to stay in hospital?",
+   "claim": "Many people go home the same day.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can a fistula come back?",
+   "claim": "Yes, it can return after treatment.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Non-surgical treatment",
+   "detail": "One NHS page calls fibrin glue the only non-surgical option though it is injected under anaesthetic; the other says surgery is the only treatment.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Seton duration",
+   "detail": "One page says several weeks, another several months.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information is not covered."
+ ],
+ "aliases": [
+  "fistula-in-ano",
+  "anorectal fistula"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 49
+ }
+}

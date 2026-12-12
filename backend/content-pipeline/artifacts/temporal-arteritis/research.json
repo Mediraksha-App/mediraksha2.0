@@ -1,0 +1,564 @@
+{
+ "slug": "temporal-arteritis",
+ "name": "Temporal arteritis",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T03:57:19.566Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Giant cell arteritis, see Temporal arteritis",
+   "url": "https://www.nhs.uk/conditions/temporal-arteritis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3673,
+   "content_hash": "a1a54a69be6be325",
+   "published": "2023-08-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Giant Cell Arteritis",
+   "url": "https://medlineplus.gov/giantcellarteritis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8643,
+   "content_hash": "aa44f1c3807061c4",
+   "published": "2026-12-03",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Temporal arteritis is also called giant cell arteritis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It causes swelling of arteries, especially those near the temples at the side of the head.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a serious condition where quick treatment matters.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a type of vasculitis, a group of diseases that inflame blood vessels.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The aorta, the main artery from the heart, and its large branches can also be affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swelling can narrow affected arteries and cut down blood flow.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The cause is not known.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Age, genes and the immune system may each play a part.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It almost always affects people older than 50.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is most common in people in their late 60s and 70s.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women get it more often than men.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is more common in white people, though anyone can get it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is linked with polymyalgia rheumatica, another inflammatory condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A severe headache, often near the temples, is a main symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The scalp or temples may be tender or painful.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Jaw pain can happen, especially while chewing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Jaw pain can also come on while talking.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Double vision can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of vision can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vision may become blurred.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tiredness is common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Losing weight without trying can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever or a flu-like feeling can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Appetite may be lost.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low mood or depression can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms depend on which arteries are affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can begin slowly or suddenly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have pain and stiffness around the shoulders and hips from polymyalgia rheumatica.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Any change in vision needs medical care right away.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without quick treatment it can cause blindness that may be permanent.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without quick treatment it can lead to stroke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "The doctor asks about symptoms and examines the temples.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Temple arteries may be checked for swelling, tenderness or a weak pulse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests are used to look for inflammation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "ESR and CRP are blood tests that measure inflammation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A biopsy removes a small piece of the temporal artery to check for inflammation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The biopsy is done with a local anaesthetic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan of the temple arteries may be done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "MRI, CT or PET scans may also be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "No single test confirms the condition.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with vision problems should see an eye specialist the same day.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A specialist referral usually follows the first blood tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main treatment is steroid medicine, which reduces inflammation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment may start before test results confirm the diagnosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early treatment helps prevent loss of vision.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A higher steroid dose is used first and then lowered once symptoms improve.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid treatment often lasts a year or longer, sometimes several years.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A small number of people need steroids for life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Steroids should not be stopped suddenly unless a doctor advises it, as this can make a person very ill.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low-dose aspirin may be given to lower the risk of stroke or heart attack.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A proton pump inhibitor may be given to protect the stomach.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bisphosphonate medicine or other steps may be used to protect bones.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Immunosuppressant medicines may be used to allow less steroid and help stop relapse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If symptoms return as steroids are reduced, another anti-inflammatory medicine may be tried.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no known way to prevent the condition.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "It can cause stroke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can cause permanent loss of sight.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can weaken the aorta wall and cause a bulge called an aneurysm.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term steroids can weaken bones.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long-term steroids can raise the risk of infection, high blood pressure and diabetes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid side effects can include mood changes, poor sleep, weight gain, swelling and muscle weakness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroids can lead to cataracts or glaucoma.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid medicine can cause stomach problems such as indigestion or ulcers.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular follow-up visits check progress and watch for side effects.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Taking medicines as prescribed helps manage the condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A balanced diet and staying active can help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tell the doctor about symptoms that are new or come back.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Care may involve eye, brain and nerve, and joint specialists.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if you think you might have temporal arteritis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A change in eyesight needs care straight away.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is temporal arteritis the same as giant cell arteritis?",
+   "claim": "Yes, they are names for the same condition.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can it cause blindness?",
+   "claim": "Yes, if it is not treated quickly.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long will I need steroids?",
+   "claim": "Often a year or longer, sometimes several years.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I stop steroids when I feel better?",
+   "claim": "No, do not stop them suddenly without a doctor's advice.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "How common the condition is in India",
+  "Emergency signs of stroke are not listed on these pages"
+ ],
+ "aliases": [
+  "giant cell arteritis",
+  "cranial arteritis"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 33
+ }
+}

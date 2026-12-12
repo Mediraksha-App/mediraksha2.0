@@ -1,0 +1,610 @@
+{
+ "slug": "cholesteatoma",
+ "name": "Cholesteatoma",
+ "category": "ent",
+ "researched_at": "2026-12-12T03:58:13.418Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cholesteatoma",
+   "url": "https://www.nhs.uk/conditions/cholesteatoma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4221,
+   "content_hash": "eb2e06b00e8ebd44",
+   "published": "2025-02-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Ear Infections",
+   "url": "https://medlineplus.gov/earinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7483,
+   "content_hash": "742ecffb7b99d5eb",
+   "published": "2025-12-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Cholesteatoma - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cholesteatoma",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 25104,
+   "content_hash": "aace27b71d92eb2d",
+   "published": "2026-10-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Cholesteatoma - Great Ormond Street Hospital (NHS)",
+   "url": "https://www.gosh.nhs.uk/conditions-and-treatments/conditions-we-treat/cholesteatoma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "gosh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5739,
+   "content_hash": "434e1d303472a3a1",
+   "published": "2015-11-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A cholesteatoma is an abnormal build-up or growth of skin cells inside the ear.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It sits in the middle ear, the space behind the eardrum.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also involve the mastoid, which is the bone behind the ear.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is not a cancer, although it can cause serious problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is rare.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually affects only one ear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can affect people of any age, from babies to older adults.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "New cases are most common in the second decade of life.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A cholesteatoma can grow and wear away the tissue and bone around it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can damage the tiny hearing bones of the middle ear.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In many acquired cases, part of the eardrum is pulled into a pocket where dead skin collects.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cholesteatomas often become infected.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some cholesteatomas are present at birth, called congenital.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Others develop later in life, called acquired, and this is the more common form.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being born with one is rare.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Damage to the eardrum can lead to a cholesteatoma.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Repeated ear infections can lead to one.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ear surgery can be followed by a cholesteatoma.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An injury to the ear can lead to one.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In babies born with it, some skin cells are thought to have developed in the wrong place in the womb.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor working of the tube that links the middle ear to the throat can pull the eardrum inwards.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children often get ear infections, and adults can get them too.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some experts have suggested that heredity may play a part.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A discharge from the ear, often smelly, is a common sign.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hearing loss in the affected ear is common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ringing or other noise in the ear, called tinnitus, can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be ear pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dizziness, vertigo or balance problems can happen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weakness or damage of the nerve that moves the face can happen.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ear infections may keep coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headache or bleeding from the ear are less common signs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Balance symptoms can mean the growth is wearing into the inner ear.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Drooping of one side of the face, weakness of both arms or slurred speech can signal a stroke and need emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "New drooping of one side of the face needs emergency care; it can signal a stroke, and a cholesteatoma can also damage the facial nerve.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor examines the inside of the ear.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The examination uses an instrument with a light called an otoscope.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may see a hole in the eardrum.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The ear may need to be cleaned before the eardrum can be fully seen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT scan may be used for more information.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An MRI scan may sometimes be used instead of CT.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person may be referred to an ear, nose and throat specialist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Surgery to remove the growth is the usual treatment.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics or ear drops may be used first to treat infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The operation is done under general anaesthetic.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may involve removing part of the mastoid bone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgeons aim to remove all of the growth first, and keeping hearing comes second.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may improve hearing, but hearing can stay the same or get worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgeons may rebuild the hearing bones with a small implant.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some surgeons use a thin camera called an endoscope to reach hidden areas.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people go home the same day and others stay overnight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stitches and packing in the ear are removed after a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people take about six to eight weeks to recover.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A cholesteatoma cannot always be prevented, but treating ear infections promptly may help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child with repeated ear infections may need tests to find the cause.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment it can cause permanent hearing loss.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection can spread and rarely cause meningitis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection can spread and cause a brain abscess.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cholesteatoma can come back after surgery.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Another operation may be needed if the growth was not fully removed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regrowth can appear many years after treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Long-term follow-up checks are needed after surgery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep the operated ear dry when showering.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid swimming for at least six weeks after surgery if possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not blow your nose until the surgeon says it is safe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep your mouth open when you sneeze.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask the surgeon before flying after surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be advised to stay off work for one to two weeks or longer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have problems with hearing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if ear discharge continues after a course of prescribed antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if ear pain lasts more than three days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After surgery, get urgent advice for discharge or heavy bleeding, fever, or severe or worsening pain.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is a cholesteatoma a cancer?",
+   "claim": "No, it is not cancer, but it can cause serious damage.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it come back after surgery?",
+   "claim": "Yes, so long-term follow-up is needed.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be treated without surgery?",
+   "claim": "Drops or antibiotics may treat infection, but surgery is the usual way to remove the growth.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "first treatment",
+   "detail": "GOSH says antibiotics and drops are usually tried first and doctors may also suggest surgery; NHS and Wikipedia say surgery is the usual or standard treatment.",
+   "src": [
+    "S4",
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 70,
+  "multi_source": 33
+ }
+}

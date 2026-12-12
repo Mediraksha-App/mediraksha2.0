@@ -1,0 +1,443 @@
+{
+  "slug": "phenylketonuria",
+  "name": "Phenylketonuria",
+  "category": "endocrine",
+  "researched_at": "2026-12-12T05:33:42.117Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Phenylketonuria - MedlinePlus",
+      "url": "https://medlineplus.gov/phenylketonuria.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5357,
+      "content_hash": "32ea2813dcb48506",
+      "published": "2025-09-17",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Phenylketonuria (PKU) - NICHD",
+      "url": "https://www.nichd.nih.gov/health/topics/pku",
+      "org": "National Institutes of Health (NIH)",
+      "host": "nichd.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 22719,
+      "content_hash": "c95c6ddc1b486034",
+      "published": "2024-01-16",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Phenylketonuria - MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/condition/phenylketonuria/",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 10352,
+      "content_hash": "ed29de9f58efbf93",
+      "published": "2023-04-25",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Phenylketonuria - GARD",
+      "url": "https://rarediseases.info.nih.gov/diseases/7383/phenylketonuria",
+      "org": "National Institutes of Health (NIH)",
+      "host": "rarediseases.info.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 26235,
+      "content_hash": "7d69d32adb6456a1",
+      "published": null,
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Phenylketonuria (PKU) is an inherited disorder in which the body cannot process phenylalanine, a building block of protein.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Too much phenylalanine can damage the brain and cause intellectual disability.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Early treatment can prevent the disability.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Phenylalanine is found in protein foods and in some artificial sweeteners.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "PKU happens when the enzyme phenylalanine hydroxylase does not work properly, so phenylalanine builds up.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Brain nerve cells are especially sensitive to high phenylalanine levels.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Classic PKU is the most severe form, with very little or no enzyme activity.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Milder forms, called variant PKU and non-PKU hyperphenylalaninaemia, carry a smaller risk of brain damage.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Changes in the PAH gene cause PKU.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A child is affected only if a changed gene comes from both parents.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Parents who carry one changed gene usually have no symptoms.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "PKU is more common in some ancestry groups and regions.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "When both parents are carriers, each child has a one in four chance of PKU and a one in two chance of being a carrier.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Babies with classic PKU seem normal for the first few months.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Untreated children may lose interest in their surroundings by 3 to 6 months and be delayed in development by age 1.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Without treatment, seizures, delayed development and behaviour or mental health problems are common.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A musty or mouse-like body odour can occur.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Skin problems such as eczema are likely.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Children with classic PKU often have lighter skin and hair than their relatives.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Many babies treated early have no symptoms.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [],
+    "diagnosis": [
+      {
+        "claim": "Newborn screening with a blood test finds nearly all cases.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Prenatal testing can be requested to see whether a baby is at risk.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Genetic testing can help confirm the diagnosis.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Routine screening of all hospital-born babies is described for the United States; it should not be assumed elsewhere.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "There is no cure, but treatment prevents intellectual disability.",
+        "src": [
+          "S2",
+          "S1"
+        ]
+      },
+      {
+        "claim": "The main treatment is a diet low in phenylalanine and protein.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "High-protein foods such as meat, dairy, nuts and tofu are avoided.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Babies need a special low-protein formula.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Older children and adults eat fruits, vegetables and low-protein breads, pasta and cereals.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Special formulas supply vitamins and minerals that the diet lacks.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Aspartame, a sweetener in many diet drinks, should be avoided.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The safe amount of phenylalanine differs from person to person, so diet is planned with a health professional.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The diet should continue for life.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "People with very mild forms may not need treatment.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Newborn screening allows treatment to start early and prevent severe problems.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Untreated classic PKU leads to permanent intellectual disability.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Babies of mothers with PKU who do not follow the diet have a high risk of intellectual disability.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "These babies may also have low birth weight, slow growth, heart defects, a small head and behaviour problems.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Women with untreated high levels have a higher risk of pregnancy loss.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Babies started on the diet soon after birth develop normally.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Lifelong attention to diet is important.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "A health professional should help set up an individual diet plan.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Can PKU be cured?",
+      "claim": "There is no cure, but treatment prevents disability.",
+      "src": [
+        "S2",
+        "S1"
+      ]
+    },
+    {
+      "question": "Is the diet lifelong?",
+      "claim": "Staying on the diet for life is important.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Why avoid aspartame?",
+      "claim": "It contains a lot of phenylalanine.",
+      "src": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "Why does PKU matter in pregnancy?",
+      "claim": "High levels in the mother can harm the baby.",
+      "src": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No page gives emergency warning signs.",
+    "No page gives India-specific information."
+  ],
+  "aliases": [
+    "PKU",
+    "phenylalanine hydroxylase deficiency",
+    "Folling disease"
+  ],
+  "stats": {
+    "claims": 41,
+    "multi_source": 33
+  }
+}

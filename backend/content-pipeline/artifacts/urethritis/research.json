@@ -1,0 +1,651 @@
+{
+ "slug": "urethritis",
+ "name": "Urethritis",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-12T06:02:52.474Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Urethritis",
+   "url": "https://www.nhs.uk/conditions/urethritis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4286,
+   "content_hash": "72a5b1f07f1cb0d8",
+   "published": "10 May 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Urethral Disorders",
+   "url": "https://medlineplus.gov/urethraldisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6010,
+   "content_hash": "9045f622bc74f703",
+   "published": "December 7, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Urethritis and Cervicitis - STI Treatment Guidelines",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "6f118304f82f811b",
+   "published": "September 21, 2022",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Urethritis",
+   "url": "https://en.wikipedia.org/wiki/Urethritis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17060,
+   "content_hash": "9bad0f2111d0f5bc",
+   "published": "23 October 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Urethritis means the urethra, the tube that carries urine out of the body, is inflamed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The urethra is long in men and runs through the penis, where it also carries semen.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In women the urethra is short and sits just above the vagina.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Urethritis is often caused by a sexually transmitted infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urethritis can usually be treated.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urethritis can have infectious or non-infectious causes.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urethritis is one of the problems that can affect the urethra, along with narrowing and a rare cancer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Inflammation makes the urethra swollen and sore.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infection can spread from the urethra to other parts of the reproductive system.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Gonococcal urethritis is caused by gonorrhoea.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Non-gonococcal urethritis is inflammation caused by something other than gonorrhoea.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Non-gonococcal urethritis is also called non-specific urethritis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Non-gonococcal urethritis is more common than the gonorrhoea type.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Chlamydia is a common cause of non-gonococcal urethritis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mycoplasma genitalium, a type of bacterium, is another important cause.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Trichomonas vaginalis, a parasite, can also cause urethritis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Herpes simplex virus and adenovirus can cause urethritis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some of these viruses and germs can be passed on through oral sex.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damage or irritation of the urethra, for example from a urinary catheter, can cause urethritis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Soaps and other irritants in the genital area can irritate the urethra.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In many cases no cause is found, even after detailed testing.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gonorrhoea often comes together with chlamydia infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having sex without a condom with someone who is infected raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Irritation from tight clothing, physical activity or spermicides can add to the risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain or burning when passing urine is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Discharge from the penis or vagina can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The tip or opening of the penis may itch or feel irritated.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people with urethritis have no symptoms at all.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person without symptoms can still pass an infection to a partner.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms from a sexually transmitted infection may take days or weeks to appear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be bleeding from the urethra.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men may have pain during sex or ejaculation.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Women may have pelvic or tummy pain, pain during sex or vaginal discharge.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The discharge may look white or cloudy.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A urine test is used to check for the infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A swab may be taken from the urethra.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "You may be asked not to urinate for a couple of hours before giving a urine sample.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Highly sensitive genetic tests, called NAATs, are used to look for chlamydia and gonorrhoea.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sample can be looked at under a microscope for signs of inflammation and germs.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men with non-gonococcal urethritis should also be tested for HIV and syphilis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may be offered tests for other sexually transmitted infections.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may examine the genital area to look for discharge.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors may use a thin camera called a cystoscope to look inside the urethra for urethral problems.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics are the usual treatment when bacteria are the cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The choice of medicine depends on the germ that is causing the inflammation.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment is often started straight away, before all test results are back.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recent sexual partners need to be told, tested and treated if needed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may take a week or two for symptoms to clear completely.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not have sex until you and your partners have been treated and symptoms have gone.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "You may be asked to come back to check that treatment has worked.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms that persist or return need a fresh check, and doctors look for evidence of inflammation before repeating antibiotics.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If symptoms continue, testing for Mycoplasma genitalium and Trichomonas may be done.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Failure to take the medicine as directed or contact with an untreated partner can bring symptoms back.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men with pain that carries on may be referred to a urologist.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After single-dose treatment, wait 7 days before having sex, and also until symptoms have gone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "US guidance advises that all sex partners of men with non-gonococcal urethritis from the previous 60 days be referred for evaluation, testing and treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Using a condom for vaginal and anal sex lowers the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Using a condom or a latex square called a dam for oral sex lowers the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not share sex toys, or wash them and use a fresh condom before someone else uses them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Getting tested even without symptoms helps avoid passing on infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having fewer sexual partners lowers the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding irritants such as vaginal deodorant sprays may help.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Complications are uncommon.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infection can spread to the tubes next to the testicles, called epididymitis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In women the infection can cause pelvic inflammatory disease, which can lead to infertility if untreated.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reactive arthritis, which affects the joints and eyes, can follow.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men can develop inflammation of the prostate.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "People with a specific infection such as chlamydia or gonorrhoea are advised to be retested about three months after treatment, because reinfection is common.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Partners should also avoid sex until treated, so the infection is not passed back.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor or sexual health clinic if you think you may have urethritis or a sexually transmitted infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Getting treatment matters so that the infection does not spread to other people.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Go back to the doctor if symptoms persist or return after treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can urethritis occur without symptoms?",
+   "claim": "Yes, some people have no symptoms but can still pass on an infection.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is urethritis always sexually transmitted?",
+   "claim": "No, irritation or injury such as from a catheter can also cause it, and sometimes no cause is found.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does my partner need treatment?",
+   "claim": "Recent partners should be checked and treated if needed.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "When can I have sex again?",
+   "claim": "Wait until you and your partners have been treated and symptoms have gone; after single-dose treatment wait at least 7 days.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Antibiotic regimens",
+   "detail": "The Wikipedia page quotes older 2015 advice on first choice and alternative medicines; the CDC 2021 guideline is newer and no longer recommends some of them.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives emergency warning signs specific to urethritis.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "non-specific urethritis",
+  "non-gonococcal urethritis",
+  "NGU"
+ ],
+ "stats": {
+  "claims": 72,
+  "multi_source": 44
+ }
+}

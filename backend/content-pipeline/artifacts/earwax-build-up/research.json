@@ -1,0 +1,500 @@
+{
+ "slug": "earwax-build-up",
+ "name": "Earwax build-up",
+ "category": "ent",
+ "researched_at": "2026-12-12T04:08:58.721Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Earwax build-up",
+   "url": "https://www.nhs.uk/conditions/earwax-build-up/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3217,
+   "content_hash": "a442bd59ce374637",
+   "published": "2024-01-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hearing loss in adults: assessment and management (NG98) - NICE",
+   "url": "https://www.nice.org.uk/guidance/ng98/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16013,
+   "content_hash": "6f16a19cc8ec904f",
+   "published": "2023-10-02",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Earwax - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Earwax",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "b54b6aefd9661a8e",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Earwax - NHS 111 Wales",
+   "url": "http://111.wales.nhs.uk/Encyclopaedia/e/article/earwax",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3790,
+   "content_hash": "907394b478044b1c",
+   "published": "2024-12-10",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Earwax normally comes out of the ear on its own.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Earwax can build up and block the ear canal.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Earwax protects the ear from dirt and germs.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Earwax is also called cerumen.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Earwax is made by glands in the outer part of the ear canal.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a mix of oily secretions, shed skin and hair.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jaw movement and the slow outward growth of skin help carry wax out of the ear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Impacted wax can stop sound passing through the ear canal.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Earwax can be wet or dry, and the type is decided by genes.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Narrow or damaged ear canals can lead to a build-up.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lots of hair in the ear canal can lead to a build-up.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin condition on the scalp or around the ear can lead to a build-up.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inflammation of the ear canal can lead to a build-up.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cotton buds and other objects push wax deeper.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Hearing aids may be linked with more wax impaction.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Impacted wax is more common in people with Down syndrome.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Hearing loss can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be earache or a blocked or full feeling.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ringing or buzzing in the ears, called tinnitus, can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people feel dizzy or have vertigo.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Itching in the ear can occur.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden hearing loss (developing over 3 days or less) in one or both ears, not explained by outer or middle ear causes as judged by a clinician, needs to be seen within 24 hours. A reader cannot judge the cause alone, so should not assume it is wax.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing loss with facial drooping or altered feeling on the same side needs immediate medical attention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults with weak immunity who have hearing loss with ear ache and discharge that has not responded to treatment within 72 hours need to be seen within 24 hours.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A health worker looks into the ear to check whether wax is blocking the view of the eardrum.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults with hearing difficulty should have blocking wax ruled out before further hearing tests.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Drops of olive or almond oil can soften wax so that it falls out.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not use almond oil if you are allergic to almonds.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise and may suggest drops that dissolve earwax.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not use ear drops if you have a hole in the eardrum.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A trained health worker can remove wax that is causing hearing loss or other symptoms.",
+    "src": [
+     "S2",
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Electronic irrigation uses water to flush wax out.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Microsuction removes wax with a small suction tool.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wax can also be removed by hand with a small instrument.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Manual syringing of the ear is not advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Softening drops are used before ear irrigation.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If irrigation fails, a specialist ear service can remove the wax.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no evidence that ear candles or ear vacuums remove earwax.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ear candles can cause burns and damage to the ear.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A badly blocked ear that is not cleared could become infected.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Putting objects into the ear can damage the ear canal or eardrum.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removal of wax can sometimes cause infection, dizziness, tinnitus or a damaged eardrum.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Earwax itself cannot and should not be prevented.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular softening drops or oil may help stop wax blocking the ears.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not put fingers or cotton buds into the ear to remove wax.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Hearing usually returns after impacted wax is removed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Earwax can block and damage hearing aids.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a nurse or doctor if symptoms have not cleared after 5 days.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a nurse or doctor if the ear is badly blocked and you cannot hear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek urgent specialist care for hearing loss that develops over 3 days or less.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ear pain or discharge that does not settle with treatment should be checked.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I use cotton buds to clean my ears?",
+   "claim": "Cotton buds push wax deeper and can damage the ear.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do ear candles work?",
+   "claim": "There is no evidence that ear candles remove wax.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is earwax bad for the ears?",
+   "claim": "Earwax is normal and protects the ear.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "use of syringing",
+   "detail": "S3 describes syringing with warm water as common; S2 advises against manual syringing and supports electronic irrigation.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information.",
+  "No page gives specific guidance for children."
+ ],
+ "aliases": [
+  "cerumen impaction",
+  "impacted earwax"
+ ],
+ "stats": {
+  "claims": 50,
+  "multi_source": 30
+ }
+}

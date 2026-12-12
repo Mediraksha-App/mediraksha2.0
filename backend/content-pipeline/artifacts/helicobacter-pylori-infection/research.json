@@ -1,0 +1,645 @@
+{
+  "slug": "helicobacter-pylori-infection",
+  "name": "Helicobacter pylori infection",
+  "category": "digestive",
+  "researched_at": "2026-12-12T05:35:58.030Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Helicobacter pylori Infections - MedlinePlus",
+      "url": "https://medlineplus.gov/helicobacterpyloriinfections.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": "2025-08-23T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 5588,
+      "content_hash": "b8c1dd9b8bc58000",
+      "published": "2025-08-24",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Helicobacter pylori (H. pylori) and Cancer - National Cancer Institute",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/h-pylori-fact-sheet",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": "2023-04-11T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 26098,
+      "content_hash": "d909bd5453c73627",
+      "published": "2023-04-12",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Helicobacter pylori (Chelsea and Westminster Hospital NHS Foundation Trust)",
+      "url": "https://www.chelwest.nhs.uk/your-visit/patient-leaflets/helicobacter-pylori",
+      "org": "NHS (UK National Health Service)",
+      "host": "chelwest.nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 19848,
+      "content_hash": "df7e9975a0eb105d",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Symptoms and Causes of Peptic Ulcers (NIDDK)",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes",
+      "org": "NIDDK (National Institutes of Health)",
+      "host": "niddk.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 6669,
+      "content_hash": "fa54b6f97dfb02de",
+      "published": "September 2022",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Helicobacter pylori (H. pylori) is a bacterium that can infect the stomach.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It is the main cause of peptic ulcers, which are sores in the stomach or first part of the small intestine.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Long-term infection can cause gastritis, which is inflammation of the stomach lining.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Long-term infection raises the risk of stomach cancer.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "H. pylori infection is very common around the world.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It is especially common in low- and middle-income countries.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Most people with H. pylori never have problems from it.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "The bacterium is spiral-shaped and lives in the mucus layer lining the stomach.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "It can reduce the acid right around itself, which helps it survive.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "It can damage the stomach's protective lining and cause inflammation.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "The body's immune system often cannot clear the infection on its own.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Long-standing inflammation can thin the stomach lining (atrophic gastritis).",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Spread is thought to be from person to person through saliva, vomit or stool.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Unclean food and water may also spread it.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Most people pick up the infection in childhood.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Exactly how it spreads is not fully understood.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Anti-inflammatory painkillers (NSAIDs), such as aspirin and ibuprofen, are another common cause of peptic ulcers.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Food or water contaminated with vomit, stool or saliva from an infected person may spread the bacteria.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Childhood poverty, crowded homes and poor sanitation make infection more likely.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "In infected people, smoking is linked with a higher risk of stomach cancer.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Eating a lot of salt and processed meat is linked with a higher risk of stomach cancer.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Some strains carry a toxin (CagA) that is linked with a greater cancer risk.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Taking NSAIDs while infected with H. pylori raises the chance of an ulcer.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Most infected people have no symptoms.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A peptic ulcer can cause a dull or burning pain in the stomach, often when it is empty.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Ulcer pain can come and go over days or weeks.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Bloating can occur.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Nausea can occur.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Indigestion that does not get better with usual medicines can occur.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Weight loss that is not planned can occur.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Ulcer pain or discomfort is usually in the upper tummy, between the belly button and the breastbone.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Feeling full very soon or uncomfortably full after meals can occur.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Belching and vomiting can occur.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people's ulcer pain eases for a while after eating, while for others eating makes it worse.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Many people with ulcers have no symptoms until a complication develops.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Vomiting blood is a serious symptom that needs medical attention.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Black, sticky stool is a serious symptom that needs medical attention.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Black or tarry stool, or red or maroon blood in the stool, needs a doctor right away.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Red blood in vomit, or vomit that looks like coffee grounds, needs a doctor right away.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sudden, sharp or severe tummy pain that does not go away needs a doctor right away.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Feeling dizzy or fainting, a rapid pulse or other signs of shock need a doctor right away.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A change or worsening in peptic ulcer symptoms needs a doctor right away.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "People with symptoms of a peptic ulcer are usually checked for H. pylori.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Tests include a breath test, a stool test and a blood test.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sometimes an endoscopy (a camera passed through the mouth) with a tissue sample is needed.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "For the urea breath test you drink a liquid and then breathe into a sample container.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A blood test cannot tell a current infection from a past one.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Testing people who have no symptoms or special risk is generally not advised.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Testing is advised for people with a current or past ulcer.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Testing is also advised after surgery for early stomach cancer or for low-grade gastric MALT lymphoma.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Treatment usually combines antibiotics with an acid-reducing medicine.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Two different antibiotics are commonly used together with a medicine such as a proton pump inhibitor.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Take all the medicines exactly as prescribed and finish the whole course.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "When taken correctly, treatment clears the infection in most people.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Side effects can include nausea, indigestion, diarrhoea and headache.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A test after treatment may be used to check that the infection has gone.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Treatment with antibiotics can shrink gastric MALT lymphoma tumours.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Unnecessary treatment can add to antibiotic resistance.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "There is no vaccine against H. pylori.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Washing hands after using the toilet and before eating may help prevent it.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Eating properly prepared food and drinking clean water may help prevent it.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Curing the infection lowers the later risk of stomach cancer.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Peptic ulcers of the stomach or duodenum can develop.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Gastritis can develop.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Stomach (gastric) adenocarcinoma can develop after long infection.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A rare cancer called gastric MALT lymphoma is linked to H. pylori.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Infection has been linked with a lower risk of one type of oesophagus cancer (adenocarcinoma).",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "You need to be tested again after treatment to make sure the infection has gone (US guidance).",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A UK leaflet says more tests are usually not needed if symptoms go away after treatment.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "If symptoms come back, a doctor may test again.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "After an ulcer, a repeat test is usually done some weeks after treatment, and sometimes another endoscopy.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A UK leaflet says reinfection after successful treatment is very unlikely; this may not apply where infection is common, so the article does not state it.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if you have symptoms of a peptic ulcer so you can be checked.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Seek medical attention for vomiting blood or black sticky stool.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "See a doctor again if symptoms return after treatment.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "types": [],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Does everyone with H. pylori need treatment?",
+      "claim": "No. Most people have no problems, and testing and treatment are mainly for those with symptoms or specific conditions.",
+      "src": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Does it cause cancer?",
+      "claim": "Long-term infection raises the risk of stomach cancer.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "Is there a vaccine?",
+      "claim": "No vaccine exists.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "How is it tested?",
+      "claim": "Breath, stool or blood tests, sometimes endoscopy.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "How common the infection is",
+      "detail": "Estimates differ by country and source (United States 30 to 40%, UK around 40%, about two thirds of the world).",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "topic": "Repeat test after treatment",
+      "detail": "MedlinePlus says a repeat test is needed to confirm the infection is gone; a UK hospital leaflet says it is usually not needed if symptoms go away, unless there was an ulcer.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "gaps": [
+    "No India-specific information"
+  ],
+  "aliases": [
+    "H. pylori"
+  ],
+  "stats": {
+    "claims": 74,
+    "multi_source": 29
+  }
+}

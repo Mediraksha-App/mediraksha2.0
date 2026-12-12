@@ -1,0 +1,681 @@
+{
+ "slug": "primary-biliary-cholangitis",
+ "name": "Primary Biliary Cholangitis",
+ "category": "digestive",
+ "researched_at": "2026-12-12T05:47:47.869Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Primary biliary cholangitis (primary biliary cirrhosis)",
+   "url": "https://www.nhs.uk/conditions/primary-biliary-cholangitis-pbc/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13574,
+   "content_hash": "8473b375dc972d9e",
+   "published": "2024-02-02",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Primary Biliary Cholangitis - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6667,
+   "content_hash": "84cab7fae61ab528",
+   "published": "2021-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Symptoms and Causes of Primary Biliary Cholangitis - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis/symptoms-causes",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4807,
+   "content_hash": "26370787073e507a",
+   "published": "2021-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Treatment of Primary Biliary Cholangitis - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis/treatment",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6877,
+   "content_hash": "cc09124711985960",
+   "published": "2021-03",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Primary biliary cholangitis is a long-term liver disease that can slowly get worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without treatment it may in time lead to liver failure, which can be fatal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "How fast it progresses differs between people and can take decades.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people with PBC also have another condition such as an underactive thyroid.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The small bile ducts in the liver become damaged.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bile then builds up and harms the liver.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The immune system attacks the bile ducts by mistake.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bile is made in the liver and helps digest fat, absorb some vitamins and remove waste.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ongoing damage may cause scarring called cirrhosis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Genes and triggers in the environment may both play a part.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Possible triggers include infections, cigarette smoking and contact with certain chemicals.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people have no symptoms, especially at first.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people are found through a routine blood test done for another reason.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About 60 in 100 people are diagnosed before symptoms begin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness is a very common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itchy skin is a very common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itching may be all over or in one place, and can be worse at night, with warmth, with contact with fabric or in pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aching joints or bones can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain or discomfort may be felt in the upper right of the tummy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dry eyes and a dry mouth can occur, which may be linked to Sjogren's syndrome.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people feel very sleepy in the daytime.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "How bad symptoms are does not always match how damaged the liver is.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Later disease can cause jaundice, a yellow colour of the skin or eyes, which may be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling from fluid, called oedema, can occur in the legs, ankles and feet.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluid can collect in the tummy, called ascites.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Small fatty bumps may appear on the skin, often around the eyes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin may darken.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weight loss can occur in advanced disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dark urine, pale stools, easy bleeding or bruising and memory or concentration problems can occur in advanced disease.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Doctors use your medical and family history, an examination and tests.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests are central and can usually confirm the diagnosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An imaging scan such as ultrasound may be used to check the liver and bile ducts.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A liver biopsy, a small tissue sample, is sometimes done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The aim of treatment is to slow liver damage and ease symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ursodeoxycholic acid, also called ursodiol, is the main medicine.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ursodiol can slow liver damage, especially when started early, but does not cure the disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ursodiol does not improve tiredness, and it is usually taken for life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular blood tests check the liver, and the response is judged after about a year.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Side effects of ursodiol can include diarrhoea, feeling sick and vomiting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Obeticholic acid may be an option when ursodiol does not work well enough.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with cirrhosis should not use obeticholic acid because it can make the disease worse.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Obeticholic acid may improve blood tests but has not been shown to change the course of the disease or prevent cirrhosis, and it may worsen symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Obeticholic acid can cause itching and needs assessment by a specialist team.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Elafibranor or seladelpar may be offered with ursodiol, or when ursodiol cannot be taken.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Elafibranor can cause constipation, diarrhoea, headache and sickness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seladelpar can cause tummy pain, headache and sickness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines can help relieve itching.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Colestyramine is widely used for itch and must be taken at a separate time from ursodiol and other medicines.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Constipation is a common side effect of colestyramine, and long-term use may lower absorption of some vitamins.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If itching does not improve, a specialist may use other medicines such as rifampicin or naltrexone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Moisturisers may reduce itching.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no medicine that specifically treats the tiredness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors may look for other causes of tiredness such as low iron, sleep apnoea or depression.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Artificial tears and saliva substitutes can help dry eyes and mouth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Statins and lifestyle changes may be used for high cholesterol.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone thinning may be treated with bone medicines, calcium and vitamin D.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low vitamins A, D, E and K may be treated with supplements.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A liver transplant may be needed if the liver is severely damaged or failing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Planning for a transplant often starts early because waiting times can be long.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A transplant ends the itching but tiredness may remain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Immune-suppressing medicines are needed for life after a transplant, and rejection can be life threatening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The disease can come back in the new liver.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people live more than 10 years after a liver transplant.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "No page describes preventing the disease, but healthy habits can help stop liver damage getting worse.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Osteoporosis, meaning weak and brittle bones, can develop.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Portal hypertension, raised pressure in the blood vessels of the tummy, can develop.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low levels of vitamins A, D, E and K can develop.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is a risk of liver cancer, and scans and blood tests may be used to check for it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cirrhosis can lead to liver failure.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "High blood cholesterol can occur.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Stop smoking.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid alcohol or drink very little as advised, and stop completely if you have cirrhosis.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eat a balanced, healthy diet.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Try to reach and keep a healthy body weight.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Check with a doctor or pharmacist before taking other medicines or supplements, including herbal ones.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines may need to be avoided, for example anti-inflammatory painkillers such as aspirin and ibuprofen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell every health professional treating you that you have PBC.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Take medicines as directed and go to regular check-ups.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exercise when you can, and pace yourself to manage tiredness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Good sleep habits, such as avoiding caffeine, nicotine and alcohol late at night, may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Visit a dentist regularly because a dry mouth raises the risk of tooth decay.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with dry eyes and mouth from Sjogren's syndrome should have regular eye and dental checks.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if itching does not improve with colestyramine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk with a doctor before starting any new medicine or supplement.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is there a cure?",
+   "claim": "No medicine cures it, but treatment can slow liver damage.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will I need a transplant?",
+   "claim": "Only if the liver is severely damaged or failing.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I drink alcohol?",
+   "claim": "Avoid or limit it, and stop fully with cirrhosis.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page lists emergency warning signs.",
+  "No page mentions India.",
+  "No page gives proven ways to prevent the disease."
+ ],
+ "aliases": [
+  "PBC",
+  "Primary biliary cirrhosis"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 35
+ }
+}

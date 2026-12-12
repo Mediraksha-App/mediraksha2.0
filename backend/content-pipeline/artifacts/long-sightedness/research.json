@@ -1,0 +1,528 @@
+{
+ "slug": "long-sightedness",
+ "name": "Long-sightedness",
+ "category": "eye",
+ "researched_at": "2026-12-12T05:30:35.572Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Long-sightedness",
+   "url": "https://www.nhs.uk/conditions/long-sightedness/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4391,
+   "content_hash": "3ea1251a13441ebb",
+   "published": "2023-02-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Refractive Errors",
+   "url": "https://medlineplus.gov/refractiveerrors.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9739,
+   "content_hash": "a3e0ef1a2205fca0",
+   "published": "2025-12-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Farsightedness (hyperopia)",
+   "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/farsightedness-hyperopia",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nei.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4657,
+   "content_hash": "13375914e2699471",
+   "published": "2024-12-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Farsightedness",
+   "url": "https://medlineplus.gov/genetics/condition/farsightedness/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8577,
+   "content_hash": "9e79c99bef362b64",
+   "published": "2018-09-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Long-sightedness means nearby things look blurry or are hard to see.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Distant objects are usually easier to see than close ones.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a common vision problem.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other names for it are hyperopia, hypermetropia and farsightedness.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Glasses or contact lenses can usually correct it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Refractive errors are the most common type of vision problem.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is much less common than short sight or age-related near vision loss.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The cornea at the front of the eye and the lens bend light so it focuses on the retina at the back.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In long-sightedness, light focuses behind the retina instead of on it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The eyeball may be too short from front to back.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The cornea or the lens may have an unusual shape.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "One eye may be more long-sighted than the other.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Presbyopia is near vision difficulty that comes with age because the lens gets less flexible.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Presbyopia works differently and is considered a separate condition from hyperopia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Presbyopia often begins around age 45 and nearly everyone develops it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A severe degree is called high hyperopia.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It often runs in families.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people who have it are born with it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many gene changes, each with a small effect, probably influence it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Environmental factors may play a part, but they have not been well studied.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rarely it is caused by other conditions such as diabetes or eye cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can be a feature of some genetic syndromes, such as Down syndrome and fragile X syndrome.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having relatives with long sight or glasses raises the chance of having it.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Age-related stiffening of the lens makes near vision worse, often after 40.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most babies are born slightly long-sighted and this usually goes away as the eyes grow.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Nearby things such as words in books or on screens look fuzzy.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Things may look clearer when held farther away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The eyes may feel tired or strained, especially after close work.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headaches can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be difficulty reading or using a computer.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may squint to see clearly.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Watery eyes and frequent blinking can happen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems with hand and eye coordination can happen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mild cases and some children may have no noticeable symptoms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can appear or start causing trouble at older ages, even if present from birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "An eye test or full eye exam can diagnose it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may be asked to read letters while different lenses are tried.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eye drops may be used to widen the pupils and check the health of the eye.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A light may be shone into the eye to check the back of the eye.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The exam is simple and painless.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vision is checked at different distances, with and without lenses.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ophthalmologists are medical eye doctors, optometrists test eyes and prescribe, and opticians fit glasses.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Glasses or contact lenses are the usual treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact lenses are usually only suitable for adults and may not suit everyone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery, including laser eye surgery, is an option for some people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laser surgery reshapes the cornea so light focuses correctly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lens surgery replaces the natural lens with a plastic implant.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These operations are done while awake with local anaesthetic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery for long sight is used in adults.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Long-sightedness cannot be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular eye exams help find vision changes that may not be noticed.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated long-sightedness can cause other vision or eye problems.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with severe long-sightedness have a higher risk of lazy eye.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with severe long-sightedness have a higher risk of squint, where the eyes look in different directions.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "If you have symptoms while wearing glasses or lenses, you may need a new prescription.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tell your eye specialist if your vision changes or your lenses cause problems.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Have an eye test if you or your child have signs of long-sightedness.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is long-sightedness the same as age-related reading difficulty?",
+   "claim": "No, presbyopia comes from a stiffening lens with age and is a separate condition.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be prevented?",
+   "claim": "No.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Do children need checking?",
+   "claim": "Yes, severe long sight in children can lead to lazy eye or squint.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can surgery correct it?",
+   "claim": "Laser or lens surgery may be options for some adults.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No emergency warning signs are given in the pages."
+ ],
+ "aliases": [
+  "hyperopia",
+  "hypermetropia",
+  "farsightedness"
+ ],
+ "stats": {
+  "claims": 57,
+  "multi_source": 31
+ }
+}

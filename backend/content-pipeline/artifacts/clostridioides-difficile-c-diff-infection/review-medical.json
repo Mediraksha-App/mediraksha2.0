@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "The sentence that doctors weigh age, frailty and other illnesses when planning care is on the NICE source page but not in the listed notes.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The sentence that review in hospital may happen every day is on the NICE source page but not in the listed notes.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Very bad pain, extreme illness and severe dehydration are listed as emergency reasons; the notes link these to surgery, sepsis and referral without naming an emergency number.",
+   "fix": "A clinician should confirm the level of urgency."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Matches the notes apart from two small details, and keeps all source urgent-advice triggers and thresholds. Screened by the same model that wrote the article.",
+ "reviewed_at": "2026-12-12T05:35:10.650Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

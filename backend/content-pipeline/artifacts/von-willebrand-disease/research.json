@@ -1,0 +1,777 @@
+{
+ "slug": "von-willebrand-disease",
+ "name": "Von Willebrand disease",
+ "category": "blood",
+ "researched_at": "2026-12-12T05:29:01.102Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Von Willebrand disease - NHS",
+   "url": "https://www.nhs.uk/conditions/von-willebrand-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6828,
+   "content_hash": "2aa185d3d4d3aaa1",
+   "published": "2024-04-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Von Willebrand Disease - CDC",
+   "url": "https://www.cdc.gov/von-willebrand/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11598,
+   "content_hash": "8c6d4ad6bc504284",
+   "published": "2024-05-15",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Von Willebrand disease (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/von-willebrand-disease/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10871,
+   "content_hash": "ec3c3c47b2943622",
+   "published": "2023-08-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Diagnosis of von Willebrand disease (CDC)",
+   "url": "https://www.cdc.gov/von-willebrand/diagnosis/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5938,
+   "content_hash": "cdb6fbe2bb185f5e",
+   "published": "2024-05-15",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Von Willebrand disease is a condition in which blood does not clot properly, so bleeding happens more easily.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often described as the most common inherited or genetic bleeding disorder.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It affects up to 1 in 100 people in the United States.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Estimates range from 1 in 100 to 1 in 10,000 people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It may be underdiagnosed because people with mild signs may not seek care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no cure, but most people have mild symptoms that can be managed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A protein called von willebrand factor is needed for blood to clot.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with the condition have too little of this protein, or it does not work properly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The protein helps small blood cells called platelets stick together to form a clot.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The protein also stops another clotting protein from breaking down.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without it, clots form slowly or badly and bleeding takes longer to stop.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are three main types, called type 1, type 2 and type 3.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Type 1 is the most common and usually mild.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In type 1 the level of the protein is lower than normal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In type 2 the body makes a normal amount of the protein, but it does not work properly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Type 2 has four subtypes, called 2A, 2B, 2M and 2N.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Type 3 is the rarest and usually the most severe form.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In type 3 there is very little or none of the protein.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rare acquired form develops later in life, linked to other illnesses, and is not inherited.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It is nearly always inherited through genes from the parents.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changes in the VWF gene cause the inherited form.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely a new gene change causes it in someone with no family history.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely it is caused by another medical condition or by certain medicines.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In the acquired form the immune system may destroy the protein.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A parent with the condition can pass it on; with type 1 or 2 there is often a 1 in 2 chance for each child.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Type 3 usually happens when a child gets an altered gene from both parents.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Either the mother or the father can pass it on.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It affects men and women equally.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Women are more likely to notice symptoms because of periods and childbirth.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Easy bruising is a common sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Frequent or long-lasting nosebleeds are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding gums can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bleeding may last longer than usual after an injury or cut.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy or long periods are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be more bleeding than usual after surgery, dental work or childbirth.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mild forms may only show up after an injury or operation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe cases can have blood in the poo or urine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe cases can bleed into joints, causing pain and swelling.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "In severe cases heavy bleeding can happen after minor injury or with no injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nosebleeds may happen without any injury, five or more times a year, or last more than 10 minutes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bruises may be large, raised, happen with little or no injury, and occur one to four times a month.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Periods may soak a pad or tampon every 1 to 2 hours on the heaviest days.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Periods lasting more than 7 days or passing large clots can be a sign.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding from a cut may last more than 5 minutes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding after surgery may stop and then start again hours or days later.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heavy periods may cause anaemia, which means too few red blood cells.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding symptoms can change over time.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A nosebleed that lasts longer than 10 to 15 minutes, or seems very heavy, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An injury or cut where bleeding cannot be stopped needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood in the urine needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Black or dark red poo needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rarely, bleeding can be serious enough to damage joints or organs or to threaten life.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "It can be hard to diagnose because symptoms are often mild.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The doctor asks about your own and your family's history of bleeding.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The doctor may check for bruising and other signs of bleeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests are used to diagnose it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Several blood tests, sometimes repeated over days or weeks, may be needed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Screening tests are often normal, so more specific tests are needed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Specific tests measure the amount of the protein, how well it works and its structure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Factor VIII activity and platelet function may also be measured.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress, pregnancy and infections can change test results.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The doctor asks about medicines that could cause or worsen bleeding.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blood specialist, called a haematologist, may be involved.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests show which type you have, which guides treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type and how severe it is.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Minor bleeds may not need treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with mild type 1 or 2 may only need treatment for serious bleeding or before surgery or dental work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with type 3 or severe symptoms may need regular treatment to prevent bleeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Desmopressin releases more of the protein and can be given by injection or nasal spray.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A trial or check of response is needed because desmopressin does not work for everyone.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Factor replacement therapy puts the missing protein into a vein, mainly for more severe cases.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines that stop clots breaking down, such as tranexamic acid, may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormonal contraceptives can make periods lighter.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hormonal coil inside the womb is another option for heavy periods.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not take anti-inflammatory painkillers such as ibuprofen, or aspirin, unless your doctor says so.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check with a pharmacist or doctor before taking herbal remedies or supplements.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid sports likely to cause injury, especially if symptoms are severe.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular dental checks and brushing at least twice a day reduce the need for dental treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Anaemia can result from blood loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding can damage joints or internal organs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding in the stomach, gut, kidneys or bladder can occur.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Eat iron-rich foods such as green leafy vegetables, meat and pulses.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep a first aid kit for minor injuries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Consider carrying medical ID.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell anyone giving you medical or dental care that you have the condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get specialist advice before surgery, procedures or dental treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you are pregnant or trying to be, you need monitoring through pregnancy and birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You can treat minor cuts and nosebleeds with first aid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Close family members may also need testing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you bruise often or have large bruises.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have regular nosebleeds.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if heavy periods have gone on for several months or affect your life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have had blood in your poo for 3 weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if a close relative has been diagnosed with it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it inherited?",
+   "claim": "It is nearly always passed on through genes from parents.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "There is no cure, but most people manage mild symptoms.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Does it affect only women?",
+   "claim": "No, it affects men and women equally.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Which painkillers should be avoided?",
+   "claim": "Anti-inflammatory painkillers such as ibuprofen and aspirin can increase bleeding.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Which type is most severe?",
+   "claim": "Type 3 is the rarest and most severe.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Share of type 1",
+   "detail": "One page says about 85 percent of treated people have type 1; another says 75 percent of affected people.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Share of type 3",
+   "detail": "One page says 3 percent; another says about 5 percent.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "VWD",
+  "von Willebrand disorder"
+ ],
+ "stats": {
+  "claims": 94,
+  "multi_source": 37
+ }
+}

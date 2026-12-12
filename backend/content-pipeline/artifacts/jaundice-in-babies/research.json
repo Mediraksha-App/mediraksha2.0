@@ -1,0 +1,503 @@
+{
+ "slug": "jaundice-in-babies",
+ "name": "Jaundice in babies",
+ "category": "blood",
+ "researched_at": "2026-12-12T03:59:08.169Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Jaundice in babies",
+   "url": "https://www.nhs.uk/conditions/jaundice-in-babies/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4786,
+   "content_hash": "65da2122df6c6f8c",
+   "published": "2026-03-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "NICE guideline CG98: Jaundice in newborn babies under 28 days",
+   "url": "https://www.nice.org.uk/guidance/cg98/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18267,
+   "content_hash": "65bb82bc36da7f3b",
+   "published": "2023-10-31",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "CDC: Jaundice and breastfeeding",
+   "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7772,
+   "content_hash": "c0f9fd0e8c5c5774",
+   "published": "2025-12-08",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "MedlinePlus: Jaundice",
+   "url": "https://medlineplus.gov/jaundice.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5440,
+   "content_hash": "d2fc166c9309a652",
+   "published": "2025-06-25",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Jaundice in newborns turns the skin and the whites of the eyes yellow.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is common in young babies.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In most babies it is harmless and goes away.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It happens when bilirubin, a yellow substance, builds up in the body.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bilirubin comes from the normal breakdown of red blood cells.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A newborn's liver is still immature and clears bilirubin slowly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Newborns make more bilirubin than adults because their red blood cells live for a shorter time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A delay in passing the first stool can let more bilirubin be taken back up from the gut.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Most newborn jaundice is called physiological jaundice and is considered harmless.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Suboptimal intake jaundice can occur in the first week while breastfeeding is being established and the baby gets too little milk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breast milk jaundice usually appears in the second week or later and can last several weeks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jaundice that starts in the first 24 hours of life needs urgent attention.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Infections can cause jaundice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A mismatch between the blood types of mother and baby can cause it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Inherited conditions such as Gilbert syndrome can cause jaundice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Liver problems can cause jaundice.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood diseases and blocked bile ducts are other causes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies born early are more likely to have significant jaundice.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A brother or sister who needed light treatment for jaundice raises the chance.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exclusive breastfeeding with low milk intake is linked to higher bilirubin levels.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Visible jaundice in the first 24 hours makes significant jaundice more likely.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Yellow skin and eyes are the main sign.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Yellowing usually starts on the face and head and may spread to the rest of the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The yellow colour can be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bright or natural light and gently pressing on the skin make the yellow easier to see.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dark urine or pale, chalky stools can be a warning sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The colour is usually most noticeable around 3 days of age and often clears in about 2 weeks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Jaundice in a baby less than 24 hours old needs urgent medical assessment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A jaundiced baby who is very sleepy, hard to wake or not feeding needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A floppy or stiff body, or jerking or twitching movements, are emergency signs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fever or an unusually low temperature, breathing difficulty or no wet nappies are emergency signs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Health workers check newborns for jaundice in the first days of life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bilirubin is measured with a blood test or a device held against the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Looking at the skin alone cannot show how high the bilirubin level is.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In the first 24 hours a blood test is used and the level is checked again regularly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Further blood and urine tests can look for infection or other causes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan of the liver may be done if a liver problem is suspected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Jaundice lasting more than 14 days in a full-term baby, or 21 days in an early baby, needs extra checks.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most babies get better without treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Frequent feeding helps, and a sleepy baby may need to be woken for feeds.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Phototherapy, which uses a special light on the skin, is the usual treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breastfeeding can usually continue.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The baby's eyes are protected during phototherapy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rare severe case may need an exchange blood transfusion.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicine given into a vein may be used in some blood group related cases.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sunlight should not be used to treat jaundice.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Herbal, traditional or homeopathic remedies should not be used to treat high bilirubin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mothers need feeding support when a baby is jaundiced.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extra feeds of expressed breast milk, donor milk or formula may be advised in some cases.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Good feeding support and frequent feeds help lower the chance of high bilirubin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Very high bilirubin raises the risk of kernicterus, a form of brain damage.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Bilirubin is checked again after light treatment because it can rise again.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Parents should keep looking for jaundice, especially in the first 3 days.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if a baby older than 24 hours seems to have jaundice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek prompt advice if jaundice is not improving, is getting worse or lasts beyond two weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tell a doctor promptly about dark urine or pale stools.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "src": [
+    "S1",
+    "S2"
+   ],
+   "question": "Can I put my baby in sunlight to treat jaundice?",
+   "claim": "No; sunlight should not be used as treatment."
+  },
+  {
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "question": "Should I stop breastfeeding?",
+   "claim": "Usually no; frequent breastfeeding can continue."
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "newborn jaundice",
+  "neonatal jaundice"
+ ],
+ "stats": {
+  "claims": 56,
+  "multi_source": 31
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Treatment aims to manage symptoms and protect nerve function': the pages support managing symptoms; protecting nerve function is not stated as a treatment aim.",
+   "fix": "Say 'Treatment aims to manage symptoms.'"
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The list of people for whom radiation may be chosen leaves out those whose tumour affects their only hearing ear (S4).",
+   "fix": "Add 'or the only ear that still hears'."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'thought to affect about 1 in 33,000 people': the source gives this as an estimated incidence, not the share of people living with it.",
+   "fix": "Say it is estimated to occur in about 1 in 33,000 people worldwide."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'You cannot tell these causes apart yourself' is unclear, because only one cause has just been named.",
+   "fix": "Say 'Only tests can show the cause.'"
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The sources differ on medicines for these tumours; the article states the difference and advises asking a specialist."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the source pages, keeps the NHS emergency and urgent signs without narrowing them, and has only minor wording points.",
+ "reviewed_at": "2026-12-12T06:45:15.374Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 2
+}

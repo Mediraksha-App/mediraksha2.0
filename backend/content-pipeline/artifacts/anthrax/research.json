@@ -1,0 +1,934 @@
+{
+ "slug": "anthrax",
+ "name": "Anthrax",
+ "category": "infectious",
+ "researched_at": "2026-12-12T06:12:00.834Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "About Anthrax - CDC",
+   "url": "https://www.cdc.gov/anthrax/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-02-03T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 8468,
+   "content_hash": "4409f31dd5a33852",
+   "published": "2026-02-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Anthrax - MedlinePlus",
+   "url": "https://medlineplus.gov/anthrax.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2023-03-20T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4507,
+   "content_hash": "6624c1a1509316f6",
+   "published": "2023-03-21",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Anthrax: questions and answers - WHO Europe",
+   "url": "https://www.who.int/europe/news-room/questions-and-answers/item/anthrax",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8704,
+   "content_hash": "0aa29525fc48340a",
+   "published": "2016-11-18",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Media Alert: April 2016 - Integrated Disease Surveillance Programme (India)",
+   "url": "https://idsp.mohfw.gov.in/index1.php?lang=1&level=2&sublinkid=5891&lid=3716",
+   "org": "Ministry of Health and Family Welfare, India (MoHFW)",
+   "host": "idsp.mohfw.gov.in",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5444,
+   "content_hash": "903a258a30cf07ae",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S5",
+   "title": "Preventing Anthrax",
+   "url": "https://www.cdc.gov/anthrax/prevention/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-02-03T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7454,
+   "content_hash": "70a26ad3150e73c6",
+   "published": "2026-02-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S6",
+   "title": "Clinical Overview of Anthrax",
+   "url": "https://www.cdc.gov/anthrax/hcp/clinical-overview/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-02-04T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 13432,
+   "content_hash": "f08bce312308eaf5",
+   "published": "2026-02-05",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Anthrax is a serious disease usually caused by the bacterium Bacillus anthracis.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The germ lives naturally in soil.",
+    "src": [
+     "S1",
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The germ is found around the world and often affects farm and wild animals.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Anthrax is rare in the United States.",
+    "src": [
+     "S2",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "In the United States occasional outbreaks still happen in wild and farm grazing animals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can cause severe illness in people and animals.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Anthrax does not spread from one person to another like a cold or flu.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Cattle, sheep and goats get anthrax more often than people do.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can be deadly if action is not taken quickly after exposure.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Anthrax passes from animals to people and mainly affects grazing animals such as cattle, sheep and goats.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is present in most parts of the world, though outbreaks are more frequent in some places than others.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cutaneous anthrax carries a small risk of spreading directly from the sores on another person; inhaled anthrax does not spread between people.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Illness usually starts after contact with anthrax spores.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Without proper treatment, every form can spread through the body and cause death.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Activated spores release anthrax toxins into the body.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Inhaled spores first cause infection in the lymph nodes of the chest and then spread.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Spores usually activate within 1 to 7 days but some can stay dormant for 60 days or more.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Spores can stay in soil for a long time and come back to the surface when flooding, heavy rain or landslides disturb it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Grazing animals then swallow the spores.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Cutaneous anthrax affects the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Inhalation anthrax comes from breathing in spores and affects the lungs.",
+    "src": [
+     "S1",
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Gastrointestinal anthrax affects the digestive system.",
+    "src": [
+     "S1",
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Injection anthrax causes infection deep under the skin or in muscle where a contaminated drug was injected.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Injection anthrax has been seen in heroin users in northern Europe.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Welder's anthrax is a rare, serious pneumonia seen in welders and metalworkers, caused by related bacteria.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The skin form is the most common and the least deadly.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The inhaled form is the deadliest.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The inhaled form is the rarest as well as the most severe.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "People usually catch it from infected animals or contaminated animal products.",
+    "src": [
+     "S1",
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Wool, hides, hair and meat from infected animals can carry the germ.",
+    "src": [
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Spores can enter a cut or scrape in the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Spores can be breathed in.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Eating contaminated food, such as meat from an infected animal, can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Drinking contaminated water can cause it.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Laboratory exposure can cause infection.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Spores have been used on purpose in bioterrorism attacks.",
+    "src": [
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Animals can become infected by eating, drinking or breathing spores from soil, plants or water.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "People can be infected by handling or helping to slaughter a sick animal.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Meat, blood, wool, hides and bones from infected animals can pass on the infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Certain jobs, hobbies and activities raise the chance of exposure.",
+    "src": [
+     "S1",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Workers in wool mills, slaughterhouses and tanneries may breathe in spores.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "People who work with animals or animal products are at higher risk.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Laboratory workers who handle anthrax are at higher risk.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Eating raw or undercooked meat from an infected animal can cause the digestive form.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms depend on how the germ entered the body.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Symptoms can appear from 1 day to more than 2 months after exposure.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The skin form causes itchy small blisters or bumps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A painless sore with a black centre is the typical sign of the skin form.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Skin sores usually appear on the head, face, neck, forearms or hands.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "A lot of swelling can develop around the sore.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fever and chills can occur.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Heavy sweating can occur.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The inhaled form can cause chest pain, cough or shortness of breath.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Confusion or other changes in mental state can occur.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Nausea, vomiting or stomach pain can occur.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Severe tiredness and body aches can occur.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Sore throat and pain or trouble swallowing can occur in the digestive form.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Swelling of the neck or neck glands can occur.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Diarrhoea, sometimes bloody, can occur.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Vomiting blood can occur in the digestive form.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The digestive form can cause hoarseness, red face, red eyes, stomach swelling and fainting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dizziness can occur in the inhaled form.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The first signs of the inhaled form resemble a common cold and can quickly become severe breathing trouble and shock.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The gut form can start like food poisoning and then cause severe belly pain, vomiting blood and severe diarrhoea.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Anyone who thinks they have been exposed to anthrax should see a health care provider immediately.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A welder or metalworker with fever and chills plus sudden cough, chest pain, trouble breathing or coughing up blood needs care immediately.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inhaled anthrax can cause severe breathing distress and shock.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Severe cases with symptoms need hospital care.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Anthrax is confirmed by testing for the germ in blood, a swab of a skin sore, spinal fluid or breathing secretions.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A toxin called lethal factor can be measured in the blood.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Samples should be taken before antibiotics begin if this does not delay treatment.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Chest X-ray or CT scan can help when inhaled or welder's anthrax is suspected.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics kill the bacteria and are the main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Antibiotics often cure anthrax when it is found early.",
+    "src": [
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Common antibiotics for prevention and treatment are ciprofloxacin and doxycycline.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Once toxins are released, antitoxin is given together with antibiotics.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Seriously ill people may need fluid drained from around the lungs and a breathing machine.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Many people do not learn they have anthrax until it is too late to treat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "With prompt antibiotics almost all people with the skin form survive.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Without treatment up to 20 percent of people with the skin form die.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Untreated inhaled anthrax is almost always fatal, and about 55 percent survive with aggressive treatment.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "More than half of untreated people with the digestive form die, while 60 percent survive with proper treatment.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Every person with anthrax needs to be treated in hospital.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nobody should take antibiotics or other drugs for anthrax without first getting medical advice.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A vaccine can protect people at high risk, including some military staff.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some people at higher risk are advised to be vaccinated before any exposure.",
+    "src": [
+     "S1",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Those advised include certain laboratory workers, some military members and people who handle animals or animal products.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "After exposure, vaccine or antibiotics can stop illness from developing.",
+    "src": [
+     "S1",
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Preventive antibiotics after exposure may be taken for up to 60 days.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Preventive medicine should be taken for as long as directed and not stopped early.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "The approved vaccines are for adults aged 18 to 65.",
+    "src": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "claim": "People who had a serious allergic reaction to the vaccine or an ingredient should not get it.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Pregnancy is listed as a reason not to have the routine work related vaccine.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "In an emergency, public health officials say who should get vaccine or medicine.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "In the United States vets advise yearly livestock vaccination where animals have had anthrax before.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vaccination after exposure is not advised for skin only exposure without body wide symptoms.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A sick, strangely behaving or suddenly dead animal should not be used for food or to make any product.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "National rules on veterinary checks before slaughter should be followed to protect food and the people doing the slaughter.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "All parts of an animal that died of anthrax should be disposed of safely, ideally by burning.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The carcass of an animal with anthrax should not be opened, because air lets the germ form spores.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Preventing anthrax in livestock, including vaccinating animals, protects people.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "All forms can become a whole body infection that causes severe illness or death.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Delayed treatment can lead to severe illness.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "See a health care provider immediately after possible exposure and explain how it happened.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Call a health care provider immediately even before symptoms if you think you were exposed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "A media alert list of April 2016 from India's disease surveillance programme includes anthrax deaths in Rayagada district, Odisha.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The same list includes people affected by anthrax after eating contaminated beef at a feast in Koraput district, Odisha.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The same list includes an anthrax outbreak in a village in Pune district, Maharashtra, and animal deaths from anthrax in Maharashtra.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The same list includes cases of skin anthrax in Visakhapatnam district, Andhra Pradesh.",
+    "src": [
+     "S4"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Can anthrax spread from person to person?",
+   "claim": "No, it does not spread like a cold or flu.",
+   "src": [
+    "S5",
+    "S6"
+   ]
+  },
+  {
+   "question": "How do people get anthrax?",
+   "claim": "Mostly from infected animals or contaminated animal products.",
+   "src": [
+    "S1",
+    "S2",
+    "S6"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "Yes, for people at high risk.",
+   "src": [
+    "S2",
+    "S5"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "Antibiotics often cure it when it is found early.",
+   "src": [
+    "S2",
+    "S6"
+   ]
+  },
+  {
+   "question": "What does the skin form look like?",
+   "claim": "A painless sore with a black centre, often after itchy bumps.",
+   "src": [
+    "S1",
+    "S6"
+   ]
+  },
+  {
+   "question": "Is it safe to use meat or hides from an animal that was sick or died suddenly?",
+   "claim": "No, such animals should not be used for food or products.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "skin incubation",
+   "detail": "S4 says the skin form usually develops 1 to 7 days after exposure, while S1 gives a range of 1 day to over 2 months across all forms.",
+   "src": [
+    "S1",
+    "S6"
+   ]
+  },
+  {
+   "topic": "spread between people",
+   "detail": "CDC says anthrax is not contagious like a cold or flu; WHO Europe says skin sores carry a small risk of direct infection.",
+   "src": [
+    "S5",
+    "S3"
+   ]
+  },
+  {
+   "topic": "hospital care",
+   "detail": "WHO Europe says all human cases need hospital care; CDC says serious cases require it.",
+   "src": [
+    "S3",
+    "S6"
+   ]
+  }
+ ],
+ "gaps": [
+  "Long term outlook after recovery is not described.",
+  "No current figures on how common anthrax is in India."
+ ],
+ "aliases": [
+  "Bacillus anthracis infection"
+ ],
+ "stats": {
+  "claims": 110,
+  "multi_source": 53
+ }
+}

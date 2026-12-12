@@ -1,0 +1,593 @@
+{
+ "slug": "postpartum-psychosis",
+ "name": "Postpartum psychosis",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T05:45:43.986Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Postpartum psychosis",
+   "url": "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8649,
+   "content_hash": "fd8e7394a0248853",
+   "published": "2023-10-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Perinatal depression (NIMH)",
+   "url": "https://www.nimh.nih.gov/health/publications/perinatal-depression",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nimh.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 20618,
+   "content_hash": "86d2e98063c68635",
+   "published": "2023",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Antenatal and postnatal mental health recommendations (NICE CG192)",
+   "url": "https://www.nice.org.uk/guidance/cg192/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "db31dff157da7b71",
+   "published": "2020-02-11",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Postpartum depression (MedlinePlus)",
+   "url": "https://medlineplus.gov/postpartumdepression.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9799,
+   "content_hash": "0a428dd454ae97bb",
+   "published": "2025-12-09",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Postpartum psychosis is a serious mental illness that can begin soon after childbirth.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a medical emergency.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is rare.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects about 1 in 1,000 mothers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is very different from the short-lived low mood called the baby blues.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "With treatment, recovery is possible.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Symptoms can start suddenly and can worsen quickly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "It is separate from postnatal depression, which is more common.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "It is not clear what causes it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having bipolar disorder raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A history of severe mental illness, such as schizophrenia, raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of severe mental illness, especially this psychosis, raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having had it after an earlier pregnancy raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Someone with no past mental illness can still be at higher risk if it runs in the family.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Seeing, hearing or smelling things that are not there can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Firm false beliefs or unusual suspicions can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling very high or overactive can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talking or thinking very fast, restlessness and losing normal inhibitions can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe confusion can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low mood, being withdrawn or tearful, lack of energy and poor appetite can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Anxiety, agitation or trouble sleeping can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The mood may swing quickly between high and low, or show both at once.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dangerous behaviour can occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start within the first 2 weeks after birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "They often start within hours or days of birth and more rarely several weeks later.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Hallucinations, confusion or false beliefs after birth need emergency care at once.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dangerous behaviour or any danger of harm to mother or baby needs emergency help at once.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very high, manic mood or paranoia after birth needs urgent help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Thoughts of suicide or of harming the baby need help right away.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Partners, family or friends may need to act, because the mother may not realise she is ill.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A sudden onset of these symptoms should lead to assessment by a specialist mental health team within 4 hours of referral.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Assessment looks at mental and physical health, past illness, family history, medicines, sleep, support and safety.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A risk assessment looks at self-neglect, self-harm, suicidal thoughts and risk to the baby.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment usually takes place in hospital.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ideally the mother is admitted with her baby to a specialist mother and baby unit.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antipsychotic medicines help with psychotic and manic symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mood stabilisers such as lithium may be used.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antidepressants may help with marked low mood, sometimes alongside a mood stabiliser.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Electroconvulsive therapy may be used if other treatments fail or life is at risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking therapy such as cognitive behavioural therapy can help during recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Choosing medicines takes into account breastfeeding, and specialist advice is advised.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Valproate should not be offered to women who are pregnant, planning pregnancy or breastfeeding.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Specialist perinatal mental health teams are involved in care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lithium can be present in breast milk at high levels, with a risk of poisoning the baby.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Women at high risk should see a specialist perinatal team before or during pregnancy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A written care plan is agreed for pregnancy, birth and the weeks after.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Partners and family can be included in that plan if the woman agrees.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A planning meeting is advised at around 32 weeks of pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular monitoring in the first weeks after birth helps spot symptoms early.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell maternity staff about any past or present mental health problem.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A woman who plans to stop or change a medicine should discuss the risks with her doctor first.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The illness can put the safety of the mother and baby at risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A period of depression, anxiety and low confidence may follow an episode.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some mothers find it hard to bond with the baby afterwards.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The most severe symptoms tend to last 2 to 12 weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Full recovery can take 6 to 12 months or longer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people recover fully with the right treatment and support.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is about a 1 in 2 chance of another episode after a later pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people who have had it go on to have more children, with planned care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Calm support, help with housework, childcare and night feeds, and sleep can aid recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping the home quiet and limiting visitors can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking with others who have been through it may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Partners and relatives may find it distressing and can seek help for themselves.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get emergency help immediately if you think someone may have postpartum psychosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person already known to be at high risk should follow their care plan and contact their crisis team.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it an emergency?",
+   "claim": "Yes, it needs immediate medical help.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can someone recover?",
+   "claim": "Most recover fully with treatment, though it takes months.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it happen again?",
+   "claim": "The chance after another pregnancy is about 1 in 2, and planning helps.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What if the mother does not think she is ill?",
+   "claim": "Family should act and get help.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is it the same as the baby blues?",
+   "claim": "No, it is much more serious.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "When does it usually start?",
+   "claim": "Usually within the first 2 weeks after birth.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Speed of assessment",
+   "detail": "NHS says an urgent assessment the same day and emergency care if in danger; NICE says assessment within 4 hours of referral.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No information specific to India."
+ ],
+ "aliases": [
+  "puerperal psychosis",
+  "postnatal psychosis"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 33
+ }
+}

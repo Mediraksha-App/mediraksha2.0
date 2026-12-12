@@ -1,0 +1,781 @@
+{
+ "slug": "gonorrhoea",
+ "name": "Gonorrhoea",
+ "category": "infectious",
+ "researched_at": "2026-12-12T04:06:54.697Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Gonorrhoea",
+   "url": "https://www.nhs.uk/conditions/gonorrhoea/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6714,
+   "content_hash": "5677f0c544f73591",
+   "published": "2024-12-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Gonorrhoea (Neisseria gonorrhoeae infection) fact sheet (WHO)",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection)",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13792,
+   "content_hash": "a4fbeda872af34af",
+   "published": "2026-11-19",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "About Gonorrhea (CDC)",
+   "url": "https://www.cdc.gov/gonorrhea/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8428,
+   "content_hash": "35358294334e9af3",
+   "published": "2025-01-31",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Gonorrhoea is a sexually transmitted infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be treated with antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Left untreated it can cause serious health problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a very common infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is especially common in young people.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The World Health Organization estimated 82.4 million new adult infections worldwide in 2020.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It is caused by a bacterium called Neisseria gonorrhoeae.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can infect the genitals, anus or rectum and throat.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can also affect the eyes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "It spreads through vaginal, anal or oral sex.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sex without a condom puts people at risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can pass from a mother to her baby during birth.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is carried in semen and vaginal fluid.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Any sexually active person can get it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men who have sex with men are among the groups with higher rates.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sex workers and transgender women are also groups with higher rates.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having new or several partners raises risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people have no symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most women notice no symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women may have unusual vaginal discharge.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women may have pain or burning when passing urine.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women may bleed between periods.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lower tummy pain can occur in women.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bleeding during sex can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Men may have discharge from the penis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men may feel burning when passing urine.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Men may have sore or swollen testicles.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection in the anus or rectum can cause discharge.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection in the anus or rectum can cause itching.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection in the anus can cause pain or soreness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rectal infection can cause bleeding or painful bowel movements.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Throat infection can cause a sore throat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infected eyes can become red and painful, with discharge.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start within about two weeks but can appear later.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Women's symptoms are often mild and can be mistaken for a bladder or vaginal infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Red, painful or itchy eyes with pus in someone who may have gonorrhoea need urgent care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fever with possible gonorrhoea can signal a more serious infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joint pain or swelling can signal spread of the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blotchy or spotty rash can signal spread of the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spread of infection to the blood or joints can be life-threatening.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A newborn's gonococcal eye infection causes pus-like discharge, redness, pain, soreness, ulcers and tearing, and can lead to blindness if untreated.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Testing is done on a urine sample or swabs.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swabs may be taken from the vagina, cervix or penis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Throat or rectal swabs are taken if those areas may be infected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor or nurse will ask about symptoms and sexual partners.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests for other sexually transmitted infections are often done at the same time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tests can be done even without symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Molecular tests are the most reliable way to diagnose it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sample may be cultured to check for resistance if treatment fails.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Self-test kits sent to a laboratory are available in some places.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics given as an injection or tablets treat it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The preferred antibiotic is ceftriaxone, usually injected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment should start as soon as possible.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment may begin before test results are back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "All prescribed medicine should be taken.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gonorrhoea is becoming harder to treat because of antibiotic resistance.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexual partners need to be told so they can be tested and treated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People should not have sex until they and their partners have completed treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Waiting seven days after the medicine before sex is advised.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A repeat test is needed to check the infection has gone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Testing again about three months after treatment is advised.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Go back to a doctor if symptoms continue after treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment stops the infection but cannot undo permanent damage.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine for gonorrhoea should not be shared.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not have vaginal, anal or oral sex until you and your partner have completed treatment and tests show the infection has gone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wait seven days after finishing all medicine, and until you and your partners have completed treatment and symptoms are gone, before having sex.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Using condoms correctly every time lowers the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A dam can be used for oral sex on a vagina or anus cover.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not having sex is the only way to avoid the risk completely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A faithful relationship with a tested, uninfected partner lowers risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular testing is advised for people at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sex toys should not be shared unless washed and covered with a new condom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotic eye ointment for newborns helps prevent eye infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The MenB vaccine can give some protection against gonorrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no vaccine made specifically for gonorrhoea.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "In women it can lead to pelvic inflammatory disease.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause infertility in women.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can lead to pregnancy outside the womb.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pelvic inflammatory disease can cause long-term pelvic pain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In men it can cause painful swelling around the testicles.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause prostate infection in men.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It raises the chance of getting or passing on HIV.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby can get an eye infection during birth.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The baby's eye infection can cause blindness if untreated.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Rarely the infection spreads through the body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In pregnancy it can raise the risk of early birth and low birth weight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can cause stigma and strain relationships.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A person can catch gonorrhoea again after being treated.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexual health clinics can contact partners without naming the patient.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you or a partner may have gonorrhoea.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get tested after sex without a condom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnant people who may have it should be tested and treated before the birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if a partner has a sexually transmitted infection or symptoms of one.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I have gonorrhoea without symptoms?",
+   "claim": "Yes, many people, especially women, have none.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "Yes, with the right antibiotics, though resistance is growing.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I get it again?",
+   "claim": "Yes, treatment does not protect against a new infection.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "when symptoms start",
+   "detail": "One page says usually about two weeks, sometimes months later; another says 1 to 14 days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "vaccine",
+   "detail": "One page says the MenB vaccine gives some protection and is offered to some people; another says there are no specific vaccines.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "retesting",
+   "detail": "One page advises a test about a week after starting treatment; another advises retesting about three months later.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "gonorrhea"
+ ],
+ "stats": {
+  "claims": 90,
+  "multi_source": 54
+ }
+}

@@ -1,0 +1,657 @@
+{
+ "slug": "narcolepsy",
+ "name": "Narcolepsy",
+ "category": "neurological",
+ "researched_at": "2026-12-12T05:34:54.276Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Narcolepsy",
+   "url": "https://www.nhs.uk/conditions/narcolepsy/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5420,
+   "content_hash": "4dfec5a202025ee7",
+   "published": "9 September 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Sleep Disorders",
+   "url": "https://medlineplus.gov/sleepdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11791,
+   "content_hash": "6fd168b1de4ce414",
+   "published": "December 4, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Narcolepsy, National Institute of Neurological Disorders and Stroke",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/narcolepsy",
+   "org": "National Institutes of Health (NIH)",
+   "host": "ninds.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 25080,
+   "content_hash": "6f962853f9d4cc10",
+   "published": "August 25, 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Narcolepsy, National Heart, Lung, and Blood Institute",
+   "url": "https://www.nhlbi.nih.gov/health/narcolepsy",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8237,
+   "content_hash": "85b237dbd874815e",
+   "published": "March 5, 2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Narcolepsy is a long-term condition that affects how the brain controls sleeping and waking.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It causes strong sleepiness during the day.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a rare condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is usually lifelong.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect school, work, social life and quality of life.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people wait years for the correct diagnosis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The brain cannot control sleeping and waking in the normal way.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parts of dreaming sleep, such as muscle weakness or vivid dreams, can spill into waking time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with narcolepsy often go into dreaming sleep much faster than usual.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hypocretin, also called orexin, is a brain chemical that helps a person stay awake.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who have cataplexy usually have very low levels of this chemical.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two main types, called type 1 and type 2.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Type 1 usually involves cataplexy or low hypocretin levels.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Type 2 usually does not involve cataplexy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Damage to the brain from injury, tumour or disease can sometimes cause narcolepsy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not fully understood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An immune system attack on the brain cells that make hypocretin is thought to be involved.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections such as strep throat or some types of flu may trigger it in people already at risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a close relative with narcolepsy can raise the risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A gene variation called HLA-DQB1*06:02 is linked to narcolepsy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some rare genetic conditions, such as Prader-Willi syndrome, are linked to it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It affects men and women equally.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms often start in childhood or young adulthood, but can begin at any age.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Daytime sleepiness that is hard to resist is the most common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People may fall asleep suddenly, even while eating, working or driving.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleep attacks can come on quickly.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cataplexy is sudden muscle weakness that can make a person fall.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Strong emotions such as laughter or anger can set off cataplexy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cataplexy can be mild, such as drooping eyelids, or severe enough to cause collapse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person stays fully conscious during cataplexy, which sets it apart from fainting or a seizure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep paralysis means being briefly unable to move or speak when falling asleep or waking up.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vivid or frightening dream-like experiences can happen when falling asleep or waking.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleep at night is often broken, with many wake-ups.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people find it hard to concentrate.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In children, a slack face, drooping eyelids or a tongue sticking out may be signs of cataplexy.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms, medical history and sleep habits, and does an examination.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sleep diary kept for a few weeks can help.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "You are usually referred to a sleep specialist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An overnight sleep study records brain waves, breathing, heart rate and movement.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A daytime nap test measures how quickly you fall asleep.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sometimes hypocretin is measured in spinal fluid taken with a needle.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea and other causes of the symptoms need to be checked for.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure, but treatment can help control symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A regular bedtime and wake-up time is advised.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Planned short naps in the day can reduce sleepiness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines that promote wakefulness or stimulants may be prescribed for daytime sleepiness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some antidepressant medicines are used to control cataplexy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other medicines, such as sodium oxybate or pitolisant, may be used by specialists.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stimulant medicines need careful monitoring for serious side effects.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An orexin-based medicine called oveporexton was approved in the United States in 2026 for adults with type 1.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talking therapies such as cognitive behavioural therapy can help with sleep and coping.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can take time to find the right combination of treatments.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines and sleep routines can often reduce daytime sleepiness or cataplexy, but some people have symptoms that are harder to control and need more support.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Falling asleep or losing muscle control suddenly can lead to accidents and injuries.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Narcolepsy is linked to a higher risk of heart problems, so heart health should be checked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Obesity is common in people with narcolepsy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cataplexy can lead to depression and thoughts of suicide.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea often occurs alongside narcolepsy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular exercise helps, but it is best not done late at night.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid caffeine and heavy meals close to bedtime.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid smoking, especially at night.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid activities that would be dangerous if you fell asleep or collapsed unexpectedly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not drive when sleepy, and ask your doctor whether it is safe for you to drive.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Changes at work or school, such as nap breaks, can help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Support groups can help people and families share experiences.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid alcohol.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding medicines that worsen daytime sleepiness may help you feel less sleepy.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you feel tired all the time for no reason.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you fall asleep suddenly during the day.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Talk to a doctor about sleep problems that worry you or affect your daily life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tell a doctor about depression or thoughts of suicide.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is narcolepsy just feeling tired?",
+   "claim": "No, it is a brain condition that disturbs the control of sleep and waking.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is cataplexy a seizure?",
+   "claim": "No, the person stays conscious during cataplexy.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can narcolepsy be cured?",
+   "claim": "There is no cure yet, but symptoms can be managed.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "At what age does it start?",
+   "claim": "Often in childhood or young adulthood.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can people with narcolepsy drive?",
+   "claim": "It depends on symptoms and treatment, so ask a doctor.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives emergency warning signs specific to narcolepsy.",
+  "No page describes a way to prevent narcolepsy.",
+  "No page mentions India."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 71,
+  "multi_source": 50
+ }
+}

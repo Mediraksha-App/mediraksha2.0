@@ -4,45 +4,71 @@
  "warnings": [
   "Images: none used in this article, so no image licences are involved.",
   "Clinical accuracy still requires sign-off by a qualified clinician (this check is not legal or medical certification).",
-  "evidence gaps noted by research: No page describes how long a bite takes to heal.; Snake bites are only covered by S1; S3 refers to a separate snake bite page that was not supplied.; No page gives India-specific advice on rabies treatment access.; Pages mention a UK-only phone and emergency service, which is not recorded."
+  "2 source conflict(s) recorded; a reviewer should confirm how the article words them.",
+  "evidence gaps noted by research: Recovery time and long-term outlook after a bite are not covered.; No readable India government page on local access to rabies treatment."
  ],
  "similarity": [
   {
    "source": "S1",
    "org": "World Health Organization (WHO)",
-   "overlap_6gram": 0.002,
+   "overlap_6gram": 0,
    "verbatim_8word_run": null,
-   "shared_runs_6plus": 3
+   "shared_runs_6plus": 1
   },
   {
    "source": "S2",
    "org": "MedlinePlus (U.S. National Library of Medicine)",
-   "overlap_6gram": 0.001,
+   "overlap_6gram": 0,
    "verbatim_8word_run": null,
    "shared_runs_6plus": 1
   },
   {
    "source": "S3",
    "org": "NHS (UK National Health Service)",
-   "overlap_6gram": 0.003,
+   "overlap_6gram": 0.002,
    "verbatim_8word_run": null,
    "shared_runs_6plus": 3
+  },
+  {
+   "source": "S4",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S5",
+   "org": "World Health Organization (WHO)",
+   "overlap_6gram": 0,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 0
+  },
+  {
+   "source": "S6",
+   "org": "NHS (UK National Health Service)",
+   "overlap_6gram": 0.003,
+   "verbatim_8word_run": null,
+   "shared_runs_6plus": 6
   }
  ],
  "max_overlap": 0.003,
- "references_checked": 3,
- "authoritative_references": 3,
+ "references_checked": 6,
+ "authoritative_references": 6,
  "sources_cited": [
   "S1",
   "S2",
-  "S3"
+  "S3",
+  "S4",
+  "S5",
+  "S6"
  ],
  "orgs": [
   "World Health Organization (WHO)",
   "MedlinePlus (U.S. National Library of Medicine)",
-  "NHS (UK National Health Service)"
+  "NHS (UK National Health Service)",
+  "Centers for Disease Control and Prevention (CDC)"
  ],
  "images": "none",
  "disclaimer_note": "Automated similarity and compliance screening only. It is not a legal opinion or certification.",
- "checked_at": "2026-12-10T06:26:15.896Z"
+ "checked_at": "2026-12-12T06:58:30.005Z"
 }

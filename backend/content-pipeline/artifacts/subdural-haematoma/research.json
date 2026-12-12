@@ -1,0 +1,820 @@
+{
+ "slug": "subdural-haematoma",
+ "name": "Subdural haematoma",
+ "category": "neurological",
+ "researched_at": "2026-12-12T06:29:15.530Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Subdural haematoma",
+   "url": "https://www.nhs.uk/conditions/subdural-haematoma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2025-07-09T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5011,
+   "content_hash": "ff6d565aef93cfd1",
+   "published": "2025-07-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Traumatic Brain Injury (NINDS)",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/traumatic-brain-injury-tbi",
+   "org": "National Institutes of Health (NIH)",
+   "host": "ninds.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "b914bfb8d38e06c3",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Signs and Symptoms of Stroke (CDC)",
+   "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5371,
+   "content_hash": "82de026ae98488e6",
+   "published": "2026-05-19",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Chronic subdural haematoma (Cambridge University Hospitals NHS)",
+   "url": "https://www.cuh.nhs.uk/patient-information/chronic-subdural-haematoma-csdh/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": "2025-01-13T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 21841,
+   "content_hash": "9792e2dcb8684d96",
+   "published": "2025-01-14",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A subdural haematoma is a collection of blood between the coverings of the brain, inside the skull.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is usually linked to a head injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can be very serious and often needs surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "As the blood collects, it can press on the brain.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bleeding comes from damaged veins that cross between the brain coverings.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The space is between the dura, a tough lining of the skull, and the brain.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skull is rigid, so a growing collection of blood pushes onto the brain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bleeding on one side or both sides of the brain can happen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "As people age the brain shrinks, stretching the veins so they tear more easily, even after a minor bump.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A chronic subdural haematoma is old blood that builds up over weeks to months.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can start straight away or come on slowly over weeks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fresh blood in the subdural space is called an acute subdural haematoma.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "A head injury is the usual cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Falls are a common way the injury happens.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Road traffic crashes and assaults can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The reason chronic subdural haematomas form is not fully understood.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Only about two in three people with a chronic subdural haematoma remember a head injury.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older people are at higher risk, especially after a fall.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood thinning medicines raise the risk of bleeding.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Unsteadiness and frequent falls raise the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Liver disease raises the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood or clotting disorders raise the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking too much alcohol raises the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can happen at any age, including in young people.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A headache that keeps getting worse or is not eased by painkillers can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling sick or being sick can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Confusion and memory problems can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Changes in personality, such as unusual aggression, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drowsiness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Slurred speech or difficulty communicating can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems with swallowing can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blurred or double vision can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of balance, unsteadiness or falls can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weakness or paralysis of an arm, leg or one side of the body can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A droop on one side of the face can occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seizures (fits) can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blackouts or loss of consciousness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dizziness can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many chronic subdural haematomas are small and cause no symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Confusion on its own is rarely due to a chronic subdural haematoma.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A chronic subdural haematoma can sometimes cause symptoms suddenly, such as a fit.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "After a head injury, call emergency services if the person was knocked out and has not woken up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency services if the person has difficulty staying awake or keeping their eyes open.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency services for a seizure after a head knock.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency services after a fall from more than 1 metre or 5 stairs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency services for problems with vision or hearing after a head knock.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency services for a black eye without direct injury to the eye.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency services for clear fluid from the ears or nose.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency services for bleeding from the ears or bruising behind the ears.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency services for numbness or weakness in part of the body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency services for problems with walking, balance, understanding, speaking or writing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency services if the head was hit at speed, such as in a car crash, being hit by a car or bike, or a diving accident.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency services for a head wound with something inside it or a dent in the head.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department if the person was knocked out and has since woken up.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department for vomiting since the head injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department for a headache that does not go away with painkillers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department for behaviour change such as irritability or losing interest, especially in children under 5.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department if a baby or young child cries more than usual after a head injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department for memory problems after a head injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department if the injured person had been drinking alcohol or taking drugs just before.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department after a head injury if you have a clotting disorder or take blood thinners.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Go to an emergency department after a head injury if you have had brain surgery before.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Unequal pupil size after a head injury needs immediate medical attention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a head injury, confusion or being disoriented needs immediate medical attention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a head injury, trouble concentrating or making decisions needs immediate medical attention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a head injury, dizziness, unusual tiredness, changed sleep or mood changes need immediate medical attention.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call emergency services at once for sudden weakness or numbness of the face, arm or leg, especially on one side, as it can mean a stroke.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Call emergency services at once for sudden confusion or sudden trouble speaking or understanding speech.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Call emergency services at once for sudden trouble seeing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Call emergency services at once for sudden trouble walking, dizziness or loss of balance or coordination.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Call emergency services at once for a sudden severe headache with no known cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "For possible stroke signs, call an ambulance and do not drive to hospital.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A CT scan or MRI scan is used to check for a subdural haematoma.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests may be taken, especially for people on blood thinners.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor takes a history and examines the person.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A small haematoma causing few or no problems may be watched without surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines may be given to reduce swelling or pressure in the brain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood thinning medicines may need to be reversed.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people with a subdural haematoma need surgery to remove it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In burr hole surgery, small holes are drilled in the skull to drain the blood.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a craniotomy, a section of skull is opened to remove the blood and then closed again.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A soft drain may be left in for one or two days to stop the blood collecting again.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wearing a seatbelt helps prevent head injuries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wearing a well fitted helmet for cycling and contact sports helps prevent head injuries.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Never drive after drinking alcohol or using drugs.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exercise that improves strength and balance helps prevent falls.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Good lighting, handrails, grab bars, non-slip mats and clear walkways help prevent falls at home.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Window guards and safety gates protect young children from falls.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Even with good care there is a high risk of death after a serious subdural haematoma.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people are left with lasting problems with walking, talking or thinking.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seizures can continue after a subdural haematoma.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery can be quick or slow and depends on the size of the bleed, other injuries and general health.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can help with movement.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Occupational therapy can help with everyday tasks.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speech and language therapy can help with speaking, eating and swallowing.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgical clips or stitches are usually removed 7 to 10 days after the operation.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Watch the wound for swelling, redness, opening, leaking or a temperature.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "You should not drive until a doctor says it is safe.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recovery can be hard both physically and emotionally, and patient support groups can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask the care team when blood thinners can be restarted.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek emergency care if symptoms start or get worse while a chronic subdural haematoma is being watched.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "All brain injuries from trauma should be checked promptly by an experienced professional.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Watch for new or worsening symptoms for weeks after a head injury.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can symptoms appear weeks after a head injury?",
+   "claim": "Yes, symptoms can start straight away or gradually over weeks.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is surgery always needed?",
+   "claim": "No, small bleeds may be watched, but most people need surgery.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Who is at higher risk?",
+   "claim": "Older people, people on blood thinners and heavy drinkers are among those at higher risk.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "A CT or MRI scan is used.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What should I do after a head injury if I take blood thinners?",
+   "claim": "Go to an emergency department.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information",
+  "Exact recurrence rates",
+  "No page gives a specific instruction for a fit or drowsiness with no known head injury outside a watched haematoma"
+ ],
+ "aliases": [
+  "subdural hematoma",
+  "subdural haemorrhage"
+ ],
+ "stats": {
+  "claims": 103,
+  "multi_source": 43
+ }
+}

@@ -1,0 +1,739 @@
+{
+ "slug": "alcohol-related-liver-disease-arld",
+ "name": "Alcohol-related liver disease (ARLD)",
+ "category": "digestive",
+ "researched_at": "2026-12-12T04:09:42.437Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Alcohol-related liver disease (ARLD)",
+   "url": "https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7438,
+   "content_hash": "f72c2dbfc7d925fd",
+   "published": "15 July 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Cirrhosis (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6658,
+   "content_hash": "588991929a14767d",
+   "published": "June 2023",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Alcoholic liver disease (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Alcoholic_liver_disease",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "bbce6571b85f2ce1",
+   "published": "30 November 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Alcohol and the Liver (Cambridge University Hospitals NHS)",
+   "url": "https://www.cuh.nhs.uk/patient-information/alcohol-and-the-liver/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11364,
+   "content_hash": "38ba67a0bb23ba3b",
+   "published": "21 June 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Alcohol-related liver disease is harm to the liver caused by heavy drinking over a long period.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The term covers a range of liver problems, from fat build-up to inflammation and permanent scarring.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seeking help early can stop further damage.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The condition can threaten life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The liver makes proteins and clotting substances, clears toxins, breaks down medicines, aids digestion and supports immunity.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Heavy drinking first causes fat to collect in liver cells.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Continued drinking can inflame the liver.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ongoing damage leads to scar tissue that replaces healthy liver tissue.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heavy scarring stops the liver from working normally and it may begin to fail.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The exact way alcohol injures the liver is not fully understood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The condition usually builds up over months or years of drinking too much.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The first stage is fatty liver, also called steatosis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The second is alcohol-related hepatitis, in which the liver is inflamed and damaged.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The most serious stage is cirrhosis, with widespread scarring.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fatty liver often causes no symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most heavy drinkers develop fatty liver at some point, but fewer go on to hepatitis or cirrhosis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is drinking too much alcohol regularly over time.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cirrhosis can also have other causes, such as viral hepatitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Women can develop liver damage faster and with less alcohol than men.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having hepatitis C as well raises the risk and speeds up damage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family tendency or genetic factors can raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes, especially type 2, raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being overweight or obese raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor nutrition can make alcohol damage worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Iron overload is a risk factor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking outside mealtimes raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone who drinks too much can get the disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early disease often causes no symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Feeling very tired is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of appetite can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weight loss without trying, or muscle wasting, can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea or vomiting can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There may be pain or discomfort in the upper right of the belly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Jaundice, a yellow colour of the skin or eyes, is a sign of worse damage.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Jaundice may be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fluid can build up and swell the belly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The legs may swell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fever can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Problems with memory, focus or confusion can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The hands may shake.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe itching can be a sign of cirrhosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Vomiting blood needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Black, sticky stool needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Belly pain in someone whose liver may be affected by alcohol needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, dizziness or trouble staying awake needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about drinking habits and health.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests check liver health.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scans such as ultrasound may be done.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A CT scan may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A liver biopsy, which takes a small sample of liver, is sometimes needed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An elastography scan can measure how stiff the liver is without any cut.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early disease is often found when routine blood tests show raised liver enzymes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy carries some risk because it is invasive.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Stopping alcohol completely is the most important treatment at every stage.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stopping alcohol suddenly after regular heavy drinking can be very dangerous, so medical help is needed first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking therapies such as cognitive behavioural therapy can help people stop.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines can help people stop safely or reduce cravings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups can help people stay off alcohol.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treating the underlying cause can keep cirrhosis from getting worse.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no specific cure for cirrhosis.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe liver damage may need hospital treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Corticosteroid medicines are sometimes used only for severe liver inflammation.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A liver transplant may be considered when damage is severe.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A period without alcohol is often required before a transplant.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Drinking less alcohol, or none, lowers the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who drink should keep within recommended low-risk limits and spread drinking over several days.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having some alcohol-free days each week is advised.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Liver failure can develop.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluid can collect in the abdomen, called ascites.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Internal bleeding can occur, including from swollen veins.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Liver damage can affect the brain and cause confusion.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The kidneys can be damaged.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Liver cancer can develop.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "High blood pressure in the liver's main vein can develop.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood may not clot properly.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Fatty liver can usually recover if drinking stops.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The liver may recover partly from alcohol-related hepatitis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scarring from cirrhosis usually cannot be reversed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stopping alcohol can protect the remaining liver function, even in later stages.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with cirrhosis should plan healthy meals with a doctor or dietitian.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with cirrhosis should avoid alcohol and raw shellfish.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Living with the disease can be hard emotionally as well as physically.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Family and friends can also get support.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you may have liver disease, and do not wait for it to get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor or alcohol support service if you are worried about your drinking or want to stop.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can the liver recover?",
+   "claim": "Early fatty change can reverse with no alcohol, but cirrhosis scarring usually cannot.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Should I stop drinking suddenly?",
+   "claim": "Heavy regular drinkers should get medical help before stopping.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can I have no symptoms and still have liver damage?",
+   "claim": "Yes, early disease often causes none.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "share of heavy drinkers with cirrhosis",
+   "detail": "Wikipedia gives differing percentage ranges; percentages are best omitted.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "alcoholic liver disease",
+  "ALD",
+  "alcohol-associated liver disease"
+ ],
+ "stats": {
+  "claims": 86,
+  "multi_source": 54
+ }
+}

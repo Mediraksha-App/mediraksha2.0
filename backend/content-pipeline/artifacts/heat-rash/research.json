@@ -1,0 +1,538 @@
+{
+ "slug": "heat-rash",
+ "name": "Heat rash",
+ "category": "skin",
+ "researched_at": "2026-12-12T04:22:59.760Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Heat rash (prickly heat)",
+   "url": "https://www.nhs.uk/conditions/heat-rash-prickly-heat/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2901,
+   "content_hash": "e6e9addc14147972",
+   "published": "2024-05-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Heat-related illnesses - CDC NIOSH",
+   "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7362,
+   "content_hash": "01ce66a498bbc6b3",
+   "published": "2026-03-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Miliaria - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Miliaria",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21875,
+   "content_hash": "4f0e88b8abac4ca5",
+   "published": "30 June 2026",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Heat rash, also called prickly heat, is an itchy rash linked to sweating.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually settles on its own.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is usually harmless, though uncomfortable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is common in hot and humid weather.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Both children and adults can get it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies get it often because their bodies do not yet manage heat and sweat well.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Sweat glands become blocked and sweat is trapped in the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The trapped sweat irritates the skin and causes a rash.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dead skin cells or skin bacteria can be involved in the blockage.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The types differ by how deep in the skin the sweat duct is blocked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The mildest type shows tiny clear bead-like blisters that cause little or no discomfort.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The most common type gives red spots with strong itching or prickling.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A deeper type gives firm pale bumps and can follow repeated attacks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pustular type has pus-filled spots due to inflammation and infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Heavy sweating is the usual cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hot and humid conditions bring it on.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clothing or coverings that trap sweat can contribute.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies and young children have a higher chance of getting it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Working or being active in heat raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Living in or visiting a hot, humid place raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Small raised spots appear on the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash feels itchy or prickly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There can be mild swelling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some spots may be small fluid-filled blisters.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash often looks red.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "On brown or black skin the spots may be harder to see and may look grey or white.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Common places are the neck, upper chest, groin, under the breasts and the elbow creases.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can also show in skin folds and where clothes rub, such as the back or stomach.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can appear anywhere on the body and can spread.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It does not pass from one person to another.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Confusion, slurred speech, fits, loss of consciousness, a very high body temperature, or hot skin that is dry or sweating heavily can mean heat stroke, which is an emergency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "While waiting for emergency help for heat stroke, stay with the person, move them to a shaded cool place, remove outer clothing and cool them quickly: cold water or ice bath if possible, wet the skin and clothing, circulate air, and place cold wet cloths or ice on the head, neck, armpits and groin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache, nausea, dizziness, weakness and heavy sweating in the heat can mean heat exhaustion, which needs medical care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may need to rule out other rashes that look similar.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shingles can feel similar but stays on one side of the body and is painful.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main step is to cool down and reduce sweating.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Moving to a cooler, less humid or air-conditioned place helps.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cool baths or showers can help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loose, light clothing helps keep the skin cool.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Calamine lotion may soothe the itch.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cold damp cloth or wrapped ice pack can calm the prickling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tapping or patting the rash is better than scratching it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A pharmacist may suggest antihistamine tablets or a mild steroid cream.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Steroid (hydrocortisone) cream should not be used on children under 10 without a doctor's advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Oily ointments and creams may worsen blocked sweat glands and are best avoided.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Powder may make the rash feel more comfortable.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping the rash area dry helps.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Perfumed shower gels and creams should not be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibacterial soaps or creams may shorten the illness in some cases.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Light clothing helps prevent overheating.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding heat and humidity where possible helps prevent the rash.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Limiting activities that cause heavy sweating helps prevent it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Frequent cool showers or baths with mild soap may help prevent it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lightweight bedding helps keep the body cool at night.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking enough fluids matters in hot weather to avoid dehydration.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Infection can occur, with pus-filled spots.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A widespread rash can reduce sweating and raise the risk of heat exhaustion.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe cases can last for weeks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most rashes clear without medical treatment once the skin stays cool.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if the rash does not get better or keeps going.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if a baby has a rash and you are worried.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if the rash turns into open blisters or pus-filled spots.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek advice quickly if the rash might be shingles.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is heat rash catching?",
+   "claim": "Heat rash cannot be passed to other people.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How long does heat rash last?",
+   "claim": "It usually clears after a few days once the skin is kept cool.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I put ointment on heat rash?",
+   "claim": "Oily ointments can block sweat glands further and are best avoided.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "ointments",
+   "detail": "CDC advises against ointments and cream; Wikipedia allows calamine and water-based lotions but warns against oil-based products. NHS allows calamine and hydrocortisone cream.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India specifically."
+ ],
+ "aliases": [
+  "prickly heat",
+  "miliaria",
+  "sweat rash"
+ ],
+ "stats": {
+  "claims": 62,
+  "multi_source": 29
+ }
+}

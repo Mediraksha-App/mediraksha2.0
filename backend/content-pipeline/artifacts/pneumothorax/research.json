@@ -1,0 +1,654 @@
+{
+ "slug": "pneumothorax",
+ "name": "Pneumothorax",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T06:07:55.182Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Collapsed Lung - MedlinePlus",
+   "url": "https://medlineplus.gov/collapsedlung.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2025-06-11T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5143,
+   "content_hash": "650659fc91adfcc8",
+   "published": "2025-06-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Pleural Disorders - NHLBI",
+   "url": "https://www.nhlbi.nih.gov/health/pleural-disorders",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": "2022-03-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 4621,
+   "content_hash": "ccaf495e1841b7a4",
+   "published": "2022-03-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Pneumothorax (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pneumothorax",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "0c1483747948cf32",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Pleural disorders: treatment (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/pleural-disorders/treatment",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": "2022-03-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7626,
+   "content_hash": "385f64af115591a7",
+   "published": "2022-03-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S5",
+   "title": "Pleural disorders: recovery (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/pleural-disorders/recovery",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4993,
+   "content_hash": "1560676962b4e794",
+   "published": "2022-03-24",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A pneumothorax is air collected in the pleural space between the lung and the chest wall.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often called a collapsed lung.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is one of the disorders of the pleura, the tissue covering the lungs and lining the chest.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very rarely both lungs are affected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "About 17 to 23 cases occur per 100,000 people each year.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A little fluid in the pleural space helps the two layers glide during breathing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injury, infection or disease can let air build up in the pleural space.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Once air stops entering, the body gradually soaks it up.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In a tension pneumothorax the opening acts as a one-way valve, so air gets in but cannot get out and pressure rises.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tension pneumothorax can cut oxygen and blood flow and be fatal unless reversed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary spontaneous pneumothorax happens without an obvious cause or significant lung disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary spontaneous pneumothorax happens in someone with existing lung disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Traumatic pneumothorax follows a chest injury or a medical procedure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tension pneumothorax is a dangerous form that can arise from the other types and lead to shock.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Collapse of only part of a lung is called atelectasis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Lung diseases, including infections and cancer, can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being on a breathing machine can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest surgery can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A chest injury, even without a wound through the skin, can cause it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lung biopsy and needle removal of fluid can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Placing a tube into a large chest vein can cause it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scuba diving can cause it through pressure injury to the lungs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cause of primary spontaneous pneumothorax is unknown.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking tobacco or cannabis raises the risk.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Being male, especially tall and thin, raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of pneumothorax raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "COPD is the most common lung disease behind secondary pneumothorax; asthma, tuberculosis and cystic fibrosis also raise risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some inherited conditions, such as Marfan syndrome, are linked to it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Chest pain, often sudden, sharp and on one side, is typical.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shortness of breath is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cough can occur with pleural disorders.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A large collapse can cause a fast heart rate.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low oxygen can make lips and skin look blue.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A small collapse may cause few or no symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptom strength does not always match the size of the collapse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with existing lung disease tend to have more severe symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe chest pain or trouble breathing needs an emergency call, as these can signal a tension pneumothorax.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tension pneumothorax can lead to shock, a life-threatening emergency.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A tension pneumothorax often brings chest pain, breathing distress, fast heartbeat and fast breathing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely there are blue lips or skin, or reduced consciousness.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion can occur when carbon dioxide builds up, and very severe cases can cause coma.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden breathlessness in someone with COPD, cystic fibrosis or other serious lung disease needs checking for pneumothorax.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A chest injury can cause a pneumothorax that may enlarge.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A chest X-ray is the usual test to confirm it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CT scan or ultrasound may also be used.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breath sounds may be quieter on the affected side.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A small pneumothorax can be missed by physical examination alone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart attack and blood clot in the lung can cause similar symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tension pneumothorax may be treated before imaging.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause, size and severity.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Small ones may heal without a procedure, with monitoring.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "X-rays are repeated to check improvement.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Oxygen therapy may be given.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Air can be removed with a needle.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A chest tube can drain air, sometimes over several days in hospital.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A one-way valve lets air out but not back in.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tension pneumothorax needs urgent treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may be used if drainage fails or episodes repeat.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pleurodesis makes the two pleura layers stick together.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not smoking and quitting smoking lower the risk of another pneumothorax.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Do not fly after a pneumothorax until a healthcare provider says it is safe again.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Do not scuba dive unless a healthcare provider says there is zero risk of it happening again.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A pneumothorax that recurs while diving can cause a life-threatening tension pneumothorax.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Avoid strenuous exercise and contact sports until a healthcare provider says it is safe.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Keeping up treatment for underlying conditions such as COPD helps.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated pleural disorders can lead to complete collapse of the lung.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very low oxygen levels can follow an untreated tension pneumothorax.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Shock, a dangerous drop in blood pressure, can occur.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A spontaneous pneumothorax can happen again, more often in people with lung disease.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "See a healthcare provider a few weeks after a pneumothorax to check it has cleared.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A doctor may advise a chest X-ray 6 weeks after treatment.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "People sent home need clear instructions to return to hospital if symptoms worsen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with a Heimlich (one-way) valve should ask how often it needs inspecting.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Tell a doctor about pregnancy, to plan delivery so the pneumothorax does not get worse.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Discuss whether surgery later is needed to prevent another pneumothorax in a future pregnancy.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call emergency services for severe chest pain or trouble breathing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Return to hospital if symptoms get worse.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden breathlessness with serious lung disease should be checked promptly.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "When can I fly after a collapsed lung?",
+   "claim": "Do not fly until your healthcare provider says it is safe.",
+   "src": [
+    "S5"
+   ]
+  },
+  {
+   "question": "Can I scuba dive again?",
+   "claim": "Only if a provider says there is zero risk of recurrence.",
+   "src": [
+    "S5"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "Yes, another spontaneous pneumothorax can happen.",
+   "src": [
+    "S3",
+    "S5"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives a fixed waiting period before flying.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Collapsed lung"
+ ],
+ "stats": {
+  "claims": 79,
+  "multi_source": 32
+ }
+}

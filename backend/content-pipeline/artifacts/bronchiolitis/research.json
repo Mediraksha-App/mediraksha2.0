@@ -1,0 +1,654 @@
+{
+ "slug": "bronchiolitis",
+ "name": "Bronchiolitis",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T04:21:08.308Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bronchiolitis",
+   "url": "https://www.nhs.uk/conditions/bronchiolitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5614,
+   "content_hash": "cda3b15634d2daee",
+   "published": "2026-02-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Bronchial Disorders",
+   "url": "https://medlineplus.gov/bronchialdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5520,
+   "content_hash": "9b1c370c4b045577",
+   "published": "2025-09-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Bronchiolitis in children: diagnosis and management (NG9) - NICE",
+   "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 23263,
+   "content_hash": "7068d85cde6b9af7",
+   "published": "2021-08-09",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Bronchiolitis - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bronchiolitis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "bb533c66e4ac5405",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bronchiolitis is a chest infection that affects babies and children under 2.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is common and usually mild, but it can be serious.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is different from bronchitis, which causes a cough with lots of mucus and can affect any age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is most common in the first year of life, especially between 3 and 6 months.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It occurs mostly in young children and is treated at home in most cases.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About 10 to 30 percent of children under 2 are affected at some point.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the northern hemisphere it commonly occurs in autumn and winter.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "It is an inflammation of the bronchioles, the small airways in the lungs.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wheezing comes from small airways blocked by debris rather than airway muscle tightening.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "It is caused by a viral infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The most common virus is respiratory syncytial virus, known as RSV.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other viruses such as rhinovirus, influenza and adenovirus can also cause it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "RSV spreads easily through coughs and sneezes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Almost all children catch RSV at least once before age 2.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies born early have a higher risk of severe illness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Young babies, particularly in the first few months, have a higher risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with heart conditions have a higher risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with long-term lung conditions have a higher risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with a weakened immune system have a higher risk.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children with nerve or muscle conditions have a higher risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing tobacco smoke raises the risk of severe illness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "It often starts like a cold, with a runny or blocked nose.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A raised temperature may occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cough develops.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing may become faster.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be wheezing or crackling sounds when breathing.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The child may find it hard to feed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The child may become irritable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms are usually worst between days 3 and 5.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cough usually gets better within about 3 weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Very young babies, especially under 6 weeks, may have pauses in breathing as the only sign.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever happens in only around 3 in 10 children with it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Difficulty breathing, such as quick breathing, grunting or the chest or tummy pulling in, needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pauses in breathing need emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blue or grey skin, lips or tongue needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child who is floppy, exhausted or hard to wake needs emergency care.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flaring of the nostrils can be a sign of severe breathing effort.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nasal flaring, grunting and marked chest recession are red flags of worsening work of breathing.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis is usually based on the symptoms and an examination.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest X-rays and blood tests are not needed routinely.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Testing for the virus or X-rays may be used to rule out other problems.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A clip-on sensor is used to check the oxygen level in the blood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A high fever or crackles in one place may point to pneumonia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other causes such as asthma or pneumonia may need to be considered.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no specific medicine that treats bronchiolitis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most children get better on their own and can be looked after at home.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For a distressed or uncomfortable child, children's paracetamol is for those over 2 months old and ibuprofen for those over 3 months old, not given at the same time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics, steroids and inhaled airway openers such as salbutamol are not recommended.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Aspirin must not be given to children under 16.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some children need treatment in hospital.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In hospital, extra oxygen may be given if the oxygen level is low.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fluids may be given by a tube into the stomach or into a vein if the child cannot drink enough.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing support such as CPAP may be considered if breathing is failing.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Suction of the nose may be considered if mucus causes breathing or feeding problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest physiotherapy is not recommended unless the child has certain other conditions.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Washing hands often helps stop the viruses spreading.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cleaning toys and surfaces and not sharing cups or cutlery helps.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep young babies away from people with colds or flu.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not smoke around children.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A vaccine against RSV can be given in pregnancy to protect the baby.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some high-risk children can be given protective antibody injections against RSV.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breastfeeding is linked with fewer respiratory infections.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Poor feeding can lead to dehydration.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cough and wheeze may come back for several weeks because the airways stay sensitive.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breathing failure can occur and may need intensive care.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keep the child upright when awake to make breathing easier.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Offer drinks often, with smaller and more frequent feeds for babies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check on the child regularly, including at night.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not sponge the child with cool water or remove all clothes to lower a temperature.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent advice if the child is feeding or drinking much less than usual.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if a nappy has stayed dry for 12 hours or there are signs of dehydration.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if a cold is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for a temperature of 38C or more under 3 months, or 39C or more in older babies.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if the child is very tired, irritable or not themselves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parents should trust their own judgement if the child seems seriously unwell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parents should be told which warning signs to watch for and how to get help quickly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Get urgent advice for a very high or very low temperature, a child who feels hot or cold to the touch or is shivering, or a baby who feels hotter than usual or sweaty.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does bronchiolitis last?",
+   "claim": "The cough usually gets better within about 3 weeks.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do antibiotics help?",
+   "claim": "No, they are not recommended because a virus is the cause.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "When is it an emergency?",
+   "claim": "Trouble breathing, breathing pauses, blue or grey colour or floppiness need emergency care.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "acute bronchiolitis"
+ ],
+ "stats": {
+  "claims": 75,
+  "multi_source": 43
+ }
+}

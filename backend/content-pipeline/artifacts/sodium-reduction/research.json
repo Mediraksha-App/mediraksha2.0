@@ -1,0 +1,669 @@
+{
+ "slug": "sodium-reduction",
+ "name": "Sodium Reduction",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T06:18:58.090Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sodium reduction",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": "2026-05-10T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 13809,
+   "content_hash": "e61039a0f519660c",
+   "published": "2026-05-11",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "About Sodium and Health",
+   "url": "https://www.cdc.gov/salt/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-06-28T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5269,
+   "content_hash": "7c452c4386b8046d",
+   "published": "2026-06-29",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "How Potassium Can Help Prevent or Treat High Blood Pressure",
+   "url": "https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/how-potassium-can-help-control-high-blood-pressure",
+   "org": "heart.org",
+   "host": "heart.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13757,
+   "content_hash": "2877017a9e86b9e7",
+   "published": "2025-08-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Healthy Eating for Adults with Chronic Kidney Disease",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 20284,
+   "content_hash": "b20b72d4792d92bf",
+   "published": "January 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Understanding cultural differences in salt usage may help lower consumption (American Heart Association news release)",
+   "url": "https://newsroom.heart.org/news/understanding-cultural-differences-in-salt-usage-may-help-lower-consumption",
+   "org": "newsroom.heart.org",
+   "host": "newsroom.heart.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 24427,
+   "content_hash": "5e40e0a703591a11",
+   "published": "2025-05-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Effects of Sodium and Potassium",
+   "url": "https://www.cdc.gov/salt/sodium-potassium-health/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-08-13T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5264,
+   "content_hash": "c9e33be6e997ade1",
+   "published": "2026-08-14",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S7",
+   "title": "Healthy diet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 26313,
+   "content_hash": "c48032747c735845",
+   "published": "2026-01-26",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "The body needs only a small amount of sodium.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Too much sodium harms health.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Many populations eat far more sodium than advised.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Cutting sodium is among the most cost-effective ways to improve health and prevent long-term diseases.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Salt and sodium are not the same thing; salt is sodium chloride.",
+    "src": [
+     "S2",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Table salt is a familiar source of sodium.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S7"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Sodium helps control the amount of fluid in the body.",
+    "src": [
+     "S1",
+     "S4",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Sodium helps nerves send signals.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Too much sodium raises blood pressure.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "High blood pressure raises the risk of heart disease and stroke.",
+    "src": [
+     "S1",
+     "S2",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Potassium can offset some of the effect of sodium on blood pressure.",
+    "src": [
+     "S3",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "More potassium can help lower blood pressure in people with high blood pressure.",
+    "src": [
+     "S3",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Damaged kidneys may not remove enough potassium, so blood levels can get very high.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Too much or too little potassium in the blood can cause heart and muscle problems.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Sodium is found in forms such as monosodium glutamate, baking soda and some preservatives.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lower-sodium salt substitutes replace some of the sodium, typically with potassium.",
+    "src": [
+     "S7",
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Much dietary sodium comes from processed and packaged foods.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Bread adds a lot of sodium because it is eaten so often.",
+    "src": [
+     "S6",
+     "S7",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Processed meats and snack foods are often high in sodium.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Sauces and condiments such as soy sauce or fish sauce can be high in sodium.",
+    "src": [
+     "S1",
+     "S4",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Sodium occurs naturally in foods such as milk, meat and shellfish.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Restaurant food is a major source of sodium.",
+    "src": [
+     "S2",
+     "S4",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The main sources differ with culture and eating habits.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Salt added in cooking or at the table adds sodium.",
+    "src": [
+     "S7",
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Limiting sodium is especially important for people with high blood pressure.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Potassium can be harmful for people with kidney disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Potassium can also be harmful for people with other conditions affecting how the body handles it, or who take certain medicines.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO does not extend its salt substitute recommendation to pregnant women, children or people with kidney problems.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main way too much sodium harms the body is by raising blood pressure.",
+    "src": [
+     "S1",
+     "S6"
+    ]
+   },
+   {
+    "claim": "High potassium levels often need to be very high before symptoms appear.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A blood test can check the potassium level.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Eat mostly fresh foods with little processing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep the salt shaker off the table.",
+    "src": [
+     "S1",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Cook with little or no added salt.",
+    "src": [
+     "S1",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Use herbs and spices for flavour in place of salt.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Limit ready-made sauces, dressings and instant products.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eat fewer processed foods.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Choose foods labelled as lower in sodium.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Reading food labels helps track sodium.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "WHO suggests that people who use table salt choose a lower-sodium substitute containing potassium.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lower-sodium salt substitutes can help reduce sodium in people who are not at risk of high blood potassium.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "WHO recommends these substitutes where health systems can quickly detect and manage kidney disease.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Potassium-based salt substitutes can help prevent or treat raised blood pressure in some adults.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People should check with a health professional before using potassium salt substitutes, especially with kidney disease or medicines that affect potassium.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Salt substitutes can raise potassium too much in people with some health conditions or on some medicines.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with chronic kidney disease are advised to use herbs and spices rather than salt substitutes, which can be high in potassium.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Potassium chloride on an ingredient list shows that potassium has been used in place of salt, which people limiting potassium should watch for.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Any salt that is used should be iodised, which matters for brain development.",
+    "src": [
+     "S1",
+     "S7"
+    ]
+   },
+   {
+    "claim": "The DASH eating plan is rich in fruit, vegetables and potassium.",
+    "src": [
+     "S3",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The DASH eating plan is low in sodium.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Potassium occurs naturally in vegetables, fruit, dairy and fish or seafood.",
+    "src": [
+     "S3",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Bananas, potatoes, sweet potatoes and spinach provide potassium.",
+    "src": [
+     "S3",
+     "S6"
+    ]
+   },
+   {
+    "claim": "The WHO salt substitute recommendation is for adults who are not pregnant and do not have kidney problems.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "People worried about their kidneys, or about medicines that might affect the kidneys, should talk to a health professional before switching to a potassium salt substitute.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Governments can set targets for sodium in packaged foods and meals.",
+    "src": [
+     "S1",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Schools, hospitals and workplaces can provide lower-sodium food.",
+    "src": [
+     "S1",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Clear front-of-pack labels help people choose.",
+    "src": [
+     "S1",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Public awareness campaigns are a recommended measure.",
+    "src": [
+     "S1",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Children should have less sodium than adults, based on their energy needs.",
+    "src": [
+     "S1",
+     "S7"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "High-sodium diets are linked with high blood pressure, heart disease and stroke.",
+    "src": [
+     "S1",
+     "S2",
+     "S6",
+     "S7"
+    ]
+   },
+   {
+    "claim": "WHO links high sodium with stomach cancer, obesity, weak bones, Meniere disease and kidney disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many deaths each year are associated with too much sodium.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Signs of too much potassium can include nausea, vomiting, an irregular heartbeat, fainting and muscle weakness.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Reducing sodium gradually lets taste adjust.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ask a health professional before eating much more potassium.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with kidney disease may need help from a dietitian to set sodium and potassium goals.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Adult sodium limits differ between WHO and US advice.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S6"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Check with a health professional before trying salt substitutes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Check with a health professional before taking an over-the-counter potassium supplement.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure and kidney disease are reasons to get professional diet advice.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Who should be careful with potassium salt substitutes?",
+   "claim": "People with kidney disease, conditions affecting potassium handling or medicines that affect potassium should check first.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can pregnant women or children use a salt substitute?",
+   "claim": "The WHO suggestion to switch is meant for adults who are not pregnant and have no kidney problems.",
+   "src": [
+    "S5"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "adult sodium limit",
+   "detail": "WHO advises under 2000 mg a day; US guidance advises under 2300 mg.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No emergency signs linked with sodium",
+  "No India-specific information"
+ ],
+ "aliases": [
+  "salt reduction"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 45
+ }
+}

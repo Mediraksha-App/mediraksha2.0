@@ -1,0 +1,755 @@
+{
+ "slug": "lymphoedema",
+ "name": "Lymphoedema",
+ "category": "blood",
+ "researched_at": "2026-12-12T05:30:35.369Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Lymphoedema",
+   "url": "https://www.nhs.uk/conditions/lymphoedema/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 22600,
+   "content_hash": "2b3e4767747a388e",
+   "published": "2023-03-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "NCI: Lymphedema and cancer",
+   "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17533,
+   "content_hash": "1b74be9232292abe",
+   "published": "2024-03-06",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "CDC: Lymphedema",
+   "url": "https://www.cdc.gov/cancer-survivors/patients/lymphedema.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8979,
+   "content_hash": "af78faa5c11e941e",
+   "published": "2024-08-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "NHS: Lymphoedema treatment",
+   "url": "https://www.nhs.uk/conditions/lymphoedema/treatment/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5284,
+   "content_hash": "c0d37ebd1f87b2e4",
+   "published": "2023-03-29",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Lymphoedema is swelling caused by a build-up of fluid when the lymphatic system cannot drain it properly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a long-term condition with no cure, but treatment can control the symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It most often affects an arm or a leg, but can affect other parts of the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Starting treatment early makes the condition easier to control and helps stop it getting worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The lymphatic system is a network that carries fluid and helps the body fight infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The lymphatic system has no central pump and relies on the squeezing action of nearby muscles to move fluid.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Damage or blockage in lymph vessels or nodes lets fluid collect in the tissues.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Primary lymphoedema is caused by faulty genes that affect how the lymphatic system develops.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Secondary lymphoedema is caused by damage to, or blockage of, a lymphatic system that was working before.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Primary lymphoedema is rare, while secondary lymphoedema is much more common.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Primary lymphoedema can start at any age but usually begins in infancy, the teenage years or early adulthood.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Surgery that removes lymph nodes or vessels during cancer treatment is a cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiation therapy can damage lymph vessels or leave scar tissue that blocks them.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cancer or tumour can block the flow of lymph.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection can cause lymphoedema.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Filariasis, a disease spread by thread-like parasitic worms, is a common cause of lymphoedema around the world.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-lasting inflammation, such as from psoriasis or atopic eczema, can damage the lymphatic system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vein problems such as deep vein thrombosis or varicose veins can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Obesity or excess weight raises the chance of lymphoedema.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Injury can sometimes damage the lymphatic system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long periods of little movement can lead to lymphoedema.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People treated for cancer, especially with lymph node removal or radiation, are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breast cancer treatment is a common source of lymphoedema in the arm or chest.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Healing slowly after surgery, past surgery and advanced cancer add to the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cancers of the pelvis, genitals or abdomen can lead to swelling in the leg or genital area.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Head and neck cancer can lead to swelling in the face, neck or throat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is swelling in part of a limb or another body part.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The affected part may feel heavy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin or the area may feel tight, and clothes or jewellery may fit more tightly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the early stages, pressing the swelling can leave a dent.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Early swelling may come and go, getting worse in the day and easing overnight.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Movement of the affected part can become difficult.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The skin can become thicker or harder over time.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Numbness, tingling or weakness can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Discomfort and skin changes such as discolouration can develop as the condition advances.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Repeated skin infections, skin folds, wart-like growths or leaking fluid can appear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swelling in the head or neck can cause trouble with speaking or swallowing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Head and neck lymphoedema can affect breathing, voice, vision or hearing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genital or abdominal lymphoedema can cause painful urination or pain when walking or having sex.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Redness, warmth, pain, more swelling or fever can mean cellulitis, a skin infection that needs a doctor quickly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cellulitis that is not treated can threaten life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing can happen when lymphoedema affects the head or neck.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor examines the swollen part and asks about symptoms and past treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Measuring around the limb and comparing it with the other side helps confirm the swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A swollen limb that is about 2 cm bigger than the other usually points to lymphoedema.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The volume of a limb can be estimated with water displacement or a light-based method called perometry.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bioimpedance testing measures fluid in the tissues.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lymphoscintigraphy uses a small amount of radioactive material to check for blockages in lymph flow.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CT scans may be used to look for the cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ultrasound or MRI scans may also be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other causes of swelling that need immediate treatment, such as a blood clot, should be ruled out.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The main approach combines compression, skin care, exercise and a special massage, known as decongestive therapy.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment starts with an intensive phase, which may involve daily sessions for several weeks, followed by a maintenance phase.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Compression garments or bandages help move fluid out of the swollen area.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Compression may not suit some people, such as those with artery problems in the legs.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Exercise and movement help lymph fluid drain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Manual lymphatic drainage, a gentle massage, helps move fluid away from the swollen area.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pneumatic compression pump with an inflating sleeve can help move fluid.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be an option in some cases, usually when the swelling is severe or advanced.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Liposuction can remove extra fat from an affected limb to reduce its size. After it, a compression garment has to be worn on that limb for life.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery can create new drainage routes by joining lymph vessels to veins.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lymph node transfer replaces damaged nodes with healthy ones from elsewhere in the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Laser therapy is another treatment that may be used.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If a tumour is causing the swelling, the cancer is treated.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Lymphoedema cannot always be prevented, but some steps lower the risk or stop it getting worse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Keeping skin clean and moisturised helps prevent infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wearing gloves for gardening and household work protects the hands from cuts.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cuts should be cleaned and treated straight away.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Injections, blood tests and blood pressure readings should be done on an unaffected limb where possible.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tight clothes and jewellery should be avoided.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying at a healthy weight helps control the condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sunburn and very high heat should be avoided.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Drinking enough water and cutting down salt may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Carrying bags or other items on an affected arm should be avoided.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Regular exercise helps lower the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Before cancer surgery or radiation, ask the doctor how the risk can be lowered.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Insect repellent, good nail care and well-fitting shoes help protect the skin of affected limbs.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Infection is more likely in the swollen area, and cellulitis is the most common complication.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wounds may heal more slowly in a limb with lymphoedema.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The condition can cause distress, low mood or depression.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Joints in the affected part may feel stiff or sore.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Raising the affected limb when resting can help reduce swelling.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People learn simple self-massage and how to use compression at home.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A trained lymphoedema therapist can fit garments and teach self-care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Support from the care team or a support group can help with the emotional impact.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you notice new swelling, heaviness or tightness, especially after cancer treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contact a doctor promptly if the skin shows signs of infection such as redness or heat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speak to a doctor if low mood continues.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can lymphoedema be cured?",
+   "claim": "There is no cure, but treatment can reduce swelling and control symptoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can lymphoedema appear years after cancer treatment?",
+   "claim": "It can start soon after treatment or develop years later.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Is exercise safe with lymphoedema?",
+   "claim": "Exercise helps drainage, and the plan should be suited to the person by their care team.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific information beyond noting filariasis occurs worldwide"
+ ],
+ "aliases": [
+  "Lymphedema"
+ ],
+ "stats": {
+  "claims": 88,
+  "multi_source": 58
+ }
+}

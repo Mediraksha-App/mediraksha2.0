@@ -1,0 +1,726 @@
+{
+ "slug": "toxic-shock-syndrome",
+ "name": "Toxic shock syndrome",
+ "category": "infectious",
+ "researched_at": "2026-12-12T06:03:09.582Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Toxic shock syndrome",
+   "url": "https://www.nhs.uk/conditions/toxic-shock-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4345,
+   "content_hash": "792671627acb8e19",
+   "published": "2023-06-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Sepsis",
+   "url": "https://medlineplus.gov/sepsis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7455,
+   "content_hash": "185fb975fac8e652",
+   "published": "2023-11-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Clinical guidance for streptococcal toxic shock syndrome - CDC",
+   "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/streptococcal-toxic-shock-syndrome.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9377,
+   "content_hash": "ccd54bdc97ed0adf",
+   "published": "2025-08-05",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Toxic shock syndrome - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toxic_shock_syndrome",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "18b3f15cd1caa150",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Toxic shock syndrome is an uncommon illness that can threaten life.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The illness is linked to bacteria and the harmful substances they release.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms come on quickly and hospital treatment is needed urgently.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The streptococcal form is a fast-moving infection with shock and failure of several organs.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Bacterial toxins set off a very strong immune reaction that leads to shock and organ damage.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The toxins act as superantigens, which switch on a large share of the immune T cells at once.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low blood pressure and damage to organs such as the kidneys and liver can follow.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There is a form caused by staphylococcus bacteria and a form caused by group A streptococcus bacteria.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The staphylococcal form can be related to menstruation or unrelated to it.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Streptococcus pyogenes, also called group A strep, causes the streptococcal form.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Staphylococcus aureus causes the staphylococcal form.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be linked to using tampons during a period.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also be linked to using menstrual cups.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Contraceptive diaphragms and caps have been linked to the illness.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can follow childbirth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infected cut, wound or burn can lead to it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery can be followed by the illness.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nasal packing, abortion and an intrauterine device have also been linked to it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "About half of all cases are not related to periods.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who have had it before are more likely to get it again.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "High-absorbency tampons and tampons left in too long raise the risk during periods.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Streptococcal toxic shock is more common in adults aged 65 or older.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes or alcohol use disorder can raise the risk of the streptococcal form.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A viral infection such as chickenpox can raise the risk of the streptococcal form.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Using anti-inflammatory painkillers may raise the risk, though the evidence is limited.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A high temperature or fever is a typical symptom.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling shivery or having chills can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle aches or severe muscle pain are common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin rash can appear, which may feel rough like sandpaper or look like widespread redness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin peeling can happen, often on the palms and soles a week or more after onset.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The illness can begin like flu.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vomiting can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The palms, soles, tongue and whites of the eyes may turn bright red.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A red rash can be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There may be severe pain in the arms, legs or all over the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In the streptococcal form, severe pain in one area is often the earliest symptom.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea can be an early symptom of the streptococcal form.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sore throat can occur early in the streptococcal form.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the streptococcal form, low blood pressure usually develops within 24 to 48 hours of the first symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Confusion, slurred speech or not making sense is an emergency sign.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blue, grey, pale or blotchy skin, lips or tongue need emergency care, and on darker skin this is easier to see on the palms or soles.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A rash that does not fade when a glass is pressed and rolled over it needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Difficulty breathing, breathlessness or very fast breathing is an emergency.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Large areas of peeling skin in an adult or older child need emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In a baby or young child, grunting or the stomach sucking in under the ribs are signs of breathing difficulty.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A weak, high-pitched cry unlike the usual cry is an emergency sign in a young child.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child who does not respond normally or is not interested in feeding or usual activities needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child who is sleepier than usual or hard to wake needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with emergency signs may not have all of them.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis is based mainly on the symptoms and examination findings.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors look for low blood pressure together with damage to several organs.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The streptococcal form is confirmed by finding group A strep bacteria along with low blood pressure and organ involvement.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood cultures often find the bacteria in the streptococcal form but rarely in the staphylococcal form.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sepsis and other infections can look similar, so diagnosis can be difficult.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment needs a hospital and is urgent.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics are given to treat the infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fluids are given, often through a drip.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines may be given to raise or control blood pressure.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oxygen may be needed.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Removing the source of infection is important, and surgery, which can be urgent, may be needed to remove infected or damaged tissue.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tampon or other source of infection is removed and any abscess is drained.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe cases may need intensive care, a breathing machine or kidney dialysis.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibodies given into a vein, called immunoglobulin, may be considered for very ill patients.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Follow the instructions for tampons, menstrual cups and contraceptive caps or diaphragms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not leave tampons or these devices in longer than recommended.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wash hands when using tampons or menstrual products.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep cuts, wounds and burns clean.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Watch wounds for signs of infection such as redness, swelling or pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Using the lowest absorbency tampon and using pads at night can lower the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Someone who has had it before may be advised not to use tampons, caps or diaphragms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Good hand hygiene and cough hygiene reduce the spread of group A strep.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Preventive antibiotics for household contacts are not routinely recommended but may be offered in households with higher-risk members such as those 65 or older.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Organs such as the kidneys, liver and lungs can fail.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tissue damage may lead to amputation of fingers, toes or limbs.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The illness can cause death, especially in the streptococcal form.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The risk of death from the streptococcal form is high even with treatment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart problems can also occur.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "With proper treatment, people usually recover in two to three weeks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The illness can come back in someone who has had it before.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Children tend to do better than older adults.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if you think you might have it and have any of: high temperature; feeling hot, cold or shivery with muscle aches; vomiting and diarrhoea; severe pain in the arms, legs or all over; a sandpaper-like rash; bright red palms, soles, tongue or eye whites; swollen or peeling skin; feeling sick, dizzy or confused.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Remove a tampon or menstrual cup straight away and tell the health worker you were using it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Call emergency services rather than driving yourself when emergency signs are present.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seek care right away if an infection is not getting better or is getting worse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe pain, including pain in one area (often the earliest sign of the streptococcal form), needs medical care right away, especially with a wound or after childbirth or surgery.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is toxic shock syndrome only caused by tampons?",
+   "claim": "No, it can also follow wounds, burns, surgery or childbirth.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it happen more than once?",
+   "claim": "Yes, a person who has had it is at higher risk of getting it again.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it be treated?",
+   "claim": "Yes, urgent hospital treatment with antibiotics and supportive care is used.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Risk of death",
+   "detail": "CDC says streptococcal disease mortality can exceed 30 percent, while Wikipedia gives about 50 percent.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India.",
+  "No page states how long a tampon limit is in official patient advice."
+ ],
+ "aliases": [
+  "TSS",
+  "Streptococcal toxic shock syndrome"
+ ],
+ "stats": {
+  "claims": 84,
+  "multi_source": 47
+ }
+}

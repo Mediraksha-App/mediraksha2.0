@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "types",
+   "problem": "The section only says no formal types are given; the line about doctors describing a hole by cause is an inference.",
+   "fix": "Could be trimmed."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "Prevention steps are inferred from listed causes, which the article states.",
+   "fix": "No change needed."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Mention of head injury or blast with feeling very unwell is general safety wording not found in the notes.",
+   "fix": "Could be simplified."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, urgent signs are clear and uncertainty on healing time is shown.",
+ "reviewed_at": "2026-12-12T04:01:02.236Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

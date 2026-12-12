@@ -1,0 +1,679 @@
+{
+ "slug": "stammering",
+ "name": "Stammering",
+ "category": "ent",
+ "researched_at": "2026-12-12T06:25:38.507Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Stammering",
+   "url": "https://www.nhs.uk/conditions/stammering/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-03-16T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 14494,
+   "content_hash": "cf51c6f79078b237",
+   "published": "2023-03-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Stuttering",
+   "url": "https://medlineplus.gov/stuttering.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2021-05-04T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7391,
+   "content_hash": "856d356d21ec3226",
+   "published": "2021-05-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Stuttering (NIDCD)",
+   "url": "https://www.nidcd.nih.gov/health/stuttering",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14479,
+   "content_hash": "a3c7430d2fbfa93b",
+   "published": "March 6, 2017",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Symptoms of a stroke (NHS)",
+   "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2093,
+   "content_hash": "e97c470d1c1d832a",
+   "published": "2024-09-12",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Stammering, also called stuttering, is a speech problem that breaks up the flow of talking.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is common in young children and can carry on into adult life.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who stammer know what they want to say but have trouble getting it out.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can affect school, work and relationships.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "How much someone stammers varies from person to person and from one situation to another.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Speaking needs the brain to coordinate the muscles used for breathing, voice and speech.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Differences in how the brain handles speech are linked to stammering.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In some children, speech and language skills may not yet keep up with what they want to say.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "As the brain develops, the stammer may fade or the brain may work around it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The most common type is developmental stammering, which begins in early childhood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rarer type can start after a stroke, head injury or other brain injury.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Late-onset stammering can also follow a progressive nerve disease, some drugs or emotional trauma.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of childhood stammering is not fully understood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parents do not cause a child's stammer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genes play a part, and stammering can run in families.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About two in three people who stammer have a family history of it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scientists have linked changes in four genes to some cases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stammering caused purely by emotional or mental factors is rare.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Boys are more likely to stammer than girls.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Boys are about two to three times as likely to stammer as girls.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The gap between the sexes widens with age, and among adults men are about three to four times as likely as women.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is most common in young children who are still learning to talk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Repeating sounds, syllables or words is a typical sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sounds may be stretched out.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A word may get stuck so that nothing comes out.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be long pauses or lots of filler words such as um.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blinking or trembling lips may come with the stammer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some children grimace, tap their fingers or stamp their feet while trying to speak.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people find it worse when excited, stressed or under pressure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Speaking to a group or on the phone can make it worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Singing, reading or speaking together with others may briefly ease it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people avoid certain words or social situations to hide the stammer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People may feel fear, frustration, shame or embarrassment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It often starts between ages two and five and can begin suddenly.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A stroke can show suddenly as drooping on one side of the face.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stroke can make someone unable to fully lift and hold up both arms because one arm is weak or numb.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Slurred speech, confusion or trouble finding words can be signs of a stroke.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other stroke signs are one-sided weakness or numbness, blurred or lost sight, memory loss, dizziness or falling, severe headache and feeling or being sick.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stroke signs need emergency help even if they stop after a short time.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs of a stroke in the last 24 hours need an emergency call even if they have gone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Someone with a possible stroke should not drive themselves to hospital.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A stroke can happen at any age.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A speech and language therapist usually makes the diagnosis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor can refer you or your child to a speech and language therapist.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The therapist asks when the stammer began and in which situations it happens.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The therapist listens to the person speak and checks speech and language skills.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The therapist asks about family history and how the stammer affects daily life.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "For a child, the therapist tries to judge whether the stammer is likely to be outgrown.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure, but several treatments can help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The plan depends on age, goals and circumstances.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parents can learn ways to support a young child's speech.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A calm, relaxed home gives the child less pressure when talking.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "This home-based approach is called indirect therapy and is often tried first under age five.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Direct therapy may be best if a young child's stammer has lasted months and is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The Lidcombe programme is a parent-led direct therapy for young children guided by a therapist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speech therapy can help older children and adults speak more easily.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Techniques include speaking more slowly, controlling breathing and building up from short answers to longer sentences.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Therapy also works on fear and anxiety about speaking.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talking therapies such as CBT can help with negative feelings but do not treat the stammer itself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Electronic devices that change how you hear your voice help some people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is not yet clear how well these devices work over the long term.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "No medicine is approved to treat stammering, and medicines tried for it often cause side effects.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Early treatment in very young children may stop a stammer becoming lifelong.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Stammering can make communication hard and affect work and social life.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stammer that lasts into school age is harder to treat and can lead to anxiety about speaking.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Self-help groups offer support and resources.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not finish the person's sentences.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Give the person time and do not interrupt.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Listen to what is said rather than how it is said.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speak slowly and calmly to a child who stammers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid telling the person to speed up or slow down.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep eye contact and use short, simple sentences with a young child.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Set aside time for the child to talk, and talk openly about stammering if the child raises it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most children who stammer grow out of it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get advice if you have any concern about your child's speech or language.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek help early, as treatment often works well before school age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Have a child assessed if stammering has lasted three to six months, comes with struggling behaviour or runs in the family.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults whose stammer badly affects work or social life can ask to see a speech therapist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Did I cause my child's stammer?",
+   "claim": "No, it is not caused by anything parents have done.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Will my child grow out of it?",
+   "claim": "Many do, but it is hard to say which child will.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a medicine for stammering?",
+   "claim": "No medicine is approved for it.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "recovery rate",
+   "detail": "S1 says about two in three children go on to speak fluently; S2 and S3 say about three in four.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "how common in children",
+   "detail": "S1 says about 1 in 12 young children; S3 says 5 to 10 percent of children.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "Prevention of developmental stammering"
+ ],
+ "aliases": [
+  "Stuttering",
+  "Disfluent speech"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 42
+ }
+}

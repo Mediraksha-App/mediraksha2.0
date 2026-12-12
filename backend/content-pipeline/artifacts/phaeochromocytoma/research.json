@@ -1,0 +1,733 @@
+{
+ "slug": "phaeochromocytoma",
+ "name": "Phaeochromocytoma",
+ "category": "endocrine",
+ "researched_at": "2026-12-12T06:25:00.816Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Phaeochromocytoma",
+   "url": "https://www.nhs.uk/conditions/phaeochromocytoma/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2024-01-02T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5021,
+   "content_hash": "77bed5bd069263f7",
+   "published": "2024-01-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Pheochromocytoma Treatment (PDQ) - Patient Version - National Cancer Institute",
+   "url": "https://www.cancer.gov/types/pheochromocytoma/patient/pheochromocytoma-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "84249fc5c9c67b70",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Pheochromocytoma - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pheochromocytoma",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "af41cb3701b997dc",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Adrenaline secreting tumour: phaeochromocytomas and paragangliomas - Cambridge University Hospitals NHS",
+   "url": "https://www.cuh.nhs.uk/patient-information/adrenaline-secreting-tumour-phaeochromocytomas-and-paragangliomas/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-08-12T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 12429,
+   "content_hash": "f93b555ff40e457a",
+   "published": "2026-08-13",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Phaeochromocytoma is a rare tumour of the adrenal gland.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There are two adrenal glands, one sitting above each kidney.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is found mostly in adults, but children can sometimes have it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The tumour may be non-cancerous or cancerous.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery can usually remove the tumour successfully.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The tumour grows in the adrenal medulla, the inner part of the gland.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The adrenal glands release hormones that help control heart rate and blood pressure.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The tumour can push too much of these hormones into the blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The hormones involved include adrenaline and noradrenaline.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some of these tumours release little or no extra hormone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually affects one adrenal gland but can affect both, and there can be more than one tumour.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A related tumour that forms outside the adrenal glands is called a paraganglioma.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Paragangliomas can form near the carotid artery or along nerve pathways in the head, neck and other parts of the body.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tumours that spread to other parts of the body are called metastatic phaeochromocytomas.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Many cases happen for no clear reason and do not run in families.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Up to 1 in 3 cases is part of an inherited genetic disorder.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "More recent estimates suggest that 40% or more of cases are linked to an inherited gene change.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Von Hippel-Lindau syndrome raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Neurofibromatosis type 1 raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Multiple endocrine neoplasia type 2 raises the risk.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hereditary paraganglioma syndrome, Carney triad and Carney-Stratakis dyad also raise the risk.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Attacks can be set off by hard physical activity, a physical injury or a lot of emotional stress.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Childbirth, anaesthesia and surgery can set off an attack.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Foods high in tyramine, such as red wine, chocolate and cheese, can set off an attack.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines can set off an attack.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hereditary leiomyomatosis and renal cell cancer also raises the risk.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms are unpredictable and often come in sudden attacks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An attack can last from a few minutes to an hour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Attacks may get longer, more frequent and more severe as the tumour grows.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headache is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heavy sweating is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pounding, fast or irregular heartbeat can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "High blood pressure is a common sign.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The person may look very pale.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They may feel sick or be sick.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They may feel anxious or panicky.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shakiness or tremor can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have no symptoms at all.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have symptoms for years before the tumour is found.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other reported symptoms include weight loss, feeling hot, chest or tummy discomfort, constipation and dizziness on standing up.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure may be hard to control.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Signs may occur at any time or be brought on by certain events.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Very high blood pressure can cause serious problems such as irregular heartbeat, heart attack, stroke or death.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Diagnosis can be hard because the symptoms are general and many commoner conditions cause them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The tumour is sometimes found by chance during a scan or check for another problem.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests, often measuring substances called metanephrines, are used.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urine tests can also be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "CT or MRI scans are used to look at the tumour.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Special scans, such as an MIBG scan or a PET-CT scan, may be used.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Before a blood test you may be asked to fast.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors may advise genetic testing or counselling after diagnosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Several medicines, foods and substances such as nicotine can affect the test results, so tell your doctor what you take.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs in pregnancy may include high blood pressure in the first 3 months, sudden spells of high blood pressure or high blood pressure that is very hard to treat.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In pregnancy an MRI scan can be used because it does not expose the baby to radiation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with an increased risk who are pregnant should have prenatal testing for it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic testing is often advised for people diagnosed before age 40 or with tumours in both glands.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Most people need surgery to remove the tumour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines called alpha blockers, and sometimes beta blockers, are given before surgery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The operation is done under general anaesthetic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keyhole surgery through a few small cuts is the most common type.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Open surgery through one larger cut is another option.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemotherapy or radiotherapy may be needed for a cancerous tumour.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If the tumour cannot be removed, medicines are used to control the effects of the extra hormones.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines to control blood pressure and heart rate are given for a period before the operation, which one page puts at several weeks and another at one to three weeks.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alpha blockers keep small blood vessels open and relaxed, which lowers blood pressure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Beta blockers slow the heart rate.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery usually removes the affected adrenal gland.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines may be given during and after surgery too, to keep blood pressure and heart rate normal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If both adrenal glands are removed, hormone replacement is needed for life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "For tumours that have spread or returned, other options include radiation with a substance called 131I-MIBG, ablation, embolisation and targeted medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pregnant women with this tumour need care from a team of specialists, and treatment may include surgery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Around 1 in 10 of these tumours spread to other parts of the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Without treatment the tumour can cause stroke.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without treatment it can damage organs or cause organ failure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can cause an irregular heartbeat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can cause a heart attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Phaeochromocytoma in pregnancy is rare but can be very serious for the mother and the unborn baby.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most symptoms usually go away after the tumour is removed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The tumour comes back in a small number of people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular check-ups are needed after surgery so a return can be found and treated early.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors now consider that everyone with this tumour has a lifelong risk of it spreading.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with this tumour need follow-up for life.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The tumour can come back after treatment, in the same place or elsewhere.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hormone levels in blood and urine are checked after surgery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact a doctor immediately if your symptoms come back after treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have high blood pressure, headache, heavy sweating for no known reason, a strong, fast or irregular heartbeat, shakiness or extreme paleness.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can phaeochromocytoma be cured?",
+   "claim": "Surgery can usually remove the tumour and most symptoms then disappear.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is it inherited?",
+   "claim": "Many cases are not inherited, but up to 1 in 3 is part of a genetic disorder.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "It returns in a small number of people, so check-ups are needed.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What is a paraganglioma?",
+   "claim": "It is the same kind of tumour growing outside the adrenal glands.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What can set off an attack?",
+   "claim": "Hard exercise, injury, stress, childbirth, anaesthesia, surgery and foods high in tyramine can.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Length of medicines before surgery",
+   "detail": "NHS says several weeks; the National Cancer Institute says often one to three weeks.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Share of inherited cases",
+   "detail": "NHS says up to 1 in 3; Wikipedia says 40 percent or more.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives prevention steps.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Pheochromocytoma",
+  "Adrenal medullary tumour"
+ ],
+ "stats": {
+  "claims": 86,
+  "multi_source": 38
+ }
+}

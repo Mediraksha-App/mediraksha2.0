@@ -1,0 +1,657 @@
+{
+ "slug": "brain-aneurysm",
+ "name": "Brain aneurysm",
+ "category": "neurological",
+ "researched_at": "2026-12-12T04:08:56.506Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Aneurysm (brain), see Brain aneurysm",
+   "url": "https://www.nhs.uk/conditions/brain-aneurysm/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5301,
+   "content_hash": "9ef3e2fcd12884fd",
+   "published": "2025-10-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Brain Aneurysm",
+   "url": "https://medlineplus.gov/brainaneurysm.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6273,
+   "content_hash": "e1f43e65aa87853c",
+   "published": "2024-09-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Cerebral Aneurysms (NINDS)",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/cerebral-aneurysms",
+   "org": "National Institutes of Health (NIH)",
+   "host": "ninds.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17640,
+   "content_hash": "963b01ed2363125f",
+   "published": "2026-10-27",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A brain aneurysm is a bulge or swelling in a blood vessel in the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If it bursts it can cause bleeding in or around the brain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most small aneurysms never cause symptoms or burst.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A burst aneurysm is a medical emergency that can cause stroke, brain damage, coma or death.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aneurysms are often found by chance during scans done for another reason.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A weak spot in the vessel wall fills with blood and bulges out.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A large aneurysm can press on the brain and nearby nerves.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most aneurysms form in the larger arteries along the base of the brain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people are born with an aneurysm because part of a vessel wall did not form properly.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A saccular or berry aneurysm is a round bulge and is the most common type.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fusiform aneurysm bulges all the way around the vessel.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A mycotic aneurysm develops when an infection weakens a brain blood vessel.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aneurysms are also grouped by size as small, large or giant.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aneurysms are described as unruptured, leaking or ruptured.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause of a brain aneurysm is not always clear.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Injury to a blood vessel in the brain or head trauma can raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood vessel infection, including from injecting drugs, is a less common factor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain tumours are a less common factor.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a close relative with a brain aneurysm raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drugs such as cocaine raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polycystic kidney disease raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Connective tissue disorders such as Ehlers-Danlos syndrome raise the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women get aneurysms more often than men.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The risk in women seems to rise after menopause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aneurysms are most common in adults aged 30 to 60 but can happen at any age.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol and diabetes are also linked to aneurysm risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aneurysms that are growing or larger are more likely to burst.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A previous bleed makes another bleed more likely.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aneurysms toward the back of the brain are more likely to burst.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure and smoking also raise the risk of rupture.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most aneurysms cause no symptoms until they are large, leak or burst.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain above or behind the eye can occur with a larger aneurysm.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Double vision or other sight changes can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Numbness or weakness on one side of the face can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A dilated pupil on one side can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A droopy eyelid can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headache, dizziness and balance problems can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trouble concentrating, speaking or remembering can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rarely a small leak causes a warning headache days or weeks before a major rupture.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A sudden, severe headache, often called a thunderclap headache, is the main sign of a burst aneurysm.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nausea and vomiting can accompany a rupture.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stiff neck can occur with a rupture.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of consciousness can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seizures and sensitivity to light can occur with a rupture.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drooping of one side of the face, weakness of an arm or one side, or slurred speech need emergency help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blurred vision or loss of sight needs emergency help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital with these symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Any of these symptoms needs immediate medical attention.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A CT scan can quickly show bleeding in or around the brain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Special CT scans and MRI scans can help find aneurysms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cerebral angiography gives detailed pictures of brain blood vessels.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A spinal fluid test through a lumbar puncture can detect bleeding.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Follow-up scans can check whether a small aneurysm is growing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Not all aneurysms need treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small aneurysms without symptoms may only be watched with scans.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors weigh rupture risk, age, health and family history when deciding on treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment depends on size, location, infection and whether it has burst.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is usually needed if the aneurysm has burst or is at risk of bursting.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgical clipping puts a small metal clip on the aneurysm to stop blood entering it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Endovascular treatment reaches the aneurysm through a blood vessel using a thin tube.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Coils placed inside the aneurysm block blood flow into it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A mesh stent can divert blood away from the aneurysm, often used for large ones.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines such as calcium channel blockers may be used after rupture to keep blood flowing to the brain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A shunt tube may drain built-up fluid from the brain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Brain surgery carries risks such as stroke, infection and bleeding.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Stopping smoking can lower the risk of growth or rupture.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping blood pressure under control lowers the risk of rupture.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoiding illegal drugs such as cocaine lowers the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating a balanced diet, exercising and keeping a healthy weight can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not drinking too much alcohol is advised.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A rupture can cause a type of stroke due to bleeding.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding can happen again if the aneurysm ruptures again.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluid can build up in the brain after a rupture.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood flow to the brain can fall after a rupture, sometimes days later, causing more injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Salt levels in the blood can change and seizures can occur.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Physical, speech and occupational therapy can help people recover skills after a rupture.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may not be allowed to drive, so ask your doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support groups can help with worry after diagnosis.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call emergency services for a sudden severe headache.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor urgently for headaches that keep returning or get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor urgently for persistent pain above or around the eye or other lasting symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Do all brain aneurysms burst?",
+   "claim": "Many, especially small ones, never burst.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do all need surgery?",
+   "claim": "Not all aneurysms need treatment.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "cerebral aneurysm",
+  "intracranial aneurysm",
+  "berry aneurysm"
+ ],
+ "stats": {
+  "claims": 83,
+  "multi_source": 38
+ }
+}

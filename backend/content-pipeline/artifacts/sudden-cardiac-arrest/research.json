@@ -1,0 +1,628 @@
+{
+ "slug": "sudden-cardiac-arrest",
+ "name": "Sudden cardiac arrest",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T05:36:53.239Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sudden Cardiac Arrest - MedlinePlus",
+   "url": "https://medlineplus.gov/suddencardiacarrest.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12043,
+   "content_hash": "a832144cd319f932",
+   "published": "2026-08-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Cardiac Arrest - NHLBI",
+   "url": "https://www.nhlbi.nih.gov/health/cardiac-arrest",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5983,
+   "content_hash": "ae3850035f82d23a",
+   "published": "2022-05-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "About cardiac arrest (American Heart Association)",
+   "url": "https://www.heart.org/en/health-topics/cardiac-arrest/about-cardiac-arrest",
+   "org": "heart.org",
+   "host": "heart.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13164,
+   "content_hash": "75832a7cfccfcf98",
+   "published": "2026-09-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Cardiac arrest: treatment (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/cardiac-arrest/treatment",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9131,
+   "content_hash": "9d1e5f12f26dc8df",
+   "published": "2022-05-19",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Sudden cardiac arrest means the heart suddenly and unexpectedly stops pumping.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a life-threatening medical emergency.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Without immediate treatment it usually causes death, often within minutes.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Quick CPR and defibrillation can save a life.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "About nine in ten people who have a cardiac arrest outside hospital die.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cardiac arrest is different from a heart attack, which is caused by blocked blood flow to the heart.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A heart attack can sometimes lead to cardiac arrest, during it or in recovery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "When the heart stops pumping, blood stops reaching the brain and other vital organs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The heart's electrical system controls its rate and rhythm, and a fault in it can cause cardiac arrest.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Certain irregular heart rhythms, called arrhythmias, stop the heart from pumping blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In ventricular fibrillation the lower chambers beat chaotically and cannot pump blood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Respiratory arrest, when breathing stops, is different from cardiac arrest but can lead to it if breathing is not restored.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Ventricular fibrillation is the main cause of cardiac arrest.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fast rhythm called ventricular tachycardia can also cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coronary artery disease, where the heart's arteries are narrowed by plaque, can lead to it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Very low potassium or magnesium, major blood loss or severe lack of oxygen can trigger it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Intense physical activity can trigger it in people who have heart problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inherited disorders can cause rhythm or structure problems that lead to it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart enlargement and heart infections can change the heart's structure and lead to it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In infants and children, stopped breathing is a common cause of cardiac arrest.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing can stop because of choking, drowning, injury or a tumour blocking the airway.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Most people who have sudden cardiac arrest have coronary artery disease, often without knowing it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Half of cardiac arrests happen to people who did not know they had a heart problem.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A previous cardiac arrest raises the risk of another.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A previous heart attack or heart failure raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart valve disease and heart defects present from birth raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A personal history of irregular heartbeat raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A family history of cardiac arrest or inherited rhythm disorders raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The risk rises with age and is higher in men than in women.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drug or alcohol misuse raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Black people, especially with diabetes, high blood pressure, heart failure or kidney disease, are at higher risk.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The first sign is usually sudden loss of consciousness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have a racing heart or feel dizzy just before they faint.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have chest pain, breathlessness, nausea or vomiting in the hour before.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A sudden collapse with loss of consciousness can mean cardiac arrest.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "No breathing, abnormal breathing or gasping for air can mean cardiac arrest.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "No response to shouting or shaking can mean cardiac arrest.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Having no pulse is a sign of cardiac arrest.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call emergency services at once if someone shows signs of cardiac arrest.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call emergency services right away for signs or symptoms of cardiac arrest, including warning symptoms before a collapse.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "It happens without warning and is usually diagnosed afterwards by ruling out other causes of collapse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People at high risk may be referred to a heart specialist for tests to see if preventive treatment is needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After survival, the hospital team looks for the cause of the arrest.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A defibrillator gives an electric shock that can restore a normal heart rhythm.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The shock works best when given within minutes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Start CPR straight away and continue until a defibrillator is ready or trained responders take over.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CPR keeps blood flowing to the brain and other organs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An automated external defibrillator, or AED, can be used by people with no training and speaks step-by-step instructions.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An AED only shocks if it detects a dangerous rhythm.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Someone not trained in CPR can push hard and fast on the centre of the chest.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you are alone, you can call for help while doing CPR.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "For a possible opioid overdose, naloxone should be given as part of emergency care by someone trained.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Survivors are admitted to hospital and their heart is closely monitored.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hospital care aims to prevent organ damage, especially to the brain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cooling the body helps protect the brain in people who cannot follow commands after the heartbeat returns.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oxygen therapy or a machine that adds oxygen to the blood may be used.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines may be given to lower the risk of another arrest.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coronary artery disease may be treated with angioplasty or bypass surgery to restore blood flow.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An implantable cardioverter defibrillator, or ICD, placed under the skin can shock dangerous rhythms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people may get a wearable defibrillator while waiting for an implant or a heart transplant.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Risks of an implanted defibrillator include infection, problems with its wires and rarely damage to the heart or lungs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "After drowning, CPR with rescue breaths should be learned and used.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People should also learn what to do when someone is choking.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A heart-healthy lifestyle may lower the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treating coronary artery disease or other heart disease can lower the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An ICD can lower the chance of another arrest in survivors.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People at risk may consider keeping an AED at home after discussing it with a heart specialist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Lack of blood flow during an arrest can damage organs, especially the brain.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surviving one arrest means there is a risk of another.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Learning CPR and AED use helps you act in an emergency.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Know where AEDs are kept in places such as airports, schools, offices, gyms and shopping centres.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call for emergency help first, then give CPR and use an AED.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor about your risk if you have heart disease or a family history of cardiac arrest.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is cardiac arrest the same as a heart attack?",
+   "claim": "No, a heart attack is a blockage of blood flow while cardiac arrest is the heart stopping.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I use an AED without training?",
+   "claim": "Yes, it gives spoken instructions.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "What if I do not know CPR?",
+   "claim": "Push hard and fast on the centre of the chest.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes long-term recovery after cardiac arrest in detail.",
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "cardiac arrest",
+  "SCA"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 38
+ }
+}

@@ -1,0 +1,759 @@
+{
+  "slug": "porphyria",
+  "name": "Porphyria",
+  "category": "blood",
+  "researched_at": "2026-12-12T05:28:57.428Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Porphyria - MedlinePlus",
+      "url": "https://medlineplus.gov/porphyria.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 9538,
+      "content_hash": "d19a0706a96535d0",
+      "published": "2026-12-09",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Porphyria - NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/porphyria",
+      "org": "NIDDK (National Institutes of Health)",
+      "host": "niddk.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 22138,
+      "content_hash": "9404f4983e331a1b",
+      "published": "July 2020",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Porphyria - MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/condition/porphyria/",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 13213,
+      "content_hash": "ea7f84ce0e3ac477",
+      "published": "2009-07-01",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Porphyria is a group of rare disorders that affect how the body makes heme.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Heme contains iron, gives blood its red colour and is part of haemoglobin, which carries oxygen.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The exact number of people affected is unknown.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Porphyria cutanea tarda is the most common type overall.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "A shortage of one of the enzymes that make heme causes porphyrins and related chemicals to build up.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Most heme is made in the bone marrow and liver.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Depending on the type, the chemicals build up first in the liver or the bone marrow.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Acute forms happen when these chemicals build up and damage the nervous system.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Skin forms happen when the chemicals in the skin react with sunlight.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Acute porphyrias mainly affect the nervous system and come as attacks.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Cutaneous porphyrias mainly affect the skin after sunlight.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Acute intermittent porphyria is the most common acute type.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Variegate porphyria and hereditary coproporphyria can affect both the nervous system and the skin.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "ALA dehydratase deficiency porphyria is another acute type.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Skin types include porphyria cutanea tarda, erythropoietic and X-linked protoporphyria, congenital erythropoietic porphyria and hepatoerythropoietic porphyria.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Most porphyrias are caused by gene changes passed down in families.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some types need one changed gene copy and others need a changed copy from both parents.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Many people with a gene change for acute porphyria never have symptoms.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Porphyria cutanea tarda is mostly acquired rather than inherited.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Too much iron in the body can lead to porphyria cutanea tarda.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Heavy drinking and smoking can lead to porphyria cutanea tarda.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Hepatitis C and HIV infection can lead to porphyria cutanea tarda.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Oestrogen medicines can contribute to porphyria cutanea tarda.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Acute porphyria is more common in women and often starts between ages 15 and 45.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Porphyria cutanea tarda usually starts after age 40, mostly in men.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Other skin types often start in early childhood.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Some medicines, including hormonal birth control, certain antibiotics, anaesthetics and seizure medicines, can trigger attacks.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Fasting, strict dieting, illness, weight-loss surgery or too little carbohydrate can trigger attacks.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Hormone changes, especially in the menstrual cycle, can trigger attacks.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Alcohol and smoking can trigger attacks.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Infections and stress can trigger attacks.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sunlight makes skin damage worse in the skin forms.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Attacks can cause pain in the belly, back, arms or legs.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Belly pain may be severe and last for hours to days.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Chest pain can occur during an attack.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Nausea, vomiting and constipation can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Diarrhoea and fever can occur during an attack.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Numbness, tingling, cramps, muscle weakness or paralysis can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Anxiety, confusion, hallucinations or seizures can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Urine may turn dark or reddish brown.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Some people cannot pass urine or cannot control it.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Attacks develop over hours or days and can last days or weeks.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Skin in sunlight may blister, tear easily and heal slowly.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Skin may scar or change colour.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Skin may burn, sting, itch, redden or swell.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Blisters can become infected.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Extra hair may grow on sun-exposed skin.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Protoporphyrias usually cause pain and burning in sunlight rather than blisters.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "An acute attack can become life-threatening without prompt treatment.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Trouble breathing can happen during an attack and is dangerous, especially if breathing muscles are paralysed.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Seizures, confusion, hallucinations or paralysis can be part of an attack.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Severe belly pain lasting hours to days can be part of an attack.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Without early treatment, the symptoms of an attack may get worse, so care should not be delayed.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Being unable to pass urine can be part of an acute attack.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "Porphyria can be hard to diagnose because it looks like many other conditions.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A doctor asks about history and symptoms and does a physical examination.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Tests measure porphyrins and related chemicals in blood, urine or stool.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Genetic testing helps confirm the type.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Family members may be offered genetic testing.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Treatment depends on the type and how severe it is.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Acute attacks are usually treated in hospital.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Heme and glucose given into a vein may be used for attacks.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Medicines relieve pain, nausea and other symptoms.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Medicines can reduce the number of future attacks.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A liver transplant is rarely considered, for repeated severe attacks that other treatments do not control.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Skin forms are managed by protecting the skin from sunlight.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "For porphyria cutanea tarda, blood may be removed regularly to lower iron, or medicines used to lower porphyrins.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "With treatment most people with porphyria cutanea tarda go into remission.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "For erythropoietic protoporphyria a medicine can let people spend more time in sunlight without pain.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Some children with severe congenital erythropoietic porphyria may have a bone marrow transplant.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Inherited porphyria cannot be prevented, but attacks and skin symptoms often can.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Avoiding smoking and heavy drinking helps prevent attacks.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Avoiding fasting and extreme diets and eating a balanced diet with enough carbohydrate helps.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Check with a doctor before taking any new medicine, supplement or herbal product.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Protect the skin from sunlight.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Acute porphyria raises the risk of high blood pressure and chronic kidney disease, which can lead to kidney failure.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Acute porphyria raises the risk of liver cancer.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Porphyria cutanea tarda can damage the liver and raise the risk of cirrhosis and liver cancer.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Protoporphyria can cause liver damage and, in a small share of people, liver failure.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Protoporphyria can lead to gallstones.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Some erythropoietic types cause anaemia and an enlarged spleen.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Many people with acute porphyria have only one or a few attacks in their life.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A small share of people with acute porphyria go on to have several attacks a year.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Regular check-ups may include liver and kidney checks and blood pressure monitoring.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "People who avoid sunlight may have low vitamin D and may be advised a supplement.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Talk to a doctor or dietitian before dieting to lose weight, so that weight comes off gradually and safely.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "People with protoporphyria may be advised to avoid alcohol and get hepatitis A and B vaccines.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Genetic counselling can help families understand test results.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Depending on risk, a doctor may recommend blood tests and ultrasound or other imaging to check for liver cancer.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Talk to a doctor before taking over-the-counter or prescription medicines, supplements or herbal remedies.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Can porphyria be prevented?",
+      "claim": "Inherited forms cannot be prevented, but attacks often can by avoiding triggers.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Will everyone with the gene change get ill?",
+      "claim": "Many people with an acute porphyria gene change never have symptoms.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Can dieting be risky?",
+      "claim": "Fasting or strict dieting can trigger attacks.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "Should relatives be tested?",
+      "claim": "Family testing may be advised when a gene change is found.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No page gives India-specific information."
+  ],
+  "aliases": [
+    "porphyrin disorder",
+    "hematoporphyria"
+  ],
+  "stats": {
+    "claims": 87,
+    "multi_source": 66
+  }
+}

@@ -1,0 +1,576 @@
+{
+ "slug": "cytomegalovirus-cmv",
+ "name": "Cytomegalovirus (CMV)",
+ "category": "infectious",
+ "researched_at": "2026-12-12T04:31:14.370Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Cytomegalovirus (CMV)",
+   "url": "https://www.nhs.uk/conditions/cytomegalovirus-cmv/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3901,
+   "content_hash": "4c5e0e6f6f86b54a",
+   "published": "2023-07-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Cytomegalovirus Infections",
+   "url": "https://medlineplus.gov/cytomegalovirusinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5021,
+   "content_hash": "d09f3398b10e88d2",
+   "published": "2025-12-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "About Cytomegalovirus - CDC",
+   "url": "https://www.cdc.gov/cytomegalovirus/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8666,
+   "content_hash": "ed8f0a3c1e5cb6f5",
+   "published": "2025-01-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "CMV in Newborns (congenital CMV) - CDC",
+   "url": "https://www.cdc.gov/cytomegalovirus/congenital-infection/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7057,
+   "content_hash": "a59c29d527cab6e1",
+   "published": "2025-01-17",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "CMV is a very common virus that usually causes no harm.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CMV can cause problems in babies and in people with weak immune systems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Once CMV enters the body it stays for life.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CMV is related to the viruses that cause chickenpox and glandular fever.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In the United States more than half of adults have had CMV by age 40.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby born with the infection has what is called congenital CMV.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the United States CMV is the most common infection that causes birth defects.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the United States about 1 in 200 babies is born with congenital CMV.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The virus can become active again later, especially when immunity is weak.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can be infected again with a different strain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CMV can be passed on only when it is active.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In pregnancy the virus can cross from the mother's blood into the placenta and reach the baby.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Infection can be a first infection, a reactivation or a reinfection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Congenital CMV is infection present in a baby from birth.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "CMV spreads through close contact with body fluids of an infected person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Saliva and urine can carry the virus.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can spread through blood, breast milk and sex.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can spread through organ transplants and blood transfusions.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Young children are a common source, and the virus can stay in their body fluids for months.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People often around young children are more likely to get CMV.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnant people and people with weak immune systems have higher risk of problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People having chemotherapy or who have had an organ or stem cell transplant can have weakened immunity to CMV.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people have no symptoms and do not know they are infected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A first infection can cause fever, sore throat, tiredness and swollen glands.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Aching muscles, skin rash and feeling sick can also occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Such mild symptoms usually clear without treatment in about 3 weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sometimes CMV causes a glandular fever like illness or liver inflammation.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "With weak immunity CMV can seriously affect the eyes, lungs, liver, food pipe, stomach and intestines.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies with congenital CMV may have rash, jaundice, low birth weight or a small head at birth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seizures and enlarged liver and spleen or liver problems can occur in affected babies.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Affected babies can have eye problems.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A blood test can show whether a person has had CMV.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Newborns are tested using urine or saliva, which are preferred over blood.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A newborn must be tested within 2 to 3 weeks of birth to confirm congenital CMV.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Routine CMV testing of all pregnant women is not recommended.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies with congenital CMV may have checks of the kidneys, liver, brain, eyes and hearing.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Healthy people with CMV usually need no treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines may be used for people with weak immune systems.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antiviral medicines may be used for babies with signs of congenital CMV.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In babies, antivirals may improve or protect hearing and development.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The antivirals can have serious side effects, so treated babies are watched closely.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment weakens the virus and lowers risk but does not cure the infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is currently no treatment for CMV during pregnancy, though most cases cause no problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who have had a transplant may be given antiviral medicine.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Washing hands with soap and water after changing nappies and helping young children lowers the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not share food, cutlery, cups or dummies with young children.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid kissing young children on the mouth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wash toys and items that may have a child's saliva or urine on them.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "There is no vaccine for CMV.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Reducing contact with saliva and urine of young children lowers but does not remove the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "About 1 in 5 babies with congenital CMV have birth defects or long-term health problems.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hearing loss is the most common long-term problem.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hearing loss can appear at birth or develop later, even after passing the newborn hearing test.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Congenital CMV can cause developmental delay, vision loss, weakness or poor coordination.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In the most severe cases CMV can cause loss of the pregnancy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some babies develop lifelong disabilities.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Children with congenital CMV should have regular hearing checks.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Early therapy and support services help children with hearing loss or delays.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies with congenital CMV may have follow-up visits until about age 5.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children with congenital CMV should also have regular vision checks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have CMV symptoms and are pregnant.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have CMV symptoms and a weakened immune system.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is CMV dangerous?",
+   "claim": "It is harmless for most people but can be serious for babies and people with weak immunity.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can CMV be cured?",
+   "claim": "The virus stays in the body; medicines can control it but not remove it.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I lower my risk in pregnancy?",
+   "claim": "Wash hands after contact with young children and do not share food or utensils with them.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "There is no vaccine for CMV.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No emergency warning signs are listed",
+  "No India-specific data"
+ ],
+ "aliases": [
+  "CMV",
+  "congenital CMV"
+ ],
+ "stats": {
+  "claims": 62,
+  "multi_source": 41
+ }
+}

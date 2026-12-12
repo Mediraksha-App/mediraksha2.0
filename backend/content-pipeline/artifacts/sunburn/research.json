@@ -1,0 +1,806 @@
+{
+ "slug": "sunburn",
+ "name": "Sunburn",
+ "category": "skin",
+ "researched_at": "2026-12-12T06:34:27.700Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sunburn",
+   "url": "https://www.nhs.uk/conditions/sunburn/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2025-11-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 2587,
+   "content_hash": "d27128ddac0a5f44",
+   "published": "2025-11-24",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Sun Exposure",
+   "url": "https://medlineplus.gov/sunexposure.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2026-08-24T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5862,
+   "content_hash": "c052b0b04ed80212",
+   "published": "2026-08-25",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Preventing Sunburn (CDC)",
+   "url": "https://www.cdc.gov/skin-cancer/prevention/sunburn.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-06-14T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7308,
+   "content_hash": "d43d9e953fc29904",
+   "published": "2026-06-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Sun Safety Facts (CDC)",
+   "url": "https://www.cdc.gov/skin-cancer/sun-safety/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-06-16T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9348,
+   "content_hash": "790b4fdf4df466b7",
+   "published": "2026-06-17",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S5",
+   "title": "Heat exhaustion and heatstroke (NHS)",
+   "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4334,
+   "content_hash": "942e1f73c3061eed",
+   "published": "2026-05-28",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Sunburn is skin damage caused by too much sun.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The damage comes from ultraviolet (UV) rays.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone can get sunburnt, whatever their skin tone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sunburn raises the risk of skin cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "UV rays are invisible radiation that can damage skin cells.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "UV rays come from the sun and from tanning beds.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A suntan is also a sign that skin cells have been damaged.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "UV rays can harm the skin in any season and at any temperature.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "UV rays reach you on cloudy and cool days and bounce off water, sand, snow and cement.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Severe sunburn can cause swelling or blisters.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can turn into heatstroke, which is an emergency.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Spending too long in ultraviolet light from the sun causes sunburn.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Lighter natural skin, blue or green eyes and blond or red hair raise the risk of sunburn.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "How fast you burn depends on skin tone, altitude, time of day and time of year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines make skin more sensitive to sunlight, such as anti-inflammatory painkillers, birth control pills, some antibiotics, water pills and many cancer medicines.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some skin care ingredients, such as retinoids, fruit acids and benzoyl peroxide, can make skin more sensitive to sun.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Being outdoors near water or being active outdoors is a common time to get burnt.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hot weather and exercise carry a high risk of heat exhaustion or heatstroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Children, older people and people with long-term conditions such as diabetes or heart problems are more at risk of heat illness.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Sunburnt skin may feel hot or warm.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin may be sore, tender or painful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin may look pink or red.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Colour change may be hard to notice on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The first sign is often skin that looks redder than normal.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin may flake or peel a few days later.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe sunburn may cause blisters or swelling.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headache, fever, tiredness or feeling sick can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sunburn often gets worse for 24 to 36 hours.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can cause tiredness, dizziness, headache, and feeling or being sick.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can cause heavy sweating and pale, clammy skin, and the colour change may be harder to see on brown or black skin.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can cause cramps in the arms, legs and stomach.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Heat exhaustion can cause a high temperature, strong thirst and irritability.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Signs of heat exhaustion are often the same in adults and children.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Blistered or swollen skin after sun exposure needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A very high temperature, or feeling hot, cold or shivery, needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling very tired, dizzy or sick after sun exposure needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A headache or muscle cramps after sun exposure need urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sunburn in a baby or young child needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe sunburn can lead to heat exhaustion and heatstroke, which can be very serious.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if serious sunburn covers more than 15% of the body, such as the whole back, a whole leg or both arms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are dehydrated.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor for a fever higher than 38.3C (101F).",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor for extreme pain that lasts more than 2 days.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if blisters look infected, with pus or red streaks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heatstroke is a medical emergency needing immediate help.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Someone still unwell after 30 minutes of resting in a cool place, being cooled and drinking fluids needs emergency help.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A very high temperature is a sign of heatstroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Hot skin that is not sweating and may look red is a sign of heatstroke, and redness can be harder to see on brown or black skin.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A fast heartbeat, fast breathing or shortness of breath are signs of heatstroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Confusion, restlessness or lack of coordination are signs of heatstroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A seizure (fit) or loss of consciousness is a sign of heatstroke.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "Get out of the sun as soon as possible and stay out until the skin has healed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cool the skin with a cool shower or bath or a cool damp cloth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Take care that a baby or young child does not get too cold while cooling.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Use a moisturiser, after-sun lotion or aloe on the burnt skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A mild hydrocortisone cream may be used on sunburnt skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain relievers such as paracetamol or ibuprofen can ease pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drink plenty of water to avoid dehydration.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid alcohol while sunburnt.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not put petroleum jelly, ice or ice packs on sunburn.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not pop blisters, and do not scratch or pick peeling skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A light bandage over blisters helps prevent infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sources differ once blisters break: one says remove dried skin and apply a cream, another says do not try to remove peeling skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on treatments.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For heat exhaustion, move the person to a cool place and remove unnecessary clothing.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "For heat exhaustion, give plenty of water; a sports drink or oral rehydration powder mixed with water also helps replace lost salt.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "For heat exhaustion, spray or sponge the skin with cool water and fan it; wrapped cold packs under the armpits or on the neck also help.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Stay with the person until they are better; with heat exhaustion they should start to cool and feel better within 30 minutes.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "While waiting for help for heatstroke, wrap the person in a cool wet sheet, or fan or sponge them with cold water.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "If the person loses consciousness, place them in the recovery position, tell the ambulance service, check breathing and pulse, and give CPR if there is no sign of life.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A person with signs of heatstroke should not drive themselves to hospital.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Stay in the shade.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cover your arms and legs with clothing.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tightly woven fabric protects best, and wet clothing protects less.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear a wide-brimmed hat that shades the face, ears and neck.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear wraparound sunglasses that block both types of UV rays.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use a broad-spectrum sunscreen with SPF 15 or higher.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Apply a thick layer of sunscreen to all exposed skin before going out.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Apply sunscreen again after 2 hours outdoors and after swimming, sweating or towelling.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Check the sunscreen expiry date.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid the sun when it is strongest, in the middle of the day.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid sunlamps and tanning beds.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Protect your skin when the UV index is 3 or higher.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sunscreen is not recommended for babies aged 6 months or younger.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep infants out of the midday sun and use protective clothing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drink more cold drinks in hot weather or during exercise, avoid too much alcohol and avoid extreme exercise.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Wear light-coloured, loose clothing in hot weather.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Sunburn increases the risk of skin cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "UV damage can also cause eye problems, wrinkles and skin spots.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Broken blisters take longer to heal and can become infected.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Sunburn usually gets better within about 7 days, and often sooner.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most sunburn can be treated at home.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cover burnt skin from direct sunlight until it has fully healed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not wear tight clothes over sunburnt skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Check your skin often for changes in the size, shape, colour or feel of moles and spots.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call a health service for advice about sunburn in a child under 5.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice for heat exhaustion that is hard to treat.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does sunburn last?",
+   "claim": "It usually heals within about a week.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I pop sunburn blisters?",
+   "claim": "No, leave blisters alone.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I get sunburnt on a cloudy day?",
+   "claim": "Yes, UV rays reach you on cloudy and cool days.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can dark skin get sunburnt?",
+   "claim": "Yes, anyone can, though colour change may be harder to see.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can medicines make sunburn more likely?",
+   "claim": "Yes, some medicines make skin more sensitive to sunlight.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Healing time",
+   "detail": "NHS says sunburn usually improves within 7 days; CDC says it heals in 3 to 5 days.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Hours of strongest sun",
+   "detail": "MedlinePlus says 10 a.m. to 2 p.m.; CDC says 10 a.m. to 4 p.m. daylight saving time in the continental US.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Hours to avoid the sun",
+   "detail": "The NHS heat page says 11am to 3pm; MedlinePlus and CDC give other hours.",
+   "src": [
+    "S2",
+    "S4",
+    "S5"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "sun burn"
+ ],
+ "stats": {
+  "claims": 97,
+  "multi_source": 31
+ }
+}

@@ -1,0 +1,564 @@
+{
+ "slug": "osteonecrosis",
+ "name": "Osteonecrosis",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:28:54.762Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Osteonecrosis - MedlinePlus",
+   "url": "https://medlineplus.gov/osteonecrosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5473,
+   "content_hash": "b292c92d413fc0a1",
+   "published": "September 19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Osteonecrosis - NIAMS",
+   "url": "https://www.niams.nih.gov/health-topics/osteonecrosis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7942,
+   "content_hash": "7f76083f87bced2b",
+   "published": "January 2021",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Osteonecrosis: diagnosis, treatment and steps to take (NIAMS)",
+   "url": "https://www.niams.nih.gov/health-topics/osteonecrosis/diagnosis-treatment-and-steps-to-take",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8641,
+   "content_hash": "98843a72965f2edb",
+   "published": "January 2021",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Osteonecrosis happens when part of a bone loses its blood supply and the bone tissue dies.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The damaged bone can break down and the joint can collapse.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is also called avascular necrosis, aseptic necrosis or ischaemic necrosis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can affect people of any age but is most common in young and middle adulthood.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It may involve one bone or several.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The top of the thigh bone at the hip is a very common site.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Healthy bone constantly renews itself, and without blood it breaks down faster than it is rebuilt.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The ends of long bones are most often affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A small area in a part that bears little weight may repair itself.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In most cases repair fails and the bone erodes, cracks and may collapse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Without injury, blood clots or raised pressure inside the bone may reduce blood flow.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Traumatic osteonecrosis follows an injury such as a fracture or dislocation.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nontraumatic osteonecrosis happens without an injury.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is often unknown.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetics together with alcohol, medicines or other diseases may play a part.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Long term or high dose steroid medicine raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Short courses of steroids at lower doses carry a low risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heavy alcohol use raises the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joint injuries raise the risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tobacco use is a risk factor.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some cancers, such as leukaemia, are linked to a higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some forms of arthritis are linked to it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sickle cell disease, Gaucher disease, gout, HIV, pancreatitis and lupus are linked conditions.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Decompression sickness, which affects divers, is a risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chemotherapy, radiation treatment and organ transplant can raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have no known risk factor.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "There may be no symptoms at first.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Joint pain slowly gets worse as the disease progresses.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain often starts when weight is put on the joint and later occurs even at rest.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hip disease usually causes groin pain, and less often buttock pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The joint may become stiff and harder to move.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other commonly affected joints include the knee and shoulder.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ankles, elbows, wrists, hands and feet can also be affected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sudden worse pain can happen if the end of the bone collapses.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A sudden sharp increase in joint pain can mean the bone has collapsed.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors take a history, examine the joint and order imaging tests.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-rays are usually first and help rule out fractures or arthritis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early disease can be missed on X-ray.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "MRI shows the bone in detail.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "MRI can find early changes, sometimes before symptoms appear.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "CT scans help judge bone damage but are used less than MRI.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Imaging also helps show the stage of the disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Finding it early improves the chance that treatment works.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The aim is to keep the joint working for as long as possible.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment may include medicines, walking aids, limiting weight on the joint and surgery.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Electrical stimulation is also used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Small, early damage in a part that does not bear weight may heal on its own.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Non surgical care can ease symptoms but usually does not cure or slow the disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory medicines can reduce pain and swelling.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can reduce stiffness and improve movement.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A stick or crutches can reduce pain on a weight bearing joint.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Steroid injections into the area may be used to ease pain and swelling.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people eventually need surgery.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Core decompression drills narrow channels into the bone to lower pressure, and it works best early.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Osteotomy reshapes the bone so healthy parts carry the weight.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bone grafts, sometimes with their own blood supply, are used in advanced cases.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A total joint replacement is used when the bone has broken down badly.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The choice depends on age, stage, which bone and how much is damaged.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Limiting alcohol and not using tobacco may lower risk factors linked to the disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Collapse of the joint can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breakdown of bone in a joint can lead to arthritis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Long term pain can affect mood and cause depression or anxiety.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Ask your doctor which exercises are suitable and which activities to avoid.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold packs can ease swelling and pain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Warm showers or heating pads can soothe stiff joints.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Counselling or support groups can help with coping.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The time from first symptoms to losing joint function varies from weeks to more than a year.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Follow the advice of your care team.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about joint pain, particularly if you have risk factors, because early care matters.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek care if joint pain suddenly becomes much worse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can it heal without surgery?",
+   "claim": "Sometimes, if small and early, but most people eventually need surgery.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Which joint is most affected?",
+   "claim": "The hip, at the top of the thigh bone.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can an X-ray miss it?",
+   "claim": "Yes, early changes may only show on MRI.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page mentions India."
+ ],
+ "aliases": [
+  "avascular necrosis",
+  "aseptic necrosis",
+  "ischemic necrosis"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 25
+ }
+}

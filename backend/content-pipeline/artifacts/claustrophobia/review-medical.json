@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'Other illnesses can cause these too' is not in the notes; it is a conservative safety caution about chest pain and breathing trouble.",
+   "fix": "Keep; clinical reviewer to confirm."
+  },
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'between a few minutes and half an hour' is looser than the notes, which say most attacks end within half an hour.",
+   "fix": "Acceptable."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "One NHS page was due for review in April 2026."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Supported by the notes, with careful wording on medicines and no unsafe reassurance.",
+ "reviewed_at": "2026-12-12T04:01:41.474Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

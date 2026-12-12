@@ -1,0 +1,511 @@
+{
+ "slug": "broken-finger-or-thumb",
+ "name": "Broken finger or thumb",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:21:22.139Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Broken finger or thumb",
+   "url": "https://www.nhs.uk/conditions/broken-finger/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3968,
+   "content_hash": "7a032cc0792bea2c",
+   "published": "2025-11-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Fractures",
+   "url": "https://medlineplus.gov/fractures.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8446,
+   "content_hash": "2a3e9abbbcff1567",
+   "published": "2024-05-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Finger Injuries and Disorders - MedlinePlus",
+   "url": "https://medlineplus.gov/fingerinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6038,
+   "content_hash": "0f16765c1a01bbc7",
+   "published": "2025-12-03",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Broken finger or thumb - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/b/article/brokenfingerorthumb/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4471,
+   "content_hash": "974ccb7c633b046d",
+   "published": "2026-03-16",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A broken finger or thumb is a fracture, meaning a break in one of the bones.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It should be checked as soon as possible because it may need treatment to heal properly.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fingers and thumbs are used for many daily tasks, so problems with them can make life harder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be hard to tell a break apart from a dislocation or a bad sprain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Fractures are usually caused by injuries that put force on a bone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fracture may go partly or fully through the bone.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "An open fracture breaks through the skin, while a closed fracture does not.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breaks can also be described by the direction or shape of the crack.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A stress fracture is a small crack often caused by overuse.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Finger injuries can involve fractures, torn ligaments or dislocations.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Falls, sports injuries and car accidents commonly break bones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Overuse and repeated movements can also cause fractures.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Weak bones from low bone density or osteoporosis make breaks much more likely.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The finger or thumb is often painful and the pain may be intense.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bruising is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may be difficult to move.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may change colour or feel numb.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may look out of shape or out of place.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area may feel tender.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Go to an emergency department if the finger or thumb points at an odd angle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Go to emergency care if it looks blue or feels numb.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cut where bone can be seen or is poking out needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself; ask someone to take you or call an ambulance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor examines the hand and asks how the injury happened.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An X-ray or other scan is usually needed to see whether the bone is broken.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "While waiting, try not to move the finger or thumb; taping it to the next finger may help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Raise your hand to reduce swelling.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An ice pack wrapped in a cloth, for 15 to 20 minutes every 2 to 3 hours, can reduce swelling.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ice packs are not suitable for people with chilblains or Raynaud's.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cover any cut with a clean dressing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Remove rings from the injured hand.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A painkiller such as paracetamol can ease pain, and a doctor may suggest stronger ones.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may straighten the finger after numbing it with an injection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A splint, a cast or strapping to the next finger holds the bone in place while it heals.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cut may need antibiotics or a tetanus injection to prevent infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Complicated breaks, such as many pieces or damaged nerves, may need surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may use plates, pins or screws to hold the bone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A follow-up visit may check how the break is healing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Getting enough calcium and vitamin D and staying active help keep bones strong.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treating low bone density or osteoporosis lowers the chance of fractures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Protective gear during sport can help prevent breaks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Removing trip hazards, wearing suitable shoes and taking care on wet surfaces help prevent falls.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A break may not heal properly and need another check.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fingers can become stiff if not moved once healed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Healing usually takes 6 to 8 weeks but can take longer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may be 3 to 4 months before full hand strength returns.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Once healed, use the finger or thumb normally; a doctor may give gentle hand exercises.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rest the hand on a pillow or cushion to keep it raised.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid using the injured hand so it can heal.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ask a doctor when to return to contact sports or heavy tasks.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical help urgently if an injured finger or thumb is painful, swollen and bruised, or stiff and hard to move.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried it is not healing well.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if pain and swelling have not started to ease after a few days.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if it still hurts to use once the cast or strapping is off.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How can I tell if my finger is broken?",
+   "claim": "It is often hard to tell from a sprain or dislocation, so an X-ray is usually needed.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does healing take?",
+   "claim": "Usually 6 to 8 weeks, with full strength sometimes taking 3 to 4 months.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Should I remove my rings?",
+   "claim": "Yes, take rings off the injured hand.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Pages give little detail on long-term complications.",
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "finger fracture",
+  "broken finger",
+  "broken thumb",
+  "thumb fracture"
+ ],
+ "stats": {
+  "claims": 55,
+  "multi_source": 38
+ }
+}

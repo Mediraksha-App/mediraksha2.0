@@ -1,0 +1,578 @@
+{
+  "slug": "g6pd-deficiency",
+  "name": "G6PD deficiency",
+  "category": "blood",
+  "researched_at": "2026-12-12T05:29:18.171Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "G6PD Deficiency - MedlinePlus",
+      "url": "https://medlineplus.gov/g6pddeficiency.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3926,
+      "content_hash": "a93e5ce740c65cea",
+      "published": "2025-11-30",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Anemia due to G6PD deficiency - Genetic and Rare Diseases Information Center",
+      "url": "https://rarediseases.info.nih.gov/diseases/6520/anemia-nonspherocytic-hemolytic-due-to-g6pd-deficiency",
+      "org": "National Institutes of Health (NIH)",
+      "host": "rarediseases.info.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 22935,
+      "content_hash": "16825f62b87e0238",
+      "published": "December 2026",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "G6PD deficiency (Sheffield Children's NHS Foundation Trust)",
+      "url": "https://library.sheffieldchildrens.nhs.uk/g6pd-deficiency/",
+      "org": "NHS (UK National Health Service)",
+      "host": "library.sheffieldchildrens.nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 9863,
+      "content_hash": "056c5af00796c4af",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Glucose-6-phosphate dehydrogenase deficiency (MedlinePlus Genetics)",
+      "url": "https://medlineplus.gov/genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency/",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 9307,
+      "content_hash": "f3c48720c79f3e80",
+      "published": "2023-04-12",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "G6PD deficiency is an inherited condition that mainly affects red blood cells.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "G6PD is an enzyme, and people with the deficiency have too little working enzyme in their red blood cells.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Its most common medical problem is haemolytic anaemia, where red cells break down faster than the body can replace them.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Many people with G6PD deficiency have no symptoms and may not know they have it.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "An estimated 400 million people worldwide have G6PD deficiency.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "It is most common in parts of Africa, Asia, the Mediterranean and the Middle East.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Red blood cells carry oxygen from the lungs to the rest of the body.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The enzyme helps protect red blood cells from harmful molecules called reactive oxygen species.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Certain infections, drugs or foods can cause these molecules to damage and destroy red cells.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The early breakdown of red blood cells is called haemolysis.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "Some people have a severe form in which red cells break down even without a trigger.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Forms found in people from the Mediterranean and South East Asia are usually more severe.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "It is caused by changes (variants) in the G6PD gene.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The gene is on the X chromosome, so it follows an X-linked pattern of inheritance.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Males are affected more often and more severely than females.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Females can also have the deficiency, sometimes with mild or no symptoms and sometimes as strongly as males.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A father cannot pass an X-linked change to his sons.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "People whose families come from Africa, Asia or the Mediterranean are at higher risk.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "One UK leaflet estimates that about 1 in 5 Indians have G6PD deficiency.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "About 1 in 10 African American males in the United States has it.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Having relatives with the condition is a clue to inherited risk.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Looking pale is a sign of red cell breakdown.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Yellow skin or eyes (jaundice) can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Dark urine can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Tiredness can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Shortness of breath can occur.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "A fast heart rate can occur.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "An enlarged spleen can occur.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Back pain can occur during an episode.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Abdominal pain and fever can occur.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Symptoms can start as early as the newborn period.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Becoming unwell with pale or yellow skin, back pain and dark urine needs a doctor or the nearest emergency department.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sudden tiredness with a pale appearance can signal a dangerous aplastic crisis, when blood cell production stops, and needs urgent medical contact.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Severe jaundice in a newborn in the first days of life can damage the brain if not found and treated in time.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A blood test can show whether a person has G6PD deficiency.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Genetic testing can help confirm the diagnosis.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A blood disorder specialist (haematologist) may be involved in care.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Family history of the condition or similar symptoms is useful information for doctors.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "The key part of care is avoiding things that trigger red cell breakdown.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Infections that trigger an episode are treated.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Some people need a blood transfusion during severe anaemia.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Antimalarial drugs such as primaquine are known triggers and should be strictly avoided.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some antibiotics can trigger episodes, including sulphonamide drugs such as co-trimoxazole, dapsone, nitrofurantoin and nalidixic acid.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Fava beans (broad beans) should be avoided.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Breathing in pollen from fava plants can also trigger a reaction.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Close contact with mothballs containing naphthalene should be avoided.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some Chinese herbal medicines should be avoided.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Tell every doctor and pharmacist that you have G6PD deficiency before starting any new medicine.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "The list of triggers is not complete, so ask before taking new medicines.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "The inherited condition itself is present from birth, but many episodes can be avoided by keeping away from triggers.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pregnant women should tell their midwife and doctor about the risk of G6PD deficiency so the newborn can be watched.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Genetics specialists or counsellors can explain how it may affect family members.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Haemolytic anaemia is the main complication.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It is an important cause of mild to severe jaundice in newborns.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people with a severe form have long-term anaemia and may need transfusions.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A viral infection can stop the bone marrow making red cells and cause a sudden dangerous fall in haemoglobin.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "People with G6PD deficiency are usually completely healthy until exposed to a trigger.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Knowing your own triggers and sharing your diagnosis with health workers helps prevent episodes.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "G6PD deficiency does not cause problems for an unborn baby.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor or go to an emergency department if you become pale, yellow, with back pain and dark urine.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Ask a health provider about testing if you have signs of anaemia or jaundice.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Watch newborns closely for jaundice in the first few days if the family has G6PD deficiency.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "india_context": [
+      {
+        "claim": "A UK hospital leaflet lists about 1 in 5 Indians as having G6PD deficiency, though rates differ between studies and groups.",
+        "src": [
+          "S3"
+        ]
+      }
+    ]
+  },
+  "faq_candidates": [
+    {
+      "question": "Can girls have G6PD deficiency?",
+      "claim": "Yes, though males are usually affected more.",
+      "src": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "Which food must be avoided?",
+      "claim": "Fava (broad) beans.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Is it dangerous for a baby?",
+      "claim": "It raises the risk of severe newborn jaundice, which needs prompt treatment.",
+      "src": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "Will I always feel ill?",
+      "claim": "No, most people are well until exposed to a trigger.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No India-specific guidance",
+    "Only one page lists specific medicines to avoid"
+  ],
+  "aliases": [
+    "glucose-6-phosphate dehydrogenase deficiency",
+    "G6PDD",
+    "favism"
+  ],
+  "stats": {
+    "claims": 63,
+    "multi_source": 37
+  }
+}

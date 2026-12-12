@@ -1,0 +1,662 @@
+{
+ "slug": "nasal-and-sinus-cancer",
+ "name": "Nasal and Sinus Cancer",
+ "category": "cancer",
+ "researched_at": "2026-12-12T05:45:42.112Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Nasal and sinus cancer",
+   "url": "https://www.nhs.uk/conditions/nasal-and-sinus-cancer/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16129,
+   "content_hash": "10c1b7f93556c75b",
+   "published": "17 September 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;Nasal&lt;/span&gt; &lt;span class=\"qt3\"&gt;&lt;span class=\"qt4\"&gt;Cancer&lt;/span&gt;&lt;/span&gt;",
+   "url": "https://medlineplus.gov/nasalcancer.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5242,
+   "content_hash": "f7d3782b40325eaa",
+   "published": "December 11, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Paranasal Sinus and Nasal Cavity Cancer Treatment (PDQ) - Patient Version, National Cancer Institute",
+   "url": "https://www.cancer.gov/types/head-and-neck/patient/adult/paranasal-sinus-treatment-pdq",
+   "org": "cancer.gov",
+   "host": "cancer.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "7afef6aef61da10e",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Cancer of the upper aerodigestive tract (NG36) recommendations, NICE",
+   "url": "https://www.nice.org.uk/guidance/ng36/chapter/recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16991,
+   "content_hash": "979be4a4af7458c0",
+   "published": "06 June 2018",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Nasal and sinus cancer starts in the space behind the nose or in the sinuses around it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a rare cancer.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a type of head and neck cancer.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often found late and can then be hard to cure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "How serious it is depends on where it is, its size and whether it has spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The sinuses are hollow air spaces in the bones around the nose.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The nasal cavity is the passage behind the nose that air flows through to the throat.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The sinus lining makes mucus that stops the nose from drying out.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The nose and sinuses filter and warm the air and support the sense of smell.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cancer can grow into nearby areas such as the eye socket, roof of the mouth or skull.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can spread through nearby tissue, the lymph system and the blood.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Squamous cell carcinoma, from the flat cells lining the nose and sinuses, is the most common type.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Less common types include melanoma and sarcoma.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inverting papillomas are non-cancerous growths, and a small number of them turn into cancer.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is not always clear.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Human papillomavirus, or HPV, infection is linked to this cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breathing in wood dust at work raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Leather and textile work are linked to a higher risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nickel dust or nickel compounds are a risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Jobs such as furniture making, sawmill work, shoemaking, metal plating and flour milling or baking are linked to it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is more common in men and in people over 40.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Past radiotherapy for retinoblastoma, a childhood eye cancer, raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with no known risk factors can still get it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "There may be no symptoms in the early stages.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early symptoms can look like an infection or ordinary sinus trouble.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blocked nose, often on one side, that does not clear is a common sign.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nosebleeds can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A runny nose or mucus down the throat, sometimes with blood, can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of smell can happen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headaches, sinus pressure or sinus pain can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Double vision, bulging or watering eyes, or loss of vision can develop.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain or numbness in the face may occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be a lump on the face or nose, or in the roof of the mouth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sore or lump inside the nose that does not heal can be a sign.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loose teeth, pain in the upper teeth or poorly fitting dentures can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain or pressure in the ear can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty opening the mouth can happen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Swollen glands in the neck can appear.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor looks inside the nose, mouth and throat and checks the neck for swollen glands.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A thin tube with a light and camera can be used to look inside the nose.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A biopsy removes a sample of tissue to check for cancer cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "CT and MRI scans show the size of the tumour and how far it has spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-rays may be used.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ultrasound may check the lymph nodes in the neck.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "PET or bone scans may be used to check for spread.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Surgery is advised as the first treatment for paranasal sinus cancer when the whole tumour can be removed.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If it cannot all be removed at first, radiotherapy, sometimes with chemotherapy, may be given before surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stopping smoking is encouraged at diagnosis, and help to quit should be offered.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking during and after treatment raises the chance of side effects, recurrence and second cancers.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the size and place of the cancer, its spread, age and general health.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A team of head and neck cancer specialists should plan the treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery to remove the cancer is the main treatment for most people.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some healthy tissue, bone or lymph nodes may also be removed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Reconstructive surgery or a prosthesis may be needed afterwards.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiotherapy may be given after surgery to lower the chance of the cancer returning.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiotherapy may be used on its own for some early cancers or when surgery is not possible.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chemotherapy may be given before or after surgery or with radiotherapy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clinical trials may be an option.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If a cure is not possible, treatment aims to control symptoms and help people live longer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "It cannot always be prevented.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Quitting smoking lowers the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear a protective mask at work where you may breathe in dust such as wood dust.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "HPV vaccination and condom use can lower the chance of HPV infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Surgery often leaves scars and changes in appearance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people need help with breathing problems or other effects of the cancer and its treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Radiotherapy near the thyroid or pituitary gland can change thyroid function.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "At the end of treatment, people should get information about signs of the cancer returning and about late effects.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Follow-up plans may be tailored to a person's risk and include support for emotional and social concerns.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nutrition needs are checked at diagnosis, and some people need tube feeding for a time.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swallowing exercises may be suggested for people having radiotherapy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular follow-up after treatment is important because the risk of a second head or neck cancer is higher.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A specialist nurse and palliative care team can help with symptoms and support.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dentists, speech therapists, nutritionists and rehabilitation specialists may be part of the team.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cancer can come back after treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms get worse or do not improve after a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor about sudden vision problems such as double vision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These symptoms are often caused by other conditions but still need to be checked.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is a blocked nose usually cancer?",
+   "claim": "Most such symptoms have other causes, but lasting ones should be checked.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can this cancer be prevented?",
+   "claim": "Not always, but avoiding smoking and dust exposure lowers the risk.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is HPV linked to nasal cancer?",
+   "claim": "Yes, HPV infection is linked to a higher risk.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What is the main treatment?",
+   "claim": "Surgery, sometimes with radiotherapy or chemotherapy.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Which jobs carry a higher risk?",
+   "claim": "Work with wood, leather, textile or nickel dust is among them.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives emergency warning signs.",
+  "No page mentions India."
+ ],
+ "aliases": [
+  "Cancer of the nasal cavity",
+  "Paranasal sinus cancer"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 37
+ }
+}

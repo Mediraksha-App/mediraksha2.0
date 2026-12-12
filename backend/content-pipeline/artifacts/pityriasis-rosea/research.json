@@ -1,0 +1,496 @@
+{
+ "slug": "pityriasis-rosea",
+ "name": "Pityriasis rosea",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:55:37.491Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Pityriasis rosea",
+   "url": "https://www.nhs.uk/conditions/pityriasis-rosea/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-09-06T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 3844,
+   "content_hash": "694a945084703b44",
+   "published": "2023-09-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Pityriasis rosea patient leaflet - PCDS",
+   "url": "https://www.pcds.org.uk/patient-info-leaflets/pityriasis-rosea",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": "2025-01-30T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 10400,
+   "content_hash": "f2b1265040613ad8",
+   "published": "2025-01-31",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Skin Conditions",
+   "url": "https://medlineplus.gov/skinconditions.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15587,
+   "content_hash": "ed3dc661bc17e431",
+   "published": "2024-04-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Pityriasis rosea - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pityriasis_rosea",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": "2026-11-15T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 25703,
+   "content_hash": "529bbb5ace82e1bb",
+   "published": "2026-11-16",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Pityriasis rosea is a common skin rash.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is usually mild and goes away on its own.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It causes many small, slightly scaly, oval patches, mostly on the trunk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It most often affects people aged about 10 to 35.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is a different condition from pityriasis versicolor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "About 1.3% of people get it at some time.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "On the chest and back the patches often follow the skin lines in a Christmas tree pattern.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "About a fifth of cases look unusual, for example with very large patches, blisters or a rash mainly on the limbs.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A virus is thought to be the likely cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It does not spread from person to person.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Human herpesvirus 6 or 7 may be involved, though studies do not all agree.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause a similar rash.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is more common in spring.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Some people feel unwell before the rash, with tiredness or flu-like symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headache or fever can occur just before the rash.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sore throat can come first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It usually starts with a single larger patch called the herald patch.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The herald patch is round or oval, scaly and slightly raised.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The herald patch is roughly 2 to 10 cm across, with NHS guidance giving about 2 to 5 cm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It often appears on the chest, neck, thigh or upper arm, but can be anywhere.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Smaller patches appear days to about 2 weeks after the herald patch.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The later rash mostly covers the chest and back and can reach the arms, legs and neck.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The face, hands and feet are not usually affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In children it may appear on the face or scalp.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash may be itchy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "On light skin the patches are usually pink or red.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "On brown or black skin they can look grey, dark brown or black.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "On brown or black skin the herald patch may be darker with a light border.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Joint pain, nausea, diarrhoea or vomiting are sometimes reported before it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The herald patch can be hidden, for example in the armpit, and be missed.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor may be needed if the diagnosis is not certain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ringworm, psoriasis and eczema can look similar, so do not diagnose it yourself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors usually diagnose it from how the rash looks and the symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests may be used to rule out other conditions, including syphilis, which can look similar.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "No treatment is usually needed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Moisturisers (emollients) can soothe an itchy or uncomfortable rash.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antihistamine tablets may help the itch.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding soaps and body washes may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A steroid cream may be used if the itch is troublesome.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to a skin specialist if it is severe or not helped.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pure petroleum moisturisers are flammable and should never be used near a naked flame.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oily moisturisers without paraffin may also speed up a fire, so care is advised.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Greasy moisturiser can leave hands slippery, so let it soak in before driving or using machinery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Getting it in the first 15 weeks of pregnancy has been linked with miscarriage and premature birth.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "It usually clears within about 3 months, although NHS guidance says a few months.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It might look worse before it goes away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Darker or lighter marks can be left afterwards.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "These marks usually fade over a few months and do not leave permanent scars.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Marks may be more obvious on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In some cases it lasts up to six months.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It rarely comes back.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "If you are pregnant and get a new rash, contact your midwife, maternity unit or doctor immediately.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if itching continues despite moisturisers or pharmacy treatments.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if the rash has not cleared or started to improve after 3 months.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried or unsure what the rash is.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is pityriasis rosea contagious?",
+   "claim": "No, it does not pass from person to person.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does it last?",
+   "claim": "It usually clears within about 3 months without treatment.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is it a risk in pregnancy?",
+   "claim": "Yes, contact your maternity team immediately for any new rash in pregnancy.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Will it scar?",
+   "claim": "No, colour changes usually fade within a few months.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives ways to prevent it.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Pityriasis rosea Gibert"
+ ],
+ "stats": {
+  "claims": 56,
+  "multi_source": 23
+ }
+}

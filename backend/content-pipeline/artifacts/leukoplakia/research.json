@@ -1,0 +1,511 @@
+{
+  "slug": "leukoplakia",
+  "name": "Leukoplakia",
+  "category": "ent",
+  "researched_at": "2026-12-12T05:32:31.803Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Leukoplakia",
+      "url": "https://www.nhs.uk/conditions/leukoplakia/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5453,
+      "content_hash": "1af9641ec5267667",
+      "published": "2024-05-15",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Mouth Disorders",
+      "url": "https://medlineplus.gov/mouthdisorders.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 7589,
+      "content_hash": "c205b88172eccc40",
+      "published": "2024-11-17",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "PCDS: Leukoplakia",
+      "url": "https://www.pcds.org.uk/clinical-guidance/leukoplakia",
+      "org": "Primary Care Dermatology Society (PCDS)",
+      "host": "pcds.org.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 12680,
+      "content_hash": "5a13bfcd06b9406f",
+      "published": "2021-07-14",
+      "evidence_level": "clinical guidance"
+    },
+    {
+      "id": "S4",
+      "title": "Leukoplakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Leukoplakia",
+      "org": "Wikipedia",
+      "host": "en.wikipedia.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "867ca3313b6cb6ec",
+      "published": null,
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Leukoplakia means a white patch or patches in the mouth that cannot be explained by another condition.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "There is a chance that leukoplakia can turn into mouth cancer over time.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Oral leukoplakia affects about 1% of the population.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Cells under the patch may show abnormal changes called dysplasia, which raise cancer risk.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "A smooth, evenly white patch is called homogeneous and has a lower cancer risk.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Patches that are uneven, lumpy or mixed red and white are called non-homogeneous and are more risky.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Hairy leukoplakia is a separate form caused by the Epstein-Barr virus.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Hairy leukoplakia mostly affects people with weak immunity, such as from HIV or an organ transplant.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Hairy leukoplakia does not carry a risk of mouth cancer.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "The exact cause is not known.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Smoking is strongly linked with leukoplakia.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Chewing tobacco raises the chance of getting it.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Chewing paan or betel nut is linked with it.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Heavy drinking is linked with it.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "It is more common in middle-aged and older people and unusual before age 30.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "The main sign is a white or grey patch inside the mouth.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The patches are usually not painful.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The patch often has an irregular shape.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "The patch may be slightly raised.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some patches have red areas.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The patch cannot be rubbed or scraped off, unlike thrush which may come away.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Patches often form on or under the tongue and inside the cheeks.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Patches can also appear on the gums or the floor or roof of the mouth.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Hairy leukoplakia causes fuzzy, folded or ridged white patches, often on the sides of the tongue.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Bleeding, ulcers, erosion or a hard lump in a patch can mean cancer has already started.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A dentist or doctor examines the patch and rules out other causes such as thrush or cheek biting.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A biopsy, where a small piece is removed and checked, is used to look for abnormal cells.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Lichen planus is another condition that can look similar.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The level of dysplasia on biopsy is the most important clue to cancer risk.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A doctor may refer you to a specialist, and PCDS advises urgent referral.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Every suspected oral leukoplakia should be referred urgently (two-week wait) to a specialist, and biopsy is mandatory to exclude other conditions and grade any dysplasia; carcinoma cannot always be predicted by eye.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Treatment is not always needed, but regular check-ups are.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Stopping smoking may make the patch shrink or go away.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Cutting down or stopping alcohol may help.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Stopping chewing tobacco, paan and betel nut may help.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Surgery may be used to remove a patch that could become cancerous.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The patch can be removed with a laser or a scalpel, after numbing or general anaesthetic.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Hairy leukoplakia is sometimes treated with antiviral medicine or creams put on the patch.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Do not smoke or chew tobacco.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Do not chew paan or betel nut.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Limit alcohol.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Keep your teeth and gums healthy and have regular dental check-ups.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Make sure dentures fit well.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Eat a balanced diet with plenty of fruit and vegetables.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "The main complication is mouth cancer (squamous cell carcinoma).",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "PCDS estimates about 2 to 5 in 100 cases become cancerous over 10 years, more in higher-risk groups.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Cancer risk is higher for long-standing or larger patches.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Patches under the tongue, on the floor of the mouth or soft palate carry higher risk.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Lifelong follow-up is advised even after the patch is treated.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Regular checks look for any growth of the patch.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a dentist or doctor if a white patch in your mouth does not go away.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See them if you have a white patch on the tongue and weak immunity.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See them if mouth pain or discomfort does not go away.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A suspected leukoplakia patch needs urgent referral and biopsy, without waiting for warning changes.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is leukoplakia cancer?",
+      "claim": "It is not cancer, but some patches can turn into cancer.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "Can it be scraped off?",
+      "claim": "No, it cannot be rubbed or scraped away.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "question": "Will it go away if I stop tobacco?",
+      "claim": "It may shrink or disappear.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [],
+  "aliases": [
+    "leucoplakia"
+  ],
+  "stats": {
+    "claims": 51,
+    "multi_source": 35
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Most people recover fully' is not in the notes.",
+   "fix": "Remove that sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'a foot higher than the hip' is not in the notes.",
+   "fix": "Remove that detail."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "Sentence about it usually not being serious and getting better follows a source's wording closely.",
+   "fix": "Rephrase."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "Travel advice follows a source's wording closely.",
+   "fix": "Rephrase."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "Sentence on non-varicose veins and the doctor advice sentence are close to source wording.",
+   "fix": "Rephrase."
+  }
+ ],
+ "unsupported_claims": [
+  "Most people recover fully",
+  "Foot higher than the hip"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Most people recover fully",
+  "Remove or soften (not in the notes): Foot higher than the hip"
+ ],
+ "summary": "Supported and safe with clear warning signs; only minor points.",
+ "reviewed_at": "2026-12-12T05:44:47.185Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

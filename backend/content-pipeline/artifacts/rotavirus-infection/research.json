@@ -1,0 +1,722 @@
+{
+ "slug": "rotavirus-infection",
+ "name": "Rotavirus infection",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:29:23.887Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Rotavirus Infections - MedlinePlus",
+   "url": "https://medlineplus.gov/rotavirusinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5337,
+   "content_hash": "8f560a1c4a8ac0f0",
+   "published": "2025-11-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Rotavirus - CDC",
+   "url": "https://www.cdc.gov/rotavirus/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6433,
+   "content_hash": "1463d144d3a8a298",
+   "published": "2024-04-22",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Rotavirus vaccine - NHS",
+   "url": "https://www.nhs.uk/vaccinations/rotavirus-vaccine/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6354,
+   "content_hash": "310b22fc5d0501f2",
+   "published": "2023-12-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Diarrhoeal disease - WHO fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13356,
+   "content_hash": "d9a33bf71b58cbc4",
+   "published": "2024-03-07",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Rotavirus is a virus that causes illness with diarrhoea and vomiting.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rotavirus illness is especially common in babies and young children.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rotavirus causes gastroenteritis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A few days of illness is enough for some children to become very dry and need hospital care.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rotavirus illness can sometimes cause death.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Among children under 5, rotavirus is one of the most common viruses that cause diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoeal disease is the third leading cause of death in children aged 1 to 59 months worldwide.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoeal disease in general can be both prevented and treated.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Diarrhoea drains water and salts that the body needs to survive.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Water and salts are lost through loose stools, vomit, sweat, urine and breathing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dehydration happens when the lost water and salts are not replaced.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infected people pass the virus out in their stool, which lets it reach the surroundings and other people.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can worsen malnutrition, and malnourished children are more likely to get diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Rotavirus spreads very easily.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children with the infection can pass it to other children and sometimes to adults.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person becomes infected when virus particles get into the mouth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unwashed hands soiled with stool can carry the virus to the mouth.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Touching contaminated objects or surfaces and then the mouth can spread it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating contaminated food can spread it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spread is common in families, hospitals and childcare centres.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infected people are most contagious while they have symptoms and in the first 3 days after recovery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A person can pass on rotavirus even before symptoms begin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infectious diarrhoea in general spreads through contaminated food or water, or from person to person through poor hygiene.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies and young children are the most likely to get rotavirus illness.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older children and adults can also get sick, including people with weak immune systems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Adults usually have a milder illness.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infections happen most often in winter and spring in the United States.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Almost all children in the United States are likely to be infected before the age of 5.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children who are malnourished, have weak immunity or live with HIV are at most risk of life-threatening diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infants, young children, older adults and people with other illnesses are most at risk of dehydration.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms start about 2 days after the virus is caught.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vomiting and watery diarrhoea can last 3 to 8 days.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The main symptoms are diarrhoea and vomiting.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The diarrhoea is often severe.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fever is a common symptom.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stomach pain is a common symptom.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people lose their appetite.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dehydration can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Passing urine less often is a sign of dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A dry mouth and throat is a sign of dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Feeling dizzy on standing is a sign of dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Crying with few or no tears is a sign of dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Unusual sleepiness or fussiness is a sign of dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fewer wet nappies than usual is a sign of dehydration in a baby.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Restlessness, irritability, sunken eyes and eager thirsty drinking point to some dehydration.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe dehydration is present when a child has at least two signs: very drowsy or unconscious, sunken eyes, unable to drink or drinking poorly, or a skin pinch that takes 2 seconds or more to go back.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe dehydration may need hospital treatment with fluids given into a vein.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "After rotavirus vaccination, get urgent medical help if a baby keeps vomiting, has blood or redcurrant jelly like stool, has a swollen or painful tummy, stops feeding or shows signs of dehydration.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After vaccination, a baby under 3 months with a temperature of 38C or higher needs urgent medical help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After vaccination, a baby aged 3 to 6 months with a temperature of 39C or higher needs urgent medical help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "After vaccination, diarrhoea lasting more than 7 days in a baby needs urgent medical help.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [],
+  "treatment": [
+   {
+    "claim": "There is no specific medicine that treats rotavirus infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may suggest medicine to ease symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics do not help because they act on bacteria and not on viruses.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Replacing lost fluid is the key to preventing and treating dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution may be advised.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution helps most with mild dehydration.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need fluids through a vein in hospital.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Oral rehydration solution is a mix of clean water, salt and sugar that replaces what is lost in stool.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Zinc supplements shorten childhood diarrhoea and reduce the amount of stool.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food rich in nutrients, including breast milk, should continue during diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccines against rotavirus are available for babies.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vaccination is the best way to protect a child against rotavirus disease.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The vaccine is for babies and is given early in infancy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vaccine is a liquid squirted into the baby's mouth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It prevents rotavirus infection in about 8 out of 10 vaccinated babies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vaccine does not protect against diarrhoea or vomiting caused by other germs such as norovirus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vaccinated children can still get rotavirus but are less likely to become ill.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Neither infection nor vaccination gives complete protection against future infections.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Handwashing and cleanliness matter but are not enough on their own to control rotavirus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Safe drinking water, better sanitation and handwashing with soap lower the risk of diarrhoeal disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breastfeeding alone for the first 6 months of life helps prevent diarrhoea.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A baby should not have the vaccine after a serious allergic reaction to an earlier dose or ingredient.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby with severe combined immunodeficiency should not have the vaccine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby who has had a bowel blockage called intussusception, or is at higher risk of it, should not have the vaccine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies with fructose intolerance or certain rare sugar absorption disorders should not have the vaccine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby whose mother took immune weakening biological medicines in pregnancy or while breastfeeding should not have the vaccine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby with fever, diarrhoea or vomiting should wait until better before being vaccinated.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common side effects of the vaccine are diarrhoea and irritability.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Serious allergic reactions to the vaccine are very rare.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is a very small risk of a bowel blockage called intussusception in the week after vaccination.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A vaccinated baby's stool may carry weakened virus for a few weeks, so hands should be washed after nappy changes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies can feed and carry on as usual after the vaccine.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Dehydration is the main complication.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dehydration is especially dangerous for infants and young children.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe illness can be life-threatening.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Children should be given plenty of liquids while ill.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child can get rotavirus more than once.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most children get better within a few days.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact a doctor if you or someone you care for is badly dehydrated.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a health professional if diarrhoea persists, if there is blood in the stool or if there are signs of dehydration.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is there a medicine for rotavirus?",
+   "claim": "No specific medicine treats it, so care focuses on fluids.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can a vaccinated child still get rotavirus?",
+   "claim": "Yes, but vaccinated children are less likely to become ill.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does rotavirus last?",
+   "claim": "Vomiting and diarrhoea can last 3 to 8 days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can adults get rotavirus?",
+   "claim": "Yes, though their illness tends to be milder.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Do antibiotics help?",
+   "claim": "No, antibiotics do not act on viruses.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "How rotavirus is diagnosed is not described in the pages.",
+  "No India specific information, including India's vaccine schedule, is in the pages.",
+  "The mechanism of damage inside the bowel is not described."
+ ],
+ "aliases": [
+  "Rotavirus gastroenteritis"
+ ],
+ "stats": {
+  "claims": 91,
+  "multi_source": 23
+ }
+}

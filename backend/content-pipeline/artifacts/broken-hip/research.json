@@ -1,0 +1,648 @@
+{
+ "slug": "broken-hip",
+ "name": "Broken hip",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:15:50.273Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Broken hip",
+   "url": "https://www.nhs.uk/conditions/broken-hip/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3802,
+   "content_hash": "4e087fe6447fb7d0",
+   "published": "2026-07-29",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Hip fracture: management, information for the public (NICE CG124)",
+   "url": "https://www.nice.org.uk/guidance/cg124/ifp",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2623,
+   "content_hash": "0c433cce6ff9867e",
+   "published": "2011-06-01",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Older Adult Falls Data (CDC)",
+   "url": "https://www.cdc.gov/falls/data-research/facts-stats/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9938,
+   "content_hash": "8f134bf653544afc",
+   "published": "2026-09-08",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Hip fracture (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Hip_fracture",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "6f4e2966874dec37",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A broken hip is a break in the upper part of the thigh bone near the hip joint.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is serious and needs hospital treatment straight away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is mostly seen in older people.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recovery can take a long time and strength and movement may not fully return.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Falls cause most hip fractures in older people.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The break usually happens after a fall or injury.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A low fall from standing height can be enough to break weak bone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Falling sideways, so the side of the hip hits the ground, makes a fracture much more likely.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The break can cut off blood supply to the ball of the joint.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Most hip fractures are through the neck of the thigh bone.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breaks can be inside the joint capsule or outside it, such as between the bony bumps below the neck.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breaks of the ball of the joint are rare and often follow violent injuries such as traffic accidents.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Falls are the usual cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bone weakened by disease can break after a small fall.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cancer that has spread to the bone can weaken the hip.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Osteoporosis, or thin weak bones, raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older age raises the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Women are affected more often than men.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Taking many medicines raises the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol use raises the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Smoking is linked with weaker bones.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor balance, vision problems and some medicines add to the risk of falling.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weak leg muscles raise the risk of falls.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low vitamin D raises the risk of falls.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Home hazards such as loose rugs, clutter and broken steps can cause trips.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Foot pain or poor footwear can add to falls.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having fallen once makes another fall more likely.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain in the hip or groin is a main symptom.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The pain can also be felt in the upper leg.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The person usually cannot stand or put weight on the leg.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Moving the hip or leg is hard or painful.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The injured leg may look shorter than the other.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The injured leg may be turned at an odd angle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be swelling and bruising around the hip and upper leg.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain may sometimes be felt near the knee.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Severe hip pain after a fall needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being unable to walk or put weight on the leg after a fall needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tingling or loss of feeling in the hip or leg after an injury needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; call for an ambulance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Someone who hits their head in a fall should be checked by a doctor right away, especially if on blood thinners.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An X-ray is used to check whether the hip is broken.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An MRI or CT scan is sometimes needed if the X-ray is not clear.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests, a heart tracing and a chest X-ray are often done before surgery.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Surgery is the usual treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is usually done quickly, often on the day of arrival or soon after.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Screws, nails, rods or plates may be used to hold the bone together.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Part or all of the hip joint may be replaced with an artificial one.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The choice of operation depends on the person and the type of break.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain relief is given early.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A nerve block can reduce pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Getting up and moving soon after surgery is encouraged.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy starts soon after surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hospital care should also look for other health problems, because a hip fracture can be a sign of them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment to prevent blood clots is recommended after surgery.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Patients and families should be involved in decisions about treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Reducing falls is a key way to prevent hip fractures.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Finding and changing the things that cause falls lowers risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fracture liaison service can help people over 50 avoid further broken bones.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hip protectors seem to lower fracture numbers but are often not worn.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Health workers can help reduce a person's fall risk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Blood clots can form in leg veins and may travel to the lungs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Confusion called delirium is very common after a hip fracture and usually clears.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest infections can follow.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urine infections can occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pressure sores can develop if a person stays in bed for long.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The broken bone may fail to heal or may heal in a poor position.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The ball of the joint can die if its blood supply is lost.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart attack or stroke can happen during recovery, especially in frail people.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people lose independence and need help afterwards.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A hip fracture carries a real risk of death in the following year in older people.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Full healing often takes weeks to months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping up the exercises from the physiotherapist helps recovery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A walking stick or frame may be needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people need carers or other help at home.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fear of falling can make people less active, which makes them weaker.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Moving early helps people recover and leave hospital sooner.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical advice urgently for sudden severe hip pain without a fall.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get medical advice urgently if the hip is swollen and hot or the skin changes colour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get medical advice urgently for hip pain with fever or feeling unwell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell a doctor if you have had a fall.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does a broken hip always need surgery?",
+   "claim": "Surgery is the usual treatment.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does recovery take?",
+   "claim": "Often weeks to months, and strength may not fully return.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can another fracture be prevented?",
+   "claim": "Reducing falls and looking after bone health help.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can a hip be broken without a big accident?",
+   "claim": "Yes, a low fall can break weak bone.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives information specific to India."
+ ],
+ "aliases": [
+  "Hip fracture",
+  "Proximal femur fracture",
+  "Fractured neck of femur"
+ ],
+ "stats": {
+  "claims": 80,
+  "multi_source": 27
+ }
+}

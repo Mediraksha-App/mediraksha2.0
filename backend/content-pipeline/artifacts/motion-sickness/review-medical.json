@@ -1,0 +1,39 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "emergency",
+   "problem": "'if dizziness may be a sign of something serious such as a stroke' gives the reader no way to recognise this. The research gaps confirm that no source page lists warning signs.",
+   "fix": "If a permitted stroke page is added as a source, name its warning signs here."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'It can spoil journeys and make work or travel hard' is not in the research notes.",
+   "fix": "Delete the sentence or limit it to discomfort during travel."
+  },
+  {
+   "severity": "minor",
+   "section": "other_remedies",
+   "problem": "For wristbands, 'weak or mixed evidence' is gentler than the CDC statement that laboratory trials found them no better than a dummy treatment (placebo).",
+   "fix": "Add that laboratory trials found wristbands work no better than a dummy treatment."
+  }
+ ],
+ "unsupported_claims": [
+  "It can spoil journeys and make work or travel hard."
+ ],
+ "safety_gaps": [
+  "No stroke warning signs are described, because none of the source pages lists them."
+ ],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): It can spoil journeys and make work or travel hard.",
+  "Safety wording to check: No stroke warning signs are described, because none of the source pages lists them."
+ ],
+ "summary": "The article is accurate against the sources, has no doses, keeps the cautions on children, scopolamine and drowsiness, and has only minor wording and completeness issues.",
+ "reviewed_at": "2026-12-12T06:44:31.223Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

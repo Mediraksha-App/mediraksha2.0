@@ -1,0 +1,575 @@
+{
+ "slug": "ebola-disease",
+ "name": "Ebola disease",
+ "category": "infectious",
+ "researched_at": "2026-12-12T04:07:41.612Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ebola disease",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17623,
+   "content_hash": "9d26a328177d0e0c",
+   "published": "2025-04-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Ebola virus disease",
+   "url": "https://www.nhs.uk/conditions/ebola/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3741,
+   "content_hash": "b293534fab988a4b",
+   "published": "2026-03-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Ebola",
+   "url": "https://medlineplus.gov/ebola.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7705,
+   "content_hash": "3985f0cfc29c45d6",
+   "published": "2024-02-21",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Ebola disease is a rare but severe viral illness that is often fatal.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outbreaks have mostly happened in parts of Africa.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "On average about half of the people who get Ebola disease die, with past outbreaks ranging from about a quarter to nine in ten.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It was first recorded in 1976 in two outbreaks in what are now South Sudan and the Democratic Republic of the Congo.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The virus first passes to people from infected animals.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It then spreads between people through direct contact with infected body fluids.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fruit bats are thought to be the natural hosts of the virus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The virus enters through broken skin or the lining of the mouth, nose and eyes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Several related viruses cause Ebola disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ebola virus, Sudan virus and Bundibugyo virus are the three known to cause large outbreaks.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Ebola is caused by a virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People can catch it from contact with infected wild animals such as bats, monkeys, apes and forest antelope.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Touching the body fluids of a person who is sick with Ebola, or who has died from it, spreads infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Contaminated items such as clothing, bedding and medical equipment can spread the virus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus can stay in the semen of a man who has recovered and can spread through sex.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Burial practices that involve touching the body can spread the disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Health and care workers have often been infected when infection control was not strict.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Travel to an area where Ebola is found raises the chance of exposure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms start between 2 and 21 days after exposure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People cannot pass on the virus before they have symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early symptoms include fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Extreme tiredness and weakness are common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headache is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle pain is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sore throat may occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vomiting and diarrhoea follow.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stomach pain may occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin rash may appear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Unexplained bleeding or bruising can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding is less common than people think and tends to come later.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Yellowing of the skin and eyes may occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Confusion, irritability or aggression can develop when the nervous system is affected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Kidney and liver function may be affected.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Ebola is a medical emergency that needs fast treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms of Ebola after travel to an affected area need urgent medical advice.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Early Ebola looks like other common infections, which makes it hard to diagnose.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Laboratory tests on a blood sample confirm the infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus may not show up in a blood test until a few days after symptoms begin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Patient samples are highly hazardous and need special handling in suitably equipped laboratories.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Early supportive care improves the chance of survival.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Supportive care includes giving fluids to prevent dehydration.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms such as pain, vomiting and fever are treated.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some patients need help with breathing or oxygen.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Patients are usually treated in isolation.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Monoclonal antibody medicines are approved for one type, Ebola virus, but not for the other types.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatments for Sudan and Bundibugyo virus disease are still being developed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Vaccines exist for Ebola virus disease only.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid contact with blood and body fluids of anyone who is sick with Ebola.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not touch items that may carry infected body fluids.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid contact with bats, monkeys, apes and other wild animals or their meat in affected areas.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid touching the body of someone who may have died from Ebola.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Wash hands regularly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Safer sex, including condom use, is advised after a man recovers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Contacts of patients are identified and watched for 21 days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Outbreak control combines isolation care, contact tracing, safe burials, vaccination where relevant and community involvement.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Survivors may have ongoing problems such as tiredness, muscle aches and eye problems.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Survivors may have physical and psychological after-effects.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The virus can persist for a long time in places such as the testicles, eye and brain.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Survivors and their families should be treated with respect and compassion.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Male survivors are advised to have semen testing until it is repeatedly negative.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "WHO does not advise isolating recovered people whose blood tests negative.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek medical advice urgently if you have symptoms after being in an affected area or after contact with someone who was there.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stay away from others and do not share towels or bedding until told what to do.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seeking care early can save lives.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How does Ebola spread?",
+   "claim": "Through direct contact with body fluids of an infected person or animal.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can someone spread it before feeling ill?",
+   "claim": "No, only after symptoms start.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "Only for Ebola virus disease, not the other types.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can survivors pass it on?",
+   "claim": "It can persist in semen, so safer sex and testing are advised.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information"
+ ],
+ "aliases": [
+  "Ebola virus disease",
+  "Ebola haemorrhagic fever"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 39
+ }
+}

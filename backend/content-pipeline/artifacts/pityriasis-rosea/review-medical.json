@@ -1,0 +1,26 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'pityriasis versicolor, which is a yeast infection' adds a fact the notes do not contain.",
+   "fix": "Say only that it is a different condition from pityriasis versicolor."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Catching this rash' can read as if it spreads between people, which the article says it does not.",
+   "fix": "Write 'Getting this rash'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, the pregnancy warning is clear and the fire safety caution is included; only minor wording points remain.",
+ "reviewed_at": "2026-12-12T06:24:25.804Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

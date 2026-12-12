@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "No warning signs for heart attack or stroke are listed; the notes contain none and the article says so openly.",
+   "fix": "A clinician may wish to add sourced warning signs or link to those articles."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "The whole grain and fruit point and the HPV example rest on one secondary source.",
+   "fix": "Acceptable; could be worded cautiously."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "Disease-specific emergency warning signs are not covered by the sources."
+ ],
+ "outdated_risk": [
+  "The India death figure is from 2008 and is labelled as old."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: Disease-specific emergency warning signs are not covered by the sources."
+ ],
+ "summary": "Claims match the notes, uncertainty is stated, and no unsafe advice is given.",
+ "reviewed_at": "2026-12-12T04:10:00.363Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

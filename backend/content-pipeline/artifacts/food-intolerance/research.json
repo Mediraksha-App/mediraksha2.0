@@ -1,0 +1,476 @@
+{
+ "slug": "food-intolerance",
+ "name": "Food intolerance",
+ "category": "digestive",
+ "researched_at": "2026-12-12T05:19:41.057Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Food intolerance",
+   "url": "https://www.nhs.uk/conditions/food-intolerance/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4721,
+   "content_hash": "63d4a9c2b9f41cc9",
+   "published": "18 June 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;Food&lt;/span&gt; Allergy",
+   "url": "https://medlineplus.gov/foodallergy.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11394,
+   "content_hash": "942754020b6469f7",
+   "published": "November 19, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Diagnosis of celiac disease - NIDDK",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6955,
+   "content_hash": "a2157a060df082b4",
+   "published": "October 2020",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Coeliac disease - NHS",
+   "url": "https://www.nhs.uk/conditions/coeliac-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 28776,
+   "content_hash": "227a56164569482b",
+   "published": "31 March 2023",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Food intolerance means having trouble digesting a food or ingredient.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is usually not serious but can make you feel unwell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An intolerance is different from a food allergy.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An intolerance is not an immune system reaction.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coeliac disease is not an intolerance: it is an autoimmune condition where eating gluten makes the immune system attack the small intestine.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Intolerance happens when the body cannot digest a food or ingredient.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In coeliac disease gluten damages the gut lining so nutrients are not absorbed well.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Lactose intolerance, trouble digesting the milk sugar lactose, is the most common.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People can be intolerant of gluten, histamine, caffeine, alcohol, sulphites, salicylates, MSG or benzoates, among others.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A food allergy can be mild or can be serious and life-threatening.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Gluten is a protein in wheat, barley and rye.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The causes of coeliac disease involve genes and the environment and are not fully clear.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Close relatives of people with coeliac disease have a higher risk of it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with type 1 diabetes have a higher chance of coeliac disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Thyroid autoimmune disease, Down syndrome and Turner syndrome also raise the risk of coeliac disease.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Diarrhoea, bloating, wind and tummy pain are common with food intolerance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Intolerance symptoms usually start a few hours after eating the food and can last hours or days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headache, tiredness, nausea, constipation, joint pain or rashes can also occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An allergy can cause itching, wheezing or swelling of the lips, face or tongue.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coeliac disease can cause diarrhoea, stomach ache, bloating, tiredness and weight loss.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people with coeliac disease have mild or no symptoms, and some have problems outside the gut.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coeliac disease symptoms can be like those of irritable bowel syndrome or lactose intolerance.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coeliac disease can cause an itchy blistering rash.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden swelling of the lips, mouth, throat or tongue needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Very fast breathing, trouble breathing, wheezing, choking or gasping needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A tight throat or difficulty swallowing needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blue, grey or pale skin, lips or tongue needs emergency care, and on darker skin check the palms or soles.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden confusion, drowsiness or dizziness needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fainting or not being able to be woken needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A child who is limp, floppy or not responding normally needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A swollen, raised or itchy rash may appear with a serious allergic reaction.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor may refer you to a dietitian, a food and nutrition specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Testing may involve leaving a food out for a few weeks and then bringing it back to see if symptoms return.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood tests, a breath test for lactose and a food and symptom diary may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some home tests for intolerance are not recommended because results may be inaccurate and lead to harmful food avoidance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coeliac disease is tested with a blood test and often a biopsy of the small intestine.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep eating gluten until testing for coeliac disease is finished, because stopping it can give a wrong result.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coeliac disease cannot be diagnosed from symptoms alone.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Avoid or cut down on the food that causes the intolerance, checking ingredients.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not remove foods from your or a child's diet without advice from a doctor or dietitian.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coeliac disease is treated with a strict gluten-free diet for life.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A dietitian helps people with coeliac disease plan a balanced gluten-free diet.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Allergy is managed by avoiding the food, and a serious reaction needs adrenaline (epinephrine).",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding the trigger food helps prevent symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Cutting out foods without advice can leave you or your child short of vitamins and minerals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated coeliac disease can cause anaemia, weak bones and poor growth in children.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Untreated coeliac disease raises the risk of some cancers and pregnancy problems, though cancer is very rare.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Food labels help you spot ingredients that trigger symptoms or contain gluten.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eating even small amounts of gluten can harm someone with coeliac disease.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you or your child keep getting symptoms of food intolerance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for testing before cutting out gluten if you think it upsets you.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ask about coeliac testing for ongoing unexplained gut symptoms, faltering growth, long-lasting tiredness, weight loss, mouth ulcers or unexplained anaemia.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "First-degree relatives of people with coeliac disease should ask about testing.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call emergency services for signs of a serious allergic reaction.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is food intolerance the same as food allergy?",
+   "claim": "No. Intolerance is not an immune reaction, while an allergy is.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I stop eating gluten to see if I feel better?",
+   "claim": "Not before being tested for coeliac disease, because it can make the test results wrong.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Are home intolerance tests reliable?",
+   "claim": "Some are not recommended because there is little evidence they are accurate.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page covers India or South Asia."
+ ],
+ "aliases": [],
+ "stats": {
+  "claims": 54,
+  "multi_source": 24
+ }
+}

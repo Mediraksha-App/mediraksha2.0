@@ -1,0 +1,455 @@
+{
+ "slug": "perforated-eardrum",
+ "name": "Perforated eardrum",
+ "category": "ent",
+ "researched_at": "2026-12-12T03:57:59.543Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Eardrum (burst), see Perforated eardrum",
+   "url": "https://www.nhs.uk/conditions/perforated-eardrum/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3334,
+   "content_hash": "b3a1e77aae81871b",
+   "published": "2026-11-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Perforated eardrum - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Perforated_eardrum",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8801,
+   "content_hash": "628b84fb806784a6",
+   "published": "2026-06-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Perforated eardrum - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/Perforatedeardrum/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3659,
+   "content_hash": "afbd94f634102ca4",
+   "published": "2026-06-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Perforated eardrum: surgery - NHS",
+   "url": "https://www.nhs.uk/conditions/perforated-eardrum/surgery/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3334,
+   "content_hash": "b3a1e77aae81871b",
+   "published": "2026-11-23",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A perforated eardrum is a hole or tear in the eardrum.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually heals by itself within about 2 months.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people need treatment such as antibiotics.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing usually returns to normal once it heals.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "A hole in the eardrum can reduce how well sound is carried, causing hearing loss that is usually temporary.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "An ear infection can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An injury, such as a blow to the ear, can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A very loud noise can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sudden change in air pressure, such as during a flight, can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cleaning the ear with sharp objects can damage the eardrum.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A blast or shock wave from an explosion can burst the eardrum.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Flying with a heavy cold raises the risk, especially during landing.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms often start suddenly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be ringing or buzzing in the ear, called tinnitus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be earache or ear pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The ear may feel itchy.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Clear fluid, blood or pus may leak from the ear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people feel dizzy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have a high temperature.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dizziness may bring nausea or vomiting.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most of the time only one ear is affected.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden hearing loss in one or both ears needs urgent medical help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing that has been getting worse over days or weeks needs urgent medical help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hearing loss together with earache or discharge from the ear needs urgent medical help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor can look into the ear with an otoscope to see the hole.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A test called tympanometry may also be used.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics may be given to treat an ear infection or to prevent one while the eardrum heals.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If it is not healing by itself, surgery to repair it may be needed.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The repair operation is called myringoplasty.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Common painkillers such as paracetamol or ibuprofen can ease pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Healing may take a few weeks or up to a few months.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "An ear infection can develop while the eardrum is healing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-lasting infection may lead to permanent hearing loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some holes stay open for years and do not close on their own.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Do not swim or get the ear wet until it has healed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "When washing hair, cotton wool coated in petroleum jelly in the outer ear helps keep water out.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not put anything inside the ear, such as cotton buds.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not use ear drops unless a doctor advises them.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid blowing the nose too hard, as this can damage the healing eardrum.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is safe to fly with a perforated eardrum.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After repair surgery, do not fly until told it is safe.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Problems with the ears or hearing should be checked by a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if earache has not improved after a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Go back to the doctor if symptoms have not started to improve after a few weeks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I fly with a perforated eardrum?",
+   "claim": "Flying is safe, but not after repair surgery until you are told so.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can I swim?",
+   "claim": "Do not swim until the eardrum has healed.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will it heal on its own?",
+   "claim": "It usually heals within about 2 months.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "healing time",
+   "detail": "One page says usually within 2 months; another says a few weeks to a few months.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "Prevention advice is not covered as such.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "burst eardrum",
+  "ruptured eardrum",
+  "punctured eardrum",
+  "tympanic membrane perforation"
+ ],
+ "stats": {
+  "claims": 45,
+  "multi_source": 31
+ }
+}

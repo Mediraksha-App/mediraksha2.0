@@ -1,0 +1,609 @@
+{
+ "slug": "syringomyelia",
+ "name": "Syringomyelia",
+ "category": "neurological",
+ "researched_at": "2026-12-12T05:37:51.123Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Syringomyelia - MedlinePlus",
+   "url": "https://medlineplus.gov/syringomyelia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3733,
+   "content_hash": "431741f3e995824f",
+   "published": "2026-01-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Syringomyelia - NINDS",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/syringomyelia",
+   "org": "National Institutes of Health (NIH)",
+   "host": "ninds.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14498,
+   "content_hash": "c0e4a1d08292de79",
+   "published": "2026-03-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Syringomyelia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Syringomyelia",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 26504,
+   "content_hash": "450866a5bd08c195",
+   "published": "2026-10-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Chiari malformations (NINDS)",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/chiari-malformations",
+   "org": "National Institutes of Health (NIH)",
+   "host": "ninds.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15982,
+   "content_hash": "ceb05b50f96332ee",
+   "published": "2026-05-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Syringomyelia is a disorder in which a fluid-filled cyst, called a syrinx, forms inside the spinal cord.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a rare condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The syrinx can grow wider and longer over time and damage the spinal cord and its nerve fibres.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms often begin in early adulthood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The fluid that surrounds the brain and spinal cord builds up inside the spinal cord tissue and forms a syrinx.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A syrinx usually develops when the normal flow of this fluid is disturbed.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In Chiari malformation, the lower part of the brain pushes down into the spinal canal and can block fluid flow.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The exact way a syrinx forms is still not fully understood.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A syrinx that affects the brain stem is called syringobulbia.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "One main form is congenital, most often linked to a Chiari malformation and a syrinx in the neck region.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The other main form is acquired, after injury or disease damages part of the spinal cord.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Most cases are linked to Chiari I malformation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Spinal cord injury can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A spinal cord tumour can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Meningitis, an infection or swelling of the membranes around the brain and cord, can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflammation of a membrane around the spinal cord, called arachnoiditis, can cause it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tethered cord syndrome, where the cord is abnormally attached low in the spine, can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In some cases no cause is found.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with Chiari malformation can develop syringomyelia.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Familial cases exist but are rare.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms depend on where the syrinx is, how large it is and how far it extends.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually develop slowly and can worsen over years.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain in the back, shoulders, arms or legs can occur and may be long-lasting.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness in the arms or legs can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stiffness in the back, shoulders, neck, arms or legs can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headaches can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People may lose the ability to feel pain, heat or cold, especially in the hands.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Numbness or tingling can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of balance can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bladder and bowel control may be lost.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexual function can be affected.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sweating or body temperature control can change.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A curve of the spine, called scoliosis, can occur and may be the only sign in children.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coughing or straining can bring on headache or make symptoms worse.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have no symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "After an injury, symptoms may appear months or years later.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chiari malformation can cause trouble swallowing, breathing or speaking, and drooling, gagging or vomiting.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "When the brain stem is affected, vocal cord paralysis, tongue wasting and loss of facial sensation may occur.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Straining or coughing can cause a headache or even loss of consciousness.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor takes a history and does an examination focused on the nervous system.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MRI is the most reliable test to find a syrinx.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "MRI can also show a cause such as a tumour or Chiari malformation.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A special moving MRI can show how fluid flows around the spinal cord.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A dye may be injected to make MRI pictures clearer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is sometimes found by chance on a scan done for another reason.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "CT scans or a dye X-ray of the spine are sometimes used.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on how severe the symptoms are and whether they are getting worse.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person without symptoms may only need regular monitoring.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is the main treatment for symptoms that are present or worsening.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery for Chiari malformation makes more room at the base of the skull and can let the syrinx shrink or disappear.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If a tumour is the cause, removing it usually removes the syrinx.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Removing scar tissue or other blockages can help restore fluid flow.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people need a tube called a shunt to drain the syrinx.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Draining the syrinx can halt the progression of symptoms and relieve headaches.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines can help ease pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Radiation is occasionally used to shrink a tumour.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "No medicine cures syringomyelia.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may not be advised for older people or when the condition is stable.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Delaying treatment can lead to permanent spinal cord damage.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can lead to chronic pain and paralysis.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The syrinx can return after surgery and need another operation.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of feeling can lead to joint damage, especially in the shoulder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Avoid straining activities such as heavy lifting or jumping, as they can trigger symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular check-ups and MRI scans help track changes.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After surgery symptoms can improve even if the syrinx shrinks only slightly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A pain specialist can help plan pain relief.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "It is best to seek treatment early if symptoms appear.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does everyone with syringomyelia need surgery?",
+   "claim": "No, people without symptoms may only be monitored.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can the syrinx come back?",
+   "claim": "Yes, it can return after surgery.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What should I avoid?",
+   "claim": "Activities that involve straining.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page lists emergency warning signs.",
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "syrinx",
+  "syringohydromyelia"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 51
+ }
+}

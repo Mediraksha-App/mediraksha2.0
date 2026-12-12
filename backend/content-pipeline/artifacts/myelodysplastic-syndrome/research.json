@@ -1,0 +1,728 @@
+{
+  "slug": "myelodysplastic-syndrome",
+  "name": "Myelodysplastic Syndrome",
+  "category": "blood",
+  "researched_at": "2026-12-12T05:34:04.414Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Myelodysplastic syndrome (MDS)",
+      "url": "https://www.nhs.uk/conditions/myelodysplastic-syndrome-mds/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 16895,
+      "content_hash": "e7baee2df23c5db1",
+      "published": "5 March 2025",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Myelodysplastic Syndromes",
+      "url": "https://medlineplus.gov/myelodysplasticsyndromes.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 6853,
+      "content_hash": "fccdf627b57a699c",
+      "published": "January 9, 2026",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Myelodysplastic Neoplasms Treatment (PDQ) - Patient Version, National Cancer Institute",
+      "url": "https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 26871,
+      "content_hash": "61c0546acd871b6b",
+      "published": "October 4, 2024",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Aplastic Anemia and Myelodysplastic Syndromes, NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/blood-diseases/aplastic-anemia-myelodysplastic-syndromes",
+      "org": "NIDDK (National Institutes of Health)",
+      "host": "niddk.nih.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 4729,
+      "content_hash": "6678f2ba93e30d37",
+      "published": "July 2020",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S5",
+      "title": "Infection and neutropenia during cancer treatment, National Cancer Institute",
+      "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/infection",
+      "org": "cancer.gov",
+      "host": "cancer.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 5580,
+      "content_hash": "c85ae29565760b1e",
+      "published": "23 January 2020",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Myelodysplastic syndromes are a group of cancers of the blood and bone marrow.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "They are rare conditions.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "MDS mostly affects people in older age.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Another name for the condition is myelodysplasia.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "MDS often develops slowly over several years.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "How serious it is depends on the type of MDS, the chance of leukaemia and the person's general health.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some people with MDS go on to develop acute myeloid leukaemia, another blood cancer.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Bone marrow is the soft tissue inside some bones where blood cells are made.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Stem cells in the marrow normally become red cells, white cells or platelets.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Red cells carry oxygen, white cells fight infection and platelets help blood to clot.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "In MDS the immature cells do not mature into healthy blood cells.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Many of these faulty cells die in the bone marrow or soon after reaching the blood.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Having too few healthy cells can lead to infection, anaemia or easy bleeding.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The immature cells that do not work properly are called blasts.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "There are several types of MDS, based on changes in the blood cells and bone marrow.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "In some types only the red cells are too low, causing anaemia.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "In some types two or more kinds of blood cell are too low.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some types have an excess of blasts and may progress to acute myeloid leukaemia.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "One type is linked to a specific change called del(5q) in a chromosome.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "MDS can follow earlier chemotherapy or radiotherapy for another cancer.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "In most people the cause of MDS is not known.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Past chemotherapy or radiation therapy for cancer can cause or raise the risk of MDS.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Older age raises the risk of MDS.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Men are more likely to get it.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Having family members who had MDS or acute myeloid leukaemia may raise the risk.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Exposure to certain chemicals raises the risk.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Benzene, a chemical found in petrol and cigarette smoke, is one of them.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Tobacco smoke is linked to a higher risk.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Pesticides, fertilisers and solvents are among the chemicals linked to MDS.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Exposure to heavy metals such as mercury or lead is a risk factor.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Certain genetic conditions, such as Down syndrome, may raise the risk.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "People with no known risk factor can still get MDS.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "MDS often causes no symptoms in the early stages.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It is sometimes found during a blood test done for another reason.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Feeling tired or weak is a common symptom.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some people get short of breath.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Skin may look paler than usual.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Easy bruising or bleeding more than usual can happen.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Frequent nosebleeds, bleeding gums or heavier periods can occur.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Getting infections often or taking longer to recover can be a sign.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Fever can occur with infection.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Small spots under the skin caused by bleeding may appear, and these do not fade under a pressed glass.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Symptoms are usually mild at first and slowly get worse.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Infections during cancer treatment can be life threatening and need urgent medical care.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Signs of infection include fever of 38 C (100.5 F) or higher, chills, cough, sore throat, diarrhoea, ear, head or sinus pain, stiff or sore neck, rash, mouth sores or white coating, swelling or redness especially at a catheter, and bloody, cloudy or painful urine.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A full blood count measures the numbers of red cells, white cells and platelets.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A doctor asks about symptoms, past illnesses and treatments, and examines you.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A blood smear checks the number, shape and size of blood cells.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A bone marrow biopsy takes a small sample with a needle to check for cancer.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The area is numbed first, and medicine to help you relax may be offered.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Tests on the chromosomes or genes of the marrow cells help to confirm the type.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Blood chemistry tests may check levels such as vitamin B12 and folate.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Results help place a person in a risk group, from very low to very high.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Treatment depends on symptoms, the type of MDS, the risk of leukaemia, age and general health.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some people do not need treatment straight away.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "People with low risk MDS and few symptoms usually have regular check-ups and blood tests.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Supportive care treats the problems caused by low blood counts.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Blood transfusions replace low blood cells.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Growth factor medicines can help the body make more blood cells.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Antibiotics are used to treat infections.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "People who have many transfusions can build up extra iron and may need iron removal treatment.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Lenalidomide may reduce the need for transfusions, especially in MDS with del(5q).",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Immunosuppressant medicines calm the immune system and help certain types.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Medicines such as azacitidine and decitabine may slow progression to acute myeloid leukaemia.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Chemotherapy may be used, especially for higher risk MDS.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A stem cell transplant from a donor replaces the faulty blood-forming cells.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A transplant can sometimes cure MDS but is not suitable for everyone.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "If MDS comes back or does not respond, there is no standard treatment and a clinical trial may be an option.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "If a cure is not possible, treatment aims to control symptoms and help people live longer, with palliative care support.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "prevention": [],
+    "complications": [
+      {
+        "claim": "Infection, anaemia and bleeding are the main problems caused by low blood counts.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "MDS can turn into acute myeloid leukaemia.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Regular follow-up tests show whether the condition has changed and whether treatment is working.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "You do not need to wait for a check-up to report worrying symptoms or side effects.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A team of specialists, including a specialist nurse, supports people with MDS.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Diet changes may not prevent or treat MDS, but people with low white cell counts or a stem cell transplant may need food guidance.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Patient support groups and cancer charities can offer information and support.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "MDS usually cannot be cured, but symptoms can often be managed.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "See a doctor if you think you could have MDS or notice its symptoms.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Common symptoms can have many causes, but they should still be checked.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Call your health care team if you have signs of an infection.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Ask a doctor or nurse before taking fever medicine, as it can hide signs of a serious problem.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Is MDS a cancer?",
+      "claim": "Yes, it is a type of cancer of the blood and bone marrow.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "Can MDS be cured?",
+      "claim": "It usually cannot, although a stem cell transplant can sometimes cure it.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "Does everyone with MDS need treatment at once?",
+      "claim": "No, some people only need regular check-ups at first.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "Can MDS become leukaemia?",
+      "claim": "Some people go on to develop acute myeloid leukaemia.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "What tests find MDS?",
+      "claim": "Blood tests and a bone marrow test are the main ones.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "Can diet treat MDS?",
+      "claim": "Diet changes may not prevent or treat it.",
+      "src": [
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "gaps": [
+    "No page gives emergency warning signs specific to MDS.",
+    "No page describes a way to prevent MDS.",
+    "No page mentions India."
+  ],
+  "aliases": [
+    "MDS",
+    "Myelodysplasia",
+    "Myelodysplastic neoplasms"
+  ],
+  "stats": {
+    "claims": 81,
+    "multi_source": 50
+  }
+}

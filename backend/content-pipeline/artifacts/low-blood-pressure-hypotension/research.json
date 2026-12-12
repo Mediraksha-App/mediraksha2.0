@@ -1,0 +1,639 @@
+{
+ "slug": "low-blood-pressure-hypotension",
+ "name": "Low blood pressure (hypotension)",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T04:05:52.844Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Blood pressure (low), see Low blood pressure (hypotension)",
+   "url": "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3425,
+   "content_hash": "ba3ee05d7dc1817a",
+   "published": "2023-07-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Low Blood Pressure",
+   "url": "https://medlineplus.gov/lowbloodpressure.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5379,
+   "content_hash": "8d1303987790cfb7",
+   "published": "2019-01-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Low Blood Pressure (NHLBI, NIH)",
+   "url": "https://www.nhlbi.nih.gov/health/low-blood-pressure",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6870,
+   "content_hash": "d5d2fb8faff093d0",
+   "published": "2022-03-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Low Blood Pressure - When Blood Pressure Is Too Low (American Heart Association)",
+   "url": "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/low-blood-pressure-when-blood-pressure-is-too-low",
+   "org": "heart.org",
+   "host": "heart.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13694,
+   "content_hash": "3c35013bfdc751c4",
+   "published": "2024-05-06",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hypotension is the medical name for low blood pressure.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A reading under about 90/60 mmHg is generally counted as low.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people always have low readings, feel well, and this is normal for them.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low blood pressure does not always lead to symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It mainly matters when it causes symptoms or is linked to a health problem.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Blood pressure is the force of blood pressing on artery walls.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A reading has a higher systolic number for when the heart pumps and a lower diastolic number for when it fills or rests.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Organs, hormones and nerves all help control blood pressure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When pressure falls too far, vital organs may not get enough oxygen.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Postural or orthostatic hypotension causes symptoms on standing up or changing position.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have low pressure all the time, while others get a sudden drop.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older adults can have dizziness or fainting after a meal.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Pregnancy can cause low blood pressure.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes can be linked to low blood pressure.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines can lower blood pressure.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines for high blood pressure can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines for Parkinson's disease can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines for depression can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parkinson's disease itself can be a cause.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dehydration can lower blood pressure.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood loss from an injury or internal bleeding can cause a sharp drop.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart problems, including rhythm problems, can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very slow heart rate, valve disease, heart attack or heart failure can lower blood pressure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An underactive thyroid, Addison's disease or low blood sugar can be causes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lack of vitamin B12 or folic acid can cause anaemia, which can lead to low blood pressure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long bed rest or standing for a long time can lower blood pressure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A severe infection in the blood can cause septic shock with dangerously low pressure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A severe allergic reaction, for example to some medicines, foods or stings, can cause dangerous shock.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being fit and healthy or family traits can give a person naturally low pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Water tablets (diuretics) and heart medicines such as beta blockers can lower blood pressure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Erectile dysfunction medicines can lower blood pressure, particularly in combination with nitroglycerine.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Blood pressure problems of this kind become more likely as people get older.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older adults are more likely to get low pressure as a side effect of high blood pressure medicines.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Dizziness or lightheadedness is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fainting can happen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vision may become blurred.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may feel confused.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weakness or tiredness can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Neck or back pain can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people notice palpitations, such as a fluttering, skipping or pounding heartbeat.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Very low blood pressure can lead to shock, which needs immediate medical help.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signs of shock include cold, sweaty skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs of shock include fast breathing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs of shock include a bluish skin colour.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs of shock include a weak and rapid pulse.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A blood pressure measurement is used to find low blood pressure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood pressure can be checked at home with a home monitor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Blood, urine or imaging tests may be used to look further.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A tilt table test may be used for people who faint often.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "One low reading without symptoms or other problems is usually not a worry.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Many people need no treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the symptoms and the cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may change a medicine or its amount if that is the cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Support or compression stockings may be advised.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine to raise blood pressure is sometimes used.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Such medicine is rarely needed because lifestyle steps or treating the cause usually work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking more fluids may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Standing up slowly from sitting or lying can help prevent symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changes to how and what a person eats may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eating small, frequent meals may ease symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoid sitting or standing still for long periods.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid sudden bending or changes of posture.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drink too much alcohol.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A lack of blood flow to vital organs can raise the risk of heart attack or stroke.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older adults may fall because of dizziness or fainting.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Sitting down may relieve symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping a note of symptoms and when they happen is helpful.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lying down or sitting for a while after eating may help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms such as dizziness or fainting keep happening.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get emergency help at once if you or someone else has signs of shock.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is low blood pressure always a problem?",
+   "claim": "No, it is usually a concern only when it causes symptoms or has an underlying cause.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Why do I feel dizzy when I stand up?",
+   "claim": "A drop in pressure on standing, called postural hypotension, can cause this.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can medicines cause low blood pressure?",
+   "claim": "Yes, several kinds of medicine can, and a doctor may adjust them.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "threshold wording",
+   "detail": "S2 says 90/60 or lower; S1, S3 and S4 say lower than 90/60.",
+   "src": [
+    "S2",
+    "S1"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "hypotension",
+  "LBP"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 43
+ }
+}

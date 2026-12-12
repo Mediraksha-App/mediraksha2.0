@@ -1,0 +1,695 @@
+{
+ "slug": "group-b-streptococcus-infection",
+ "name": "Group B streptococcus infection",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:28:50.011Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Group B strep - NHS",
+   "url": "https://www.nhs.uk/conditions/group-b-strep/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4407,
+   "content_hash": "e0b610d271d036da",
+   "published": "2024-04-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Group B Strep Disease - CDC",
+   "url": "https://www.cdc.gov/group-b-strep/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6918,
+   "content_hash": "ce229c3448edf4dd",
+   "published": "2026-10-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Group B Streptococcus (GBS) - WHO",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/group-b-streptococcus-(gbs)",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15844,
+   "content_hash": "3857f4392d61f865",
+   "published": "2026-04-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Streptococcal Infections - MedlinePlus",
+   "url": "https://medlineplus.gov/streptococcalinfections.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10245,
+   "content_hash": "4089cde1691666d4",
+   "published": "2026-08-05",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Group B streptococcus (GBS) is a common type of bacteria.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It often lives in the gut, rectum or vagina.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most of the time GBS is harmless and people do not know they carry it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "GBS can make newborn and young babies very ill.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older people and people with other health problems can also get serious infections.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In many places about 10 to 30 percent of pregnant women carry GBS.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bacteria can pass from mother to baby during childbirth.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The bacteria come and go naturally in the body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "GBS is not spread easily through everyday contact.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "GBS is not considered a sexually transmitted infection.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies can also pick up GBS after birth from caregivers or the surroundings.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Early-onset disease in babies starts in the first week after birth.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Late-onset disease starts after the first week, up to about three months of age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "GBS can cause a bloodstream infection (sepsis).",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "GBS can cause pneumonia.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "GBS can cause meningitis, an infection around the brain and spinal cord.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "GBS can cause urinary tract infections.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "GBS can cause skin, bone and joint infections.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is the bacterium Streptococcus agalactiae, known as group B strep.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Babies up to three months old are at highest risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Premature babies, born before 37 weeks, are at higher risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby is at higher risk if the mother carries GBS.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having had a baby affected by GBS before is a risk factor.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever during labour or infection in the womb raises the baby's risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Waters breaking more than 18 hours before birth raises the baby's risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults aged 65 and older are more likely to get severe GBS illness.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diabetes, cancer or weak immunity make severe illness more likely in adults.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A baby may be floppy, very sleepy or not responding normally.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby may feed poorly or vomit.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby may grunt, struggle to breathe, or breathe very fast or slowly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby may have an unusually high or low temperature.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby's skin may look blotchy, pale or bluish.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby may have an unusually fast or slow heart rate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby may be irritable.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In adults, symptoms depend on the part of the body infected.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In pregnancy GBS usually causes no symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Any sign of GBS infection in a baby needs emergency care straight away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A floppy, very sleepy or unresponsive baby needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An unusually irritable baby needs emergency care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby who grunts, works hard to breathe or breathes very fast or slowly needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby with an unusually high or low temperature needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby with changed skin colour or blotchy skin needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby who is not feeding well or is vomiting milk needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A baby with an unusually fast or slow heart rate needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seizures or a bulging soft spot on a baby's head can be signs of meningitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In adults, fever with confusion or a stiff neck can signal meningitis.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In adults, low blood pressure, fast breathing or organ failure can signal severe infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Doctors may test blood, spinal fluid or urine depending on the suspected infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A chest X-ray may be ordered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Carriage in pregnancy may be found on a urine test or vaginal swab.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "WHO advises screening pregnant women around 35 to 37 weeks, or using risk factors where screening is not possible.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In some countries such as the United States, all pregnant women are screened, usually around 36 to 37 weeks.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The UK health service does not currently recommend routine testing because a test cannot predict whether a baby will get infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A lumbar puncture can confirm infection around the brain.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "GBS infections are treated with antibiotics.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment should start as soon as possible.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics into a vein during labour greatly lower the chance of the baby getting ill.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies with GBS infection receive antibiotics into a vein in hospital.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Penicillin or ampicillin is usually used first, and other antibiotics are used if there is an allergy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Very ill babies may need fluids, oxygen, breathing support or treatment for seizures.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin, soft tissue or bone infections may also need surgery.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no vaccine yet, though vaccines are being developed.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics during labour prevent early infection but do not prevent infection after the first week.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antibiotics during labour do not prevent stillbirth or premature birth caused by GBS.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Handwashing and clean delivery practices can lower the risk of later infection in babies.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tell your midwife or doctor early if you have had a baby affected by GBS, so birth can be planned.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A woman who carries GBS should contact the midwife as soon as labour starts or waters break.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "No effective way is known to prevent GBS disease in people older than one week.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Babies can develop sepsis or meningitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some babies are left with lasting problems such as hearing loss or vision loss.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surviving babies may have seizures, developmental delay or cerebral palsy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "GBS infection in babies can be fatal.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In pregnancy GBS can rarely be linked to miscarriage, stillbirth or premature birth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant women can develop infection of the placenta and waters, or sepsis after birth.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most babies who are treated recover fully.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Babies who survive serious infection may need hearing tests, growth checks and therapy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A baby may be watched in hospital for some hours after birth if the mother had GBS.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Talk to a midwife or doctor if you are worried about GBS in pregnancy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek care promptly for symptoms of serious infection in babies or adults.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "If I carry GBS, will my baby get sick?",
+   "claim": "Most babies of carriers are healthy, and antibiotics during labour lower the risk further.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is GBS a sexually transmitted infection?",
+   "claim": "No, it is not considered one.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "Not yet, but vaccines are in development.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should I be tested in pregnancy?",
+   "claim": "Advice differs between countries, so ask your doctor.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Routine screening in pregnancy",
+   "detail": "S1 says the UK does not routinely test; S2, S3 and S4 advise screening.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Screening timing",
+   "detail": "WHO says 35 to 37 weeks; MedlinePlus says 36 to 37 weeks.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India"
+ ],
+ "aliases": [
+  "group B strep",
+  "GBS",
+  "strep B",
+  "Streptococcus agalactiae"
+ ],
+ "stats": {
+  "claims": 78,
+  "multi_source": 40
+ }
+}

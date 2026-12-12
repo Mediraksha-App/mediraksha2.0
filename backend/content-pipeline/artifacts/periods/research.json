@@ -1,0 +1,684 @@
+{
+ "slug": "periods",
+ "name": "Periods",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T05:41:35.030Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Periods",
+   "url": "https://www.nhs.uk/conditions/periods/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 23056,
+   "content_hash": "8838b924d3225672",
+   "published": "2023-01-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt1\"&gt;Menstruation&lt;/span&gt;",
+   "url": "https://medlineplus.gov/menstruation.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10415,
+   "content_hash": "98d869c56d247497",
+   "published": "2026-05-28",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Menstruation and Menstrual Problems (NICHD factsheet)",
+   "url": "https://www.nichd.nih.gov/health/topics/factsheets/menstruation",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "b0ecaeebeaabebbc",
+   "published": null,
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Period pain (NHS)",
+   "url": "https://www.nhs.uk/conditions/period-pain/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3570,
+   "content_hash": "88b1f3870ffbea55",
+   "published": "2026-03-18",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A period is bleeding from the vagina that happens as part of the monthly menstrual cycle.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Periods are a normal and natural part of growing up and of adult life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Once a girl starts her periods, her body is able to get pregnant.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most girls start periods at about 12 years old, but the age varies.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some girls start their periods as early as 8 years old.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Periods continue until menopause, which usually comes between the mid-40s and mid-50s.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The menstrual cycle is controlled by hormones that prepare the body for a possible pregnancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "If pregnancy does not happen, the womb sheds its lining and it leaves the body as a period.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rising oestrogen makes the womb lining thicken and helps an egg to be released.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The release of an egg from an ovary is called ovulation.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The first day of bleeding is counted as day 1 of the cycle.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The average cycle is about 28 days.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cycles from 21 to 35 days are usual for most women.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In teenagers, a cycle can be 21 to 45 days long.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A period usually lasts about 2 to 7 days, with 5 days being average.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding tends to be heaviest in the first 2 days.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Only a fairly small amount of blood is usually lost in a period, though some women bleed much more heavily.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ovulation usually happens about 10 to 16 days before the next period.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Amenorrhoea means periods are absent or have stopped.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oligomenorrhoea means periods come less often than usual.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Menorrhagia means very heavy menstrual bleeding.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dysmenorrhoea means painful periods, sometimes with severe cramps.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding that regularly lasts more than 8 days is called prolonged bleeding.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Irregular periods can vary in timing, amount of blood or number of days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Common reasons for missed periods include pregnancy, stress, sudden weight loss, too much exercise and menopause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Irregular periods are common during puberty and just before menopause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changing contraception can disturb the usual cycle.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thyroid problems, eating disorders and excessive exercise can cause irregular periods.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy bleeding can be caused by fibroids, polyps, adenomyosis, bleeding disorders or some intrauterine devices.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Period pain happens when the womb tightens to push out blood.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painful periods can be caused by endometriosis, fibroids, pelvic infection or an intrauterine device.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Delayed first periods may be linked to being underweight, heavy exercise, stress or a hormone imbalance.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [],
+  "symptoms": [
+   {
+    "claim": "Period symptoms can include cramping in the lower tummy or pelvis and lower back pain.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bloating, sore breasts, mood swings, headaches and tiredness can happen around a period.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Food cravings can also happen.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Premenstrual syndrome is a group of physical and emotional symptoms in the days before a period.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Premenstrual symptoms usually ease once the period starts.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not everyone gets premenstrual syndrome.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Period pain can spread to the back and thighs and usually lasts up to 3 days.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some women get one-sided lower tummy pain around ovulation.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Menstrual migraines are very painful headaches that happen around the time of a period.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heavy periods may mean changing a pad or tampon every 1 to 2 hours, or using two products together.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Ask for an urgent doctor's appointment if period or pelvic pain is severe or worse than usual and painkillers have not helped.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Keeping track of periods and symptoms helps you and a doctor see your usual pattern and any changes.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may check heavy bleeding with a physical examination, blood tests or scans.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Delayed periods may be checked with a blood test of hormone levels.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests such as an ultrasound scan may be used to find the cause of period pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may refer you to a gynaecologist, a specialist in women's health.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A heat pad or hot water bottle wrapped in a towel on the tummy, or a warm bath, may ease period pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gentle exercise such as walking, swimming, cycling or yoga may help period pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Painkillers such as paracetamol or ibuprofen can help period pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ibuprofen or aspirin should be avoided if you have asthma or stomach, heart, kidney or liver problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Aspirin should not be taken by anyone under 16.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some hormonal contraception can reduce period pain and make periods lighter.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment for heavy periods can include hormonal methods, tranexamic acid, anti-inflammatory painkillers, progestogen tablets or surgery.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If an underlying condition is found, treating it usually helps the period symptoms.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pelvic inflammatory disease usually needs antibiotics.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor or pharmacist can advise on medicines that delay a period.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not smoking and cutting down on alcohol may help ease period pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Talking to girls about periods before they start helps them feel prepared.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Some period changes may be signs of other health problems that need treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding between periods or after sex can come from an infection, a problem with the cervix or, rarely, cancer.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Pads, tampons, menstrual cups and period underwear can be used to manage bleeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changing or cleaning period products often helps you stay comfortable and clean.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A tampon cannot get lost inside the body because the vagina holds it in place.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you cannot remove a forgotten tampon, a doctor or sexual health clinic can remove it for you.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Carrying a spare pad or tampon helps a girl be ready for her first period.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A first period may be short, and it can take some months or years to become regular.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if your periods change a lot, become very heavy or are very painful.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if period pain stops you doing your usual daily activities.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bleeding between periods, after sex or after menopause needs to be checked by a doctor.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if a pregnancy test is negative and you have missed 3 periods in a row.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A girl should see a doctor if periods have not started by 15, or by 13 with no other signs of puberty.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have pain during sex or when peeing or pooing, a change in how much you pee or poo, a swollen tummy, loss of appetite or unplanned weight loss.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you get menstrual migraines.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What is a normal menstrual cycle length?",
+   "claim": "About 28 days on average, with 21 to 35 days usual for most women.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does a period usually last?",
+   "claim": "A period usually lasts a few days, commonly 2 to 7.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When should a girl's periods start?",
+   "claim": "Usually around 12; see a doctor if they have not started by 15.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can you get pregnant once periods start?",
+   "claim": "Yes, starting periods shows the body can become pregnant.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is period pain normal?",
+   "claim": "Some pain is common, but severe pain or pain that disrupts life needs a doctor.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can a tampon get lost inside the body?",
+   "claim": "No, the vagina holds it in place.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Age periods start",
+   "detail": "NHS says around 12 and possibly from 8, MedlinePlus says most start between 9 and 15, NICHD says shortly after 12 in the United States.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Period length",
+   "detail": "NHS says 2 to 7 days, MedlinePlus says 3 to 7 days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "Sperm survival",
+   "detail": "NHS says up to 7 days, NICHD says up to 5 days.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives specific emergency warning signs for very heavy bleeding, such as fainting.",
+  "No page describes India specific information."
+ ],
+ "aliases": [
+  "menstruation",
+  "menstrual period",
+  "menses"
+ ],
+ "stats": {
+  "claims": 75,
+  "multi_source": 41
+ }
+}

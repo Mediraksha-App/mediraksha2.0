@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'The notes used for this article' exposes internal wording to readers.",
+   "fix": "Say 'the sources used for this article'."
+  },
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "'Scientists are still studying these cycles' is not stated in the notes.",
+   "fix": "Remove or soften."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Keep protecting yourself from insect bites while you are ill' is not stated in the notes as given.",
+   "fix": "Tie it to preventing onward spread or remove it."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Outbreak areas change; travel advice should be checked for currency."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes, uncertainty on pregnancy and sexual spread is stated, and warning signs are clear.",
+ "reviewed_at": "2026-12-12T04:02:36.673Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

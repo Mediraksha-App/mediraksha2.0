@@ -1,0 +1,611 @@
+{
+ "slug": "yaws",
+ "name": "Yaws",
+ "category": "infectious",
+ "researched_at": "2026-12-12T03:59:08.989Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Yaws",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/yaws",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14733,
+   "content_hash": "8d76d86c447ee114",
+   "published": "12 January 2023",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Modeling Treatment Strategies to Inform Yaws Eradication (CDC Emerging Infectious Diseases)",
+   "url": "https://wwwnc.cdc.gov/eid/article/26/11/19-1491_article",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "wwwnc.cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "700d58b4ef4afba5",
+   "published": "November 2020",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Yaws (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yaws",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "de7e9a765dd072f6",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Yaws (WHO Western Pacific)",
+   "url": "https://www.who.int/westernpacific/newsroom/fact-sheets/detail/yaws",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12056,
+   "content_hash": "5b85111f24a2b3c4",
+   "published": null,
+   "evidence_level": null
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Yaws is a long-lasting bacterial infection that mostly affects children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It involves the skin and bones, and the joints or cartilage can also be damaged.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Without treatment it can cause lasting disfigurement.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The World Health Organization aims to eradicate yaws worldwide.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Humans are believed to be the main or only host of the germ.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yaws belongs to a group of related infections that includes bejel and pinta.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mass treatment campaigns in the 1950s cut the number of cases by about 95 percent.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fifteen countries were known to have ongoing yaws around 2020 to 2023.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Signs appear between 9 and 90 days after infection, about 3 weeks on average.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After early sores heal, the germ can stay hidden with no symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hidden infection can become active and infectious again.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "For each person with active yaws there may be several with hidden infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The germ spreads through the blood and lymph in the second stage.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Yaws is described in primary, secondary and tertiary stages.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The cause is a spiral bacterium called Treponema pallidum subspecies pertenue.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The germ is a close relative of the one that causes syphilis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It passes by direct contact with the sores of an infected person.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Yaws is usually not passed on through sex.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Minor skin injuries allow the germ to pass between people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children often spread it while playing together.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children under 15 make up most cases, with a peak around 6 to 10 years.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Boys and girls are affected equally.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It occurs in parts of Africa, Asia, the Pacific and the Americas.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is found mainly in warm, humid tropical forest areas.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poverty and poor hygiene help it spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Remote communities far from health care are most affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The first sign is usually a raised growth on the skin where the germ entered.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The first growth can break open into an ulcer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sores occur mostly on the legs or other limbs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The first growth is usually painless and may look warty.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The first sore often lasts about 3 to 6 months before healing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The second stage appears weeks to months or longer after the first sore.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many new raised skin lesions can appear in the second stage.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long bones and fingers can become painful and swollen.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin on the palms and soles can thicken and crack, making walking painful.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swollen glands, fever and feeling unwell can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early sores are often itchy and scratching can spread new lesions.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Doctors often recognise yaws from how the early sores look.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood antibody tests are used but cannot tell yaws apart from syphilis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "PCR, a test for the germ's genetic material, confirms the infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Another germ, Haemophilus ducreyi, can cause ulcers that look like yaws.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some blood tests cannot separate a past infection from a current one.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Yaws can be cured with antibiotics.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A single dose of azithromycin taken by mouth is the preferred medicine.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A penicillin injection called benzathine penicillin is an alternative.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The penicillin injection is used when azithromycin fails or cannot be taken.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Patients should be checked again about four weeks after treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Azithromycin resistance can occur and is watched for.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Early skin lesions usually heal within a few weeks of treatment.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "There is no vaccine for yaws.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Better hygiene and health education reduce spread.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Close contacts of a patient should also be treated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In affected areas, treating the whole community is used to stop spread.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Curing infected people lowers the chance of passing it on.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The late stage can destroy tissue but is now rarely seen.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Late lesions appear years after the first infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The shin bones can become bowed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely the nose and roof of the mouth are badly damaged.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Late destructive damage largely cannot be reversed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Early treatment prevents lasting damage and spread to others.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Untreated early sores are very infectious, so prompt treatment matters.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early yaws sores heal on their own without treatment while the infection can stay in the body and later become infectious again, so a healed sore still needs to be checked and treated.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "India was certified free of yaws by the World Health Organization in 2016.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The last clinical case in India was reported in 2003.",
+    "src": [
+     "S3"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Is yaws the same as syphilis?",
+   "claim": "It is caused by a closely related germ but is a different disease.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can yaws be cured?",
+   "claim": "Antibiotics cure it.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "There is no vaccine.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is yaws still in India?",
+   "claim": "India was certified free of yaws in 2016.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "How does it spread?",
+   "claim": "By direct contact with sores of an infected person.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Endemic country count",
+   "detail": "WHO says 15 countries are currently endemic; Wikipedia mentions at least 13 as of 2012 and 15 as of 2020.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "Eradication target year",
+   "detail": "WHO originally targeted 2020; the CDC journal article says 2030 has been suggested.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No emergency warning signs are described.",
+  "No page gives guidance on when an individual should see a doctor in detail."
+ ],
+ "aliases": [
+  "frambesia",
+  "pian",
+  "parangi"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 44
+ }
+}

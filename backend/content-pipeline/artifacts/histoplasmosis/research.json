@@ -1,0 +1,578 @@
+{
+ "slug": "histoplasmosis",
+ "name": "Histoplasmosis",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:28:25.671Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Histoplasmosis - MedlinePlus",
+   "url": "https://medlineplus.gov/histoplasmosis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6460,
+   "content_hash": "1b237e973cb8d217",
+   "published": "2023-11-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Histoplasmosis - CDC",
+   "url": "https://www.cdc.gov/histoplasmosis/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6928,
+   "content_hash": "f563e2240448ac96",
+   "published": "2026-11-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Symptoms of Histoplasmosis - CDC",
+   "url": "https://www.cdc.gov/histoplasmosis/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4910,
+   "content_hash": "8ce211224bbfaad1",
+   "published": "2026-11-03",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Preventing Histoplasmosis - CDC",
+   "url": "https://www.cdc.gov/histoplasmosis/prevention/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5915,
+   "content_hash": "219e2731c00b761d",
+   "published": "2026-11-03",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Histoplasmosis is an infection caused by a fungus called Histoplasma.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It mainly affects the lungs and can cause pneumonia.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The infection can range from mild to life-threatening.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is often mistaken for other pneumonia or found late.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Histoplasmosis does not spread from person to person or between animals and people.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The fungus is found in parts of the Americas, Africa, Asia and Australia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Infection starts when fungal spores in the air are breathed in.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In some people the infection spreads from the lungs to other parts of the body.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In people with weak immunity the fungus can stay hidden for months or years and then cause illness again.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Severe infection can become a long-term (chronic) lung infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection that spreads beyond the lungs is called disseminated histoplasmosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A possible eye complication is called presumed ocular histoplasmosis syndrome.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The fungus lives in soil.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Soil containing bird or bat droppings can hold large amounts of the fungus.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Activities that disturb soil, such as farming, construction and landscaping, can release spores.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "HIV raises the risk of severe infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An organ transplant raises the risk of severe infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines that weaken the immune system, such as steroids, raise the risk.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infants have a higher risk of severe infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older adults, around 55 and above, have a higher risk of severe infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Outdoor, construction and farm workers may be exposed to large amounts of the fungus, especially when cleaning up after chickens.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cleaning chicken coops or exploring caves can raise the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cleaning, remodelling or demolishing old buildings can raise the risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gardening and yard work can raise the risk.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Most people who breathe in the spores do not get sick.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cough is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tiredness, which can be extreme, is a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chills can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chest pain can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Body aches can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start 3 to 17 days after breathing in the spores.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In most people symptoms go away within a few weeks to a month.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "The doctor asks about symptoms, medical history and travel.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests on blood or urine look for signs of the fungus.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Results can take a few days to a couple of weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A chest X-ray or CT scan of the lungs may be done.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A tissue sample (biopsy) may be tested.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fluid from the lungs or airways may be tested.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with pneumonia symptoms who live in or visited an area with the fungus should ask about testing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Not getting better after antibiotics is a reason to ask about testing.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Some people recover without any treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe or long-term lung infection needs prescription antifungal medicine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infection that has spread to other parts of the body needs antifungal medicine.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Itraconazole is a commonly used antifungal for this infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Amphotericin B may be needed for severe infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment can last from about three months to a year.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The length of treatment depends on how severe the infection is and the person's immune status.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Antibiotics kill bacteria and do not treat fungal infections like this one.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding activities that disturb soil or plant matter, especially with bird or bat droppings, lowers risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Large amounts of bird or bat droppings should be cleaned by professional hazardous waste companies.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Workers such as construction workers can wear protective masks such as N95 respirators.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Where the fungus is common, it is hard to avoid breathing in spores completely.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "The infection can spread to the brain and spinal cord.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause meningitis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Presumed ocular histoplasmosis syndrome can cause loss of vision.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In that eye condition, new blood vessels can grow in the eye and harm sight.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people with signs of this eye condition never have symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A person can get histoplasmosis more than once, though later infections are usually milder.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with weak immunity can have a relapse even after feeling better.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pets, especially cats, can also get histoplasmosis, but it does not pass between them and people.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about pneumonia symptoms after being in an area with the fungus, and ask about testing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Go back to the doctor if antibiotics are not making you better.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I catch histoplasmosis from another person?",
+   "claim": "No, it does not spread between people.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will antibiotics cure it?",
+   "claim": "No, antibiotics target bacteria and not fungi.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I get it again?",
+   "claim": "Yes, though later infections are usually milder.",
+   "src": [
+    "S4"
+   ]
+  },
+  {
+   "question": "Can my cat give it to me?",
+   "claim": "Cats can get it but it does not spread between animals and people.",
+   "src": [
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page mentions India beyond Asia",
+  "No page lists emergency warning signs"
+ ],
+ "aliases": [
+  "disseminated histoplasmosis",
+  "histo"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 36
+ }
+}

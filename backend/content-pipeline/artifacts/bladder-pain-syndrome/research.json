@@ -1,0 +1,661 @@
+{
+ "slug": "bladder-pain-syndrome",
+ "name": "Bladder pain syndrome",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-12T03:58:29.321Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bladder pain syndrome (BPS)",
+   "url": "https://www.nhs.uk/conditions/bladder-pain-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5705,
+   "content_hash": "f53afa381eaa57d1",
+   "published": "17 October 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Interstitial Cystitis",
+   "url": "https://medlineplus.gov/interstitialcystitis.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5445,
+   "content_hash": "1af741fe314e6590",
+   "published": "December 6, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Definition & Facts of Interstitial Cystitis (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/definition-facts",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7442,
+   "content_hash": "01da9884c42bb046",
+   "published": "July 2024",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Treatment of Interstitial Cystitis (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/treatment",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8425,
+   "content_hash": "eb03faf25f27315c",
+   "published": "July 2024",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Bladder pain syndrome, also called interstitial cystitis, causes pain or discomfort linked to the bladder.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a long-lasting condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is no sure cure, but treatments can help manage the symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is more common in women than in men.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is mostly seen in adults.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms differ a lot from one person to another.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be mistaken for other conditions.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The pain often gets worse as the bladder fills.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Passing urine may ease the pain for a while.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The inner wall of the bladder becomes irritated and inflamed.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Some people have a form with sores or patches on the bladder wall called Hunner lesions.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "One idea is that the immune system wrongly attacks the bladder wall.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Another idea is that a weak bladder lining is easily irritated by substances in urine.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People who already have another long-term pain condition such as fibromyalgia are more likely to have it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is linked with migraine, chronic fatigue syndrome and pain around the vulva.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also linked with irritable bowel syndrome and acid reflux.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Allergies, autoimmune diseases, depression and anxiety are more common in people with it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It usually affects people aged 40 or above.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some research suggests that trauma in childhood may raise the chance in women.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain in the bladder or lower tummy is a main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A frequent need to pass urine is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sudden, strong urge to pass urine can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Only small amounts may come out each time.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Waking at night to pass urine is common.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small leaks can happen if a toilet is not reached quickly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sex may be painful.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some feel only mild pressure or tenderness around the pelvis, while others have intense pain.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain may also be felt in the groin and pelvic floor muscles.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some have pain without urgency, and others urgency without pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms in women often get worse during periods.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms can flare up and then settle again.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Blood in the urine needs urgent medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bladder or tummy pain with a high temperature or shivering can signal infection and needs urgent advice.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "No single test can diagnose it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Doctors run tests to rule out other causes of the symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A urine test can look for a urinary tract infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tests may include a blood test and an examination of the pelvis and genitals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan may be done.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor may look inside the bladder with a thin camera tube (cystoscopy).",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pressure inside the bladder may be measured using a thin tube.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Several treatments may need to be tried before finding what works.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lifestyle changes are part of treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bladder training is used to help the bladder.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy for the pelvic floor muscles may be offered.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Everyday pain relievers may help mild pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines for nerve pain may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines taken by mouth are an option.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicine may be put straight into the bladder through a thin tube.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Small electrical pulses to the nerves (neuromodulation) may be used if other treatments fail.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The bladder may be stretched by filling it with fluid.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Botox injected into the bladder may be suggested if other treatments have not helped.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hunner lesions can be burned with an electric current to relieve symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is rarely needed.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bladder surgery carries many risks and does not always stop the pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors may use a symptom questionnaire to see how treatment is working.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A urologist and a pain specialist may help manage symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "All medicines and supplements should be discussed with a health professional before use.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Night-time urination and pain can disturb sleep.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can limit exercise and social life.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painful sex can affect relationships.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low mood or anxiety can go along with the condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pelvic exams and cervical smear tests can be painful.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keeping a food and drink diary can help find triggers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoiding foods or drinks that bring on symptoms may reduce flare-ups.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gentle regular exercise such as walking may help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Relaxation techniques may help with symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drinking enough fluid matters, and a health professional can advise how much.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stopping smoking may reduce bladder irritation.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Support from family, friends and others with the condition can help people cope.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Spicy and acidic foods such as citrus fruits are best limited.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Alcohol and caffeine drinks are best limited.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with symptoms should avoid pelvic floor strengthening exercises unless a physiotherapist is guiding them.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People should not skip pelvic exams or smear tests, and can ask how to make them more comfortable.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for pain in the bladder, lower tummy or back that does not go away or keeps returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are passing urine much more than usual.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to a health professional if symptoms affect your sleep or activity.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is there a cure for bladder pain syndrome?",
+   "claim": "There is no sure cure, but treatments can help manage symptoms.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is there a test for it?",
+   "claim": "No single test confirms it, so doctors first rule out other causes.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can food make it worse?",
+   "claim": "Some foods and drinks can bring on flare-ups, and a diary can help find them.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "pelvic floor exercise",
+   "detail": "S1 lists physiotherapy to strengthen pelvic floor muscles; S4 says to avoid strengthening exercises such as Kegels unless working with a physiotherapist, and describes therapy that stretches and relaxes the muscles.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "prevention",
+  "India-specific information"
+ ],
+ "aliases": [
+  "interstitial cystitis",
+  "painful bladder syndrome",
+  "IC"
+ ],
+ "stats": {
+  "claims": 77,
+  "multi_source": 38
+ }
+}

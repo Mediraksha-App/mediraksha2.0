@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "understanding",
+   "problem": "'block the airway' goes slightly beyond the notes, which only say vomit can be breathed into the lungs and cause pneumonia.",
+   "fix": "Say vomit can be breathed into the lungs and lead to pneumonia."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'small' sips is not stated in the notes.",
+   "fix": "Say sips of water."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'there is no safe guess based on how another person copes' extrapolates from the note that effects differ.",
+   "fix": "Keep to the statement that effects differ between people."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims match the notes and emergency actions are clear; only minor wording points.",
+ "reviewed_at": "2026-12-12T04:10:30.732Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,558 @@
+{
+ "slug": "hydronephrosis",
+ "name": "Hydronephrosis",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-12T03:58:51.232Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Hydronephrosis",
+   "url": "https://www.nhs.uk/conditions/hydronephrosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4013,
+   "content_hash": "bab493167d5b65ee",
+   "published": "2025-07-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Kidney Diseases",
+   "url": "https://medlineplus.gov/kidneydiseases.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13811,
+   "content_hash": "15fa1072e7c5b276",
+   "published": "2025-09-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Hydronephrosis in Newborns",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/hydronephrosis-newborns",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16540,
+   "content_hash": "495280322bb8938b",
+   "published": "October 2019",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Hydronephrosis",
+   "url": "https://en.wikipedia.org/wiki/Hydronephrosis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "a989bd8817e92cf1",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Hydronephrosis means one kidney or both kidneys swell because urine collects inside.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It should be treated quickly to prevent lasting problems.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect people of any age, including babies before birth.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hydronephrosis found before birth is often called antenatal or prenatal hydronephrosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is found in about 1 or 2 of every 100 pregnancies.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Urine normally flows from the kidneys down the ureters to the bladder.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blockage in urine flow can make urine back up and stretch the kidney.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urine flowing backward from the bladder, called reflux, can also cause it in babies.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can develop suddenly or slowly over time.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "It can affect one kidney or both.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In babies it is called transient when no cause is found and it goes away.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Kidney stones can block urine flow.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pregnancy can cause it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An enlarged prostate can cause it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tumours or some cancers can cause it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blood clot can block urine flow.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections such as urinary tract infections can cause it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Injury or surgery that damages the ureters can cause it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Narrowing of the ureter can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In babies, birth differences in the urinary tract can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blockage where the ureter joins the kidney is one of the common birth-related causes.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Valves that block the urethra in baby boys can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems with nerves controlling the bladder, as with spina bifida, can cause it.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Boys are about twice as likely as girls to have it before birth.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "It may cause pain in the back, side or tummy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sudden blockage can cause severe pain in the side, while a slow one may cause little pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A person may pass urine more often or find it hard to pass urine.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urine may look cloudy or contain blood.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fever or shivering may occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nausea and vomiting can occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies with it often show no signs.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe blockage in a newborn may make the tummy swell.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A high temperature, or feeling hot, cold or shivery, is a symptom of hydronephrosis, and an adult or child with symptoms should get an urgent appointment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Newborns with hydronephrosis may develop a urinary tract infection, so fever in a baby or child with hydronephrosis needs prompt medical help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Ultrasound can show the swelling.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "CT and other scans can look for the cause of blockage.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urine tests look for infection.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests can check how well the kidneys work.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hydronephrosis in unborn babies is usually found on a routine pregnancy ultrasound.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Doctors may do a special X-ray of the bladder to check for urine flowing backward in children.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rectal examination may check for an enlarged prostate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Newborns may have a physical exam to feel for a swollen kidney or bladder.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause and how severe it is.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Draining the urine relieves pressure, often with a catheter or tube.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tube may go into the bladder through the urethra or through the tummy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tube straight into the kidney or a stent in the ureter may be used for some blockages.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed to remove a blockage or improve urine flow.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mild cases in babies may just be watched with repeat scans.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be used to prevent or treat urine infections in some babies.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery before birth is rare because it carries many risks.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Severe or untreated cases can damage the kidneys.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-lasting blockage can lead to kidney failure.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Urinary tract infections can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies with hydronephrosis may later get kidney stones or long-term kidney disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe cases before birth can lower the fluid around the baby and harm lung growth.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney failure may need dialysis or a transplant.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "When treated quickly, most people recover well.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Outlook depends on the cause, how severe and long it lasts, and whether one or both kidneys are involved.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many babies' cases go away before birth or in early childhood.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Adults or children with symptoms of hydronephrosis should get an urgent medical appointment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parents of a child with the diagnosis should discuss testing and treatment with the child's doctor.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does hydronephrosis in an unborn baby need treatment?",
+   "claim": "Often not; many cases settle on their own.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can it damage the kidneys?",
+   "claim": "Yes, if severe or left untreated.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "how often antenatal cases resolve",
+   "detail": "NHS says it usually goes away; NIDDK and Wikipedia say about half resolve before birth, others may by around age 3.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No prevention advice",
+  "No specific emergency warning signs listed"
+ ],
+ "aliases": [
+  "antenatal hydronephrosis",
+  "prenatal hydronephrosis",
+  "urinary tract dilation"
+ ],
+ "stats": {
+  "claims": 59,
+  "multi_source": 44
+ }
+}

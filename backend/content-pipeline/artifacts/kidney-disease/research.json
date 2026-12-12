@@ -1,0 +1,833 @@
+{
+ "slug": "kidney-disease",
+ "name": "Kidney disease",
+ "category": "kidney-urinary",
+ "researched_at": "2026-12-12T04:01:02.917Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Kidney disease",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/kidney-disease",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10002,
+   "content_hash": "8a01dbecf64c0fd9",
+   "published": "2026-04-20",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;Kidney&lt;/span&gt; Cysts",
+   "url": "https://medlineplus.gov/kidneycysts.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5986,
+   "content_hash": "fcbcbb4cfeba1fb7",
+   "published": "2025-06-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Chronic kidney disease (NHS)",
+   "url": "https://www.nhs.uk/conditions/kidney-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "246f655ea5fe2cc1",
+   "published": "2023-03-22",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Acute kidney injury (NHS)",
+   "url": "https://www.nhs.uk/conditions/acute-kidney-injury/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5506,
+   "content_hash": "e7512e031bc0d4b8",
+   "published": "2026-03-11",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Kidney disease means the kidneys are not clearing waste and extra fluid from the blood as well as they should.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The two main groups are acute kidney injury, which is sudden, and chronic kidney disease, which is long-term.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "About 674 million people worldwide are estimated to have chronic kidney disease, mostly in low- and middle-income countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease is common and is often linked with getting older.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "The burden of kidney disease is rising along with diabetes, high blood pressure and ageing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people with chronic kidney disease can live long lives.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "High blood pressure can strain the small blood vessels in the kidneys over time.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood sugar from diabetes can damage the tiny filters in the kidneys.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High cholesterol can cause fatty build-up in the blood vessels that supply the kidneys.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney disease and heart and blood vessel disease are closely linked and can worsen each other.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In polycystic kidney disease, many cysts (fluid-filled sacs) grow in the kidneys and can make them work poorly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Acute kidney injury starts suddenly and is often reversible with timely care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease develops slowly and damage already done usually cannot be repaired.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease ranges from mild loss of function to kidney failure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney failure is the most severe stage and may need dialysis or a transplant.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease is staged from 1 to 5 using blood and urine test results, with higher stages being more severe.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polycystic kidney disease is an inherited condition that causes kidney cysts.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Simple kidney cysts can appear with age and are usually harmless.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Acquired cystic kidney disease can develop in people with chronic kidney disease, especially those on dialysis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Diabetes can cause chronic kidney disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure can cause chronic kidney disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Glomerulonephritis, which is inflammation of the kidney filters, can cause chronic kidney disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney infections and other infections can cause kidney disease.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inherited conditions such as polycystic kidney disease can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term use of some medicines, including anti-inflammatory painkillers, can harm the kidneys.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blockage of urine flow, for example from kidney stones or an enlarged prostate, can damage the kidneys.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heart and blood vessel disease can contribute to kidney disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In low- and middle-income countries, many people with chronic kidney disease have no known risk factor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sepsis and other infections can cause acute kidney injury.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of body fluid, dehydration or blood loss can cause acute kidney injury.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Major surgery, injury and pregnancy problems are common causes of acute kidney injury.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contrast dye used in some scans can cause acute kidney injury.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "People with diabetes, high blood pressure or heart disease are at higher risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of kidney disease raises the risk.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People of South Asian origin and Black people are more likely to get chronic kidney disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Older age raises the risk of acute kidney injury.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having had acute kidney injury before raises the risk of having it again.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chronic kidney disease raises the risk of acute kidney injury, and acute injury raises the risk of chronic disease.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Recent surgery and use of illegal drugs raise the risk of acute kidney injury.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Early kidney disease usually causes no symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Advanced disease may cause tiredness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Advanced disease may cause breathlessness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Advanced disease may cause itchy skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Advanced disease may cause swelling of the legs, ankles, feet or hands.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Advanced disease may cause muscle cramps.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Advanced disease may cause nausea or vomiting.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Advanced disease may cause weight loss and poor appetite.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be blood in the urine or a need to pass urine more often, especially at night.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Trouble sleeping, headaches and erection problems can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute kidney injury may cause much less urine than usual.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Acute kidney injury may cause strong thirst, sickness, swollen feet, dizziness, confusion or sleepiness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acute kidney injury may cause breathlessness, especially when lying down.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Polycystic kidney disease can cause back or side pain, headaches and blood in the urine.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Possible acute kidney injury needs urgent medical help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very high potassium can cause a dangerous irregular heartbeat and needs emergency care.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Simple blood and urine tests can detect chronic kidney disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blood creatinine result is used to estimate how well the kidneys filter, called eGFR.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urine tests check for leaking protein called albumin, and for blood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Chronic disease is confirmed when abnormal results persist for at least three months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ultrasound, CT or MRI scans may be used to look at the kidneys.",
+    "src": [
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A kidney biopsy, which takes a small tissue sample, is sometimes needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute kidney injury is found by a rise in blood creatinine or low urine output.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Polycystic kidney disease is diagnosed with imaging tests and family history.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure for chronic kidney disease, but treatment can ease symptoms and slow or stop worsening.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment depends on how severe the disease is.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines are used to control blood pressure, cholesterol and blood sugar.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some medicines, such as ACE inhibitors and SGLT2 inhibitors, can help protect the kidneys.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care includes treating problems such as fluid build-up, anaemia, bone weakness and high potassium.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Healthy eating, exercise, less salt and stopping smoking are usually advised.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dialysis filters waste and extra fluid from the blood, either through a machine or through the lining of the tummy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A kidney transplant is often the most effective treatment for advanced disease but needs lifelong anti-rejection medicines.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "People who do not have dialysis or a transplant can have supportive care that controls symptoms and protects quality of life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute kidney injury treatment depends on the cause and may need a hospital stay.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Acute kidney injury may be treated with fluids, medicines, stopping harmful medicines, or clearing a blockage.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe acute kidney injury may need temporary dialysis.",
+    "src": [
+     "S1",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Polycystic kidney disease has no cure, but treatment helps symptoms and complications.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with kidney disease should avoid over-the-counter anti-inflammatory painkillers (NSAIDs) such as ibuprofen unless a medical professional advises them, because they can harm the kidneys.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with chronic kidney disease should avoid potassium supplements and some medicines for high blood pressure and heart failure, because these can raise potassium too high.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with swelling from kidney disease may be advised to limit daily salt and fluid intake, including fluid in foods such as soups and yoghurts.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A healthy lifestyle and good control of underlying conditions help prevent chronic kidney disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular physical activity lowers risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A healthy body weight lowers risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not using tobacco lowers risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People at high risk may be advised to have regular blood and urine tests to find disease early.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Staying well hydrated, especially in hot weather or with vomiting or diarrhoea, helps prevent acute kidney injury.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask a doctor before taking new medicines or supplements if you are at risk.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Chronic kidney disease raises the risk of heart attack and stroke.",
+    "src": [
+     "S3",
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In only a small share of people does chronic kidney disease progress to kidney failure.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Advanced disease can cause anaemia, bone problems, fluid build-up and high potassium.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acute kidney injury can be life-threatening if not treated.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many people recover fully from acute injury, but some are left with lasting damage.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "About half of people with the most common type of polycystic kidney disease develop kidney failure.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Take prescribed medicines even when feeling well.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Check with a doctor or pharmacist before taking shop-bought painkillers or supplements.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A balanced diet helps, and a dietitian may advise on potassium, phosphate and salt.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exercise is good for people with kidney disease, built up gradually.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Flu and pneumonia vaccines are encouraged because infections are a bigger risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Regular check-ups monitor kidney function, symptoms and medicines.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have lasting or worrying symptoms that could be from kidney disease.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek urgent medical help if you think you have symptoms of acute kidney injury.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with diabetes, high blood pressure or heart disease should ask about regular kidney tests.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "People of South Asian origin have a higher likelihood of chronic kidney disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I have kidney disease without feeling ill?",
+   "claim": "Yes, early disease usually has no symptoms.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is kidney disease reversible?",
+   "claim": "Acute injury is often reversible; chronic damage usually is not.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does everyone with chronic kidney disease need dialysis?",
+   "claim": "No, only a small share progress to kidney failure.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "What tests check the kidneys?",
+   "claim": "Blood creatinine and urine albumin tests.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can painkillers harm the kidneys?",
+   "claim": "Long-term use of some anti-inflammatory painkillers can.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific data beyond the higher risk in people of South Asian origin."
+ ],
+ "aliases": [
+  "chronic kidney disease",
+  "CKD",
+  "acute kidney injury",
+  "AKI",
+  "kidney failure"
+ ],
+ "stats": {
+  "claims": 99,
+  "multi_source": 61
+ }
+}

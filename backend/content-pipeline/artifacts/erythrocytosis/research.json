@@ -1,0 +1,877 @@
+{
+ "slug": "erythrocytosis",
+ "name": "Erythrocytosis",
+ "category": "blood",
+ "researched_at": "2026-12-12T06:07:37.175Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Erythrocytosis",
+   "url": "https://www.nhs.uk/conditions/erythrocytosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-03-16T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 9212,
+   "content_hash": "b6554139e98c4a53",
+   "published": "2023-03-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Familial erythrocytosis (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/familial-erythrocytosis/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9070,
+   "content_hash": "d8e54aa327bea5f4",
+   "published": "2012-08-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Polycythemia (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Polycythemia",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "6024e7991abbeb9e",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Polycythemia vera (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/polycythemia-vera/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8449,
+   "content_hash": "0f7b80bc66a33bf0",
+   "published": "2013-07-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Symptoms of a stroke (NHS)",
+   "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2093,
+   "content_hash": "e97c470d1c1d832a",
+   "published": "2024-09-12",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Erythrocytosis means having a high concentration or number of red blood cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is also often called polycythaemia.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Red blood cells carry oxygen from the lungs to the rest of the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some cases are mild, while others are more serious and need long-term treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Extra red cells make the blood thicker so that it flows more slowly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Erythropoietin is a hormone that tells the bone marrow to make red blood cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Erythropoietin is made by the kidneys.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low oxygen levels lead the body to make more erythropoietin and so more red cells.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thicker, slower blood raises the chance of clots.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Apparent or relative erythrocytosis happens when plasma, the liquid part of blood, is reduced while red cell numbers are normal.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Absolute erythrocytosis means the body is making too many red cells.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Primary erythrocytosis starts from a problem in the bone marrow cells themselves.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary erythrocytosis is driven by another condition or factor that increases erythropoietin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polycythaemia vera is the best known primary type and is a slow-growing blood cancer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Familial erythrocytosis is a rare inherited form.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polycythaemia can also describe raised haemoglobin, so it is not exactly the same term as erythrocytosis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Being overweight, smoking, heavy drinking and some medicines such as water tablets can cause apparent erythrocytosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dehydration can cause the relative type.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Polycythaemia vera is usually linked to a change in the JAK2 gene.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The JAK2 change in polycythaemia vera is usually acquired during life and not inherited.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inherited forms can come from changes in genes such as EPOR, VHL, EGLN1 or EPAS1.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Long-term lung disease such as COPD can cause secondary erythrocytosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some heart disease can cause it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep apnoea, where breathing pauses during sleep, can cause it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Living at high altitude for a long time can cause it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kidney problems such as narrowed kidney arteries or kidney cancer can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Certain tumours can cause it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Testosterone treatment or misuse of anabolic steroids can cause it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sometimes no cause is found.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Smoking raises the chance of erythrocytosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Excess body weight is linked with apparent erythrocytosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy drinking is linked with apparent erythrocytosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Polycythaemia vera usually appears later in life, around age 60.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Polycythaemia vera is reported to be more common in men.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Family genes are a risk for the inherited forms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Some people have no symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headaches can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dizziness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blurred or disturbed eyesight can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may look red, especially on the face, hands and feet.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin redness can be harder to see on brown or black skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Itching can occur, often after a bath or shower.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nosebleeds, bruising or other bleeding can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Discomfort or pain in the tummy can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Confusion can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gout causing painful, stiff and swollen joints can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The inherited form can cause shortness of breath.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ringing in the ears can occur with polycythaemia vera.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Pain, swelling, redness or tenderness in one leg can be signs of a clot and need help at once.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A heavy ache or warm skin in the affected area can be signs of a clot.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden breathlessness can be a sign of a clot in the lung.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Chest or upper back pain can be a sign of a clot.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Coughing up blood can be a sign of a clot.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling light-headed, dizzy or fainting can be signs of a clot.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A drooping face on one side that makes smiling hard is a main sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Not being able to lift both arms and keep them up, because of weakness or numbness in one arm, is a main sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Slurred words or sounding confused are a main sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Weakness or numbness down one side of the body can be a sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Blurred vision or loss of sight in one or both eyes can be a sign of stroke.",
+    "src": [
+     "S5",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Difficulty speaking or thinking of words can be a sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Confusion or memory loss can be a sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Feeling dizzy or falling over can be a sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A severe headache can be a sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Feeling or being sick can be a sign of stroke.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Stroke symptoms may stop after a short time, but medical help is still needed straight away.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Numbness or tingling in parts of the body can occur and, with vision changes, may relate to a mini-stroke.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A blood test checking red cell count and haematocrit is used to diagnose it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Haematocrit is the share of blood made up of red cells.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is sometimes found by chance during a blood test for another reason.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A blood specialist called a haematologist may do more tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A test for the JAK2 gene change may be done.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An erythropoietin level may be measured.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Oxygen levels may be checked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sleep study may be done if sleep apnoea is suspected.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan of the tummy can look for kidney problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other genetic tests may be done.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The doctor may ask about smoking, altitude, medicines, snoring, past clots and family history.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment aims to prevent symptoms and clots and to treat the underlying cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "What treatment is needed depends on the type and cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Venesection, also called phlebotomy, removes some blood to lower the red cell count.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It may be advised for polycythaemia vera, after clots or for symptoms of thick blood.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It may be needed often at first and less often once the condition is controlled.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "For polycythaemia vera, medicines may be used to slow red cell production.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hydroxycarbamide should not be taken in pregnancy or when trying to become pregnant.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low-dose aspirin may be prescribed for some people to lower clot risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treating the underlying cause, for example stopping smoking, can help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Itching and other symptoms or complications may need their own treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Stopping smoking lowers clot risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping a healthy weight lowers clot risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cutting down alcohol may improve apparent erythrocytosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inherited forms come from genes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Blood clots are the main risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A clot in a deep leg vein can travel to the lungs, called a pulmonary embolism.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Clots can cause a heart attack or stroke.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Polycythaemia vera can enlarge the spleen, an organ in the upper left tummy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Polycythaemia vera can sometimes scar the bone marrow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rarely it turns into acute leukaemia.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The outlook depends largely on the underlying cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When well controlled, erythrocytosis should not usually shorten life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Polycythaemia vera can lower life expectancy slightly, mainly because of heart attacks and strokes.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for persistent symptoms of erythrocytosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help at once for signs of a deep vein clot or a clot in the lung.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help if a heart attack or stroke is suspected.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Call for emergency help even if stroke signs within the last day have now stopped.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital with stroke signs.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is erythrocytosis the same as polycythaemia?",
+   "claim": "The names are often used for the same thing, though polycythaemia can also mean raised haemoglobin.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is it a cancer?",
+   "claim": "Usually not, but polycythaemia vera is a slow-growing blood cancer.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is it inherited?",
+   "claim": "Some rare forms are, while polycythaemia vera usually is not.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "definition",
+   "detail": "Pages differ on whether erythrocytosis and polycythaemia mean exactly the same thing.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "polycythaemia",
+  "polycythemia"
+ ],
+ "stats": {
+  "claims": 107,
+  "multi_source": 59
+ }
+}

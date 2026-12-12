@@ -1,0 +1,602 @@
+{
+ "slug": "infant-and-young-child-feeding-malnutrition-and-nutrition-risks",
+ "name": "Infant and Young Child Feeding Malnutrition and Nutrition Risks",
+ "category": "endocrine",
+ "researched_at": "2026-12-12T04:06:55.195Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Infant and young child feeding",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18591,
+   "content_hash": "816fdfe7ca35c152",
+   "published": "2026-08-04",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Infant and Toddler Nutrition: FAQs (CDC)",
+   "url": "https://www.cdc.gov/infant-toddler-nutrition/faqs/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10484,
+   "content_hash": "5f41c6db44722d5a",
+   "published": "2026-04-27",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Infant and Newborn Nutrition (MedlinePlus)",
+   "url": "https://medlineplus.gov/infantandnewbornnutrition.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7326,
+   "content_hash": "da076bd67ede978b",
+   "published": "2023-09-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Malnutrition (WHO fact sheet)",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/malnutrition",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14532,
+   "content_hash": "84be7ef81ab1f2f9",
+   "published": "2024-03-01",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Good nutrition in the first two years is key to healthy growth and development.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Malnutrition means getting too little, too much or the wrong balance of energy and nutrients.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "About half of deaths in children under five are linked to malnutrition or undernutrition.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many young children worldwide do not get optimal feeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Undernutrition makes children much more likely to get ill and die.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Young children, infants and women are at particular risk of malnutrition.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies and young children need food that gives energy and nutrients to stay healthy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Around six months, breast milk alone no longer meets all of a baby's energy and nutrient needs.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Starting other foods too early or too late can slow growth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breast milk remains an important source of energy and nutrients from six months to two years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamins and minerals help the body make substances needed for growth.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Undernutrition includes wasting, stunting, underweight and lack of vitamins and minerals.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wasting means a child is too thin for their height.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stunting means a child is too short for their age.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Underweight means a child weighs too little for their age.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Overweight and obesity are also forms of malnutrition.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Iron, iodine and vitamin A shortages are major public health concerns.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low vitamin D can cause rickets, a weakness of the bones.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Wasting often follows not enough food, an illness such as diarrhoea, or both.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stunting comes from long-term or repeated undernutrition.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor feeding practices in early life contribute to stunting.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Frequent illness and poor maternal health and nutrition contribute to stunting.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Overweight results from taking in more energy than the body uses.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Poverty raises the risk of malnutrition.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies who are not breastfed, or only partly breastfed, face a higher risk of dying from infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Premature or low birth weight babies, babies of teenage mothers, malnourished children and families in emergencies need extra support.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Natural disasters can bring unsafe water and unclean conditions that make feeding harder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe eczema or egg allergy raises a baby's risk of peanut allergy.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A child who is wasted has a low weight for height, often after recent severe weight loss.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A stunted child is short for their age and may not reach full physical and mental potential.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular wet and dirty nappies are a sign that a newborn is eating enough.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A health worker can check weight and length to see if a child is growing well.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A young child with moderate or severe wasting has a higher risk of death but can be treated.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Health workers monitor growth to spot undernutrition or overweight early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Weight and length are usually checked at routine baby health visits.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies at high risk of peanut allergy may need allergy testing before trying peanut.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Wasting in young children can be treated.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeding counselling helps families with breastfeeding and complementary foods.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breastfeeding lowers deaths among malnourished children and gives nutrients during illness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "During illness, give more fluids, breastfeed more often and offer soft favourite foods.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Start breastfeeding within the first hour after birth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Give only breast milk for about the first six months.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Start complementary or solid foods at around six months.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Continue breastfeeding up to two years of age or longer while giving other foods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Infant formula is an option when a mother cannot or decides not to breastfeed.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Watch for hunger and fullness cues and feed responsively.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep hands and food handling clean.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Increase the amount, thickness and variety of foods as the child grows.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Offer foods from different groups such as vegetables, fruits, proteins, dairy and whole grains.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Introducing one new food at a time helps spot allergic reactions.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs a baby is ready for solids include sitting with support and good head control.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not give honey before one year because it can cause infant botulism.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid cow's milk as a drink before one year of age.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not give juice to babies under one year old.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not give foods that can cause choking, such as hard sweets, popcorn, whole nuts and grapes (unless cut into small pieces), before age 3.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not put cereal or other solid food in a feeding bottle, as it can cause choking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid unpasteurised milk, juice and cheese.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breast milk helps protect against infections such as pneumonia and diarrhoea.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Malnutrition can harm a child's development with lasting effects.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor early nutrition raises the risk of chronic disease later.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Undernourished children are more vulnerable to disease and death.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Allergic reactions to new foods can cause rash, diarrhoea or vomiting.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Breastfeeding is linked to lower risk of overweight and better school performance later.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It may take many tries before a child accepts a new food, so keep offering it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mothers and families need support to breastfeed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Longer breastfeeding lowers a mother's risk of breast and ovarian cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies of mothers with HIV who receive lifelong antiretroviral therapy have very little risk of acquiring HIV when breastfed exclusively for the first six months, then with continued breastfeeding until at least 12 months, with the mother fully supported to keep taking treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most medicines in breast milk do not harm the baby, but mothers should ask a doctor or nurse.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Talk to a doctor or nurse if you are unsure whether your baby is feeding or growing enough.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ask a health care provider when to start solids, especially if the baby has severe eczema or egg allergy.",
+    "src": [
+     "S3",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "When should my baby start solid food?",
+   "claim": "At around six months, while breastfeeding continues.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long should I breastfeed?",
+   "claim": "Only breast milk for about six months, then with other foods up to two years or more.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Which foods are unsafe for babies?",
+   "claim": "Honey before one year, and hard foods that can choke a young child.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "child death estimates",
+   "detail": "S1 cites about half or more of child deaths linked to malnutrition; S4 cites nearly half linked to undernutrition.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "stunting figures",
+   "detail": "S1 gives 2024 estimates and S4 gives 2022 estimates.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific guidance",
+  "clinical warning signs of severe malnutrition such as swelling"
+ ],
+ "aliases": [
+  "infant and young child feeding",
+  "IYCF",
+  "child undernutrition"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 27
+ }
+}

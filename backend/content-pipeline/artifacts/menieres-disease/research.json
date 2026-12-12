@@ -1,0 +1,740 @@
+{
+ "slug": "menieres-disease",
+ "name": "Ménière's disease",
+ "category": "ent",
+ "researched_at": "2026-12-12T05:32:32.027Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ménière's disease",
+   "url": "https://www.nhs.uk/conditions/menieres-disease/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4328,
+   "content_hash": "94340f1bf7be90e9",
+   "published": "2026-09-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "What Is Meniere's Disease? - NIDCD (NIH)",
+   "url": "https://www.nidcd.nih.gov/health/menieres-disease",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nidcd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11719,
+   "content_hash": "4725d39fc976b672",
+   "published": "2024-08-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Meniere's Disease - MedlinePlus",
+   "url": "https://medlineplus.gov/menieresdisease.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5243,
+   "content_hash": "d8ce27d5755d9e47",
+   "published": "2025-08-31",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Meniere disease - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/meniere-disease/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6827,
+   "content_hash": "049e3e5468c2d9a6",
+   "published": "2017-10-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Meniere's disease is a condition of the inner ear that affects balance and hearing.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The inner ear symptoms often come as sudden attacks or episodes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no cure yet for Meniere's disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment can help control the symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Meniere's disease is uncommon in children.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition mostly appears in adults around 40 to 60 years of age.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Meniere's disease usually affects only one ear.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a common cause of hearing loss.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Episodes can seriously disrupt daily life.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Symptoms are linked to changes in the fluid inside the inner ear.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The inner ear has a set of tubes and sacs called the labyrinth, which holds the organs of balance and hearing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A fluid called endolymph in the labyrinth stimulates sensors that tell the brain about body position and movement.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A build-up of this fluid, called endolymphatic hydrops, disturbs balance and hearing signals to the brain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changing amounts of fluid in the inner ear probably cause the episodes of spinning, ringing and hearing change.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Doctors may call the diagnosis definite or probable Meniere's disease, depending on whether a hearing test has confirmed hearing loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most cases are sporadic, meaning there is no family history, but a small share run in families.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause of Meniere's disease is not known.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Genes may play a part, as the condition sometimes runs in families.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Viral infections have been suggested as a possible cause, but this is not proven.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Allergies and abnormal immune reactions have been studied as possible causes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Migraine or narrowed blood vessels like those in migraine have been studied as possible links.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "None of the factors studied so far appears to play a major role.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Middle age is the most common time for the condition to start.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A family history may raise the chance of the condition.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It seems to be more common in people of European descent than in others.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress, tiredness, emotional upset, illness and food factors may trigger episodes.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Vertigo, a feeling that you or your surroundings are spinning, is a main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ringing, buzzing or roaring in the ear, called tinnitus, is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hearing loss that may come and go is a symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A feeling of pressure, fullness or discomfort in the ear can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling sick or being sick may come with an attack.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loss of balance can happen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have drop attacks, where the dizziness is so strong that they lose balance and fall.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dizziness may start suddenly or after a short spell of ringing or muffled hearing.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms come and go, and their timing is hard to predict.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An episode can last from a few minutes to 24 hours.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Episodes generally last several hours.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people have single attacks far apart, while others have many close together over days.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have no symptoms between episodes, especially early on.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Over time hearing may get worse and ringing may become constant.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people later have ongoing unsteadiness and ear fullness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many people eventually get permanent hearing loss.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Call emergency services if spinning comes with drooping on one side of the face, such as a drooped mouth or eye.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spinning with being unable to lift both arms and keep them up is an emergency warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spinning with slurred or garbled speech, or difficulty speaking, is an emergency warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spinning with sudden vision problems in one eye is an emergency warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spinning while feeling very off balance is listed as an emergency warning sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "These can be signs of a stroke, which usually starts suddenly, and you should not drive yourself to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A specialist, usually an ear, nose and throat doctor, assesses suspected Meniere's disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis relies on your history, symptoms and an examination.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A hearing test checks whether hearing has been affected.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "No single test or symptom can prove the diagnosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An MRI scan may be done, and a CT scan is sometimes used to rule out other conditions.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests may be arranged by the specialist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A GP may check the ears, head and neck and ask you to do simple balance exercises such as standing with eyes closed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A definite diagnosis requires at least two attacks of vertigo, each lasting between 20 minutes and 12 hours, with hearing loss shown on a test and other ear symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ear infections, labyrinthitis, vestibular neuritis and migraine can cause similar symptoms.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Medicines can help relieve dizziness, and may help with nausea and vomiting.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dizziness medicines can shorten an attack, especially if taken soon after it starts.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eating less salt may help control symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Water tablets, called diuretics, may help control symptoms.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vestibular rehabilitation, a form of exercise therapy, can help balance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hearing aids can help with hearing loss.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tinnitus can be managed with different kinds of therapy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A device worn in the outer ear that sends air pulses to the middle ear can help some people.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Injecting the antibiotic gentamicin into the middle ear controls vertigo but clearly raises the risk of hearing loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Steroid injections into the ear often reduce dizziness with little or no risk to hearing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Surgery is kept for severe cases or when other treatments have not worked.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may relieve pressure in a fluid sac of the inner ear, or, less often, cut the balance nerve.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "There is no evidence that acupuncture, tai chi or herbal supplements help Meniere's disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Not smoking may reduce symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutting down on caffeine in tea, coffee and chocolate may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not drinking alcohol may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drinking plenty of fluids is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changes to diet and habits may help manage symptoms, though no way to prevent the disease is described.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Hearing loss can become lasting.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sudden dizziness can lead to falls or accidents.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The condition can affect everyday life and wellbeing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keep your medicines with you at all times.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Take care with swimming, climbing ladders or using dangerous machinery, as attacks can start without warning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not drive if you feel dizzy or think vertigo is coming on.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Frequent or sudden dizziness may need to be reported to the driving licence authority.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Counselling and relaxation methods such as breathing exercises can help with the effect on mental health.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell your doctor about any alternative therapies, as they can affect how other medicines work.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have symptoms that could be Meniere's disease, so they can be checked.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speak to your doctor about hearing loss linked to the condition, including whether hearing aids could help.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can Meniere's disease be cured?",
+   "claim": "No cure exists yet, but treatments can help manage the symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Does it affect both ears?",
+   "claim": "It usually affects one ear, though some people later have it in both.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will I need surgery?",
+   "claim": "Surgery is rarely needed and is used only when other treatments have not helped.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can stress set off an attack?",
+   "claim": "Studies suggest stress and tiredness may trigger episodes.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is it safe to drive?",
+   "claim": "Do not drive when dizzy or when an attack may be starting.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "attack duration",
+   "detail": "One page gives minutes to 24 hours, another says episodes generally last several hours; a diagnostic rule uses 20 minutes to 12 hours.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "attack duration",
+   "detail": "The general range differs from the diagnostic range.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "How common the condition is in India",
+  "No proven way to prevent the disease"
+ ],
+ "aliases": [
+  "primary endolymphatic hydrops",
+  "auditory vertigo",
+  "aural vertigo"
+ ],
+ "stats": {
+  "claims": 86,
+  "multi_source": 41
+ }
+}

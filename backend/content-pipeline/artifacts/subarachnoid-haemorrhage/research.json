@@ -1,0 +1,526 @@
+{
+ "slug": "subarachnoid-haemorrhage",
+ "name": "Subarachnoid haemorrhage",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T03:58:52.304Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Brain haemorrhage, see Subarachnoid haemorrhage",
+   "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6899,
+   "content_hash": "cf8cb7529ede6974",
+   "published": "2025-09-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Subarachnoid haemorrhage caused by a ruptured aneurysm: diagnosis and management (NICE NG228 recommendations)",
+   "url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "21ab283ef0c5ea6a",
+   "published": "2022-11-23",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Subarachnoid haemorrhage: information for the public (NICE)",
+   "url": "https://www.nice.org.uk/guidance/ng228/informationforpublic",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2927,
+   "content_hash": "654104810f0651bc",
+   "published": "2022-11-23",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A subarachnoid haemorrhage is bleeding in the space around the surface of the brain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is an uncommon type of stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is very serious and can cause death.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Quick diagnosis and treatment in hospital are vital.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The usual source of bleeding is a burst aneurysm, a bulge in a brain blood vessel.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most brain aneurysms never cause problems.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "A severe head injury can also cause this bleeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An abnormally formed tangle of brain blood vessels can also cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Why aneurysms form is often not clear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have an aneurysm from birth and others develop one later.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of brain aneurysms raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking may raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "High blood pressure may raise the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A bleed may be more likely during effort such as coughing, straining on the toilet, heavy lifting or sex.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main sign is a sudden, very severe headache, often called a thunderclap headache.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Neck pain or a stiff neck can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vomiting or feeling sick can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Eyes may become very sensitive to light.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A seizure can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fainting, drowsiness or reduced consciousness can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Weakness on one side or other new nerve problems can appear.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A drooping face, slurred speech or confusion can occur.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A sudden, very painful headache needs emergency care at once.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Face drooping, arm or one-sided weakness or speech problems need emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sudden blurred vision or loss of sight needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with these signs should not drive themselves to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A CT head scan without contrast dye is the first test.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The CT scan is most accurate when done within six hours of the first symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A spinal fluid test, called a lumbar puncture, may be needed if a later scan is normal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A CT angiogram, which images the blood vessels, is used to look for the aneurysm.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Further vessel imaging may be done if the CT angiogram does not find the cause.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people with a thunderclap headache turn out to have another cause, but it still needs checking.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The diagnosis can be missed when the symptoms are not typical.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Witnesses may be asked how the symptoms started if the person cannot describe them.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Urgent discussion with a specialist brain surgery centre follows diagnosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coiling blocks the aneurysm with tiny metal coils passed through an artery.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Clipping is an operation that seals the aneurysm with a small metal clip.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coiling is usually offered first, with clipping if coiling is not suitable.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The treatment to secure the aneurysm should happen as early as possible.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain relief is given.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Medicines may be used to lower blood pressure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines may be used to prevent seizures, coughing, sickness and straining to pass stool.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A medicine called nimodipine may be considered, though the evidence for it is limited.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people are not suitable for a procedure and are monitored instead.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Decisions about care should be made together with the person and family.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "The risk of a second bleed is highest in the first day after symptoms start.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A second bleed can be fatal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fluid can build up in the brain, called hydrocephalus, and may need draining.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Seizures can happen, and a small number of people develop epilepsy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Heart, lung or liver problems can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Problems with memory, concentration and communication can follow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low mood, restlessness and extreme tiredness can follow.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Headaches and unusual head sensations can follow.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Recovery can take months or years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most people improve with treatment and some recover fully.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people are left with mental or physical disability.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can help with movement and balance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Speech and language therapy can help with communication.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking therapy and thinking exercises can help with mood and memory.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Follow-up visits check for complications and any further aneurysms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The care team can advise on driving, work, exercise, travel and sex.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Time off work may be needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Support from others who have had a stroke may help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Anyone with possible signs of this bleed should go to emergency care immediately.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What does the headache feel like?",
+   "claim": "It is sudden and very severe.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What usually causes it?",
+   "claim": "A burst bulge in a brain blood vessel.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can people recover?",
+   "claim": "Most improve with treatment and some recover fully.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information.",
+  "Prevention is covered only through risk factors."
+ ],
+ "aliases": [
+  "SAH",
+  "aneurysmal subarachnoid haemorrhage"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 19
+ }
+}

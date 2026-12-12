@@ -1,0 +1,46 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "faq",
+   "problem": "'Some children with milder problems, diagnosed early, may learn to overcome them' is not in the notes.",
+   "fix": "Say most need long-term help and many learn to cope better with age."
+  },
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "'not a sign that a child is lazy or not trying' is not in the notes.",
+   "fix": "Remove it."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "The reason given for waiting until age 5 is not in the notes.",
+   "fix": "State only that a firm diagnosis is not usually made before 5."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The remarks on the cost of unproven therapies and on treating other conditions are not in the notes.",
+   "fix": "Keep only that such cure claims lack scientific evidence."
+  }
+ ],
+ "unsupported_claims": [
+  "Milder cases diagnosed early may be overcome",
+  "Unproven therapies can be costly"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The main NHS page is past its review date (March 2026)."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Milder cases diagnosed early may be overcome",
+  "Remove or soften (not in the notes): Unproven therapies can be costly"
+ ],
+ "summary": "Faithful and cautious, with a few small additions beyond the notes.",
+ "reviewed_at": "2026-12-12T04:37:24.230Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,593 @@
+{
+ "slug": "heart-block",
+ "name": "Heart block",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T04:20:45.341Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Heart block",
+   "url": "https://www.nhs.uk/conditions/heart-block/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4481,
+   "content_hash": "19a9ffce7e130539",
+   "published": "2025-03-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Conduction Disorders - NHLBI",
+   "url": "https://www.nhlbi.nih.gov/health/conduction-disorders",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9267,
+   "content_hash": "27ad6f7bae52a2a7",
+   "published": "2022-03-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Conduction Disorders - American Heart Association",
+   "url": "https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/conduction-disorders",
+   "org": "heart.org",
+   "host": "heart.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18227,
+   "content_hash": "5ea80181b5347942",
+   "published": "2024-09-24",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Heart block is a problem with the electrical signals that control the heartbeat.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The signals are delayed or blocked as they pass through the heart.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can make the heart beat slowly or irregularly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is one of a group of conditions called conduction disorders.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The signal normally travels from the upper chambers of the heart to the lower chambers.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The signal makes the heart muscle squeeze and pump blood.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The AV node is a point on the path between the upper and lower chambers.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The main kind is atrioventricular or AV block, which has three degrees.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In first-degree block, the signal passes through the AV node more slowly than usual.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In second-degree block, only some signals reach the lower chambers, so beats may be missed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In third-degree or complete block, signals cannot pass from the upper chambers to the lower ones.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Second-degree block is divided into Mobitz type 1 and the more serious Mobitz type 2.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bundle branch block is a related problem where signals travel more slowly on one side of the heart.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Heart attack can damage the conduction system and cause heart block.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other heart diseases can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heart surgery can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflammation of the heart can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some babies are born with it.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sometimes no clear cause is found.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Examples of medicines that can slow conduction are digitalis, beta blockers and calcium channel blockers.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Some conduction disorders are more common with older age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "High or low levels of body salts such as potassium can raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Autoimmune disease, thyroid problems, muscular dystrophy and sleep apnea can raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Complete heart block is more common in children whose mothers have a connective tissue disease.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people have no symptoms, especially with mild forms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can include dizziness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause fainting or feeling faint.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause chest pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause shortness of breath.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause tiredness.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause a fluttering or pounding heartbeat.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause gasping or laboured breathing during sleep.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A slow heart rate can occur.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nausea can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "How bad symptoms are depends on the type of block.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Chest pain in someone with known heart block needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe difficulty breathing, such as gasping or being unable to speak, needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling sweaty, sick or lightheaded needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Collapse with no normal breathing or response, which may be cardiac arrest, needs emergency care.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Complete heart block needs immediate medical attention.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "An electrocardiogram, or ECG, records the electrical activity of the heart and is the main test.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A portable ECG may be worn for a day or two.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Exercise or stress tests may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests may be used.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart scans such as an echocardiogram or MRI may be used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors ask about symptoms and personal and family medical history and examine you.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic testing may be offered in some cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is sometimes found during tests done for another reason.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the type and cause of the block and whether there are symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mild block without symptoms often needs no treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pacemaker may be needed to keep the heart beating properly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A pacemaker may be temporary or permanent.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Third-degree block is treated with a temporary or permanent pacemaker.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Often a pacemaker is needed for Mobitz type 2 block.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If medicines are causing the block, a doctor may change them.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some conduction disorders are treated with medicines that speed up or slow the heart.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A heart-healthy lifestyle may help prevent some conduction disorders.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Managing other medical conditions and working with a doctor to avoid risky medicines may help.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limiting alcohol and avoiding illegal drugs may help.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Serious block can lead to cardiac arrest.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Conduction disorders can lead to abnormal rhythms and heart failure.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some are linked with stroke through atrial fibrillation.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Conduction disorders are often lifelong and need continued care.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with mild block need regular check-ups.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may advise checking your own pulse and watching for a slow rate.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get urgent medical advice if dizziness does not stop or keeps coming back.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if you have fainted.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get urgent advice if breathlessness gets worse with normal activity or when lying down.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Does heart block always need treatment?",
+   "claim": "No, mild forms without symptoms often need none.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "What test finds heart block?",
+   "claim": "An ECG is the main test.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Will I need a pacemaker?",
+   "claim": "Severe block may need a temporary or permanent pacemaker.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "India-specific information"
+ ],
+ "aliases": [
+  "conduction disorder",
+  "AV block",
+  "atrioventricular block"
+ ],
+ "stats": {
+  "claims": 70,
+  "multi_source": 37
+ }
+}

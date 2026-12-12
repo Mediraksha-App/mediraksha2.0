@@ -1,0 +1,587 @@
+{
+ "slug": "bunions",
+ "name": "Bunions",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T04:28:13.747Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Bunions",
+   "url": "https://www.nhs.uk/conditions/bunions/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5874,
+   "content_hash": "64d5caa9bb7bdc3e",
+   "published": "2023-06-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Toe Injuries and Disorders",
+   "url": "https://medlineplus.gov/toeinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6029,
+   "content_hash": "66630e266b54debc",
+   "published": "August 26, 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Bunion (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bunion",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19152,
+   "content_hash": "4bfd0b0439346af8",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Bunion (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/bunion/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7141,
+   "content_hash": "d7d312778f6dead6",
+   "published": "August 1, 2018",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A bunion is a bony bump on the side of the foot at the base of the big toe.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The medical name is hallux valgus.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bunions are a very common foot problem in adults.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They are more common in women than in men.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They become more common with age.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most bunions start in adulthood, though children can have them.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bunions can affect one or both feet.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The big toe moves out of place and leans toward the second toe.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bunions usually develop slowly.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The joint at the base of the big toe carries a lot of weight when standing and walking.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Part of the bump is the head of a long foot bone that has tilted outward.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fluid sac over the joint can swell and become painful.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Rarely, a child is born with a bunion.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bunions that start in childhood or the teenage years are called juvenile or adolescent bunions.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A similar bump by the little toe is called a tailor's bunion or bunionette.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not always known.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Both inherited and lifestyle factors seem to contribute.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shoes that do not fit well, such as tight or high-heeled shoes, are linked with bunions.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poorly fitting shoes may mainly make bunions appear sooner or worsen in people already prone to them.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having family members with bunions raises the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rheumatoid arthritis and other inflammatory diseases raise the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flat feet can raise the risk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Osteoarthritis is another risk factor.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some rare genetic syndromes include bunions.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A hard lump at the side of the foot near the big toe is the main sign.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area can be painful.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may look red or darker and may be swollen.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pain is often worse when wearing shoes or walking.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin over the area may become hard, with calluses.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The joint may feel stiff.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blisters may form more easily.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be hard to find shoes that fit comfortably.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Red, hot swelling that comes and goes may be gout rather than a bunion.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stiff, aching joints that are worse in the morning may be arthritis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain and bruising after hurting a toe may be a broken toe.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor looks at the foot and asks about symptoms.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An X-ray, taken while standing, can show how far the joint has moved.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may be referred to a foot specialist called a podiatrist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Surgery is the only way to remove a bunion, while other steps ease pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wide, comfortable shoes with low heels can reduce pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ice wrapped in a cloth can ease pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pads, toe spacers, splints or insoles can reduce rubbing and pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain medicines such as paracetamol or anti-inflammatory medicines may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Losing extra weight may help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Toe spacers and similar devices may ease pain but do not correct the deformity.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be considered when bunions are very painful or affect daily life.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is not done only to improve how the foot looks on the health service described.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery commonly removes the bony bump and realigns the toe bone, often with metal fixings.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery may be done under general or local anaesthetic.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recovery from surgery takes several weeks or longer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "After surgery the toe may stay stiff and pain can persist.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bunions can come back after surgery.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ice pack wrapped in a tea towel should be held on a bunion for no more than 5 minutes at a time.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wear shoes of the right size with enough room for the toes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Avoiding high heels and pointed shoes may help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Without treatment, bunions can get worse over time.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Walking and wearing normal shoes may become difficult and painful.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bursitis and arthritis can develop in the joint.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "You cannot reverse or stop bunions yourself, but you can ease the pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rest and keeping the feet raised are important after surgery.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if home care has not eased the pain after a few weeks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if pain stops you doing normal activities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if the bunion is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with diabetes and a bunion should see a doctor because foot problems can be more serious.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can a bunion go away without surgery?",
+   "claim": "No, only surgery removes it, though other steps ease pain.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Do tight shoes cause bunions?",
+   "claim": "They are linked, but may mainly worsen bunions in people already prone.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Do bunions run in families?",
+   "claim": "Yes, family history raises the risk.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can bunions return after surgery?",
+   "claim": "Yes, they can come back.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Role of footwear",
+   "detail": "NHS says badly fitting shoes may make bunions more likely, while MedlinePlus Genetics says shoes probably do not cause them but may make them appear or worsen sooner.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "Surgery for appearance",
+   "detail": "NHS says surgery is not done just for looks, while Wikipedia mentions cosmetic correction as a reason.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No emergency warning signs are listed.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "Hallux valgus",
+  "Hallux abducto valgus"
+ ],
+ "stats": {
+  "claims": 63,
+  "multi_source": 37
+ }
+}

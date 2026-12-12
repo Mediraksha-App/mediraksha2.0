@@ -1,0 +1,973 @@
+{
+ "slug": "silicosis",
+ "name": "Silicosis",
+ "category": "respiratory",
+ "researched_at": "2026-12-12T06:34:13.450Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Silicosis - NHS",
+   "url": "https://www.nhs.uk/conditions/silicosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2024-01-22T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 6071,
+   "content_hash": "9ac4c77a4b622b8e",
+   "published": "2024-01-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Silica and Worker Health - CDC",
+   "url": "https://www.cdc.gov/niosh/silica/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-07-06T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7123,
+   "content_hash": "b6b9c178b1ba2ea2",
+   "published": "2026-07-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Pleural disorders: treatment (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/pleural-disorders/treatment",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": "2022-03-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 7626,
+   "content_hash": "385f64af115591a7",
+   "published": "2022-03-23T18:30:00.000Z",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Silicosis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Silicosis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "9bfc2881b9cce516",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Silicosis: symptoms and medical monitoring (CDC NIOSH)",
+   "url": "https://www.cdc.gov/niosh/silica/symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": "2026-07-06T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 5139,
+   "content_hash": "dd24deab50e85e44",
+   "published": "2026-07-06T18:30:00.000Z",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S6",
+   "title": "Pleural disorders: symptoms (NHLBI)",
+   "url": "https://www.nhlbi.nih.gov/health/pleural-disorders/symptoms",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": "2022-03-23T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 3519,
+   "content_hash": "d7b52321b974ba33",
+   "published": "2022-03-23T18:30:00.000Z",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S7",
+   "title": "Pneumothorax: patient leaflet (North Tees and Hartlepool NHS Foundation Trust)",
+   "url": "https://www.nth.nhs.uk/resources/pneumothorax/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nth.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13032,
+   "content_hash": "b6f049cd73892414",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S8",
+   "title": "Pneumothorax (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pneumothorax",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "0c1483747948cf32",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S9",
+   "title": "Signs and Symptoms of Tuberculosis (CDC)",
+   "url": "https://www.cdc.gov/tb/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5867,
+   "content_hash": "875606cd88bf82da",
+   "published": "2025-01-17",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Silicosis is a lung disease caused by breathing in crystalline silica dust.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Silicosis causes inflammation and scarring in the lungs.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Silica is found naturally in stone, rock and sand.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Silicosis can be prevented but the damage cannot be reversed.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Silicosis is the most common occupational lung disease in the world.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Quartz is the most common form of crystalline silica in nature.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Silica is also found in concrete, brick, cement, mortar, plaster and engineered stone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cutting, grinding, drilling and polishing these materials releases fine dust into the air.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Fine silica particles are inhaled deep into the lungs and cause swelling there.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Over time the inflammation leads to hardened, scarred lung tissue.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Scarred lung tissue does not work properly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The lungs' clean-up cells take in the particles and are damaged, which keeps the cycle of injury going.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Small dense nodules form and reduce the surface available for gas exchange.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are chronic, accelerated and acute forms of silicosis.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Chronic silicosis is the most common form and follows 10 or more years of lower exposure.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Accelerated silicosis appears after about 5 to 10 years of higher exposure.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Acute silicosis comes on quickly after very high exposure.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Acute silicosis fills parts of the lung with fluid and usually causes severe illness or death.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "In complicated silicosis, small nodules merge into large areas of severe scarring called progressive massive fibrosis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Silicosis is caused by breathing in large amounts of respirable crystalline silica dust, usually over many years.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "How soon disease appears depends on how much dust is inhaled and for how long.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Very heavy exposure can cause silicosis within a few months or less.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Stone cutting and stone masonry workers are at high risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Construction and demolition workers can be exposed to silica.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mining, quarrying and tunnelling carry a risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sand or abrasive blasting is a high-risk job.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pottery, ceramics and glass manufacturing can expose workers.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Making and fitting stone worktops is a major source of exposure.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some engineered stone contains far more silica than natural stone, up to 95% in some products.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Foundry work and oil and gas extraction can also involve silica dust.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dentistry and hydraulic fracturing are among other jobs with possible exposure.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A persistent cough is a main symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Shortness of breath is a main symptom and may be worse with effort.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Weakness and tiredness are common.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Chest pain can occur.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Symptoms usually take many years to appear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms may start only after a person has stopped working with silica.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can keep getting worse even after exposure ends.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people eventually struggle with walking or climbing stairs and may be confined to home or bed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Warning signs of active tuberculosis in the lungs include a bad cough lasting 3 weeks or more, chest pain, and coughing up blood or phlegm.",
+    "src": [
+     "S9"
+    ]
+   },
+   {
+    "claim": "Other tuberculosis warning signs are weakness or tiredness, weight loss, loss of appetite, chills, fever and night sweats.",
+    "src": [
+     "S9"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Silicosis can become fatal if the lungs stop working properly, which is called respiratory failure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A collapsed lung typically causes sudden shortness of breath and chest pain.",
+    "src": [
+     "S7",
+     "S8"
+    ]
+   },
+   {
+    "claim": "Pleural problems such as a collapsed lung can cause sharp or stabbing chest pain that worsens with deep breaths, coughing or sneezing, and shortness of breath.",
+    "src": [
+     "S6",
+     "S7",
+     "S8"
+    ]
+   },
+   {
+    "claim": "Severe chest pain or trouble breathing are signs of a tension pneumothorax, a dangerous form of collapsed lung.",
+    "src": [
+     "S3",
+     "S8"
+    ]
+   },
+   {
+    "claim": "A tension pneumothorax can lead to shock and is a life-threatening medical emergency.",
+    "src": [
+     "S3",
+     "S8"
+    ]
+   },
+   {
+    "claim": "Bluish skin from lack of oxygen and a rapid heart rate can also occur with pleural problems.",
+    "src": [
+     "S6",
+     "S8"
+    ]
+   },
+   {
+    "claim": "A known underlying lung condition makes a collapsed lung more likely.",
+    "src": [
+     "S7"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about symptoms and a detailed history of work with silica.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A chest X-ray is used to look for changes in the lungs.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A CT scan gives more detailed pictures and is more sensitive than a plain X-ray.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Breathing tests such as spirometry check how well the lungs work.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other possible causes of the lung changes must be ruled out.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The doctor may ask whether protective equipment such as a face mask was provided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A test for tuberculosis may be recommended.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A lung biopsy is not needed in most cases.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lung function tests can sometimes look normal, especially without complicated disease.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Silicosis is sometimes mistaken for tuberculosis, pneumonia or fluid in the lungs.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A chest X-ray, CT scan or ultrasound is usually used to confirm a collapsed lung.",
+    "src": [
+     "S7",
+     "S8"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure for silicosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Treatment aims to relieve symptoms and improve quality of life.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stopping further exposure to silica is an important step.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stopping smoking is advised.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Long-term oxygen therapy may be offered if blood oxygen is low.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bronchodilator medicines may be used to widen the airways and ease breathing.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics are used for bacterial chest infections.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lung transplant may be considered in very severe cases.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A lung transplant has strict health requirements.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "How a collapsed lung is treated depends on how large it is and how unwell it makes the person.",
+    "src": [
+     "S3",
+     "S7"
+    ]
+   },
+   {
+    "claim": "A collapsed lung may need the air removed with a needle or a chest tube.",
+    "src": [
+     "S3",
+     "S7"
+    ]
+   },
+   {
+    "claim": "A hospital stay may be needed while a chest tube is in place.",
+    "src": [
+     "S3",
+     "S7"
+    ]
+   },
+   {
+    "claim": "A collapsed lung in someone with a known lung condition is a secondary pneumothorax and should be checked in hospital.",
+    "src": [
+     "S7",
+     "S8"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoiding prolonged exposure to silica dust prevents silicosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The best approach is to remove silica or use a material with little or none of it.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Water sprays, wet cutting and ventilation reduce dust.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Training and changes to work schedules can limit how long workers are exposed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Respirators and protective equipment are an extra layer and not the first line of defence.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Employers should warn workers about risks and provide the right protective equipment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Workers should know the correct procedures for cutting down dust exposure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular health checks help find silicosis early so that further exposure can be avoided.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Annual flu and pneumococcal vaccines may reduce the risk of complications.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "People with silicosis or silica exposure have a higher risk of tuberculosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Silica exposure can cause lung cancer.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Chronic obstructive pulmonary disease can develop.",
+    "src": [
+     "S1",
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Kidney disease is linked with silica exposure.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Certain autoimmune diseases are linked with silica.",
+    "src": [
+     "S2",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Other chest infections are more likely.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Silicosis can lead to heart strain or heart failure and raised blood pressure in the lungs.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Arthritis is listed among related conditions.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pneumothorax, a collapsed lung, is a possible complication.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tuberculosis is contagious and can be life-threatening.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "A collapsed lung means air collects between the lung and the chest wall.",
+    "src": [
+     "S7",
+     "S8"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "The disease may keep progressing and cause serious disability, sometimes slowly over many years.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People may be advised to have regular tuberculosis tests.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People diagnosed with silicosis may be able to claim compensation, depending on their country and employment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with inactive tuberculosis have no symptoms, but it can become active disease if not treated.",
+    "src": [
+     "S9"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you could have silicosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell your doctor about any past or present work with silica dust.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Call emergency services for severe chest pain or trouble breathing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden breathlessness or chest pain can mean a collapsed lung, including in someone who already has lung disease.",
+    "src": [
+     "S7",
+     "S8"
+    ]
+   },
+   {
+    "claim": "Someone who has had a collapsed lung and gets the symptoms again should go to a hospital emergency department, calling emergency services if unwell.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Someone whose collapsed lung symptoms return should not drive to hospital; someone else should take them, or they should call an ambulance if unwell.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "People with silicosis are more likely to get tuberculosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Warning signs of active tuberculosis in the lungs include a bad cough lasting 3 weeks or more, chest pain, and coughing up blood or phlegm.",
+    "src": [
+     "S9"
+    ]
+   },
+   {
+    "claim": "Other tuberculosis warning signs are weakness or tiredness, weight loss, loss of appetite, chills, fever and night sweats.",
+    "src": [
+     "S9"
+    ]
+   },
+   {
+    "claim": "Anyone with signs of active tuberculosis should contact a health care provider and ask about a TB test.",
+    "src": [
+     "S9"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can silicosis be cured?",
+   "claim": "No, the lung damage cannot be reversed, but treatment can ease symptoms.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can silicosis get worse after leaving the job?",
+   "claim": "Yes, it can keep progressing even without further exposure.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "How long does silicosis take to develop?",
+   "claim": "Usually years, but very heavy exposure can cause disease much faster.",
+   "src": [
+    "S4",
+    "S5"
+   ]
+  },
+  {
+   "question": "Why does silicosis matter for tuberculosis?",
+   "claim": "It raises the risk of catching or developing tuberculosis.",
+   "src": [
+    "S1",
+    "S2",
+    "S5"
+   ]
+  },
+  {
+   "question": "What are the signs of a collapsed lung?",
+   "claim": "Sudden shortness of breath and chest pain; severe pain or trouble breathing is an emergency.",
+   "src": [
+    "S3",
+    "S7"
+   ]
+  },
+  {
+   "question": "What tuberculosis warning signs should someone with silicosis watch for?",
+   "claim": "A cough lasting 3 weeks or more, coughing up blood or phlegm, chest pain, fever, night sweats, weight loss or unusual tiredness should be checked.",
+   "src": [
+    "S1",
+    "S9"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Years of exposure before symptoms",
+   "detail": "S1 says usually 10-20 years, sometimes 5-10; S4 and S5 say chronic disease after 10 or more years and accelerated after 5-10.",
+   "src": [
+    "S1",
+    "S4",
+    "S5"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information"
+ ],
+ "aliases": [
+  "Miner's phthisis",
+  "Grinder's asthma",
+  "Potter's rot"
+ ],
+ "stats": {
+  "claims": 106,
+  "multi_source": 67
+ }
+}

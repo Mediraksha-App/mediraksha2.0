@@ -1,0 +1,651 @@
+{
+ "slug": "epidermolysis-bullosa",
+ "name": "Epidermolysis bullosa",
+ "category": "skin",
+ "researched_at": "2026-12-12T04:16:23.528Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Epidermolysis bullosa",
+   "url": "https://www.nhs.uk/conditions/epidermolysis-bullosa/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21984,
+   "content_hash": "6b89008c0e956dbc",
+   "published": "2021-06-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Skin Conditions",
+   "url": "https://medlineplus.gov/skinconditions.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 15587,
+   "content_hash": "ed3dc661bc17e431",
+   "published": "2024-04-23",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Epidermolysis Bullosa (NIAMS)",
+   "url": "https://www.niams.nih.gov/health-topics/epidermolysis-bullosa",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9783,
+   "content_hash": "6b4b5e8433a9b389",
+   "published": "2023-09",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Epidermolysis bullosa simplex (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/epidermolysis-bullosa-simplex/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10402,
+   "content_hash": "65f9baee159c57ff",
+   "published": "2013-05-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Epidermolysis bullosa is a group of rare conditions that make the skin very fragile.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Minor rubbing or knocks can cause painful blisters.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severity ranges widely from mild to life-threatening.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin helps keep germs out and holds body fluids in.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It affects all racial and ethnic groups and both sexes equally.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Gene changes affect proteins that help the skin layers stay strong and joined.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When these proteins do not form properly, the skin layers tear and blister easily.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The type depends partly on which layer of skin blisters.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In the simplex type, changes in keratin genes make cells of the outer layer fragile.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Simplex is the most common type.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Simplex blisters form in the outer layer of skin.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Junctional epidermolysis bullosa blisters around the zone where the layers meet.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dystrophic epidermolysis bullosa affects a deeper level and often scars.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Kindler syndrome is a further type that can blister in several layers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An acquired form is autoimmune and not inherited, and usually starts later in life.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Simplex has several subtypes, ranging from a localised form to a severe widespread form.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dystrophic epidermolysis bullosa may be dominant or recessive.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Most forms are caused by a faulty gene inherited from parents.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may inherit the faulty gene from one parent who has the condition.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may inherit a faulty copy from each of two parents who are carriers without symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The gene change can also happen for the first time in a child.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dominant forms need only one altered gene copy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "With a dominant form, each child has a one in two chance of inheriting it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "With two carrier parents, each pregnancy has a one in four chance of an affected child.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cause of the acquired form is not known.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely, a medicine causes the acquired form, and it sometimes occurs with inflammatory bowel disease.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of the condition or carrier parents raises the chance.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Skin blisters easily.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blisters are common on the hands and feet.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin on palms and soles may become thick.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fingernails and toenails may be thickened, misshapen or lost.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blisters can form inside the mouth.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Small white spots called milia can appear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scalp blisters can cause hair loss.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe types can affect the eyes, food pipe and urinary system.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms usually start at birth or in infancy, though mild forms may start later.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The mildest simplex form often blisters after walking or activity and usually heals without scars.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe simplex can improve as the child gets older.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heat can make blistering worse.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Thickened skin may become scarred or change colour over time.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Signs of skin infection include heat, redness, pus, crusting or slow healing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A red streak spreading from a blister or a high temperature needs prompt medical attention.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Severe disease can lead to dehydration, breathing difficulty or blood poisoning.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "It is usually diagnosed in babies and young children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A skin specialist may take a skin sample to identify the type.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors decide the type from where the skin splits and which gene is changed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Testing during pregnancy may be possible when there is a known risk of severe disease.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment aims to ease symptoms, protect skin and prevent complications.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care includes treating wounds and managing pain.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A team may include a skin specialist, dentist, dietitian, physiotherapist and specialist nurse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "New blisters are usually punctured with a sterile needle to stop them growing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The roof of the blister is usually left in place to protect the skin underneath.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Non-stick dressings are best, and ordinary sticking plasters should be avoided.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A birch bark gel can help some wounds heal in people aged 6 months and over who have the junctional or dystrophic types.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin infections are treated with antiseptic or antibiotic creams, antibiotic tablets and special dressings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Painkillers range from simple ones to strong ones for severe disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children under sixteen should not be given aspirin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may separate fused fingers or toes, widen a narrowed food pipe or place a feeding tube.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye drops and ointments may be used for eye blisters.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Avoid knocks, rubbing and tight or rough clothing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping cool in warm weather can reduce blistering.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Comfortable, well-fitting shoes without rough seams help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Widespread blistering can lead to infection.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor feeding can cause malnutrition and slow growth.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anaemia can occur in severe types.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some junctional and dystrophic types carry a higher risk of skin cancer.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scarring can fuse fingers or toes in severe dystrophic disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tooth enamel problems and tooth loss can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Constipation is common in affected children.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Gentle mouth care with a soft toothbrush and regular dental visits are important.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A healthy diet with enough protein and energy helps wounds heal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Soft foods that are not too hot are easier on a sore mouth.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Children should stay active with safer activities such as swimming.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Caring for a child with the condition is demanding, so carers should look after their own health too.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many babies with severe junctional disease die within months.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor promptly if the skin may be infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People at high risk of skin cancer should have regular checks by a skin specialist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can it be cured?",
+   "claim": "There is no cure, but care can ease symptoms and prevent complications.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should blisters be popped?",
+   "claim": "New blisters are usually punctured with a sterile needle, keeping the skin on top.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "number of types",
+   "detail": "One page lists three main types and another lists four major types including Kindler syndrome.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "EB"
+ ],
+ "stats": {
+  "claims": 76,
+  "multi_source": 39
+ }
+}

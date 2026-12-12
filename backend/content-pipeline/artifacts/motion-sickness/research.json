@@ -1,0 +1,610 @@
+{
+  "slug": "motion-sickness",
+  "name": "Motion sickness",
+  "category": "neurological",
+  "researched_at": "2026-12-12T05:34:03.849Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Motion sickness",
+      "url": "https://www.nhs.uk/conditions/motion-sickness/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 2372,
+      "content_hash": "b95f04eaa5b990ce",
+      "published": "2023-06-19",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Motion Sickness",
+      "url": "https://medlineplus.gov/motionsickness.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 4092,
+      "content_hash": "65a58d430e5dbb3b",
+      "published": "2024-09-23",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "CDC Yellow Book: Motion Sickness",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 20275,
+      "content_hash": "7250d9925dbd5272",
+      "published": "2025-04-23",
+      "evidence_level": "clinical guidance"
+    },
+    {
+      "id": "S4",
+      "title": "Wikipedia: Motion sickness",
+      "url": "https://en.wikipedia.org/wiki/Motion_sickness",
+      "org": "Wikipedia",
+      "host": "en.wikipedia.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "c225b6b96b1c5708",
+      "published": null,
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Motion sickness is feeling dizzy or sick while travelling by car, boat, plane or train.",
+        "src": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "It is a common problem, especially on boats.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Almost anyone can get it if the motion is strong enough.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Screens, simulators, virtual reality and amusement rides can also cause it.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "It happens when the inner ear and the eyes send the brain signals that do not match.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The brain compares signals from the inner ear, eyes, muscles and joints.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Reading or looking at a phone in a moving vehicle is a typical cause of the mismatch.",
+        "src": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "types": [],
+    "causes": [
+      {
+        "claim": "Repeated movement, such as bumps in a car or a boat rising and falling, triggers it.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Motion that is seen but not felt, such as on a large screen, can also cause it.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Children are more likely to get motion sickness, with a peak around ages 7 to 12.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Children under 2 years do not usually get it.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Pregnant women are more likely to get it.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Women are somewhat more prone than men.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "People with migraine are more prone.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "People with vertigo or balance disorders are more prone.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some medicines can make people more likely to get it.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Family genes appear to affect how easily someone gets it.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Poor sleep, alcohol and smoking can make it worse.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Nausea is a main symptom.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Vomiting can follow.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Dizziness is common.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Cold sweating and looking pale are typical.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Headache can occur.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Drowsiness and tiredness can happen.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "More saliva than usual, warmth and yawning may appear early.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Loss of appetite can occur.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Symptoms usually build up gradually, though they can also start suddenly.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [],
+    "diagnosis": [
+      {
+        "claim": "Motion sickness is usually recognised from the symptoms during or after movement.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A doctor may check for other causes of dizziness, such as inner ear disorders or stroke.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Sit where there is least movement, such as the front of a car, middle of a boat or near a plane wing.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Look straight ahead at the horizon or another fixed point.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Get fresh air if you can.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Close your eyes and breathe slowly, paying attention to your breathing.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Keep your head still and lie back if possible.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Listening to music or talking can distract from symptoms.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Repeated gradual exposure to motion helps the brain adapt and is very effective.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Medicines such as certain antihistamines or scopolamine can help and are best taken before travel.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Drowsiness is a common side effect of these medicines.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Newer non-drowsy antihistamines do not work for motion sickness.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some common anti-sickness medicines such as ondansetron do not work for motion sickness.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Acupressure bands and ginger have weak or mixed evidence.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Sip fluids to replace what is lost if you are vomiting.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Do not read, watch films or use devices while moving if you are prone to it.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Avoid heavy or spicy meals and alcohol before and during travel.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Take breaks on long journeys for fresh air, water or a short walk.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Being the driver can reduce symptoms.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Ask a pharmacist about suitable remedies before a journey.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Do not look at moving objects, such as passing cars or waves.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Severe vomiting can rarely lead to dehydration and salt imbalance.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Some people feel tired for hours or days afterwards.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A rocking feeling after a sea trip usually fades within hours.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Rarely the rocking feeling lasts for weeks and needs a specialist.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "Symptoms generally settle within about a day once the motion stops.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "The tendency to get motion sickness often lessens in adulthood.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "People with glaucoma or trouble passing urine should not use scopolamine.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Ask a doctor or pharmacist before using travel sickness medicine in children.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some medicines can cause serious side effects or heavy sleepiness in young children.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Over-sedating young children with antihistamines can be life-threatening.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Scopolamine, including patches, can cause hallucinations and confusion in children and should be avoided, according to US travel health advice.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "UK advice says patches can be used by adults and children over 10.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Speak to a pharmacist for advice on preventing motion sickness.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a specialist if a rocking or off-balance feeling lasts for weeks after travel.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Ask a health care provider if you have questions or symptoms that worry you.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Why does reading in a car make me sick?",
+      "claim": "Your eyes see something still while your inner ear feels movement.",
+      "src": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "question": "Where should I sit?",
+      "claim": "Sit in the front of a car, the middle of a boat or over the wing of a plane.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "question": "When should I take medicine?",
+      "claim": "It works best when taken before the journey starts.",
+      "src": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "Do wristbands work?",
+      "claim": "Evidence is weak and they do not help everyone.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Ginger",
+      "detail": "One page suggests trying ginger while others say the evidence is weak or mixed.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "topic": "Children and patches",
+      "detail": "One page says patches suit children over 10 while another says scopolamine should be avoided in children.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "gaps": [
+    "No page lists emergency warning signs for motion sickness.",
+    "No page gives India-specific guidance."
+  ],
+  "aliases": [
+    "travel sickness",
+    "car sickness",
+    "sea sickness",
+    "air sickness"
+  ],
+  "stats": {
+    "claims": 59,
+    "multi_source": 44
+  }
+}

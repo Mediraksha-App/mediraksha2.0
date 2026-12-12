@@ -1,0 +1,481 @@
+{
+ "slug": "pityriasis-versicolor",
+ "name": "Pityriasis versicolor",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:55:37.851Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Pityriasis versicolor",
+   "url": "https://www.nhs.uk/conditions/pityriasis-versicolor/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2026-03-10T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 3011,
+   "content_hash": "fd3e31847ac5b7f9",
+   "published": "2026-03-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Pityriasis versicolor patient leaflet - PCDS",
+   "url": "https://www.pcds.org.uk/patient-info-leaflets/pityriasis-versicolor",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": "2025-01-30T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 10709,
+   "content_hash": "3176b1eab8b3021a",
+   "published": "2025-01-31",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Tinea versicolor - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tinea_versicolor",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": "2026-08-09T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 18314,
+   "content_hash": "6423ba9023be2741",
+   "published": "2026-08-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Pityriasis versicolor clinical guidance - PCDS",
+   "url": "https://www.pcds.org.uk/clinical-guidance/pityriasis-versicolor",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": "2023-05-31T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 12043,
+   "content_hash": "54b39196a64c7db6",
+   "published": "2023-06-01",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Pityriasis versicolor is a common skin infection caused by a yeast (a type of fungus).",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is also called tinea versicolor.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It causes scaly patches of changed skin colour.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a different condition from pityriasis rosea.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The yeast normally lives on the skin without causing problems.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The condition appears when the yeast grows more than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The yeast, called Malassezia, is found on the skin of more than 9 in 10 adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The yeast may make a substance that lightens the skin.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "It is caused by yeast on the skin, known as Malassezia or Pityrosporum.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is not clear why the yeast overgrows in some people and not others.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is not caused by not washing, and most people who have it are healthy.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It does not spread from person to person.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "It is more common in hot, humid climates.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heavy sweating makes it more likely.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is more common in people with a weak immune system.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It mostly affects teenagers and young adults.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can occur at other ages but is less common in childhood or older age.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There is no evidence that yeast in food is linked, so diet does not need to change.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is more common in people with dandruff or seborrhoeic dermatitis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Patches usually appear on the chest and upper back.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The upper arms, neck and tummy are often involved.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can also spread to the armpits, groin, thighs, genitals, forearms and hands.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The small patches can join into large areas.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches may be finely scaly.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can be mildly itchy, or cause no symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "On light skin they are often pink, fawn or light brown.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "On brown or black skin they are often paler than the skin around them.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches may not tan in the sun.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash often starts slowly and may only be noticed after months or a sunny holiday.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patches can have a sharp edge.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A special ultraviolet lamp (Wood's lamp) can make the patches glow.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Vitiligo and psoriasis, among other conditions, can look similar, so see a doctor if unsure.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin scraping looked at under a microscope can show the yeast.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors may also need to rule out leprosy and other causes of pale patches.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "It usually only clears if treated.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antifungal shampoo such as ketoconazole, applied to the skin and rinsed off, is a main treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antifungal creams are another option.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antifungal tablets may be prescribed if it is widespread or does not respond to creams and shampoos.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pharmacist can advise on treatment.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Using antifungal shampoo now and then can help stop it returning, if a health professional advises it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wearing breathable clothing so you sweat less may reduce the chance of it returning.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [],
+  "living_with": [
+   {
+    "claim": "Skin colour can take weeks or months to return to normal.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lasting colour change does not mean treatment has failed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It often comes back.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It may clear in winter and return each summer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fine scale and a spreading rash suggest it has come back.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if patches of skin change colour.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor about any other skin changes that worry you.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a health professional if the rash does not respond to treatment.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is it contagious?",
+   "claim": "No, it cannot spread from person to person.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Why is my skin still discoloured after treatment?",
+   "claim": "Colour can take weeks or months to return.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is it caused by poor hygiene?",
+   "claim": "No, it is not caused by not washing.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it come back?",
+   "claim": "Yes, it often returns and may need treatment again.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Colour on light skin",
+   "detail": "NHS says pink, red or pale brown; PCDS says darker, fawn or pink.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page lists emergency warning signs.",
+  "No information on pregnancy."
+ ],
+ "aliases": [
+  "Tinea versicolor"
+ ],
+ "stats": {
+  "claims": 49,
+  "multi_source": 24
+ }
+}

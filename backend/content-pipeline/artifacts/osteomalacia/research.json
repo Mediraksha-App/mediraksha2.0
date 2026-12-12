@@ -1,0 +1,566 @@
+{
+ "slug": "osteomalacia",
+ "name": "Osteomalacia",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:55:00.532Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Osteomalacia, see Rickets and osteomalacia",
+   "url": "https://www.nhs.uk/conditions/rickets-and-osteomalacia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4055,
+   "content_hash": "7bcde4a71697e71c",
+   "published": "09 July 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Vitamin D Deficiency",
+   "url": "https://medlineplus.gov/vitaminddeficiency.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7798,
+   "content_hash": "6823d263dd85c413",
+   "published": "April 22, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Calcium and Vitamin D: Important for Bone Health (NIAMS)",
+   "url": "https://www.niams.nih.gov/health-topics/calcium-and-vitamin-d-important-bone-health",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7402,
+   "content_hash": "e7d366e90709e602",
+   "published": "May 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Definition and Facts for Celiac Disease (NIDDK)",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/definition-facts",
+   "org": "NIDDK (National Institutes of Health)",
+   "host": "niddk.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7566,
+   "content_hash": "3ae6ea8e75385940",
+   "published": "October 2020",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Osteomalacia is a condition where the bones become soft and weak.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In children the same kind of bone softening is called rickets.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In adults it is mainly linked to a serious lack of vitamin D.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can make bones painful and more likely to break.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment and lifestyle changes can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Vitamin D helps the body absorb calcium.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Calcium is one of the main materials of bone.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Calcium phosphate hardens and strengthens bone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The body cannot make calcium, so it must come from food, drink or supplements.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When calcium intake is too low, the body takes it from the bones.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vitamin D also supports the muscles and immune system.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "A common cause is not getting enough vitamin D over time.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not getting enough calcium can also cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamin D can come from sunlight on the skin, food and supplements.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Too little sunlight or too little vitamin D in food can lead to deficiency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems absorbing food from the gut, including coeliac disease, can lead to bone softening.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Coeliac disease is an immune condition where gluten damages the small intestine.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Liver or kidney disease can stop the body turning vitamin D into its active form.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines can interfere with how the body absorbs or uses vitamin D.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Another underlying condition can be the cause and needs treating.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older adults are at higher risk because the skin makes less vitamin D with age.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with darker skin make less vitamin D from sunlight.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Crohn's disease, ulcerative colitis and coeliac disease raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Obesity raises the risk because body fat holds on to some vitamin D.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gastric bypass surgery raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Chronic kidney or liver disease raises the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain cholesterol, seizure, steroid and weight loss medicines can raise the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coeliac disease is more likely if a relative has it.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Bone pain is common, often in the back, ribs, shoulders, pelvis or legs.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle weakness is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Climbing stairs or getting up from a chair can be hard.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The way a person walks may change, and walking may be tiring.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Muscle tingling, cramps or twitching can happen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wrists may be swollen and painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bones break more easily, sometimes after a small accident.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hips, lower back and feet are especially likely to break.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Weak bones may bend.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A blood test can measure the vitamin D level.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Calcium levels are also checked, sometimes with a urine sample.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "X-rays or bone scans may be arranged.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "You may be referred to a specialist for further tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Vitamin D supplements are the main treatment for a lack of vitamin D.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Calcium supplements may be taken as well.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A balanced diet and time outdoors help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treating any underlying condition is important.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If bones have been damaged, further treatment such as surgery may be needed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask a health care provider before taking supplements, including how much and for how long.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Getting enough vitamin D and calcium helps keep bones strong.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "UK advice suggests vitamin D supplements especially for people over 65 and those pregnant or breastfeeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fatty fish such as salmon, tuna and mackerel provide vitamin D.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Egg yolks, cheese and mushrooms have some vitamin D.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some foods such as milk and breakfast cereals may have added vitamin D.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Milk and other dairy foods and green leafy vegetables provide calcium.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Small fish eaten with bones and tofu set with calcium also provide calcium.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Too much sun can cause skin ageing and skin cancer.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "You cannot get too much vitamin D from the sun.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Too much vitamin D, usually from supplements, can be harmful.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Weak bones can fracture.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Low vitamin D can lower bone density and contribute to osteoporosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Osteoporosis is a different disease that makes bones weak and brittle.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Too much vitamin D can cause nausea, vomiting, constipation, weakness, poor appetite and weight loss.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Very high calcium can cause confusion, kidney failure and irregular heartbeat.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Keep taking supplements as advised to stop the problem returning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Strong muscles help balance and lower the risk of falls and broken bones.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you might have osteomalacia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to a doctor if you are at risk of vitamin D deficiency.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is osteomalacia the same as rickets?",
+   "claim": "Both are bone softening; rickets is the name in children.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it be treated?",
+   "claim": "Usually with vitamin D, and often calcium, plus care for any cause.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "How is it tested?",
+   "claim": "With blood tests, sometimes followed by scans.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can I take too much vitamin D?",
+   "claim": "Yes, too much from supplements can harm the body.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "Can gut disease cause it?",
+   "claim": "Yes, conditions such as coeliac disease can.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific information.",
+  "No page gives specific emergency warning signs."
+ ],
+ "aliases": [
+  "soft bones"
+ ],
+ "stats": {
+  "claims": 66,
+  "multi_source": 20
+ }
+}

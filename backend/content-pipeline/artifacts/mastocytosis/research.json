@@ -1,0 +1,827 @@
+{
+ "slug": "mastocytosis",
+ "name": "Mastocytosis",
+ "category": "blood",
+ "researched_at": "2026-12-12T05:33:08.278Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mastocytosis",
+   "url": "https://www.nhs.uk/conditions/mastocytosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 18882,
+   "content_hash": "242ceb426b9480d4",
+   "published": "2022-12-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Systemic mastocytosis - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/systemic-mastocytosis/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9764,
+   "content_hash": "01136ce0f275f161",
+   "published": "2018-10-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Mastocytosis - Genetic and Rare Diseases Information Center (NIH)",
+   "url": "https://rarediseases.info.nih.gov/diseases/6987/mastocytosis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 16105,
+   "content_hash": "69bb860f626df0a2",
+   "published": "December 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Symptoms - Mastocytosis - NHS",
+   "url": "https://www.nhs.uk/conditions/mastocytosis/symptoms/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3922,
+   "content_hash": "53c0e7885ecf4f17",
+   "published": "2022-12-30",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mastocytosis is a condition in which too many mast cells build up in the body.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a rare condition.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Mast cells can collect in the skin and in internal organs such as the liver, spleen and bone marrow.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mast cells are part of the immune system and help the body fight infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Systemic mastocytosis is a blood disorder that can affect many body systems.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The signs and symptoms depend on which parts of the body are affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Systemic mastocytosis is estimated to affect about 1 in every 10,000 to 20,000 people worldwide.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Mast cells are made in the bone marrow, the soft tissue inside some bones.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "When triggered, mast cells release chemicals that cause inflammation and allergic reactions.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Histamine is one chemical released by mast cells and it drives many symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Histamine widens blood vessels and makes the skin itchy and swollen, and can narrow the airways with mucus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A change in a gene called KIT is linked to most cases.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The KIT gene change affects a signal that controls how mast cells grow and survive.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The changed KIT protein stays switched on, so too many mast cells are made and build up.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In severe cases the build-up of mast cells stops organs working normally.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two main forms, cutaneous mastocytosis and systemic mastocytosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cutaneous mastocytosis affects only the skin and is mainly seen in children.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Systemic mastocytosis affects more than one part of the body and mainly affects adults.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Indolent systemic mastocytosis is the most common systemic type and tends to have milder symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smouldering mastocytosis is another mild type, but it may involve more organs than the indolent type.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aggressive systemic mastocytosis is a severe type where organs are affected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have systemic mastocytosis together with a blood disease such as leukaemia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mast cell leukaemia is the rarest and most severe type.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mastocytomas are lumps made of mast cells, and diffuse cutaneous mastocytosis is a rare skin form.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The KIT gene change is linked with mastocytosis, though the full cause is not completely known.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In most people the gene change is acquired during life and is not passed on to children.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely, more than one person in a family is affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In most cases the gene change happens for no clear reason.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Changes in other genes seem to make some cases more severe.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Children are more likely to have the skin form.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Adults are more likely to have the systemic form, which usually appears after the teenage years.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms can start at any age.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family link is possible but very uncommon.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Skin lesions such as bumps and spots are the main sign of the skin form, and some may blister.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin lesions can be flat colour patches, small firm bumps, larger red bumps or raised patches.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lesions are usually on the trunk and limbs rather than the head and neck, and are often reddish-brown.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A skin rash of raised brownish patches called urticaria pigmentosa can sting or itch.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rubbing or stroking a patch can make it swell, itch and turn red.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Flushing, which is sudden redness and warmth of the skin, is common in the systemic form.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Itching and other skin reactions can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoea, sickness and stomach pain can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tiredness can be marked.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Joint or muscle pain can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Mood changes, poor attention or memory problems can occur.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling lightheaded and low blood pressure can occur.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A fast or pounding heartbeat and chest pain can happen during an episode.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blocked nose, shortness of breath and acid reflux can also occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people with systemic mastocytosis have few or no problems.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "More severe disease can cause weight loss and swollen lymph nodes, liver or spleen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A swollen liver can cause jaundice, a yellow colour of skin and eyes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sudden drop in blood pressure can cause dizziness, fainting, blurred vision, confusion and weakness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Episodes can be set off by triggers.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Itchy skin or a raised red rash can be an early sign of a severe allergic reaction called anaphylaxis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Swelling of the eyes, lips, hands or feet can be a sign of anaphylaxis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeling lightheaded or faint can be a sign of anaphylaxis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Narrowed airways with wheezing or difficulty breathing can be a sign of anaphylaxis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stomach pain, feeling sick or being sick can be part of anaphylaxis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call emergency services at once if you think someone is having anaphylaxis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with mastocytosis have a higher risk of anaphylaxis, which can be life threatening.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People taking imatinib should contact a doctor immediately about possible infection, such as a temperature of 38 C or above, headache, aching muscles, diarrhoea or tiredness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Nilotinib, dasatinib and cladribine also raise infection risk, and possible infection symptoms should be reported to a doctor immediately.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A skin biopsy, where a small sample is checked for mast cells, can confirm the skin form.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may first examine and rub the skin to see if it turns red and itchy, known as Darier's sign.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A bone marrow biopsy is used to look for systemic disease.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests are used, including a full blood count and a test for tryptase, a mast cell chemical.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan can check for an enlarged liver or spleen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A DEXA scan may be used to measure bone strength.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blood specialist or cancer specialist may help with diagnosis and care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Getting a rare disease diagnosed can take years.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "There is no cure, so treatment aims to relieve symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the type and how severe the symptoms are.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Steroid creams used for a limited time can calm mild to moderate skin disease.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antihistamine medicines can help with itching and red skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An adrenaline auto-injector may be given to use in an anaphylaxis emergency.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Teams of specialists at large centres may help manage rare diseases like this.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Knowing and avoiding your own triggers can help reduce episodes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heat, cold, tiredness and exercise can trigger episodes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress and emotional excitement can trigger episodes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Insect stings can trigger episodes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines such as aspirin and anti-inflammatory painkillers like ibuprofen can trigger episodes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Infections such as colds or flu, alcohol and some antibiotics can trigger episodes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some foods such as cheese, shellfish and spices can trigger episodes.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery, vaccines, friction and minor injuries can also activate mast cells.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe allergic reactions are an important risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nearly half of people with systemic mastocytosis have a severe allergic reaction.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Aggressive disease can cause thinning bones and repeated fractures.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe types can cause fluid to build up in the tummy.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stomach ulcers can cause stomach pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blood disorder or leukaemia can be linked with some types.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Skin mastocytosis in children often improves over time and may go away by puberty.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In adults the skin form tends to stay stable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Indolent disease usually does not shorten life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The severe types are linked with a shorter life, sometimes only months or a few years after diagnosis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A main primary doctor can help coordinate care between specialists.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Patient organisations can offer information and support.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Emergency care is needed for signs of anaphylaxis.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "See a doctor if you or your child has skin patches or other symptoms that could suggest mastocytosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Seek a second opinion or specialist centre if the diagnosis or plan remains unclear.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is mastocytosis inherited?",
+   "claim": "Usually not, although rarely more than one family member is affected.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "There is no cure, but symptoms can be treated.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Will my child grow out of it?",
+   "claim": "The skin form in children often improves and may go away by puberty.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Why is there a risk of severe allergy?",
+   "claim": "Large numbers of mast cells can release a lot of chemicals at once.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "What can trigger symptoms?",
+   "claim": "Stress, insect stings, temperature changes and some medicines are examples.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Does it shorten life?",
+   "claim": "Mild indolent disease usually does not, but severe types can.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "number of types",
+   "detail": "One page lists three main systemic subtypes, another lists five.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "topic": "age of onset",
+   "detail": "One page says symptoms can appear at any age but usually after adolescence; another says the systemic form mainly affects adults.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India specific information",
+  "How often the skin form occurs is not given"
+ ],
+ "aliases": [
+  "mast cell disease",
+  "mast cell hyperplasia"
+ ],
+ "stats": {
+  "claims": 97,
+  "multi_source": 47
+ }
+}

@@ -1,0 +1,953 @@
+{
+ "slug": "anal-fissure",
+ "name": "Anal fissure",
+ "category": "digestive",
+ "researched_at": "2026-12-12T06:35:36.194Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Anal fissure",
+   "url": "https://www.nhs.uk/conditions/anal-fissure/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2025-06-25T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 3394,
+   "content_hash": "04a47a4ed9a46d32",
+   "published": "2025-06-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Anal Disorders",
+   "url": "https://medlineplus.gov/analdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": "2025-12-19T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 6536,
+   "content_hash": "c2f0335bd3684fef",
+   "published": "2025-12-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Wikipedia - Anal fissure",
+   "url": "https://en.wikipedia.org/wiki/Anal_fissure",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": "2026-11-25T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 19080,
+   "content_hash": "02ab2f3234b89944",
+   "published": "2026-11-26",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "University Hospitals Plymouth NHS Trust - Anal fissure",
+   "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-anal-fissure-7999/",
+   "org": "NHS (UK National Health Service)",
+   "host": "plymouthhospitals.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13169,
+   "content_hash": "1c05b6a7563590aa",
+   "published": "December 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "North Cumbria Integrated Care NHS - Anal fissures",
+   "url": "https://www.ncic.nhs.uk/patients-visitors/patient-information-leaflets/General-surgery-Anal-Fissures",
+   "org": "NHS (UK National Health Service)",
+   "host": "ncic.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 17941,
+   "content_hash": "bb61865299515d0b",
+   "published": "2025-02-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Bleeding from the bottom (rectal bleeding) - NHS",
+   "url": "https://www.nhs.uk/conditions/bleeding-from-the-bottom-rectal-bleeding/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4934,
+   "content_hash": "e219ca9f639b91f8",
+   "published": "2026-11-13",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S7",
+   "title": "Anal fissures (Guidelines) - NHS Highland, Right Decisions Scotland",
+   "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/colorectal/anal-fissures-guidelines/",
+   "org": "NHS (UK National Health Service)",
+   "host": "rightdecisions.scot.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3998,
+   "content_hash": "83f33944f6bbc16e",
+   "published": "2026-06-01",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "An anal fissure is a small tear in the lining or skin of the anus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Although small, the tear can be very painful when passing stool.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Anal fissures are a common problem.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many fissures heal without surgery.",
+    "src": [
+     "S1",
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The anus is the opening at the end of the large intestine where stool leaves the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Both adults and children can get fissures.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The skin inside the anal canal is very sensitive.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Spasm or tightness of the anal muscle can cause severe discomfort and lead to long-lasting fissures.",
+    "src": [
+     "S4",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "High pressure from muscle spasm can reduce blood supply to the lining and stop healing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain may make people put off passing stool, which makes stool harder and the problem worse.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Most fissures are shallow and sit at the back, in the midline.",
+    "src": [
+     "S7",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A long-lasting fissure is called chronic.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Chronic means it has lasted more than 6 weeks.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some sources call a fissure chronic after 4 weeks, or when it keeps coming back.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Passing large, hard stools is the most common cause.",
+    "src": [
+     "S4",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The exact cause is not always clear.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Muscle spasm of the anus is another likely cause.",
+    "src": [
+     "S4",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Frequent diarrhoea can contribute.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Constipation is a common cause.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Straining to pass stool while the anal muscle does not fully relax is a main reason fissures develop.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Some fissures happen during childbirth.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anal fissures are more common in people aged 15 to 40 and in young children.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In children, constipation is a common cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pregnancy and vaginal childbirth raise the chance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Inflammatory bowel disease, including Crohn's disease and ulcerative colitis, is linked with fissures.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some sexually transmitted infections, such as syphilis or herpes, can be linked.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Anal sex or insertion can be a factor in some cases.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A fissure to the side of the midline, or one that is deep or unusual looking, may point to another disease such as HIV or cancer.",
+    "src": [
+     "S7",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Sharp, severe pain when passing stool is a main symptom.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Pain or burning can go on for several hours after passing stool.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Bright red blood may be seen on toilet paper or in the toilet.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Itching and discharge may occur.",
+    "src": [
+     "S4",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "After healing, a small harmless skin tag may remain.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Other conditions such as piles can also cause pain and bleeding.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bleeding from the bottom can show as red streaks on stool, pink water in the toilet, blood in stool or bloody diarrhoea.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Black or dark red stool can be blood mixed in the stool.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Iron tablets and some dark foods can also make stool look very dark.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Tell a doctor about pain or bleeding from the anus, even if it feels embarrassing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Get emergency help if bleeding from the bottom does not stop.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Get emergency help if there is a lot of blood, such as large clots.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital in this emergency; have someone take you or call an ambulance.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Black or dark red stool needs urgent medical advice.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Bloody diarrhoea needs urgent medical advice.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor asks about your symptoms and looks at the skin around the anus.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Diagnosis is usually made from the history and a look at the area.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "A provider may do a rectal exam with a gloved finger.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Examination under general anaesthetic may be needed if the diagnosis is unclear or it is too painful.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests or a camera test of the bowel (colonoscopy or sigmoidoscopy) may be arranged.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests of anal muscle strength, called anal manometry, can help decide further options.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anoscopy, looking inside the anus with a short tube, may be ordered.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bleeding from the bottom may be checked with a rectal exam, a stool sample or referral to a specialist for tests.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "Bleeding from the bottom is sometimes a sign of bowel cancer, which is easier to treat when found early.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "A fissure that stays for a long time is investigated to find the cause.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Keeping stools soft and treating constipation is the first step.",
+    "src": [
+     "S1",
+     "S4",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "More fibre and more fluids help keep stool soft.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Add high-fibre foods slowly and drink more fluid at the same time.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Fibre foods include fruit, vegetables, wholegrains, beans, lentils and nuts.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Laxatives or stool softeners may be advised for constipation.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A warm shallow bath (sitz bath) can ease pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Paracetamol or ibuprofen may help with pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep the area clean and dry.",
+    "src": [
+     "S1",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Avoid soap, antiseptics and talc on the area.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Cotton underwear that is not tight helps the skin breathe.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Do not ignore the urge to pass stool.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A prescription ointment or cream that relaxes the anal muscle can help healing, such as glyceryl trinitrate or diltiazem.",
+    "src": [
+     "S1",
+     "S4",
+     "S3",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Glyceryl trinitrate ointment often causes headache.",
+    "src": [
+     "S4",
+     "S3",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Diltiazem cream may be used if the other ointment does not suit you.",
+    "src": [
+     "S4",
+     "S3",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "A local anaesthetic such as lidocaine can ease pain for a few days but does not heal the tear.",
+    "src": [
+     "S4",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Botulinum toxin injection can relax the muscle if other treatments fail.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "Surgery to make a small cut in the anal muscle (lateral internal sphincterotomy) is an option.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5",
+     "S7"
+    ]
+   },
+   {
+    "claim": "A skin flap procedure is another option for some people.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Avoid inserting anything into the anus while it heals.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Haemorrhoid suppositories should be avoided because they hurt to insert and may tear the fissure more.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some people should not use glyceryl trinitrate ointment, for example people with migraine or who are pregnant or breastfeeding.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "The pack leaflet says who should not use the ointment; read it before use.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Speak to a pharmacist or doctor about medicines you already take.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The ointment can cause faintness, so get up slowly from sitting or lying.",
+    "src": [
+     "S5",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Other side effects of this ointment include dizziness, blurred vision, fast heartbeat, nausea and allergic skin reactions.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Referral to a specialist is advised if creams and self-care do not work.",
+    "src": [
+     "S7",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A skin flap may be considered if the sphincter muscle is already weak.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Surgery cures most people, at least 9 in 10.",
+    "src": [
+     "S5",
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Eat enough fibre and drink plenty of fluids to prevent constipation.",
+    "src": [
+     "S1",
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Avoid straining when passing stool.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Do not sit on the toilet for a long time.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Regular exercise helps keep bowels regular.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Ask a doctor or pharmacist whether your medicines cause constipation.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Treating diarrhoea and other underlying conditions helps.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "A fissure can become long-lasting and need more treatment.",
+    "src": [
+     "S3",
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Fissures can come back.",
+    "src": [
+     "S1",
+     "S4",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "After surgery that cuts the muscle, some people have poor control of wind, and a few soil their underwear or have mild bowel leakage.",
+    "src": [
+     "S5",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Women who have had vaginal births and people with earlier anal surgery have a higher risk of this.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of control after this surgery is often temporary but can last in some people.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Some people are prone to fissures that return, so avoiding constipation matters.",
+    "src": [
+     "S4",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Treatment with creams may need to continue for several weeks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms get worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if there is no improvement after 7 days of self-care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor for a child with these symptoms too.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Let a provider know if you have pain or bleeding.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "See a doctor if your child has blood in their stool.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "See a doctor if there has been blood in the stool for 3 weeks, or if bleeding keeps coming back.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "See a doctor if stool has been softer, thinner or longer than usual for 3 weeks.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "See a doctor if you have a lot of pain around the bottom, or pain or a lump in the tummy.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are more tired than usual or lose weight for no reason.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Will it heal on its own?",
+   "claim": "Many fissures heal with soft stools and self-care.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is the bleeding always from a fissure?",
+   "claim": "No, piles and other problems can also bleed, so get checked.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is surgery needed?",
+   "claim": "Usually not; it is an option if other treatments fail or it keeps returning.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "When should I see a doctor?",
+   "claim": "If it gets worse or is not better after 7 days of self-care.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How can I stop it coming back?",
+   "claim": "Keep stools soft with fibre, fluids and not delaying going.",
+   "src": [
+    "S4",
+    "S1"
+   ]
+  },
+  {
+   "question": "When is bleeding an emergency?",
+   "claim": "When it does not stop or there is a lot of blood, such as large clots.",
+   "src": [
+    "S6"
+   ]
+  },
+  {
+   "question": "What does black stool mean?",
+   "claim": "It can be blood in the stool and needs urgent medical advice.",
+   "src": [
+    "S6"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "When a fissure is chronic",
+   "detail": "Wikipedia says longer than 4 weeks; Plymouth NHS says more than 6 weeks.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "topic": "First ointment choice",
+   "detail": "NHS Highland guidance prefers diltiazem first and generally avoids glyceryl trinitrate; other NHS leaflets offer glyceryl trinitrate first.",
+   "src": [
+    "S7",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "fissure in ano"
+ ],
+ "stats": {
+  "claims": 101,
+  "multi_source": 61
+ }
+}

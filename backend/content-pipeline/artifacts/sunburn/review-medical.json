@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'A very high temperature' is listed both under emergency help (heatstroke) and under 'See a doctor urgently'. The two NHS pages differ. The emergency instruction comes first and is clear, but the repeat could confuse a reader.",
+   "fix": "In the urgent list, write 'You feel hot, cold or shivery (a very high temperature is an emergency, see above)'."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Cold packs are advised at the neck or armpits for heat exhaustion, while 'What to avoid' says to keep ice packs off burnt skin. A reader with a burnt neck is not told how these fit together.",
+   "fix": "Add that cold packs should be wrapped in cloth and kept off sunburnt skin."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "'Wrapping them in a damp, cool sheet' is slightly weaker than the source, which says a cool, wet sheet.",
+   "fix": "Use 'a cool, wet sheet'."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'The risk of these illnesses' under 'Heat illness' does not name heat exhaustion or heatstroke in that subsection.",
+   "fix": "Write 'The risk of heat exhaustion and heatstroke is high...'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Heat exhaustion and heatstroke signs, the 30-minute threshold and first aid match the NHS page, earlier sunburn warnings are all kept, and only minor wording points remain.",
+ "reviewed_at": "2026-12-12T06:37:29.525Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

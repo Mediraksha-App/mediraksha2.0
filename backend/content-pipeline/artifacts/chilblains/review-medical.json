@@ -1,0 +1,34 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'Anyone can get chilblains' is not stated in the notes.",
+   "fix": "Say that some people are more likely to get them."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'check your feet' for people with diabetes adds a self-care step the notes do not give; they advise having sores checked.",
+   "fix": "Keep only the advice to get any sore looked at."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'These may be signs of infection' is an interpretation; the notes only say to see a doctor and that broken skin is prone to infection.",
+   "fix": "Tie the infection wording to broken skin."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The clinical guidance page used was last updated in 2021."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the notes, states healing-time uncertainty and gives clear reasons to see a doctor; only small points remain.",
+ "reviewed_at": "2026-12-12T04:00:37.148Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

@@ -1,0 +1,404 @@
+{
+ "slug": "chipped-broken-or-cracked-tooth",
+ "name": "Chipped, broken or cracked tooth",
+ "category": "ent",
+ "researched_at": "2026-12-12T03:58:30.903Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Chipped, broken or cracked tooth",
+   "url": "https://www.nhs.uk/conditions/chipped-broken-or-cracked-tooth/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 1835,
+   "content_hash": "4f4dd9bf7cc1c59d",
+   "published": "2025-01-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Chipped, broken or cracked tooth (NHS 111 Wales)",
+   "url": "https://111.wales.nhs.uk/chipped,brokenorcrackedtooth/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2838,
+   "content_hash": "99211c763d964cd4",
+   "published": "2025-02-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Caring for your mouth after a dental injury (Cambridge University Hospitals NHS)",
+   "url": "https://www.cuh.nhs.uk/patient-information/caring-for-your-mouth-after-a-dental-injury/",
+   "org": "NHS (UK National Health Service)",
+   "host": "cuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11800,
+   "content_hash": "3cb298cbc9885355",
+   "published": "2025-12-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Knocked-out tooth (NHS)",
+   "url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3365,
+   "content_hash": "ddf0af7df3d53d1b",
+   "published": "2025-02-06",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A chipped, cracked or broken tooth is usually not serious and a dentist can treat it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A broken or lost tooth is the most common kind of dental injury.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [],
+  "types": [
+   {
+    "claim": "Dental injuries include broken teeth, loose teeth and teeth knocked fully out of the socket.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A knocked-out tooth is one that has come completely out of the gum socket.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Mouth and tooth injuries can come from sport, road accidents, falls and fights.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [],
+  "symptoms": [
+   {
+    "claim": "A broken tooth may be tender when you bite on it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A badly broken tooth may have its nerves exposed.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "After a dental injury there may be pain, swelling and bruising around the area.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A knocked-out tooth needs an emergency dentist appointment, even if the tooth cannot be found.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A dentist examines the tooth and advises on treatment options.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-rays may be taken to check the damage, including to the root.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Book a dentist visit if you or your child has a chipped, cracked or broken tooth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Put a broken-off piece in milk or your own saliva and take it to the dentist.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The dentist may be able to glue the broken piece back on.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor cannot usually provide dental treatment, so see a dentist.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A filling, temporary or permanent, may repair the tooth.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A crown, a cap that covers the whole tooth, may be fitted.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Root canal treatment may be needed for a badly broken tooth with exposed nerves.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A tooth that cannot be saved may be removed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need a return visit for further treatment.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A loose tooth may be held in place with a splint.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For a knocked-out adult tooth, hold it by the crown and do not touch the root.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A dirty knocked-out tooth can be rinsed gently in milk, saline or saliva.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Try to put a knocked-out adult tooth back into its socket and bite gently on a clean cloth to hold it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "If it will not go back, keep it in milk or saliva.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A knocked-out adult tooth should be put back as soon as possible.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Never put a knocked-out baby tooth back, as it could harm the adult tooth below.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Missing teeth may later be replaced with a denture, bridge or implant.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Infection after dental injury is rare and usually does not appear for about a week.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Growing discomfort or a bad taste can be signs of infection.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "While waiting, eat soft food and avoid biting on a tender tooth.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid very hot or very cold food and drinks while the tooth is damaged.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pain medicines such as paracetamol or ibuprofen may help, used as the packet says.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keep the mouth clean with gentle brushing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Warm salt water rinses can help after a dental injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid sport or activities that could injure the mouth for a while after a dental injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "If antibiotics are prescribed, finish the full course.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling and bruising may take up to a week to settle.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bleeding from the injured area can usually be stopped by pressing with a clean cloth.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Contact an emergency or out-of-hours dentist for urgent dental problems.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Contact a dentist or doctor if you think an injury is infected.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What should I do with a broken piece of tooth?",
+   "claim": "Keep it in milk or saliva and take it to the dentist.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Should I see a doctor or a dentist?",
+   "claim": "See a dentist, as a doctor cannot give dental treatment.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can a knocked-out tooth be saved?",
+   "claim": "Often it can, if put back or kept in milk and taken to a dentist quickly.",
+   "src": [
+    "S4",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should a baby tooth be put back?",
+   "claim": "No, it could damage the adult tooth.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "Prevention of tooth chips and cracks",
+  "Risk factors such as grinding",
+  "India-specific information"
+ ],
+ "aliases": [
+  "broken tooth",
+  "cracked tooth",
+  "fractured tooth"
+ ],
+ "stats": {
+  "claims": 41,
+  "multi_source": 18
+ }
+}

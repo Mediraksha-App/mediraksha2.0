@@ -1,0 +1,720 @@
+{
+  "slug": "diabetic-ketoacidosis",
+  "name": "Diabetic ketoacidosis",
+  "category": "endocrine",
+  "researched_at": "2026-12-12T05:36:22.307Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Diabetic ketoacidosis - NHS",
+      "url": "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": "2023-06-07T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 5155,
+      "content_hash": "447d312436721808",
+      "published": "2023-06-08",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Diabetic Ketoacidosis - CDC",
+      "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html",
+      "org": "Centers for Disease Control and Prevention (CDC)",
+      "host": "cdc.gov",
+      "authoritative": true,
+      "publication_date": "2024-05-14T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 8188,
+      "content_hash": "8568377298bb23ef",
+      "published": "2024-05-15",
+      "evidence_level": "public health agency"
+    },
+    {
+      "id": "S3",
+      "title": "Diabetic Ketoacidosis (DKA): Signs, Symptoms and Treatment (American Diabetes Association)",
+      "url": "https://diabetes.org/living-with-diabetes/dka",
+      "org": "diabetes.org",
+      "host": "diabetes.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 8356,
+      "content_hash": "e110da29073485ac",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Diabetes Type 1 (MedlinePlus)",
+      "url": "https://medlineplus.gov/diabetestype1.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 10102,
+      "content_hash": "d0cb2c8154e09245",
+      "published": null,
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "Diabetic ketoacidosis (DKA) is a serious complication of diabetes that can be life-threatening.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "DKA happens most often in people with type 1 diabetes.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "People with type 2 diabetes can also get DKA.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "DKA can be the first sign of diabetes in someone not yet diagnosed.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Children with undiagnosed type 1 diabetes are a group in which this can happen.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "DKA can develop quickly.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Type 1 diabetes means the body makes little or no insulin, so daily insulin is needed.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "DKA happens when the body does not have enough insulin.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Without enough insulin, sugar cannot get into cells to be used for energy.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "The body breaks down fat for fuel, which produces acids called ketones.",
+        "src": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Ketones build up in the blood to harmful levels and make it acidic.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "In type 1 diabetes the immune system attacks the cells in the pancreas that make insulin.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "Illness or infection is a common trigger.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Missing insulin or taking too little is a common trigger.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A blocked or faulty insulin pump or pen can lead to DKA.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Injury can trigger DKA.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Surgery can trigger DKA.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Having a period can be a trigger.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A heart attack or stroke can trigger DKA.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Alcohol or drug use can trigger DKA.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Some medicines, such as steroids and certain water pills, can trigger DKA.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Some diabetes medicines called SGLT2 inhibitors can make ketones more likely.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "Having type 1 diabetes is the main risk factor.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "People with type 2 diabetes who need insulin are at risk.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "Being very thirsty is an early symptom.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Passing urine much more often is an early symptom.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Stomach pain can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Nausea and vomiting can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Diarrhoea can occur.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Deep or fast breathing can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Breath may smell fruity, a bit like nail polish remover or pear sweets.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Feeling very tired, sleepy or confused can occur.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Blurred vision can occur.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Dry skin and mouth and a flushed face can occur.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Headache and muscle stiffness or aches can occur.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Symptoms often build over about a day but can come on faster.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Severe symptoms can appear quickly if DKA is not treated.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A blood sugar reading above 200 on the meter, or the level your doctor gave you, can go with DKA.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Difficulty concentrating and a flushed skin can occur.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "A blood ketone level over 3 mmol/L means possible DKA and needs emergency care straight away.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A urine ketone strip result over 2+ needs emergency care straight away.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "High ketones are a medical emergency that needs immediate hospital care.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A blood sugar that stays at 300 or above on the meter needs emergency care straight away.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Fruity-smelling breath is an emergency sign.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Vomiting and not being able to keep food or drink down is an emergency sign.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Trouble breathing is an emergency sign.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Having several symptoms of DKA together needs emergency care.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "If you cannot check ketones but have symptoms such as thirst, frequent urination, sleepiness, confusion or fruity breath, get emergency care.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Anyone with DKA symptoms who has not been diagnosed with diabetes needs emergency care.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Do not drive yourself to the emergency department; have someone take you or call an ambulance, and bring your medicines.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "American Diabetes Association guidance says a blood ketone level of 1.6 mmol/L or higher needs emergency care immediately.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Anyone with symptoms of DKA should get medical help right away.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "If you have diabetes and have any DKA symptom, test for ketones; do not wait for a high sugar reading (the NHS page alone ties the test to high sugar).",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Ketones can be tested at home with a urine strip or a blood ketone meter.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A blood ketone level under 0.6 mmol/L is considered normal.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A blood ketone level of 0.6 to 1.5 mmol/L is slightly high and should be tested again in 2 hours.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A blood ketone level of 1.6 to 3 mmol/L means a risk of DKA and the diabetes team should be contacted.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Safe ketone levels can differ between people, so ask your care team which levels to act on.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "When sick, or when blood sugar is 250 or above, check sugar every 4 to 6 hours and test urine for ketones.",
+        "src": [
+          "S2"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "DKA is treated in hospital, usually starting in the emergency department.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Fluids are given to replace what was lost.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Insulin is given, often through a drip into a vein.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Salts such as potassium are replaced.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "The illness that triggered DKA, such as an infection, is also treated.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Doctors watch for complications affecting the brain, heart or lungs.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "People can usually go home once ketones are safe and they can eat and drink normally.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "Check blood sugar regularly, especially when ill.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Test for ketones when blood sugar is high or when you are unwell.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Take insulin and other medicines as prescribed, even if you feel fine.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Do not stop or skip insulin, even if you are not eating.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Ask your care team how to adjust insulin for food, activity and illness.",
+        "src": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "claim": "Follow the sick-day plan your care team has given you.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Ask about a continuous glucose monitor if you do not have one.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Diabetes education and support programmes can help you manage diabetes and lower the risk.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Staying well hydrated helps lower the risk.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Keep ketone strips or a ketone meter at hand and check they have not expired.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Have a written sick-day or ketone plan and know when to call your care team.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "DKA can affect the brain, heart and lungs.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "After an episode, doctors should talk about what caused it and how to avoid another.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Knowing the warning symptoms helps you act early.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Contact your diabetes team urgently if blood sugar is high and insulin is not bringing it down, even with normal ketones.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Contact your diabetes team urgently if ketones are slightly high (0.6 to 1.5 mmol/L) and you feel unwell.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Contact your diabetes team urgently if ketones are 1.6 to 3 mmol/L, even if you feel well.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Contact your care team if you are ill and unsure what to do.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "types": [],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Can DKA happen in type 2 diabetes?",
+      "claim": "Yes, though it is more common in type 1.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "Should I stop insulin if I am not eating?",
+      "claim": "No, do not stop insulin even if you are not eating.",
+      "src": [
+        "S1"
+      ]
+    },
+    {
+      "question": "How do I check ketones at home?",
+      "claim": "Use urine strips or a blood ketone meter.",
+      "src": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "question": "What triggers it most often?",
+      "claim": "Illness and missed insulin are the common triggers.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Ketone level that needs emergency care",
+      "detail": "The NHS says over 3 mmol/L is an emergency and 1.6 to 3 needs advice from the diabetes team; the American Diabetes Association says 1.6 or higher needs emergency care.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "topic": "Speed of onset",
+      "detail": "CDC says DKA usually develops slowly; the ADA says it can develop quickly; NHS says usually over about 24 hours.",
+      "src": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "gaps": [
+    "No India-specific information"
+  ],
+  "aliases": [
+    "DKA"
+  ],
+  "stats": {
+    "claims": 84,
+    "multi_source": 36
+  }
+}

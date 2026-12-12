@@ -1,0 +1,48 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "causes",
+   "problem": "Statement that the three genes keep vessel-wall cells joined is not in the notes.",
+   "fix": "Remove it."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "When radiosurgery is considered goes slightly beyond the notes.",
+   "fix": "Keep only that surgery is usually preferred."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'lasting disability' is stronger than 'lasting problems'; the line about small leaks is not in the notes.",
+   "fix": "Say 'lasting problems' and drop the small-leak remark."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'blood or saliva' sample type is not in the notes.",
+   "fix": "Say 'genetic testing'."
+  }
+ ],
+ "unsupported_claims": [
+  "Gene function in vessel walls",
+  "Sample type for genetic testing",
+  "Conditions for choosing radiosurgery"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "Bleeding-risk figures come from a page last reviewed in 2022 that is past its review date."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Gene function in vessel walls",
+  "Remove or soften (not in the notes): Sample type for genetic testing",
+  "Remove or soften (not in the notes): Conditions for choosing radiosurgery"
+ ],
+ "summary": "Accurate with clear emergency advice; a few details exceed the notes.",
+ "reviewed_at": "2026-12-12T04:37:11.122Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

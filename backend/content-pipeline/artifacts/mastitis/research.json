@@ -1,0 +1,629 @@
+{
+ "slug": "mastitis",
+ "name": "Mastitis",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T05:31:26.587Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Mastitis",
+   "url": "https://www.nhs.uk/conditions/mastitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4183,
+   "content_hash": "372c3bed6b96a771",
+   "published": "2023-03-17",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "NHS Best Start in Life: Mastitis",
+   "url": "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/mastitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4820,
+   "content_hash": "eb5d8b35d40909e1",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "NHS: Breast pain and breastfeeding",
+   "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/breast-pain/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7797,
+   "content_hash": "945bb2bc7b842a6b",
+   "published": "2026-03-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "York and Scarborough NHS: Mastitis",
+   "url": "https://www.yorkhospitals.nhs.uk/our-services/organdonation/a-z-of-services/maternity-services/breastfeeding/mastitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "yorkhospitals.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4194,
+   "content_hash": "9e5b161a05c93e7b",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Mastitis is inflammation of breast tissue that makes the breast swollen, hot and painful.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is most common in women who are breastfeeding.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who are not breastfeeding can also get mastitis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Men can get mastitis too.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can often be managed at home.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It often appears in the first 3 months after birth.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "When milk builds up or is not removed well, ducts can become blocked and the tissue becomes inflamed.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Milk can leak from blocked ducts into breast tissue and set off redness and swelling.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inflammation may or may not turn into infection.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A blocked duct that is not relieved can lead to mastitis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [],
+  "causes": [
+   {
+    "claim": "Poor attachment or positioning of the baby can leave milk in the breast.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Missed or infrequent feeds and long gaps can cause milk to build up.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeding more from one breast than the other can contribute.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Engorgement, or overfull breasts, can block ducts and let germs grow.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tight clothes or bras that press on the breast can restrict milk flow.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An injury that damages a duct or gland can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A nipple piercing or damaged, cracked nipples can let infection in.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Smoking can damage breast tissue.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eczema or other skin problems on the nipple can raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A breast implant is linked to mastitis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, for example from diabetes, raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Shaving or plucking hairs around the nipple can cause it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Breastfeeding is the main risk factor.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nipple damage is a risk factor, whether or not a person is breastfeeding.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A painful, hot, swollen area appears on the breast, often quickly.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin may look red, which can be harder to see on brown or black skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A hard or wedge-shaped lump may be felt.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be a burning pain, constant or only during feeds.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "There may be white or blood-streaked nipple discharge.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Flu-like symptoms such as aches, tiredness and a high temperature can come on.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It usually affects one breast, though it can sometimes affect both.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Ask for an urgent GP appointment if you have mastitis and feel very unwell.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get help quickly if symptoms are getting worse quickly or you feel worse at any time.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor assesses the breast and symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A midwife, health visitor, breastfeeding specialist or GP can help, and a feed can be watched to check attachment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Keep breastfeeding, as stopping suddenly can make things worse.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feed the baby when they want and for as long as they want.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Offer a feed if the breasts are uncomfortably full.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Hand express if feeding is too painful or the breast still feels full.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Express only as much as is needed, since extra pumping increases milk supply.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Good positioning and attachment of the baby helps drain the breast.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Feeding from the sore breast first can help it drain.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A cold cloth on the breast can ease pain and swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A warm cloth or warm bath can help milk flow, without applying too much heat.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Paracetamol or ibuprofen can ease pain and fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not take aspirin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people, such as those with asthma, aspirin allergy or a stomach ulcer, should not take ibuprofen.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rest as much as possible.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Press the breast only gently and do not apply firm pressure.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not put oils, soaks or creams on the breast.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A doctor may prescribe antibiotics if symptoms do not improve.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics used for mastitis pass in small amounts into milk but are generally safe, though the baby may be unsettled.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not all antibiotics suit breastfeeding, so check with a doctor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Finish the whole antibiotic course.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Feed often and avoid long gaps between feeds.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Make sure the baby attaches well.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not let the breasts become overfull.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear a comfortable, well-fitting bra and avoid tight clothing.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stop breastfeeding gradually by dropping feeds slowly.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exclusive breastfeeding, where possible, can reduce the risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Deal with early signs of a blocked duct quickly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated mastitis can lead to a breast abscess, a collection of pus that may need draining.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An abscess can also form if mastitis does not respond to frequent feeding and antibiotics.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breastfeeding can continue while a breast abscess is being treated.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Breastfeeding during infection does not harm the baby, although milk may taste a little salty.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "If mastitis keeps coming back, ask for help checking how the baby attaches.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms do not start to improve within 12 to 24 hours of home care.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms are not improving 48 hours after starting antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you get mastitis and are not breastfeeding.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I stop breastfeeding if I have mastitis?",
+   "claim": "No, continuing to feed helps, and stopping suddenly can make it worse.",
+   "src": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Will my baby be harmed if I feed during mastitis?",
+   "claim": "Feeding does not harm the baby, although the milk may taste slightly salty.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How long before I should see a doctor?",
+   "claim": "See a doctor if you are not starting to improve within 12 to 24 hours.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "heat or cold",
+   "detail": "One page lists only cold compresses, others also suggest warmth before feeding.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information"
+ ],
+ "aliases": [
+  "breast inflammation"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 43
+ }
+}

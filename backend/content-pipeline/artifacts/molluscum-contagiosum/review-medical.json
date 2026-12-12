@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'Sex without a condom with an infected partner' is narrower than the sources, which name sex with someone who has it. It could suggest that a condom removes the risk. The spread list elsewhere does say 'Sex with an infected person'.",
+   "fix": "Change to 'Sex with a partner who has it'."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "'Use a condom during sex' drops the source qualifier 'if you are infected'.",
+   "fix": "Write 'Use a condom during sex if you have molluscum'."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "'very sore' is a slightly higher bar than the NHS wording, which lists very itchy, painful, swollen or crusted spots.",
+   "fix": "Write 'Spots become painful, swollen, crusted or very itchy'."
+  },
+  {
+   "severity": "minor",
+   "section": "mechanism",
+   "problem": "'As they begin to heal, they may turn red and crusted' sits apart from the advice to have crusted spots checked. 'The body slowly clears the virus' is not stated in the notes.",
+   "fix": "Add 'A doctor should check crusted spots, as they can also be infected', and drop the clause about clearing the virus."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "The article matches the notes, keeps the genital, eye, immune and infection warnings and gives no doses; only minor wording points remain.",
+ "reviewed_at": "2026-12-12T06:41:48.773Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

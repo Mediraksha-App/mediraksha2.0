@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'A doctor checks skin spots and eye problems to find their cause' is general wording with no detail in the notes.",
+   "fix": "Keep it general, for example advise having spots checked by a doctor."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Often without warning' is not stated in the notes.",
+   "fix": "Remove the phrase."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'You do not need to avoid the sun completely' could read as reassurance.",
+   "fix": "Say that small amounts of sun help make vitamin D, but protection still matters."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The sources give no sunburn first aid or emergency signs; the article says so for emergency signs."
+ ],
+ "outdated_risk": [
+  "The WHO fact sheet is dated 2022."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The sources give no sunburn first aid or emergency signs; the article says so for emergency signs."
+ ],
+ "summary": "The article is faithful to the notes and gives sensible protection advice.",
+ "reviewed_at": "2026-12-12T04:02:37.343Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

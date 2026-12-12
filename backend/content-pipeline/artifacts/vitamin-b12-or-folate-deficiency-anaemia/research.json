@@ -1,0 +1,830 @@
+{
+ "slug": "vitamin-b12-or-folate-deficiency-anaemia",
+ "name": "Vitamin B12 or folate deficiency anaemia",
+ "category": "blood",
+ "researched_at": "2026-12-12T05:36:54.317Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Vitamin B12 or folate deficiency anaemia - NHS",
+   "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-02-19T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 27117,
+   "content_hash": "276e3ad0d9c693e1",
+   "published": "2023-02-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Vitamin B12-Deficiency Anemia - NHLBI",
+   "url": "https://www.nhlbi.nih.gov/health/anemia/vitamin-b12-deficiency-anemia",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nhlbi.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10204,
+   "content_hash": "dcc8d023c0efff22",
+   "published": "March 24, 2022",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Folic acid (MedlinePlus)",
+   "url": "https://medlineplus.gov/folicacid.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4528,
+   "content_hash": "a1703e5f5418d708",
+   "published": "July 13, 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "About folic acid (CDC)",
+   "url": "https://www.cdc.gov/folic-acid/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9067,
+   "content_hash": "30b03de7e7943a00",
+   "published": "September 18, 2026",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Vitamin B12 or folate deficiency anaemia happens when a lack of either vitamin makes the body produce unusually large red blood cells that do not work properly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Without enough of these vitamins the body cannot make enough healthy red blood cells.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Red blood cells carry oxygen around the body using haemoglobin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamin B12 deficiency anaemia is also called cobalamin deficiency.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Folate is another name linked with vitamin B9, also known as folic acid in supplements.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The body cannot make vitamin B12, so it must come from food or supplements.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "These deficiencies are more common in older people.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Early diagnosis matters because some damage can become permanent.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Folic acid is the form of folate used in supplements and fortified foods.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Without enough vitamin B12, blood cells made in the bone marrow form badly and die sooner than normal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The large, underdeveloped red cells are described as megaloblastic.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamin B12 is also needed for the brain and nerves to work properly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Intrinsic factor is a stomach protein needed to absorb vitamin B12.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Body stores of vitamin B12 can last several years, so problems build slowly.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The body cannot store folate for long, so it is needed in the daily diet.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Folate helps the body make healthy new cells.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "One type is vitamin B12 deficiency anaemia.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Another type is folate deficiency anaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In functional B12 deficiency, problems occur even though blood B12 levels look normal.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Pernicious anaemia, an immune condition that stops B12 absorption, is an important cause.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A diet low in vitamin B12, such as a vegan diet without supplements or fortified foods, can cause deficiency.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A poor or restricted diet over a long time can cause folate deficiency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stomach surgery can stop the body absorbing enough vitamin B12.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Crohn's disease can reduce vitamin B12 absorption.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Coeliac disease can reduce absorption of these vitamins.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some acid-reducing medicines called proton pump inhibitors can lower vitamin B12.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Metformin, a diabetes medicine, can lower vitamin B12.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nitrous oxide, known as gas and air, can lower vitamin B12.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some epilepsy medicines, methotrexate, sulfasalazine and colestyramine can lower folate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regularly drinking too much alcohol can contribute to deficiency.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Heart failure, liver damage or long-term dialysis can cause the body to lose folate in urine.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Older adults are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "People with other autoimmune conditions are more likely to have pernicious anaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A family history of pernicious anaemia may raise the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pernicious anaemia is more common in women.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pernicious anaemia is more common in people of northern European or African ancestry.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Need for folate rises in pregnancy, cancer, blood disorders such as sickle cell disease and some infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Babies born early are more likely to become short of folate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infection with Helicobacter pylori, a stomach germ, is linked with B12 deficiency.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Extreme tiredness and lack of energy are common.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathlessness or fast breathing may occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Headaches may occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dizziness or light-headedness may occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin may look pale.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A sore, red tongue may occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mouth ulcers may occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Loss of appetite and an upset stomach may occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Diarrhoea may occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Palpitations or a fast heartbeat may occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vision problems may occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pins and needles or tingling can happen with vitamin B12 deficiency.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Numbness and muscle weakness can happen.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trouble with walking, balance or coordination can happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Memory problems, confusion or slow thinking can happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Depression, anxiety or other mood changes can happen.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Problems with smell or taste may occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Incontinence can be a nerve-related symptom.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually appear slowly and can get worse without treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people have symptoms of deficiency without having anaemia.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "Blood tests check haemoglobin and vitamin B12 levels.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests also check folate levels and whether red cells are larger than normal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms matter too, because B12 blood levels can look normal in some people who are deficient.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Further blood tests may look for antibodies linked to pernicious anaemia.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A blood specialist, gut specialist or dietitian may be involved.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause and how serious the condition is.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vitamin B12 is often given by injection, especially at first.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vitamin B12 tablets may be used, particularly when the cause is diet.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vitamin B12 can also be given as a nose spray.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need B12 treatment for the rest of their life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "When B12 deficiency is not caused by diet, such as pernicious anaemia, injections are usually needed for the rest of life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "When poor diet is the cause, some people can stop B12 once levels and diet improve, while others such as vegans may need it for life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Folate deficiency is usually treated with folic acid tablets and diet advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor checks vitamin B12 before starting folic acid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Folic acid alone can hide or affect untreated B12 deficiency, which may harm the nerves.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Serious cases may need a blood transfusion along with B12.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Blood tests after starting treatment check that it is working.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most symptoms improve with treatment, but some nerve symptoms may not fully go away.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some symptoms can take months to improve.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Meat, fish, eggs and dairy foods provide vitamin B12.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Fortified cereals, soy or plant milks and similar foods can supply B12 for people who avoid animal foods.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Leafy green vegetables are a good source of folate.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Peas, beans, chickpeas and similar foods are sources of folate.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Fruits, nuts and enriched grain foods also contain folic acid.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Folic acid before and during early pregnancy helps prevent serious birth defects of the brain and spine.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "All women who could get pregnant are advised to take a folic acid supplement.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Birth defects of the brain and spine form in the first weeks of pregnancy, often before a woman knows she is pregnant.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Anyone who had an earlier pregnancy affected by such a birth defect should talk with a doctor before the next one.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Nerve damage can be permanent if deficiency is not treated in time.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe anaemia can lead to heart failure.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It can cause an abnormally fast heartbeat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Deficiency can cause temporary infertility or fertility problems.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pernicious anaemia raises the risk of stomach cancer.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Low folate or B12 in pregnancy can raise the risk of birth defects of the brain and spine.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Low folate in pregnancy may raise the risk of early birth, low birth weight and the placenta coming away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Folate deficiency has been linked with a higher risk of heart and blood vessel disease and some cancers.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Untreated B12 deficiency may cause bleeding and infections.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Babies of mothers with B12 deficiency may have developmental delays.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Treatment may need to continue long term, so keep to the plan your doctor gives.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people need no further checks unless symptoms return or treatment does not work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A dietitian can help plan meals with more B12 or folate.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A doctor can answer questions about folic acid, and food and supplement labels show whether it is included.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you have a vitamin B12 or folate deficiency.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If you are pregnant and low in B12, discuss with your doctor or midwife whether gas and air is suitable in labour.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What causes this anaemia?",
+   "claim": "Poor absorption, pernicious anaemia, diet and some medicines.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can a vegan diet cause it?",
+   "claim": "Yes, without B12 supplements or fortified foods.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is treatment lifelong?",
+   "claim": "It depends on the cause; some people need lifelong treatment.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Will nerve symptoms go away?",
+   "claim": "Many improve but some can be permanent.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Why check B12 before folic acid?",
+   "claim": "Folic acid can mask a B12 shortage.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "With symptoms and blood tests.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Vitamin B12 causes",
+   "detail": "NHS says diet-related deficiency is uncommon and pernicious anaemia is the main UK cause; NHLBI lists several other risk factors in the United States.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives a list of emergency warning signs.",
+  "India-specific information is not covered."
+ ],
+ "aliases": [
+  "cobalamin deficiency anaemia",
+  "megaloblastic anaemia",
+  "vitamin B9 deficiency"
+ ],
+ "stats": {
+  "claims": 101,
+  "multi_source": 41
+ }
+}

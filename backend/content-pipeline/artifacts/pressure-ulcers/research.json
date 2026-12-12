@@ -1,0 +1,706 @@
+{
+ "slug": "pressure-ulcers",
+ "name": "Pressure ulcers",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:49:26.354Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Pressure ulcers (pressure sores)",
+   "url": "https://www.nhs.uk/conditions/pressure-sores/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4435,
+   "content_hash": "5d0169636d201a69",
+   "published": "2023-07-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Pressure Sores",
+   "url": "https://medlineplus.gov/pressuresores.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4316,
+   "content_hash": "981fab26035a54a4",
+   "published": "2024-12-18",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Pressure ulcers: prevention and management (CG179) recommendations - NICE",
+   "url": "https://www.nice.org.uk/guidance/cg179/chapter/1-recommendations",
+   "org": "National Institute for Health and Care Excellence (NICE)",
+   "host": "nice.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 24081,
+   "content_hash": "8dfaf17c1cae1d21",
+   "published": "2014-04-23",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Pressure ulcers - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/p/article/pressureulcers",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8758,
+   "content_hash": "80066c5b60e7362a",
+   "published": "2025-01-14",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Pressure ulcers are areas of damage to the skin and the tissue under it.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People who have trouble moving are at higher risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can cause serious infections, and some are life-threatening.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "They can be a problem in nursing homes.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Pressure or rubbing on the skin, often from staying in one position, causes the damage.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "When movement is limited, body weight keeps pressing on the same areas.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They usually form over bony parts where bone is close to the skin, such as heels, elbows, hips and tailbone.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ankles and back are other common sites.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In babies and children the back of the head is a site to watch.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most develop gradually, but some appear within a few hours.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "They can become a blister or open wound.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Without treatment they can worsen and reach deep skin, muscle and bone.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Clinicians grade each ulcer into categories using a recognised classification system.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Staying in one position for a long time is the main cause.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Problems moving or changing position.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being bedridden or using a wheelchair.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having had a pressure ulcer before.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Serious illness needing intensive care, or recent surgery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Being underweight.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor nutrition.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swollen, sweaty or broken skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Poor circulation or fragile skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reduced ability to feel pain or sensation.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Significant problems with thinking or understanding.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Loss of bladder or bowel control can cause moisture damage to skin.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A patch of discoloured skin that does not turn pale when pressed is an early sign.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The patch is usually red on white skin and purple or blue on black or brown skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "On darker skin the change may show as a difference in colour or discolouration.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The area may feel warmer than usual or hard.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The area may feel spongy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Changes in moisture of the skin should also be checked.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be pain or itching in the area.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get urgent medical help if a pressure ulcer comes with hot, swollen or red skin, which may look blue or purple on brown or black skin.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pus coming from the ulcer needs urgent help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A high temperature with a pressure ulcer needs urgent help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe pain or pain that is getting worse needs urgent help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Body-wide infection (sepsis), spreading skin infection and bone infection are serious and need antibiotics.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A trained care worker assesses the risk, sometimes using a scoring scale.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The skin is checked for breaks, colour change, heat, firmness and moisture.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A finger or clear lens is pressed on the skin to see whether redness fades.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The size and depth of the ulcer are recorded and it is graded.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Risk is checked again when the person's condition changes, for example after surgery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People cared for at home who are at risk can ask a doctor for a risk assessment and prevention plan.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on how severe the sore is, and early treatment is best.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Advanced sores are slow to heal.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Changing position and moving regularly relieves pressure and helps stop new ulcers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Special mattresses and cushions spread or reduce pressure.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dressings protect the ulcer and help it heal.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gauze dressings are not recommended.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Creams and ointments may be used.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antiseptic or antibiotic creams are not routinely recommended for treating ulcers.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Antibiotics are used if the ulcer is infected.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The ulcer may be cleaned.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dead tissue may need removing, called debridement.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Debridement can use dressings, water jets, ultrasound or surgical tools with local anaesthetic.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery to clean and close the ulcer may be needed if it is severe or other treatment fails.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery risks include death of grafted tissue, blood poisoning, bone infection, abscesses and deep vein clots.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A balanced diet with enough protein, vitamins and minerals helps healing, and a dietitian may assess nutrition.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Supplements are offered when there is a nutritional shortfall, not when eating is adequate.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Drinking enough fluid matters because dehydration can slow healing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Electrotherapy and high-pressure oxygen treatment are not recommended.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Change position regularly.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "One source advises changing position every two hours.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "NICE advises adults at risk to move at least every 6 hours, and at high risk at least every 4 hours.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people may need moving as often as every 15 minutes and others every 2 to 4 hours, following a timetable set by the care team.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies, children and young people at risk should be repositioned at least every 4 hours, and those at high risk usually more often than every 4 hours.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Use pressure-relieving mattresses, cushions or pillows.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Check the skin every day.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep skin clean and dry.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Barrier creams may protect skin exposed to urine or stool.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin should not be rubbed or massaged to prevent pressure ulcers.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stay active if possible.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eat a healthy, balanced diet.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not smoke.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Heels may need special steps to keep pressure off them.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Damage can extend into muscle and bone.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Serious infections can occur.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "These include sepsis, cellulitis and osteomyelitis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Carers and patients should learn causes, early signs, prevention and how to use equipment.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Training on correct sitting and lying positions and supporting the feet to protect heels may be given.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you or someone you care for has a pressure ulcer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek urgent medical help if there are signs of infection, fever, or severe or worsening pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Where do bed sores form?",
+   "claim": "Over bony areas such as heels, hips, elbows and tailbone.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Who is most at risk?",
+   "claim": "People who cannot move or change position easily.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "How often should a person be turned?",
+   "claim": "It depends on risk; the sources give different intervals.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "How often to change position",
+   "detail": "MedlinePlus says every two hours; NICE says at least every 6 hours for at-risk and 4 hours for high-risk adults; NHS Wales says it may range from every 15 minutes to every 4 hours. Follow the care team's plan.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page mentions India."
+ ],
+ "aliases": [
+  "Pressure sores",
+  "Bed sores",
+  "Decubitus ulcers"
+ ],
+ "stats": {
+  "claims": 82,
+  "multi_source": 51
+ }
+}

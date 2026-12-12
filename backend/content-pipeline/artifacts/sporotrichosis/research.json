@@ -1,0 +1,596 @@
+{
+ "slug": "sporotrichosis",
+ "name": "Sporotrichosis",
+ "category": "infectious",
+ "researched_at": "2026-12-12T03:59:26.441Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Sporotrichosis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/sporotrichosis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12088,
+   "content_hash": "eaf249a2198ddab1",
+   "published": "2023-11-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Sporotrichosis basics - CDC",
+   "url": "https://www.cdc.gov/sporotrichosis/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9288,
+   "content_hash": "51cee0b7bb1b2b87",
+   "published": "2024-04-24",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Clinical overview of sporotrichosis - CDC",
+   "url": "https://www.cdc.gov/sporotrichosis/hcp/clinical-overview/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7360,
+   "content_hash": "bfe814ef320beaec",
+   "published": "2024-04-24",
+   "evidence_level": "clinical guidance"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Sporotrichosis is a fungal infection caused by fungi called Sporothrix.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It mostly affects the skin and the tissue just under it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is listed as a neglected tropical disease.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is seen mainly in tropical and subtropical places but occurs worldwide.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It affects both people and animals.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is sometimes called rose gardener's disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can be treated successfully with antifungal medicines.",
+    "src": [
+     "S1",
+     "S3",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can cause social stigma and reduce social contact.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The fungus lives naturally in soil and on plants.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It gets into the body through cuts, scrapes or other breaks in the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The fixed skin form stays in one place.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The lymphatic form causes bumps arranged in a line that can spread up an arm.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The eyes can be affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The lungs can be affected, though this is uncommon.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rarely it spreads to bones, joints or the brain and its coverings.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sporothrix brasiliensis spreads from cats and is increasing in South America.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cat-linked Sporothrix brasiliensis infections tend to be more severe.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sporothrix schenckii is the most common species in the United States and spreads mainly from plants.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Pricks from rose thorns or other plant material can cause infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scratches or bites from an infected cat can pass on the infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluid from an infected cat's sores may also spread it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye infection can follow touching an infected cat and then touching the eyes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Hay, sphagnum moss and rose bushes are known places for the fungus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Outbreaks have been linked with contaminated wood and with flooding.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Farm workers and people who work with plants are at higher risk.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Gardening, forestry and handling hay raise the risk.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vets and people who own or care for cats are at risk where cat spread is common.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Spread through the body mainly affects people with weak immune systems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diabetes, long-term lung disease, alcohol use disorder and HIV raise the risk of spreading infection.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People living with HIV can have very widespread skin sores.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "It often starts as a small painless bump that may be red, pink or purple.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Bumps or thick patches often appear on exposed skin such as the arms, legs or face.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The bumps can break down into open sores.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "More bumps may appear over time and can form pus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms begin from one to twelve weeks after contact with the fungus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Eye infection can cause redness, pain, swollen lids and vision changes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lung infection can cause cough, breathlessness, chest pain and fever.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Lymph glands may become enlarged.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cat-linked infection can cause immune reaction rashes such as red patches.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A sample from a sore can be looked at under a microscope.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A small piece of tissue may be taken for laboratory testing.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Growing the fungus in a laboratory culture helps confirm the diagnosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Molecular tests can help identify the species but are not widely available.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests may help in severe disease but usually cannot diagnose skin infection.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lung or eye fluid can be tested when those parts are affected.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Other diseases such as cutaneous leishmaniasis can look similar.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antifungal tablets such as itraconazole are the usual treatment.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Terbinafine is another option.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A potassium iodide solution is sometimes used.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Posaconazole or fluconazole are sometimes used.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Amphotericin B given into a vein is used for severe or widespread disease.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin infection usually needs several months of treatment.",
+    "src": [
+     "S2",
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Lung or widespread disease needs much longer treatment, often a year or more.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people with lung infection need surgery.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Freezing treatment may be considered for thick skin sores or in pregnancy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cost of medicines can make it hard to finish treatment in poorer settings.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wear gloves and long sleeves when handling plants, soil or hay.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Wearing shoes and protective clothing may reduce infections.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Avoid contact with cats that have sores or wounds.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Take a cat with signs of sporotrichosis to a vet quickly.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Limiting contact between house cats and stray cats helps where cat spread is common.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Vets should wear gloves and wash scratches or bites quickly with soap and water.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Skin sores can be painful and disfiguring.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Widespread infection can cause arthritis or meningitis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Cat-linked infections often need longer courses of treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Control of cat-linked disease needs doctors and vets to work together.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Seek care quickly if skin sores develop after a bite or scratch from an animal.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I get it from my cat?",
+   "claim": "Yes, infected cats can pass it through scratches and bites.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it be cured?",
+   "claim": "It responds well to antifungal medicine taken for months.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How can gardeners stay safe?",
+   "claim": "Gloves and long sleeves help.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "pain of early bump",
+   "detail": "S2 describes the first skin bump as painless, while S1 says the disease leads to painful lesions.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information",
+  "emergency warning signs"
+ ],
+ "aliases": [
+  "rose gardener's disease"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 42
+ }
+}

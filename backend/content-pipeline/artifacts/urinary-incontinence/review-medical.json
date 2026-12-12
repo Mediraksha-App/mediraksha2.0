@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'very common' and effects on 'where they go to how well they sleep' go slightly beyond the notes, which say it is common and can strongly affect daily life.",
+   "fix": "Say it is common and can affect daily life."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'Many people find that leaks improve with proper care' turns 'proper treatment can improve it' into a statement about how many people benefit.",
+   "fix": "Say proper treatment can improve leaks."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "The source pages give no emergency warning signs. A clinical reviewer should consider adding, from a suitable official source, sudden inability to pass urine, and new loss of bladder control with back pain, leg weakness or numbness around the buttocks."
+ ],
+ "outdated_risk": [
+  "The NHS page was last reviewed in June 2023 and its review date has passed."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: The source pages give no emergency warning signs. A clinical reviewer should consider adding, from a suitable official source, sudden inability to pass urine, and new loss of bladder control with back pain, leg weakness or numbness around the buttocks."
+ ],
+ "summary": "Claims match the notes; only minor wording overreach, with an emergency-sign gap that stems from the sources.",
+ "reviewed_at": "2026-12-12T04:00:41.529Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

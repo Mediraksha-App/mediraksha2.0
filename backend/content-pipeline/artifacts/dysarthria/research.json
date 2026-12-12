@@ -1,0 +1,681 @@
+{
+ "slug": "dysarthria",
+ "name": "Dysarthria",
+ "category": "neurological",
+ "researched_at": "2026-12-12T05:20:28.944Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Dysarthria (difficulty speaking)",
+   "url": "https://www.nhs.uk/conditions/dysarthria/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3571,
+   "content_hash": "135363ba9f6312d9",
+   "published": "17 February 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Speech and Communication Disorders",
+   "url": "https://medlineplus.gov/speechandcommunicationdisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5576,
+   "content_hash": "e34090d82b66b18d",
+   "published": "October 22, 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Dysarthria (difficulty speaking) - Hertfordshire Community NHS Trust",
+   "url": "https://www.hct.nhs.uk/your-healthmanaging-conditions/dysarthria-difficulty-speaking-1061/",
+   "org": "NHS (UK National Health Service)",
+   "host": "hct.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8206,
+   "content_hash": "6e0ec98c91e40fe8",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Dysarthria - Norfolk and Norwich University Hospitals NHS",
+   "url": "https://www.nnuh.nhs.uk/departments/speech-and-language-therapy/communication/dysarthria/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nnuh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 2980,
+   "content_hash": "0183bc3fa335fb77",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Dysarthria is difficulty speaking because the muscles used for speech do not work properly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It comes from damage or disease affecting the brain or nerves.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is a motor speech disorder, meaning a problem with the movement needed for speech.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect people of any age.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In children it is usually developmental, and in adults it is often acquired later.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is different from aphasia (dysphasia), which is a problem with understanding or forming language.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person can have dysarthria and a language problem together.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Dysarthria itself does not affect intelligence or understanding, although some people also have difficulties there.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speech and communication problems range from mild sound errors to being unable to speak.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The brain and nervous system control the muscles used for speech.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Weak muscles used for speech make the words unclear.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Muscles of the mouth, face and breathing system may be weak, slow or not move at all.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The type and severity depend on which part of the nervous system is damaged.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Developmental dysarthria comes from brain damage before or during birth, for example in cerebral palsy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acquired dysarthria comes from damage later in life.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Common causes include stroke and head injury.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A brain tumour can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parkinson's disease, motor neurone disease and cerebral palsy are other causes.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Multiple sclerosis is another cause.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Down's syndrome can cause it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Muscular dystrophy can cause it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some medicines, including some used for epilepsy, can cause it as a side effect.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Damage to either the brain or the nervous system can lead to it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having a condition that damages the brain or nerves raises the chance of dysarthria.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Speech may sound slurred or unclear.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Speech may be only slightly unclear, or impossible to understand.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speech may be slow.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some people speak very fast, so words sound jumbled.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "It may be hard to move the lips, tongue or jaw.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The voice may be too quiet, or in some cases too loud.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The voice may sound nasal, strained or flat.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The voice may sound hoarse or breathy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The rhythm of speech can be disturbed.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "There may be a lot of hesitation or speaking in short bursts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people can only manage short phrases or single words.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swallowing problems and drooling can happen alongside.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chewing may also be affected.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stress or tiredness can make it worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The voice can sound gurgly.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A face that droops on one side, including the mouth or eye, can be a sign of stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Being unable to lift both arms and keep them raised can be a sign of stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Difficulty speaking, with speech that may be slurred or garbled, can be a sign of stroke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Stroke symptoms usually come on suddenly and need emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "With these signs, call for emergency help and do not drive yourself to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A speech and language therapist assesses how severe the speech problem is.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The therapist may ask the person to make sounds, talk about a familiar topic, count, list days or read aloud.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The therapist may examine the movement of the mouth and voice box muscles.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The speech may be recorded.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may refer the person to a specialist for further tests.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Speech and language therapy is the main help.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Therapy depends on the cause and on how severe it is.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Therapy does not help everyone, and speech may worsen if the underlying condition progresses.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exercises may strengthen or improve the muscles and clarity used in speech.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speaking more slowly can make speech easier to understand.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Communication aids such as an alphabet board or a voice amplifier may help.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Computer voice output systems can be used with or instead of speech.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A specialist assessment for communication aids may be offered.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The therapist works within a wider care team and helps the family adapt.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When speech cannot improve, therapy may focus on other ways to communicate.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other methods include drawing, writing, pointing and gestures.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not ignore stroke warning signs, since quick emergency care matters.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Swallowing difficulty can occur with dysarthria.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can affect social life, work and education.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Poor control of saliva can cause drooling.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Speaking slowly and pausing often helps.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Taking a good breath before speaking helps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Leaving a clear space between words and stressing key words can help.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping sentences short helps, especially when tired.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Avoid long conversations when tired.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Listeners and speakers should cut background noise such as the TV or radio.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Face the listener in the same room and get their attention before speaking.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Start with a single word or short phrase to introduce the topic.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The speaker can check that the listener has understood.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Listeners should watch the person while they talk.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Listeners should give plenty of time and not rush the person.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Listeners should be careful about finishing sentences or correcting mistakes.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Listeners should be honest when they have not understood.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Listeners can ask yes or no questions to check meaning.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Listeners can repeat the part they understood so the speaker need not repeat everything.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you notice gradual changes in your own or your child's speech that worry you.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A speech and language therapist can be helpful for adults or children with dysarthria.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is dysarthria the same as aphasia?",
+   "claim": "No. Dysarthria is a muscle problem with speaking, while aphasia is a language problem.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does it affect intelligence?",
+   "claim": "Dysarthria itself does not affect intelligence or understanding.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Can it improve?",
+   "claim": "It depends on the cause; some cases stay stable and others worsen.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is new slurred speech an emergency?",
+   "claim": "Yes, it can be a sign of stroke.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can children have it?",
+   "claim": "Yes, it can occur at any age.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes India-specific information.",
+  "No page gives figures for how common dysarthria is."
+ ],
+ "aliases": [
+  "slurred speech",
+  "difficulty speaking"
+ ],
+ "stats": {
+  "claims": 81,
+  "multi_source": 38
+ }
+}

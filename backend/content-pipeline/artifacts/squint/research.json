@@ -1,0 +1,709 @@
+{
+  "slug": "squint",
+  "name": "Squint",
+  "category": "eye",
+  "researched_at": "2026-12-12T05:43:00.155Z",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Squint - NHS",
+      "url": "https://www.nhs.uk/conditions/squint/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": "2023-05-01T18:30:00.000Z",
+      "accessed": "2026-12-12",
+      "chars": 9528,
+      "content_hash": "b605f0d9305a9a37",
+      "published": "2023-05-02",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S2",
+      "title": "Eye Movement Disorders - MedlinePlus",
+      "url": "https://medlineplus.gov/eyemovementdisorders.html",
+      "org": "MedlinePlus (U.S. National Library of Medicine)",
+      "host": "medlineplus.gov",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 8360,
+      "content_hash": "6c17b2adc41fb960",
+      "published": "September 16, 2025",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S3",
+      "title": "Strabismus (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Strabismus",
+      "org": "Wikipedia",
+      "host": "en.wikipedia.org",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 30000,
+      "content_hash": "6b679a52f2416cda",
+      "published": null,
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S4",
+      "title": "Squint (strabismus) (The Dudley Group NHS Foundation Trust)",
+      "url": "https://www.dgft.nhs.uk/pil/squint-strabismus-2/",
+      "org": "NHS (UK National Health Service)",
+      "host": "dgft.nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 12637,
+      "content_hash": "423547d5332df716",
+      "published": "2024",
+      "evidence_level": "patient information"
+    },
+    {
+      "id": "S5",
+      "title": "Double vision (NHS)",
+      "url": "https://www.nhs.uk/symptoms/double-vision/",
+      "org": "NHS (UK National Health Service)",
+      "host": "nhs.uk",
+      "authoritative": true,
+      "publication_date": null,
+      "accessed": "2026-12-12",
+      "chars": 3944,
+      "content_hash": "92b775913b10c529",
+      "published": "2024-01-12",
+      "evidence_level": "patient information"
+    }
+  ],
+  "failed_sources": [],
+  "notes": {
+    "overview": [
+      {
+        "claim": "A squint, also called strabismus, means the two eyes do not point in the same direction.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "One eye may turn in, out, up or down.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A squint may be there all the time or come and go.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "It is especially common in young children but can start at any age.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "About 2 in 100 children have a squint.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Treatment matters because a squint is unlikely to correct itself and may harm sight.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "mechanism": [
+      {
+        "claim": "Several muscles move each eye, and problems with these muscles or their nerves can stop the eyes lining up.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The brain may ignore the image from the turned eye to avoid double vision.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "When a child's brain ignores one eye, that eye may not develop normal sight, which is called lazy eye.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "types": [
+      {
+        "claim": "An inward turn is called a convergent squint or esotropia.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "An outward turn is called a divergent squint or exotropia.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "A vertical misalignment is called hypertropia or hypotropia.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some squints are present at birth and others develop later.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "An inward squint linked to the effort of focusing in long-sighted children is called accommodative esotropia.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "causes": [
+      {
+        "claim": "A need for glasses, especially long-sightedness, is a common cause in children.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Short-sightedness and astigmatism, an unevenly curved front of the eye, can also cause a squint.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Squints can run in families.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Often the exact cause is not known.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Some infections, such as measles, can cause a squint.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Cerebral palsy and other problems of the brain or nerves can cause a squint.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Injury can lead to eye movement problems.",
+        "src": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Vision loss in one eye from cataract or other eye disease can cause a squint.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Myasthenia gravis, a muscle weakness condition, can cause a squint.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Rarely, a squint is a sign of retinoblastoma, a childhood eye cancer.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "risk_factors": [
+      {
+        "claim": "A family history of squint raises the chance of developing one.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Children with developmental delay, cerebral palsy or significant health problems have a higher risk.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Genetic conditions such as Down's syndrome are linked with squint.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Premature birth raises the risk.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "claim": "The most obvious sign is eyes that look in different directions.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Adults who develop a squint often see double.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A child may keep turning their head to one side.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A child may close one eye when looking at things.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Eye strain, headaches or tiredness when reading may occur.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A squint can cause blurred vision or reduced depth judgement.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Small or occasional squints can be easy to miss.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "urgent_signs": [
+      {
+        "claim": "Call emergency services or go to an emergency department for blurred or double vision with a severe headache or an enlarged pupil.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Call emergency services or go to an emergency department for double vision after a head injury.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Get urgent medical help for double vision that has started suddenly.",
+        "src": [
+          "S5"
+        ]
+      },
+      {
+        "claim": "Get urgent medical help for double vision with eye pain.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "diagnosis": [
+      {
+        "claim": "A GP or optician can refer you to an eye specialist for simple tests.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A cover test, where one eye is covered, helps measure the squint.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "A light reflection test checks whether light falls centrally on both pupils.",
+        "src": [
+          "S3"
+        ]
+      },
+      {
+        "claim": "Children are usually checked to see whether they need glasses.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Surgery is considered only after several stable measurements of the squint.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "A wide flat nose bridge in babies can make the eyes look crossed when they are not.",
+        "src": [
+          "S3"
+        ]
+      }
+    ],
+    "treatment": [
+      {
+        "claim": "Glasses are used when a vision problem causes the squint.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Eye muscle exercises or vision therapy may help some people.",
+        "src": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Surgery on the eye muscles can help line up the eyes.",
+        "src": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Injections, such as botulinum toxin, can weaken an eye muscle for a time.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "The effect of eye muscle injections usually lasts less than 3 months.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A lazy eye is treated first or alongside, often with a patch over the good eye.",
+        "src": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Eye drops in the good eye are another way to treat a lazy eye.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Patches may be part of treatment.",
+        "src": [
+          "S2"
+        ]
+      },
+      {
+        "claim": "Squint surgery is done under general anaesthetic and usually takes less than an hour.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "People usually go home the same day.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Sometimes stitches can be adjusted after the operation in adults and teenagers.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "More than one operation is sometimes needed.",
+        "src": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "claim": "Surgery does not remove the need for glasses.",
+        "src": [
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "prevention": [
+      {
+        "claim": "No page gives a proven way to prevent a squint; an untreated squint can lead to lazy eye and lasting sight problems, so it should be checked early.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "complications": [
+      {
+        "claim": "Lazy eye can develop if a child's squint is not treated.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Persistent double or blurred vision can occur.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "A squint may cause embarrassment or low self-esteem.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Sight problems may become permanent if not treated at a young age.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Surgery risks include infection, permanent double vision, muscle slipping and very rarely loss of vision.",
+        "src": [
+          "S1"
+        ]
+      }
+    ],
+    "living_with": [
+      {
+        "claim": "After surgery the eye is likely to be sore for a few days.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Double vision after surgery usually passes after a week or so but can last longer.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Most people return to work or school after about a week.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Avoid swimming and contact sports for some weeks as advised after surgery.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Do not drive for at least a day or two after surgery, or longer if seeing double.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "A squint may change as a child grows, but a child does not simply grow out of it.",
+        "src": [
+          "S4"
+        ]
+      }
+    ],
+    "when_to_seek_care": [
+      {
+        "claim": "Get advice if your child has a squint all the time.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Get advice if your child is older than 3 months and has a squint that comes and goes.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "In young babies, eyes that sometimes drift are common and often settle.",
+        "src": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "claim": "Get advice if you have any concern about your child's vision.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "See a doctor or optician if you develop a squint or double vision later in life.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Have a child's squint checked to rule out rare eye cancer.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "Get medical help for severe or lasting side effects after squint surgery.",
+        "src": [
+          "S1"
+        ]
+      },
+      {
+        "claim": "For an eye emergency, contact an eye doctor straight away.",
+        "src": [
+          "S4"
+        ]
+      },
+      {
+        "claim": "Squints or double vision affecting both eyes in adults can be a sign of a more serious condition.",
+        "src": [
+          "S5"
+        ]
+      }
+    ],
+    "india_context": []
+  },
+  "faq_candidates": [
+    {
+      "question": "Will my child grow out of a squint?",
+      "claim": "A true squint is unlikely to go without treatment.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "question": "Can glasses fix a squint?",
+      "claim": "They can help when a vision problem causes it.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "Is surgery always needed?",
+      "claim": "No, it is used when other treatments are not enough.",
+      "src": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "Will surgery remove the need for glasses?",
+      "claim": "No.",
+      "src": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "question": "Can adults get a squint?",
+      "claim": "Yes, and they often notice double vision.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "question": "What is a lazy eye?",
+      "claim": "Poor sight in an eye the brain has learned to ignore.",
+      "src": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Growing out of it",
+      "detail": "The general page allows that occasional squints in babies under 3 months are common; the leaflet says children will not grow out of a squint.",
+      "src": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "topic": "Age when baby misalignment settles",
+      "detail": "One page says baby misalignment is outgrown by 6 to 12 months, the NHS says 3 months is the point to seek advice.",
+      "src": [
+        "S3"
+      ]
+    }
+  ],
+  "gaps": [
+    "India-specific information is not covered."
+  ],
+  "aliases": [
+    "strabismus",
+    "crossed eyes",
+    "heterotropia"
+  ],
+  "stats": {
+    "claims": 79,
+    "multi_source": 34
+  }
+}

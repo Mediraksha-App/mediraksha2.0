@@ -1,0 +1,571 @@
+{
+ "slug": "kyphosis",
+ "name": "Kyphosis",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:19:41.756Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Kyphosis",
+   "url": "https://www.nhs.uk/conditions/kyphosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4129,
+   "content_hash": "cf9949b92cf216b2",
+   "published": "2025-12-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Spine Injuries and Disorders",
+   "url": "https://medlineplus.gov/spineinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7845,
+   "content_hash": "2784ce0ff6a4ed6f",
+   "published": "2025-06-07",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Kyphosis - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kyphosis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 20675,
+   "content_hash": "b9e7f9e00ff95e31",
+   "published": "2026-12-10",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Kyphosis - Great Ormond Street Hospital",
+   "url": "https://www.gosh.nhs.uk/conditions-and-treatments/conditions-we-treat/kyphosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "gosh.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5903,
+   "content_hash": "0ed1ca1b3f978624",
+   "published": "2011-08-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Kyphosis is too much forward curve in the upper spine, making the back look rounded or hunched.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Treatment is often not needed unless the curve is severe or causing problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A normal upper spine already has a gentle forward curve.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Kyphosis is fairly common in teenagers and young adults.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Many mild cases only need to be watched over time.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "In one form the spine bones become wedge shaped, so the spine bends further forward.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In Scheuermann's kyphosis the back of each spine bone grows faster than the front.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The spine is made of bone segments that protect the spinal cord and let you stand and bend.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Kyphosis is different from scoliosis, where the spine curves sideways.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Postural kyphosis is the most common type and is linked to poor posture, often in teenagers.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scheuermann's kyphosis is a type with wedge shaped spine bones that develops during growth in the teenage years.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Congenital kyphosis occurs when the spine does not form properly before birth, and it can worsen as the child grows.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Congenital kyphosis is rare.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "With postural kyphosis the spine bones usually look normal, unlike in Scheuermann's kyphosis.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Poor posture is a frequent cause.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Problems with the shape or structure of the spine bones can cause it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Injury to the spine, including a broken spine bone, can lead to kyphosis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Osteoporosis, a thinning of the bones, can lead to kyphosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Arthritis can sometimes lead to it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wear of the spinal discs with age can contribute.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections and tumours can damage the spine bones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Low vitamin D in childhood causing rickets can soften bones and curve the spine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tuberculosis of the spine can leave a sharp bend in the back.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cause of Scheuermann's kyphosis is not fully known, and it seems to run in families.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Teenagers are especially likely to have the posture related type.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scheuermann's kyphosis is seen more often in males.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Older age raises the chance of spine changes and a rounded back.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main sign is a rounded or hunched upper back, sometimes looking like slouching.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The shoulders may also look rounded.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A slight curve may cause no other symptoms.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bigger or worsening curve can cause back pain and stiffness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A severe curve can make breathing difficult.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A severe curve can cause very bad back pain.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Scheuermann's kyphosis often causes tiredness and pain that activity or long sitting or standing can worsen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with Scheuermann's kyphosis cannot straighten the curve just by correcting posture.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor looks at and examines the curve of the back.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An X-ray can confirm the diagnosis and show how big the curve is.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A specialist may watch you bend forward to judge how large and how flexible the curve is.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The specialist may also check the arms and legs.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An MRI scan may be used to see the spine in more detail.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A bone density scan can confirm osteoporosis as a cause.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "You may be referred to an orthopaedic surgeon, a bone and joint specialist.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on the cause, the size of the curve and the symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Physiotherapy can help posture and ease pain and stiffness.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A back brace may be used for some growing children, especially with Scheuermann's kyphosis.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A brace should only be worn under specialist supervision.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed when the curve is severe, getting worse or very painful.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery to straighten the spine may involve spinal fusion, which joins spine bones using metal parts.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery is usually only done when the benefits outweigh the risks.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Pain relief medicines, such as paracetamol or anti-inflammatory drugs, may ease back pain after advice from a doctor or pharmacist.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Posture training and strengthening exercises can often treat the postural type.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Good posture supports the health of the spine.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe curves can lead to breathing problems and more serious health effects.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Very severe curves can affect digestion, the heart or the nerves.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bone changes in the spine that press on nerves or the spinal cord can cause pain.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Spinal surgery has risks, so it is usually only done when the benefits outweigh them.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Most people with kyphosis can exercise, and stronger core muscles can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to a health professional before starting exercise if you are not used to it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Back exercises may ease pain but will not correct the curve or stop it worsening.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child may need regular hospital checks because the curve can worsen until growth stops.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Postural kyphosis often improves over time and with physiotherapy.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most children, even after surgery, can lead a normal life.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you think you or your child may have kyphosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you are worried rather than trying to diagnose it yourself.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can exercise fix kyphosis?",
+   "claim": "Exercise can help posture and pain, and can improve the postural type, but may not correct a structural curve.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is kyphosis the same as scoliosis?",
+   "claim": "Kyphosis is a forward curve while scoliosis is a sideways curve.",
+   "src": [
+    "S3"
+   ]
+  },
+  {
+   "question": "Does every child with kyphosis need surgery?",
+   "claim": "Surgery is kept for severe, worsening or very painful curves.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "emergency warning signs",
+  "India-specific information"
+ ],
+ "aliases": [
+  "hyperkyphosis",
+  "roundback"
+ ],
+ "stats": {
+  "claims": 64,
+  "multi_source": 35
+ }
+}

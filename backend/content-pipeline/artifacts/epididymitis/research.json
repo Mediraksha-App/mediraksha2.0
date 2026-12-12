@@ -1,0 +1,601 @@
+{
+ "slug": "epididymitis",
+ "name": "Epididymitis",
+ "category": "reproductive",
+ "researched_at": "2026-12-12T04:16:55.834Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Epididymitis",
+   "url": "https://www.nhs.uk/conditions/epididymitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4693,
+   "content_hash": "3768aa7f5840e743",
+   "published": "2024-08-06",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Epididymitis - STI Treatment Guidelines (CDC)",
+   "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 12238,
+   "content_hash": "8df1a682264e88a6",
+   "published": "2021-07-22",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Epididymitis - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/e/article/epididymitis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4994,
+   "content_hash": "d95cec2d9ace9e2a",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Epididymitis means the tube that sits behind the testicle has become swollen and sore.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The condition often results from an infection and antibiotics are the usual treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can bring pain, swelling and inflammation of the epididymis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The testicle itself is sometimes inflamed too, which is called epididymo-orchitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Swelling usually starts at the lower tail end of the epididymis and may spread upwards and into the testicle.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "The acute form is one that has lasted less than six weeks.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The chronic form means discomfort or pain in the scrotum, testicle or epididymis for six weeks or longer.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Sexually transmitted infections such as chlamydia and gonorrhoea are major causes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sexually transmitted cause is more likely in men younger than 35.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In men over 35, a urine infection is the main cause.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Germs from a urinary infection or from the bowel can also cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bowel germs can be passed during sex in men who are the insertive partner in anal sex.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Mycoplasma genitalium is another sexually transmitted germ that can cause it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tuberculosis is one of the less common causes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Mumps is a less common cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The heart rhythm medicine amiodarone can cause it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An injury to the groin can lead to it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Behcet's disease is one of the rarer causes.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "An enlarged prostate raises the chance of a urinary infection leading to epididymitis.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Recent surgery on the groin, prostate or bladder raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a urinary catheter raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A prostate biopsy or instruments passed into the urinary tract are linked with it in older men.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A weakened immune system or an illness affecting the whole body can be linked with it in older men.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain can affect one testicle, and it may come on suddenly or slowly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The scrotum may feel tender, warm and swollen.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fluid can collect around the testicle and feel like a swelling.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There may be a white, yellow or green discharge from the penis or an inflamed urine passage.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have difficulty passing urine, depending on the cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection of the urine passage from a sexually transmitted germ often causes no symptoms of its own.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Sudden, unbearable pain in the testicles or tummy needs emergency care straight away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A twisted testicle can cause sudden severe pain and is an emergency needing hospital treatment quickly.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A person with these emergency signs should not drive themselves to hospital.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Tests are used to find out what is causing the problem.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may examine the groin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A swab from the urine passage may be taken to test for infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Urine tests are used to look for infection.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Blood tests may be done.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A rectal examination may be done to check the prostate.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Testing for chlamydia and gonorrhoea is advised in all suspected acute cases.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Testing for HIV and syphilis is advised for all men with acute epididymitis.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "An ultrasound scan is used mainly to rule out a twisted testicle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A normal ultrasound does not rule out epididymitis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Antibiotics are the usual treatment, given by injection, as tablets or both.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors may start antibiotics before test results are back, choosing them by the likely germ.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The whole antibiotic course should be completed even if you feel better.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anti-inflammatory painkillers can help ease the pain.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cold pack held on the groin can ease pain and swelling.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Supporting or raising the scrotum helps, for example with supportive underwear.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bed rest is advised until fever and local inflammation settle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People who have had seizures should ask a pharmacist, as some of these antibiotics should not be mixed with anti-inflammatory painkillers.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with a sexually transmitted cause should not have sex until treatment is finished.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "They should also wait until partners are treated and symptoms have gone.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Severe pain or fever may lead to referral to a specialist or a hospital stay.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Men with HIV who have uncomplicated acute disease get the same treatment as others.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Testing and treating sexual partners helps stop a sexually transmitted cause being passed on.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Sexually transmitted epididymitis can lead to infertility or long-lasting pain, and treatment aims to lower this chance.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Improvement usually starts within a few days, but full recovery can take up to three months.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some discomfort may continue for a few weeks after the antibiotics are finished.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Partners may need testing and treatment if the cause is sexually transmitted.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sexual health clinics can also treat epididymitis, and many accept walk-in visits.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have a lump in a testicle or swollen testicles.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor if a testicle changes shape or feel, or one becomes bigger than the other.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "See a doctor about testicle ache or discomfort that does not go away.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Testicle lumps can be a sign of cancer, which is easier to treat when found early.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Go back to your doctor if symptoms are not better within three days of starting treatment.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Swelling or tenderness that stays after the antibiotics needs another check for other causes.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "If symptoms remain after three months you may be referred for more tests.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is epididymitis always caused by a sexually transmitted infection?",
+   "claim": "No. Urine infections and some less common causes can also lead to it.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "How long does recovery take?",
+   "claim": "It often improves within days but can take up to three months.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Should my partner be tested?",
+   "claim": "Yes, if a sexually transmitted infection is the cause.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When is testicle pain an emergency?",
+   "claim": "When it is sudden and very severe, because the testicle may be twisted.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Partner tracing period",
+   "detail": "NHS page says recent partners over the past 6 months may need testing; CDC says partners from the previous 60 days.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information"
+ ],
+ "aliases": [
+  "epididymo-orchitis"
+ ],
+ "stats": {
+  "claims": 67,
+  "multi_source": 43
+ }
+}

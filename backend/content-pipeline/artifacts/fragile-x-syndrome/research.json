@@ -1,0 +1,740 @@
+{
+ "slug": "fragile-x-syndrome",
+ "name": "Fragile X syndrome",
+ "category": "neurological",
+ "researched_at": "2026-12-12T06:07:16.599Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Fragile X Syndrome - MedlinePlus",
+   "url": "https://medlineplus.gov/fragilexsyndrome.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5662,
+   "content_hash": "d1a8593a48170c56",
+   "published": "August 24, 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Fragile X Syndrome - CDC",
+   "url": "https://www.cdc.gov/fragile-x-syndrome/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11684,
+   "content_hash": "38cf92facdeb447a",
+   "published": "July 20, 2026",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Fragile X syndrome fact sheet (NICHD)",
+   "url": "https://www.nichd.nih.gov/health/topics/factsheets/fragilex",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "ffb8e829f11b8bdf",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "What to do if someone has a seizure (fit) - NHS",
+   "url": "https://www.nhs.uk/conditions/what-to-do-if-someone-has-a-seizure-fit/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4272,
+   "content_hash": "25e84cc5ae00a84d",
+   "published": "19 December 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Fragile X syndrome (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/fragile-x-syndrome/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9679,
+   "content_hash": "d5508443d802aa76",
+   "published": "April 1, 2020",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Treatments for fragile X syndrome (NICHD)",
+   "url": "https://www.nichd.nih.gov/health/topics/fragilex/conditioninfo/treatments",
+   "org": "National Institutes of Health (NIH)",
+   "host": "nichd.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 20868,
+   "content_hash": "dbf095dfbdcdf198",
+   "published": "8/5/2021",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Fragile X syndrome is one of the most common inherited causes of intellectual and developmental disability.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It affects development, especially learning and behaviour.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "It can affect both males and females, and females usually have milder signs.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "There is no cure, but treatment and support can help people learn skills.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people have no noticeable signs while others have serious difficulties.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The condition comes from a change in a gene called FMR1.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The FMR1 gene sits on the X chromosome.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The gene normally makes a protein needed for brain development.",
+    "src": [
+     "S1",
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "The protein, called FMRP, helps form and maintain connections between nerve cells.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "People with the syndrome make little or none of this protein.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A short stretch of DNA called CGG is repeated too many times in the gene.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "More than about 200 repeats usually switches the gene off.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Mosaicism means only some cells carry the change, which can make signs milder.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Females have two X chromosomes, so a second working copy can reduce the effects.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A premutation means 55 to 200 repeats.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A full mutation means about 200 or more repeats and often causes the syndrome.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A premutation can lead to a tremor and balance disorder called FXTAS.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A premutation is also linked to early loss of ovary function, called FXPOI.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Fragile X syndrome is caused by inherited changes in the FMR1 gene.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A premutation can grow into a full mutation when passed from a mother to a child.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A father with the changed gene passes it to his daughters and not to his sons.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "A mother with the change has a one in two chance of passing it to each son or daughter.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Not everyone who inherits the changed gene develops the syndrome.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of the FMR1 gene change raises the chance of an affected child.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Women who carry a premutation have a higher chance of having a child with the syndrome.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Children may sit, walk or talk later than others of the same age.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Learning problems range from mild difficulties to severe intellectual disability.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Speech and language problems are common, especially in boys.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Attention problems and very active behaviour are common.",
+    "src": [
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Anxiety is common.",
+    "src": [
+     "S2",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some children avoid eye contact.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Social and emotional difficulties can include aggression in boys and shyness in girls.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Hand flapping and acting without thinking can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people also have autism or features of autism.",
+    "src": [
+     "S2",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Many children are upset by bright light, loud noise or the feel of some clothing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Physical features such as a long narrow face, large ears and prominent forehead become clearer with age.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Flexible joints and flat feet are also common features.",
+    "src": [
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Young children usually have no particular physical features.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Boys may have enlarged testicles after puberty.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Seizures occur in about 15 in 100 males and 5 in 100 females with the syndrome.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Some children stay nonverbal throughout life, although most eventually talk.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Call an ambulance if it is the first time the person has had a seizure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call an ambulance if a seizure lasts more than 5 minutes, including when you do not know how long their seizures usually last.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call an ambulance if a seizure goes on longer than is usual for that person.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call an ambulance if the person does not fully regain consciousness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call an ambulance if several seizures happen without the person regaining consciousness.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call an ambulance if the person is seriously hurt during the seizure.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Call an ambulance if the person has trouble breathing after the seizure.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A blood test that looks at the DNA can diagnose fragile X.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor or genetic counsellor can order the test.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic counselling before testing is advised because results can affect other family members.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Testing during pregnancy can use amniotic fluid or cells from the placenta.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Prenatal tests carry some risk, so discuss the risks and benefits with a doctor.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A doctor may first check a child's development and then refer to a genetics specialist.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parents often first notice delays in infancy or toddler years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A diagnosis can explain a child's learning and behaviour problems and help families plan care.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "No single treatment cures the syndrome, but several approaches reduce symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Educational, behaviour, speech and physical therapies can help.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines can help control some problems such as behaviour difficulties.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Starting help early gives a child a better chance to learn skills.",
+    "src": [
+     "S2",
+     "S3",
+     "S6"
+    ]
+   },
+   {
+    "claim": "Special education matched to the child's strengths and needs helps most children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Parents, health workers, teachers and therapists should plan care together.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Help with a specific problem such as speech delay need not wait for a formal diagnosis.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child who receives suitable education, therapy and medicines has the best chance of using all of their abilities.",
+    "src": [
+     "S3",
+     "S6"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "No cure exists, and early support aims to reduce the impact of the condition.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic testing and counselling can help families understand their chances before or during pregnancy.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "complications": [],
+  "living_with": [
+   {
+    "claim": "Many children have strengths such as a good visual memory.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Crowds, noise and touch can easily overwhelm some children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Talking with other parents and support groups can help families.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many people, including those with intellectual disability, can learn many self care skills.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatment at any age can still be helpful.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "During a seizure, move the person only if they are in danger, and cushion their head if they are on the ground.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Loosen tight clothing around the neck during a seizure to help breathing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Once the jerking stops, turn the person on to their side.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stay with the person and speak calmly until they recover.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Note when the seizure starts and ends.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not put anything in the mouth of someone having a seizure, including your fingers.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not give food or drink until the person has fully recovered.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "If the person is in a wheelchair, apply the brakes, keep any belt or harness fastened, support them gently and cushion their head without trying to move them.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Talk to a health worker if you are worried about a child's development.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ask for an early assessment if a child is slow to sit, walk or talk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Families with a known fragile X change can ask for genetic counselling.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with epilepsy may not need an ambulance every time and often have a care plan agreed with doctors that trained family or carers can follow.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can fragile X be cured?",
+   "claim": "No, but therapies, education and medicines can help with symptoms.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do girls get fragile X?",
+   "claim": "Yes, though their signs are often milder.",
+   "src": [
+    "S2",
+    "S5"
+   ]
+  },
+  {
+   "question": "How is it diagnosed?",
+   "claim": "A DNA test on a blood sample.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "When is a seizure an emergency?",
+   "claim": "Call an ambulance for a first seizure, one lasting over 5 minutes or longer than usual, repeated seizures without waking, incomplete recovery of consciousness, serious injury or breathing trouble.",
+   "src": [
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "frequency",
+   "detail": "CDC estimates about 1 in 7000 males and 1 in 11000 females diagnosed; MedlinePlus Genetics gives about 1 in 4000 males and 1 in 8000 females.",
+   "src": [
+    "S2",
+    "S5"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page gives figures for India."
+ ],
+ "aliases": [
+  "FXS",
+  "FRAXA",
+  "Martin-Bell syndrome"
+ ],
+ "stats": {
+  "claims": 83,
+  "multi_source": 40
+ }
+}

@@ -1,0 +1,713 @@
+{
+ "slug": "ichthyosis",
+ "name": "Ichthyosis",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:27:51.006Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Ichthyosis - NHS",
+   "url": "https://www.nhs.uk/conditions/ichthyosis/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5660,
+   "content_hash": "3a2dd89532229fbd",
+   "published": "17 November 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Ichthyosis - NIAMS",
+   "url": "https://www.niams.nih.gov/health-topics/ichthyosis",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8771,
+   "content_hash": "aab4f1d6482a7f1f",
+   "published": "September 2023",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Ichthyosis (Primary Care Dermatology Society)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/ichthyosis",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 21099,
+   "content_hash": "270d0f367bde6ad2",
+   "published": "Sept 29",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S4",
+   "title": "Lamellar ichthyosis (MedlinePlus Genetics)",
+   "url": "https://medlineplus.gov/genetics/condition/lamellar-ichthyosis/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8683,
+   "content_hash": "7971a7697d3f2bed",
+   "published": "March 1",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Ichthyosis causes persistent dry, scaly skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ichthyosis is a group of skin conditions rather than a single disease.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most forms are genetic and passed on from parents.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people develop ichthyosis later in life because of another illness or a medicine.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "There is currently no cure, but treatments can ease symptoms.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "How serious it is and the outlook depend on the type and severity.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The name comes from the ancient Greek word for fish.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some forms can affect internal organs as well as the skin.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Most people need treatment for life to keep it manageable.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Skin normally keeps growing new cells and shedding old ones.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In ichthyosis, skin cells build up because they grow too fast or shed too slowly, or they shed faster than they grow.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "In lamellar ichthyosis the outer skin layer does not form normally, which affects temperature control, water retention and defence against infection.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Inherited forms change how the cells of the outermost skin layer look and behave.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are at least 20 kinds of ichthyosis.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Another count gives more than 30 distinct kinds, including ones that are part of a syndrome.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ichthyosis vulgaris is the most common type and is usually mild.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-linked ichthyosis mainly affects boys and men.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-linked ichthyosis tends to improve in warm or sunny weather or over summer.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lamellar ichthyosis babies are often born in a tight clear covering called a collodion membrane.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The membrane peels off over the first weeks, leaving scaly skin.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Lamellar ichthyosis causes large, dark, plate-like scales over much of the body.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Harlequin ichthyosis is seen at birth with thick plates or a severe covering over the whole body.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Epidermolytic ichthyosis starts at birth with fragile, blistered skin that later becomes thick and scaly.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Congenital ichthyosiform erythroderma is present at birth, often with a collodion membrane and red skin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Netherton syndrome is a rarer form with red peeling skin, brittle hair and a tendency to allergy.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ichthyosis vulgaris often appears by about two months of age, sometimes not until age five.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "X-linked ichthyosis usually begins at about three to six months of age.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Inherited ichthyosis is caused by changes in genes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can be inherited in a dominant, recessive or X-linked pattern.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In recessive forms, both parents usually carry one changed gene without showing signs.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "With a dominant change, each child has a one in two chance of inheriting the disorder.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "When both parents carry a recessive change, each pregnancy has a one in four chance of an affected child.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A new gene change can cause ichthyosis in someone with no family history.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Acquired ichthyosis can be linked to kidney disease or certain medicines.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other causes of acquired ichthyosis include an underactive thyroid, poor absorption of nutrients, HIV, leprosy and lupus.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sudden, widespread ichthyosis starting in adult life can sometimes be a sign of cancer, especially lymphoma, so it needs thorough checks.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Changes in the TGM1 gene cause about nine in ten cases of lamellar ichthyosis.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "A family history of ichthyosis raises the chance of having it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone can get ichthyosis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main sign is very dry, scaly skin that may be thick and rough.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cover large areas such as the arms, legs, trunk, face or whole body.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The skin may itch, look red or crack.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scales may be white, grey or brown and can be small and flaky or large and hard.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Signs are often there at birth or appear in early infancy.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In ichthyosis vulgaris the scale is often worst on the shins, and the skin folds are usually spared.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin lines on the palms and soles are often more marked in ichthyosis vulgaris, and painful cracks can occur.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some people sweat less than normal and can overheat.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hair loss can happen with more severe forms.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin on the palms and soles may become thickened.",
+    "src": [
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tight or thick skin can make some joints hard or painful to move.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some people have problems with hearing or eyesight.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Babies with lamellar ichthyosis can develop infections, dehydration and breathing problems.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies born with a collodion membrane need intensive supportive care.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A GP may refer you to a skin specialist if ichthyosis is suspected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Doctors identify the type from family history, symptoms, age of onset and the gene involved.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genetic testing may be needed for some inherited types.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "When it starts in adulthood, further tests look for an underlying cause.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Moisturisers called emollients are the basis of care.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Soap substitutes are advised instead of ordinary soap.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Soaking in a warm bath with an emollient bath oil or additive helps reduce scale.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Antiseptic or antibacterial washes may be used.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Peeling creams such as salicylic acid may be offered.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Urea based moisturisers are preferred by one clinical guide, but the one a person likes best matters most.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe disease may be treated by specialists with retinoid tablets.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Retinoid creams can help improve scaly areas.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Retinoid medicines should not be used during pregnancy, when trying to get pregnant, or if pregnancy is possible within the next three years.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics may be used to treat or prevent skin infections.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If another illness or a medicine is the cause, treating it or changing the medicine can help.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Skin infections can occur, especially in severe forms.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Reduced sweating can lead to overheating.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Out-turned eyelids can leave the eyes dry or unable to close, with risk of eye problems.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vitamin D deficiency is common.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The condition can affect mood and mental wellbeing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Up to half of people with ichthyosis vulgaris also have features of atopic eczema.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Apply emollient twice a day, ideally to damp skin after a bath.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gently remove dry skin in the bath with a loofah, bath mitt or pumice stone.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A comb on wet hair can lift scale from the scalp.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trying different emollients helps to find one that works for you.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Drink plenty of water, especially in hot weather.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vitamin D may need checking or supplementing.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "People using emollients should not smoke or go near flames.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Psychological or mental health support can be requested.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ichthyosis vulgaris often improves gradually through the teenage years, though a few cases worsen.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Many people find symptoms of X-linked ichthyosis become less troublesome with age or summer weather.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor for skin problems that do not go away.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you or your child have symptoms of ichthyosis.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tell your skin specialist if a treatment irritates your skin.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can ichthyosis be cured?",
+   "claim": "Most types cannot be cured, but symptoms can be treated.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can a child get it if the parents have no signs?",
+   "claim": "Yes, parents can carry a recessive gene change, and new changes can also happen.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Can adults suddenly develop it?",
+   "claim": "Yes, it can be acquired from illness or medicines and needs checking.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page states whether ichthyosis spreads from person to person.",
+  "No page gives how common ichthyosis is in India."
+ ],
+ "aliases": [
+  "epidermal differentiation disorders"
+ ],
+ "stats": {
+  "claims": 87,
+  "multi_source": 43
+ }
+}

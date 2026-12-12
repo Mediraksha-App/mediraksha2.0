@@ -1,0 +1,30 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "The statement that in some cases the child cannot safely return to the parent is not in the research notes.",
+   "fix": "Remove it or add a supporting note."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The short list of emergency examples does not repeat the report of deliberate administration listed under symptoms, although suspected poisoning is already covered in the sentence above it.",
+   "fix": "Optionally repeat it in the list."
+  }
+ ],
+ "unsupported_claims": [
+  "In some cases the child cannot safely return to them."
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): In some cases the child cannot safely return to them."
+ ],
+ "summary": "Urgent warning signs and referral thresholds now match the notes, with only minor points left.",
+ "reviewed_at": "2026-12-12T06:14:18.514Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

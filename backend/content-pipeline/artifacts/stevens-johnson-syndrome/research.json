@@ -1,0 +1,741 @@
+{
+ "slug": "stevens-johnson-syndrome",
+ "name": "Stevens-Johnson syndrome",
+ "category": "skin",
+ "researched_at": "2026-12-12T05:29:24.812Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Stevens-Johnson syndrome - NHS",
+   "url": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6283,
+   "content_hash": "784fdb2b1b68fe09",
+   "published": "2026-03-04",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Stevens-Johnson syndrome/toxic epidermal necrolysis - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/stevens-johnson-syndrome-toxic-epidermal-necrolysis/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 11132,
+   "content_hash": "a7a0971a7ed8980c",
+   "published": "2020-01-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Stevens-Johnson syndrome (GARD)",
+   "url": "https://rarediseases.info.nih.gov/diseases/7700/stevens-johnson-syndrome",
+   "org": "National Institutes of Health (NIH)",
+   "host": "rarediseases.info.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 19862,
+   "content_hash": "f1b9262720d35744",
+   "published": "2026-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Toxic epidermal necrolysis (Primary Care Dermatology Society)",
+   "url": "https://www.pcds.org.uk/clinical-guidance/toxic-epidermal-necrolysis",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8140,
+   "content_hash": "a0978b2a49faf03a",
+   "published": "2021-08-01",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Stevens-Johnson syndrome is a rare but very serious skin reaction, most often triggered by medicines.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is a medical emergency that can become life-threatening and needs hospital treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Stevens-Johnson syndrome and toxic epidermal necrolysis are now seen as one spectrum of the same disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Toxic epidermal necrolysis is the more severe end of that spectrum.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It affects about 1 to 2 people per million each year.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stevens-Johnson syndrome is more common than toxic epidermal necrolysis.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Skin tissue dies and comes away from the body.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some immune cells release a substance that destroys cells in the skin and moist linings.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The death of these cells causes blistering and peeling.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The moist linings of the eyes, mouth and genitals are often damaged.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Damaged skin can no longer act as a barrier, so fluid is lost and infections can take hold.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "It is called Stevens-Johnson syndrome when less than 10 percent of the body surface peels.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is called toxic epidermal necrolysis when more than 30 percent peels.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Peeling of 10 to 30 percent is called an overlap of the two.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Medicines are the most common trigger.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some epilepsy medicines, such as carbamazepine, lamotrigine and phenytoin, are common triggers.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Allopurinol, used for gout, is a known trigger.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Sulfa antibiotics are a known trigger.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Nevirapine, used for HIV, is a known trigger.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Oxicam anti-inflammatory painkillers are a known trigger.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Phenobarbital and sulfasalazine are also linked to it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some cancer treatments can trigger it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A reaction can start up to 2 weeks after stopping the medicine.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infections can sometimes trigger it, including pneumonia and viral infections.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In children it can sometimes be caused by infections such as colds, flu, cold sores or glandular fever.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Herpes viruses and hepatitis A are other infections that can trigger it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In many cases no trigger is ever found.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Having had it before raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Taking the same or a similar medicine again raises the risk of another episode.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A weakened immune system, including from HIV, raises the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Treatments such as chemotherapy can weaken the immune system.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with lupus are more likely to get it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain genes, including variations in the HLA-B gene, raise the risk.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A family history of the condition raises the risk.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Most people with risk genes never get the disease, even if exposed to trigger medicines.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is not inherited, but the risk genes can be passed down.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The risk is low even for people taking a medicine known to cause it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "It often starts with flu-like symptoms such as fever.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cough, joint or body aches and feeling unwell may come first.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sore throat may also come first.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rash appears within a few days.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash is often made of round patches that are darker in the middle and lighter around the edge.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The rash may be red or purple.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin then blisters and peels.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The peeling leaves painful raw areas or sores.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The rash often starts on the face or upper body and then spreads.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The rash may be itchy or painful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sores in the mouth and throat can make swallowing difficult.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The eyes can become sore, red or sensitive to light.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The genitals and urinary tract can be affected, making urination painful or difficult.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The airways can be affected, causing breathing trouble.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diarrhoea, vomiting and wheezing may occur.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "A rash spreading across the body after an infection or a new medicine needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A circular rash with a darker centre and lighter edge after an infection or new medicine needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A rash with itchy or painful skin that is red, swollen, blistered or peeling needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Wheezing needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tightness in the chest or throat needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Trouble breathing or talking needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A swollen or sore mouth, face, lips, tongue, throat or eyes needs emergency care.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no single agreed set of tests for diagnosing it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Diagnosis is based mainly on medical history and symptoms.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People suspected of having it should be admitted to hospital to confirm it and judge how severe it is.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "It is treated in hospital.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Care may be in an intensive care unit.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A medicine thought to be the cause is stopped.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fluids are given into a vein to prevent dehydration.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Special wound care, creams and dressings protect the skin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Strong painkillers ease the pain.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicines are used to control inflammation and prevent infection.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surgery may be needed if symptoms are very severe.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A medicine that caused a reaction must be avoided for life, and possibly similar medicines too.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Gene variations help explain why some people react to certain medicines.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Serious infections, including sepsis, can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pneumonia, shock and failure of several organs can occur.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The lungs, liver and kidneys can be damaged.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Long-term eye problems and sight loss can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin colour changes can last.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scarring can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Scarring can cause problems with the vagina or penis.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Dry skin, extra sweating, hair loss and abnormal nails can follow.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Loss of taste and difficulty urinating can persist.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "About 10 percent of people with Stevens-Johnson syndrome die from it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Toxic epidermal necrolysis is fatal in up to 50 percent of cases.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Full recovery may take several weeks or months.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tiredness is common for a few weeks after leaving hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Skin usually heals in about 2 or 3 weeks, longer if infected.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talk to your doctor about which medicines to avoid.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Call your local emergency number or go to emergency care for a spreading or blistering rash or breathing trouble.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask someone to take you or call an ambulance rather than driving yourself.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bring the medicines you take with you to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "What usually causes it?",
+   "claim": "Medicines are the most common trigger.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Is it inherited?",
+   "claim": "The disease is not inherited, though risk genes can be passed down.",
+   "src": [
+    "S2"
+   ]
+  },
+  {
+   "question": "How long does recovery take?",
+   "claim": "Full recovery may take weeks or months.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Can it happen again?",
+   "claim": "Yes, especially if the trigger medicine or a similar one is taken again.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Is it an emergency?",
+   "claim": "Yes, it needs urgent hospital treatment.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Where the rash starts",
+   "detail": "One page says the upper body; others say the face and chest or the face.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "gaps": [
+  "No India-specific information.",
+  "S4 has almost no usable content and was not cited."
+ ],
+ "aliases": [
+  "SJS",
+  "SJS/TEN",
+  "Lyell's syndrome"
+ ],
+ "stats": {
+  "claims": 90,
+  "multi_source": 31
+ }
+}

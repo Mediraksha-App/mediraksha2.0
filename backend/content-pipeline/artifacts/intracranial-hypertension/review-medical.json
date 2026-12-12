@@ -1,0 +1,28 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "'needle in the lower back' adds a location the notes do not state.",
+   "fix": "Say a needle is used to take a fluid sample and measure pressure."
+  },
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "Listing 'Being a woman' and 'Age' is repetitive with the opening lines, and the age ranges differ between sources.",
+   "fix": "Keep the two ranges stated as differing."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The NHS page is past its stated review date."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Faithful to the notes, honest about single-source points, with clear emergency advice.",
+ "reviewed_at": "2026-12-12T04:01:00.899Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

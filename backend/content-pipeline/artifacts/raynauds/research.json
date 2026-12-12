@@ -1,0 +1,726 @@
+{
+ "slug": "raynauds",
+ "name": "Raynaud's",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T05:53:14.519Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Raynaud's",
+   "url": "https://www.nhs.uk/conditions/raynauds/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4083,
+   "content_hash": "b950d95c44cd79fc",
+   "published": "2023-07-20",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Raynaud's Phenomenon (NIAMS)",
+   "url": "https://www.niams.nih.gov/health-topics/raynauds-phenomenon",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8900,
+   "content_hash": "940bb0d169936ae8",
+   "published": "2024-07",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Raynaud Phenomenon (MedlinePlus)",
+   "url": "https://medlineplus.gov/raynaudphenomenon.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8986,
+   "content_hash": "6da6d4308e5261bc",
+   "published": "2024-06-11",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Raynaud's Phenomenon: Diagnosis and Treatment (NIAMS)",
+   "url": "https://www.niams.nih.gov/health-topics/raynauds-phenomenon/diagnosis-treatment-and-steps-to-take",
+   "org": "National Institutes of Health (NIH)",
+   "host": "niams.nih.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8470,
+   "content_hash": "775ac8ef631b4cae",
+   "published": "2024-07",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Raynaud's phenomenon reduces blood flow to the fingers and toes during episodes.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The episodes are often called attacks.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It does not cause major trouble for many people.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It can sometimes be linked to a more serious condition.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Blood vessels in the hands and feet narrow quickly in response to cold or stress.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The vessels stay narrowed for a long time in people with this condition.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Normally the body narrows skin blood vessels in the cold to hold on to heat.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signals from nerves and hormones help control skin blood flow, and this control is disrupted.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stress releases chemicals that narrow blood vessels.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Scientists do not fully know why some people develop it.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "There are two types, called primary and secondary Raynaud's.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Primary Raynaud's has no known cause.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Primary Raynaud's is the more common type.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary Raynaud's is linked to another disease or an outside exposure.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Secondary Raynaud's tends to be more serious.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Secondary Raynaud's can be linked to lupus.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Scleroderma is another linked disease.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rheumatoid arthritis can be linked to it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Inflammatory muscle disease and Sjogren's disease are also linked.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Carpal tunnel syndrome has been linked to the secondary type.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some thyroid and clotting disorders have been linked to it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Some medicines can cause symptoms or make them worse.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicines for high blood pressure, migraine or attention deficit disorder are examples.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some decongestants and diet pills can bring on attacks.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Using vibrating tools over a long time can cause it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Exposure to cold or certain chemicals at work is also linked.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A past frostbite injury can damage nerves and lead to similar symptoms.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Primary Raynaud's is more common in women.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Primary Raynaud's usually starts before age 30, often in the teenage years.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Having a family member with Raynaud's raises the risk.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Fingers and toes are the parts usually affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The ears or nose can also be affected.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The lips or nipples can sometimes be affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Affected skin can turn white or paler than usual.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin may turn blue.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin may turn red as blood flow returns.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The area feels cold and numb.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain can happen during an attack.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Tingling or pins and needles can happen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The area may throb or burn when it warms up.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Colour changes may be harder to see on darker skin.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An attack can last from a few minutes to a few hours.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cold is a common trigger.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Emotional stress or anxiety can trigger an attack.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Smoking and vaping can also set off symptoms.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Moving from warm air into an air-conditioned space can trigger an attack.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An attack may start in one finger or toe and then spread to others.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "No single test can diagnose Raynaud's.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor asks about symptoms and does a physical examination.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests may be done to look for a condition that could be causing it.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A doctor may look at the tiny blood vessels at the base of the fingernails with magnification.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blood tests can help tell which type a person has.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Keeping warm is the main way to control symptoms.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If self-care is not enough, a doctor may prescribe medicine.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Nifedipine, a blood pressure medicine, is one option to improve circulation.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people take medicine every day while others use it only in cold weather.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery is used in some severe cases.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A procedure called sympathectomy cuts off nerves that narrow the blood vessels.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Any underlying condition should also be treated.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines that make attacks worse may be stopped by a doctor.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A rheumatologist, a specialist in joint and immune diseases, may be involved.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Wear warm clothes, and keep hands and feet warm in cold weather.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep the whole body warm, including the head and trunk.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gloves help when handling cold or frozen items.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid sudden changes in temperature where you can.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Do not smoke.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Too much caffeine may trigger symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Regular exercise can help circulation.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Relaxation methods such as breathing exercises can help with stress.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Eating a balanced diet is advised.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Severe Raynaud's can cause painful sores, often on fingertips or toes.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "In rare cases, long loss of blood flow leads to tissue death called gangrene.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin infections can also develop.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sores or gangrene may need hospital treatment.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "To end an attack, move to warmth or put hands or feet in warm, not hot, water.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Warming hands under the armpits or swinging the arms in circles can help.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep hands clean and moisturised and treat cracks or sores quickly.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people can manage it with lifestyle changes.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if symptoms are very bad or getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if it affects daily life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms are only on one side of the body.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if you also have joint pain, a skin rash or muscle weakness.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "See a doctor if symptoms first start after age 30.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A child under 12 with symptoms should see a doctor.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Sores on the skin need prompt care.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "src": [
+    "S2",
+    "S3"
+   ],
+   "question": "Is Raynaud's serious?",
+   "claim": "The primary type is usually mild, while the secondary type can be more serious."
+  },
+  {
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "question": "What triggers an attack?",
+   "claim": "Cold and emotional stress are common triggers."
+  },
+  {
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "question": "Can lifestyle changes help?",
+   "claim": "Keeping warm, not smoking and managing stress can reduce attacks."
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page describes Raynaud's in India.",
+  "No page names specific emergency warning signs."
+ ],
+ "aliases": [
+  "Raynaud phenomenon",
+  "Raynaud's disease",
+  "Raynaud's syndrome"
+ ],
+ "stats": {
+  "claims": 85,
+  "multi_source": 58
+ }
+}

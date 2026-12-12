@@ -1,0 +1,35 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "That some people may not need treatment straight away comes from one page only and may not reflect current practice, where targeted medicine usually starts soon after diagnosis.",
+   "fix": "Clinician to confirm or remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Treatment lists include older or less common options (interferon, donor lymphocyte infusion, splenectomy) without saying how often they are used.",
+   "fix": "Clinician may note that these are not first-line."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "Bleeding that will not stop and serious infection as emergencies are drawn from a genetics page describing the blast phase.",
+   "fix": "Acceptable safety wording."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [],
+ "outdated_risk": [
+  "The MedlinePlus Genetics page dates from 2016 and uses different blast cut-offs.",
+  "The NHS pages were last reviewed in September 2023."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [],
+ "summary": "Claims are supported by the notes, conflicting thresholds are acknowledged, and no doses or promises appear.",
+ "reviewed_at": "2026-12-12T04:00:00.861Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

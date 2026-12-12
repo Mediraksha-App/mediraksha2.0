@@ -1,0 +1,600 @@
+{
+ "slug": "broken-ankle",
+ "name": "Broken ankle",
+ "category": "musculoskeletal",
+ "researched_at": "2026-12-12T05:21:45.977Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Broken ankle",
+   "url": "https://www.nhs.uk/conditions/broken-ankle/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4574,
+   "content_hash": "f4763e4849aa141d",
+   "published": "2025-11-05",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Ankle Injuries and Disorders - MedlinePlus",
+   "url": "https://medlineplus.gov/ankleinjuriesanddisorders.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7468,
+   "content_hash": "b317b94f672aa136",
+   "published": "2024-09-30",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Ankle fracture - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ankle_fracture",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 22613,
+   "content_hash": "a1be15f0935362a0",
+   "published": "2026-12-08",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Broken ankle - NHS 111 Wales",
+   "url": "https://111.wales.nhs.uk/encyclopaedia/b/article/brokenankle/",
+   "org": "NHS (UK National Health Service)",
+   "host": "111.wales.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5192,
+   "content_hash": "62c76b0db071195b",
+   "published": "2026-03-16",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "A broken ankle, or ankle fracture, is a break in one or more bones that form the ankle joint.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It may need treatment to heal properly, so it should be checked by a doctor even if you are unsure it is broken.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Breaks and sprains are the most common ankle problems, and both often happen during sport.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Ankle fractures are common in adults and also happen in children.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "They are seen most in young men and older women.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The ankle joint is formed by the ankle bone and the lower ends of the two bones of the lower leg.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ligaments hold the bones together and steady the joint, while muscles and tendons move it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A sharp broken end of bone can sometimes tear through the skin, which is called an open fracture.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An open fracture can easily become infected if it is not treated quickly.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Breaks can involve the inner, outer or back bony bumps of the ankle, and sometimes two or three of these together.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Doctors group fractures as stable or unstable, which largely decides whether surgery is needed.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Rolling the ankle can break it.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A hard direct blow can also cause the break.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Sports injuries are a common way ankles get hurt.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Older women have a particularly high rate of ankle fractures.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Pain is usual and may be severe or get worse.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The ankle often swells.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Bruising is common.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Walking or putting weight on the foot may hurt or be impossible.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The joint may feel stiff or be hard to move.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The ankle may look out of shape or out of line.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Symptoms can look like a sprain but are usually more severe.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Go to an emergency department if the ankle is at an odd angle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Go to emergency care if a bone is sticking out of the ankle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A bad cut or wound on the injured ankle needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Severe pain after an injury needs emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Toes that look blue or white, or feel numb, need emergency care.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very high temperature or shivering with an injured ankle may mean infection and needs urgent medical help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; ask someone to take you or call an ambulance.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A doctor examines the ankle, including the skin, the sore spot, movement, nerves and blood supply.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The calf near the knee may also be felt, in case the outer leg bone is broken higher up.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An X-ray usually shows whether the ankle is broken and how bad the break is.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Special X-rays taken under gentle stress can show whether the joint is unstable.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A CT scan may be used for complex breaks or those into the joint surface, and to plan surgery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "An MRI scan is used less often and helps show damage to ligaments, tendons or cartilage.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "While waiting to be seen, raise the ankle if you can.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Hold an ice pack wrapped in a towel gently on the ankle for 15 to 20 minutes every 2 to 3 hours.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Press around a bleeding wound with a clean cloth, without pressing on the broken bone.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A loose bandage can support the ankle, but not if it is at an odd angle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Remove jewellery from the ankle and toes.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not eat or drink while waiting, in case surgery is needed.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid moving the ankle or putting weight on it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A very minor break may need no treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A special boot or a plaster cast can hold the ankle while it heals.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "If bones are out of place a doctor may move them back after numbing the ankle.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Surgery fixes unstable or serious breaks, often with metal plates or screws that hold the bones.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Stable breaks with good alignment can often be treated without surgery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A cast or splint is used after surgery.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Painkillers such as paracetamol or ibuprofen can ease pain.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Crutches or a walking frame may be given to keep weight off the foot.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A physiotherapist can teach exercises to get the foot and ankle moving again.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Once healed, using the ankle normally helps stop it from becoming stiff.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Problems after ankle fracture can include stiffness and arthritis from the injury.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bones may heal in the wrong position or, rarely, fail to join.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Surgery can lead to infection, bleeding, blood clots, slow wound healing or damage to nerves and blood vessels.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Metal hardware sometimes causes discomfort and may be removed after healing.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Swelling that builds up pressure in the leg, called compartment syndrome, is another possible problem.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Healing usually takes 6 to 8 weeks, but it can take longer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Full recovery can take up to a year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Rest and raise the ankle when you can, and move your toes and bend your knee while in a cast or boot.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Keep the cast dry and do not poke anything under it to scratch.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not carry heavy things while recovering.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Ask your doctor when you can return to contact sports or heavy activity.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical advice as soon as possible if you think your ankle is broken.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "After an ankle injury, get urgent help for strong or worsening pain, large or worsening swelling or bruising, pain on bearing weight, marked stiffness or trouble moving it, or a very high temperature or feeling hot, cold or shivery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "During recovery, seek urgent help if pain gets worse, or you have a very high temperature or feel hot, cold or shivery.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek urgent help if your leg, foot or toes feel numb or burn.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A tight cast with swollen, blue or white toes, foot or leg needs urgent help.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get help if the cast or boot rubs or feels loose, or if there is a bad smell or discharge from under it.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "How long does a broken ankle take to heal?",
+   "claim": "Usually 6 to 8 weeks, sometimes longer.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Do all broken ankles need surgery?",
+   "claim": "No, stable breaks are often treated with a boot or cast.",
+   "src": [
+    "S1",
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "What should I do while waiting for a doctor?",
+   "claim": "Keep weight off, raise the ankle, use a wrapped ice pack and do not eat or drink.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "How to prevent ankle fractures is not covered.",
+  "No page gives India-specific information."
+ ],
+ "aliases": [
+  "ankle fracture"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 44
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "risk_factors",
+   "problem": "'Young children' narrows the source group. The notes (S2, S3) say 'children' may have a more severe illness. The complications section of the same article says 'Children'.",
+   "fix": "Change 'Young children' to 'Children', and 'are more likely to have' to 'may have'."
+  },
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "'Routine disinfecting of water or food may not kill this parasite' is weaker than S4, which says routine treatment is unlikely to kill it.",
+   "fix": "Say 'is unlikely to kill this parasite'."
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The examples 'collapse or cannot be woken' are not on the source pages. They could read as the only level of illness that justifies an emergency call.",
+   "fix": "Keep the emergency number line but remove the unsourced examples, or make clear they are only examples and that the urgent list above applies first."
+  },
+  {
+   "severity": "minor",
+   "section": "living_with",
+   "problem": "'A repeat check may be needed' for returning symptoms is not stated in the notes.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "'Long illness can also lead to weight loss and lasting tiredness' states a cause the notes do not: they list weight loss as a symptom and say tiredness may continue after gut symptoms end.",
+   "fix": "Say 'Some people lose weight, and tiredness may continue after the gut symptoms have gone.'"
+  },
+  {
+   "severity": "minor",
+   "section": "when_to_seek_care",
+   "problem": "The bullets 'or bleeding from your bottom' and 'You have a high temperature' together repeat an NHS run of more than 8 words.",
+   "fix": "Reword, for example 'Your stool has blood in it, or blood comes from your back passage' and 'You are running a fever'."
+  }
+ ],
+ "unsupported_claims": [
+  "A repeat check may be needed (living_with)",
+  "The examples 'collapse or cannot be woken' (when_to_seek_care)"
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): A repeat check may be needed (living_with)",
+  "Remove or soften (not in the notes): The examples 'collapse or cannot be woken' (when_to_seek_care)"
+ ],
+ "summary": "The article matches the source pages, keeps all the urgent signs and gives no doses; only minor wording and precision fixes are needed.",
+ "reviewed_at": "2026-12-12T06:39:14.706Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

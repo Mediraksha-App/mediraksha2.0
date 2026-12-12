@@ -1,0 +1,635 @@
+{
+ "slug": "multi-drug-resistant-gonorrhoea",
+ "name": "Multi-drug resistant gonorrhoea",
+ "category": "infectious",
+ "researched_at": "2026-12-12T03:59:08.579Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Multi-drug resistant gonorrhoea",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/multi-drug-resistant-gonorrhoea",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14517,
+   "content_hash": "ec0dc3c01fa69c74",
+   "published": "2025-10-22",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Drug-resistant gonorrhea - CDC",
+   "url": "https://www.cdc.gov/gonorrhea/hcp/drug-resistant/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7406,
+   "content_hash": "8e6a8fc861e27828",
+   "published": "2024-02-15",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Gonorrhoea - NHS",
+   "url": "https://www.nhs.uk/conditions/gonorrhoea/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6714,
+   "content_hash": "5677f0c544f73591",
+   "published": "2024-12-16",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "About gonorrhea - CDC",
+   "url": "https://www.cdc.gov/gonorrhea/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 8428,
+   "content_hash": "35358294334e9af3",
+   "published": "2025-01-31",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Gonorrhoea is a common sexually transmitted infection caused by bacteria.",
+    "src": [
+     "S1",
+     "S2",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gonorrhoea bacteria have become resistant to many antibiotics, which narrows treatment choices.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drug resistance means germs can survive the medicines made to kill them.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Very resistant strains that also resist ceftriaxone are often called super gonorrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cephalosporin antibiotics are the last recommended and effective class for this infection.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "The World Health Organization estimated about 82 million new gonorrhoea infections in 2020.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most affected people are teenagers and adults aged 15 to 49 years.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Drug-resistant gonorrhoea is treated as a serious public health threat.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "The bacteria can infect the genitals, rectum and throat.",
+    "src": [
+     "S3",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Genetic changes in the bacteria add to drug resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "In the throat and rectum the bacteria can swap genetic material with other germs, which may help resistant strains develop.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Antibiotics do not reach throat tissue well, so throat infections are harder to clear.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Resistance has been seen to penicillins, tetracyclines, sulphonamides, quinolones and macrolides such as azithromycin.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Resistance to ciprofloxacin grew so much that it stopped being recommended.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Reduced response or resistance to cefixime and ceftriaxone keeps emerging.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Unrestricted access to antibiotics helps drive resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor choice and overuse of antibiotics helps drive resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poor quality antibiotics also contribute to resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The infection passes through vaginal, anal or oral sex without a condom.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A pregnant person can pass it to the baby during birth.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Anyone who is sexually active can get gonorrhoea.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Throat and rectal infections particularly affect men who have sex with men.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person can catch gonorrhoea again after being treated.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Many people with gonorrhoea have no symptoms.",
+    "src": [
+     "S3",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Most women with the infection have no symptoms.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Burning pain when passing urine can occur in women and men.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Women may have unusual or increased vaginal discharge.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Women may bleed between periods.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men may have discharge from the penis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men may have sore or swollen testicles.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Rectal infection can cause discharge, itching or pain.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Throat infection can cause a sore throat, though most throat infections cause no symptoms.",
+    "src": [
+     "S3",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Eye infection can cause redness, pain and discharge.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Red, painful or sticky eyes in someone who may have gonorrhoea need urgent care.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Fever, joint pain or swelling, or a spotty rash can signal a more serious infection needing quick treatment.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infection that spreads to the blood or joints can be life-threatening.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Testing usually uses a urine sample or a swab from the affected area.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A lab culture that grows the bacteria is needed to check which antibiotics still work.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Common molecular tests cannot show reliably whether the germ is drug resistant.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many laboratories have limited ability to do culture testing.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "People can be tested even without symptoms.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Tests for other sexually transmitted infections may be done at the same visit.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "The right antibiotic treatment can cure gonorrhoea.",
+    "src": [
+     "S4",
+     "S3"
+    ]
+   },
+   {
+    "claim": "An injected cephalosporin called ceftriaxone is the current recommended first treatment.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Take all the medicine given and do not share it.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Return to a healthcare provider if symptoms continue after treatment.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A follow-up test checks that the infection has gone.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cases that do not respond to treatment are reported and the bacteria sent for extra testing.",
+    "src": [
+     "S2",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Medicine stops the infection but cannot undo lasting damage already done.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Confirmed failures of ceftriaxone treatment have been reported in several countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Researchers are working on new treatments and better tests.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Using condoms correctly lowers the chance of getting gonorrhoea.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dams or condoms can be used for protection during oral sex.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A long-term relationship where both partners are faithful and tested lowers risk.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sex partners need testing and treatment too.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Avoid sex until you and your partner have finished treatment and been cleared.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A meningococcal B vaccine can give some protection and is offered to some higher-risk people in the UK.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "No vaccine is currently licensed specifically against gonorrhoea.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Better antibiotic control and regulation of medicines help slow resistance.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Surveillance of resistant strains helps spot new threats early.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Untreated infection in women can cause pelvic inflammatory disease.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can lead to infertility.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause ectopic pregnancy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can cause long-term lower abdominal pain in women.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Men can get painful infection around the testicles or prostate.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Gonorrhoea raises the chance of getting or passing on HIV.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Babies infected at birth can get a serious eye infection that may cause blindness.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Gonorrhoea in pregnancy raises the risk of early birth and low birth weight.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Resistance lets infections last longer, so more people develop long-term problems.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Partners should be told so they can be tested, and a clinic can help do this.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Get tested if you or a partner may have gonorrhoea.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Seek testing if you have had sex without a condom.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pregnant people who may have it should be tested and treated before birth.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Can drug-resistant gonorrhoea still be cured?",
+   "claim": "Ceftriaxone is still recommended, but resistance to it is emerging.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Do I need a test if I feel fine?",
+   "claim": "Many people have no symptoms.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  {
+   "question": "Is there a vaccine?",
+   "claim": "No gonorrhoea-specific vaccine is licensed; a meningococcal B vaccine gives some protection.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "vaccine",
+   "detail": "S1 says no gonococcal vaccine is licensed; S3 says the MenB vaccine can give some protection and is offered in the UK.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "retest timing",
+   "detail": "S3 advises a test of cure about a week after starting treatment; S4 advises retesting about three months later.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific data",
+  "treatment choices when ceftriaxone fails"
+ ],
+ "aliases": [
+  "super gonorrhoea",
+  "drug-resistant gonorrhoea",
+  "antimicrobial-resistant gonorrhoea"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 40
+ }
+}

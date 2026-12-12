@@ -1,0 +1,584 @@
+{
+ "slug": "adhd-in-children-and-young-people",
+ "name": "ADHD in children and young people",
+ "category": "mental-health",
+ "researched_at": "2026-12-12T03:57:55.221Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "ADHD in children and young people",
+   "url": "https://www.nhs.uk/conditions/adhd-children-teenagers/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 9612,
+   "content_hash": "df17af00b3b141c0",
+   "published": "2025-03-19",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "About Attention-Deficit / Hyperactivity Disorder (ADHD) (CDC)",
+   "url": "https://www.cdc.gov/adhd/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10938,
+   "content_hash": "1c2fb6c4b90d1c1a",
+   "published": "2026-10-21",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Symptoms of ADHD (CDC)",
+   "url": "https://www.cdc.gov/adhd/signs-symptoms/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6275,
+   "content_hash": "4950c5c6c4e0b162",
+   "published": "2026-07-30",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Treatment of ADHD (CDC)",
+   "url": "https://www.cdc.gov/adhd/treatment/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10197,
+   "content_hash": "e62a48ebf0d62acb",
+   "published": "2026-10-21",
+   "evidence_level": "public health agency"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "ADHD stands for attention deficit hyperactivity disorder and affects attention, activity level and impulse control.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "It is one of the most common conditions of brain development in childhood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms start in childhood and can carry on into adulthood.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can cause trouble at school, at home and with friends.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "ADHD is a difference in how the brain develops and works.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "One form mainly involves problems with attention.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Another form mainly involves hyperactive and impulsive behaviour.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A combined form has both kinds of symptoms, and most children have both.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The way it shows can change as a child grows.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The exact cause is not known.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Genes play an important role and ADHD often runs in families.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Being born too early is linked with ADHD.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Head or brain injury is linked with ADHD.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Exposure to harmful things such as lead during pregnancy or early childhood may raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Alcohol or tobacco use during pregnancy may raise risk.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Epilepsy and autism are linked with ADHD.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "A child may be easily distracted.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may find it hard to listen or follow instructions.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may often forget or lose things, including daily tasks.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may fidget or squirm and find it hard to sit still.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may talk a great deal or loudly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may find it hard to wait for a turn.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may interrupt others.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may act without thinking or take risks.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A child may find it hard to organise or finish tasks and pay attention to details.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Girls more often have mainly attention symptoms, which are easier to miss.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms usually begin before the age of 12.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Many young children are active or distractible at times, and this alone does not mean ADHD.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Young people with ADHD have a higher risk of suicide, so concerns about a child's safety need help straight away.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "There is no single test for ADHD; diagnosis takes several steps.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A specialist such as a child psychiatrist, psychologist or paediatrician can assess the child.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The specialist asks about symptoms and how they affect daily life.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Information from the child's school or teacher is used.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Other problems such as anxiety can cause similar signs and need to be considered.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sleep problems, depression and some learning disabilities can look like ADHD.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment can include behaviour therapy, school support, lifestyle changes and medicines.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The best plan depends on the child, their symptoms and their family.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parent training in managing behaviour is a recommended approach.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For children under 6, parent training is advised before trying medicine.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For children aged 6 and above, medicine together with behaviour therapy is recommended by US guidance.",
+    "src": [
+     "S4",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Stimulants are the most widely used ADHD medicines.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Non-stimulant medicines are another option.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines such as methylphenidate should be started and checked by a specialist.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Medicines can cause side effects such as sleep problems and reduced appetite.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A child may need to try more than one medicine to find what works.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Not every child with ADHD needs medicine.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Talking therapy such as cognitive behavioural therapy may help with problem solving and feelings.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Classroom support is an important part of helping children.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Regular follow-up lets the plan be changed if needed.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [],
+  "complications": [
+   {
+    "claim": "Children with ADHD may have difficulty getting along with others.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Impulsive children may have more accidents and injuries.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anxiety or depression may occur alongside ADHD.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Learning difficulties such as dyslexia can occur alongside it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Regular physical activity helps a child with ADHD.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Enough regular sleep helps.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A healthy, balanced diet helps.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Limiting screen time can make symptoms easier to handle.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Giving clear, simple instructions one at a time can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Breaking tasks into short blocks with breaks can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A visible to-do list and praise or reward charts can help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Parents, doctors and schools should work together on support.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Parent support groups can help families.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "If you think your child may have ADHD, talk to a doctor to check whether the symptoms fit.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Speaking with the child's teacher is a helpful early step.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Ask for an assessment if support at home and school is not helping.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is there a test for ADHD?",
+   "claim": "No single test diagnoses it.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "question": "Does every child with ADHD need medicine?",
+   "claim": "No; it depends on the child's age, symptoms and needs.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "question": "Can ADHD continue into adulthood?",
+   "claim": "Yes, it often does, though it may look different.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "medicine for school-age children",
+   "detail": "The US source advises medicine with behaviour therapy from age 6; the UK source says not every child needs or wants medicine.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "No page describes prevention.",
+  "No India-specific information."
+ ],
+ "aliases": [
+  "ADHD",
+  "attention deficit hyperactivity disorder"
+ ],
+ "stats": {
+  "claims": 65,
+  "multi_source": 41
+ }
+}

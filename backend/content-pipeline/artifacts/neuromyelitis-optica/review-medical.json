@@ -1,0 +1,38 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "treatment",
+   "problem": "Immune-quietening medicines are listed with no mention of their risks, such as infection, or of pregnancy. The notes record that no source page gives these cautions, so this is a source gap rather than a false statement.",
+   "fix": "Add a general line such as 'Ask your specialist about the risks of these medicines and what to report'. State specific infection or pregnancy cautions only if an approved source page is added."
+  },
+  {
+   "severity": "minor",
+   "section": "complications",
+   "problem": "Bladder and bowel problems are presented as lasting complications (also 'bladder trouble' after an attack). The notes name permanent sight loss, weakness and mobility problems; bladder and bowel loss appears as a symptom, and each episode can make symptoms worse.",
+   "fix": "Word it as 'may continue in some people' or keep the lasting list to sight, strength and mobility."
+  },
+  {
+   "severity": "minor",
+   "section": "overview",
+   "problem": "'Early treatment ... matter' is an inference; the notes support treating attacks and preventing relapses but do not speak of early treatment.",
+   "fix": "Say 'Treatment and long-term care matter'."
+  }
+ ],
+ "unsupported_claims": [],
+ "safety_gaps": [
+  "No infection or pregnancy cautions for the long-term immune medicines, because the source pages give none."
+ ],
+ "outdated_risk": [
+  "One source page (MedlinePlus Genetics) is dated 2015; its antibody share and frequency figures may have changed."
+ ],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Safety wording to check: No infection or pregnancy cautions for the long-term immune medicines, because the source pages give none."
+ ],
+ "summary": "The claims match the notes and source text, the steroid disagreement is stated openly and the emergency signs are clear; only minor points remain.",
+ "reviewed_at": "2026-12-12T06:41:10.477Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

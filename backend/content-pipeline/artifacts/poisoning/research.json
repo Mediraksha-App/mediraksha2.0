@@ -1,0 +1,720 @@
+{
+ "slug": "poisoning",
+ "name": "Poisoning",
+ "category": "infectious",
+ "researched_at": "2026-12-12T05:43:53.877Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Poisoning",
+   "url": "https://www.nhs.uk/conditions/poisoning/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 4897,
+   "content_hash": "f51db109c5371c9b",
+   "published": "2025-06-12",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "&lt;span class=\"qt0\"&gt;Poisoning&lt;/span&gt;",
+   "url": "https://medlineplus.gov/poisoning.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6561,
+   "content_hash": "f8229bdad9fa0eba",
+   "published": "2026-11-14",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Carbon Monoxide Poisoning Basics - CDC",
+   "url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7416,
+   "content_hash": "8167b4af6db64e15",
+   "published": "2026-10-26",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S4",
+   "title": "Poisoning and accidental swallowing - Hertfordshire and West Essex Healthier Together (NHS)",
+   "url": "https://www.hwehealthiertogether.nhs.uk/parentscarers/worried-your-child-unwell/poisoning-accidental-swallowing",
+   "org": "NHS (UK National Health Service)",
+   "host": "hwehealthiertogether.nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 28354,
+   "content_hash": "5495f641f6d1e4f8",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Poisoning is harm caused by a substance that is swallowed, breathed in or touched.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A poison can also be injected into the body.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Almost any substance can be harmful if too much is taken.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Effects range from short illness to brain damage, coma and death.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Poisoning can be life threatening.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Accidental swallowing of harmful things happens most often in young children, especially toddlers.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Poisons can enter through the mouth, the lungs or the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Harmful substances can also get in through the eyes or the lining of the mouth and nose.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Carbon monoxide is a gas with no smell or colour that can cause sudden illness and death when breathed in.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Common poisons include medicines taken in too large an amount.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Household cleaning and laundry products can poison.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Alcohol and drugs can cause poisoning.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Certain plants and mushrooms can be poisonous.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Pesticides and garden chemicals can cause poisoning.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Carbon monoxide is a cause of poisoning.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Metals such as lead and mercury can poison.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Workplace chemicals can cause poisoning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Vape liquids, oils used in diffusers and perfumes can also harm children.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Food poisoning, from badly prepared or stored food, is a separate, usually mild illness.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Any gas or fuel burning appliance, generator or charcoal grill can give off carbon monoxide.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Carbon monoxide can build up indoors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Carbon monoxide is found in fumes from cars, small engines, stoves, lanterns and fireplaces.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Young children are at higher risk of swallowing harmful things.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Infants, older people and people with heart disease, anaemia or breathing problems get sick more easily from carbon monoxide.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone can be affected by carbon monoxide poisoning.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People who are asleep or have been drinking can die from carbon monoxide before noticing symptoms.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Symptoms depend on what caused the poisoning.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Feeling or being sick is a possible symptom.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Diarrhoea can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tummy pain can occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Sleepiness or unusual drowsiness can occur.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Blurred vision can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fever or feeling hot, cold or shivery can occur.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Confusion can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Headache can occur.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Skin rash or irritation can occur.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Carbon monoxide often causes headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion, and can feel like flu.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Symptoms may take hours or days to start.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Get emergency help if you think someone may have swallowed, touched or breathed in something harmful.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help if the person has lost consciousness or is very drowsy.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get emergency help if the person has stopped breathing.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Get emergency help for severe difficulty breathing, choking or gasping.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get emergency help for a seizure or fit.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a child, get emergency help for confusion or agitation.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a child, get emergency help if the skin turns pale, blotchy or blue.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a child, get emergency help for severe tummy pain.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a child, get emergency help for difficulty swallowing.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a child, get emergency help for eye pain or redness.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Health workers need to know what was taken, when and how much.",
+    "src": [
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Bring the packaging or some of the substance to show doctors if possible.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "For a child, staff may ask about age, weight, health conditions, medicines and allergies.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "A sample of vomit in a container may help find the cause.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "If someone is unresponsive and not breathing, start CPR.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "If the person is unconscious but breathing, put them in the recovery position.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep checking breathing while waiting for help.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not try to make the person vomit, as they could choke.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Do not give anything to eat or drink while waiting for medical advice.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Look around for containers or medicines that may have caused it.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Poisoning is treated in hospital.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Treatment depends on the type of poison.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Treatment may include antidotes, which are medicines that counter a poison.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A charcoal drink may be given in hospital for some poisons.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fluids through a vein and other care may be given for symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some substances can be removed from the blood.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People without symptoms may still need monitoring for several hours.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "After a child is assessed and sent home, watch them for the next 24 to 48 hours.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Keep medicines and chemicals out of children's reach and sight, ideally locked away.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use and store products as their labels say.",
+    "src": [
+     "S2",
+     "S4",
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keep medicines and liquid chemicals in their original containers.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Use safety caps and cupboard catches.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Never pretend medicines are sweets.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dispose of unused medicines through a pharmacy.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Wear gloves, goggles or a mask when handling harmful chemicals.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Install carbon monoxide alarms and keep their batteries working.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Have gas, oil or coal burning appliances serviced every year.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Never burn charcoal or use a portable gas camp stove indoors.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Run generators only outdoors, more than 20 feet (about 6 metres) from windows, doors and vents, and never inside a home or garage, even with doors or windows open.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Never heat a home with a gas oven.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Do not run a car inside an attached garage, even with the door open.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Serious poisoning can damage the brain or cause coma or death.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Breathing in a lot of carbon monoxide can make you pass out or kill you.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [],
+  "when_to_seek_care": [
+   {
+    "claim": "Get medical advice immediately if you think you or someone else has been poisoned.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Call for advice if unsure whether a substance is harmful.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In a child, contact a doctor or nurse the same day for rash, mild tummy pain, vomiting or headache after contact with a substance.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get emergency help if a child may have swallowed a medicine or a product with a warning symbol, even if they seem well.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; call an ambulance or ask someone to take you.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Should I make the person vomit?",
+   "claim": "No, they could choke and stop breathing.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "What should I take to hospital?",
+   "claim": "The packaging or some of the substance.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can symptoms be delayed?",
+   "claim": "Yes, they may take hours or days.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "How do I keep children safe?",
+   "claim": "Store medicines and chemicals out of reach and sight in original containers.",
+   "src": [
+    "S1",
+    "S2",
+    "S4"
+   ]
+  },
+  {
+   "question": "Why is carbon monoxide dangerous?",
+   "claim": "It has no smell or colour and can kill without warning.",
+   "src": [
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "food and drink",
+   "detail": "One page says give nothing to eat or drink while waiting for help; another says a child can eat and drink normally after being assessed or discharged. They apply to different stages.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "topic": "child who swallowed a medicine or a product with a warning symbol",
+   "detail": "One page treats this as a same-day matter; another says to get emergency help if a child may have swallowed something harmful. The stricter emergency advice is used.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "gaps": [
+  "India-specific information",
+  "first aid for skin or eye splashes",
+  "long-term outlook"
+ ],
+ "aliases": [
+  "accidental swallowing",
+  "toxic exposure"
+ ],
+ "stats": {
+  "claims": 86,
+  "multi_source": 28
+ }
+}

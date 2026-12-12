@@ -1,0 +1,574 @@
+{
+ "slug": "skin-cyst",
+ "name": "Skin cyst",
+ "category": "skin",
+ "researched_at": "2026-12-12T06:00:48.074Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Skin cyst",
+   "url": "https://www.nhs.uk/conditions/skin-cyst/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": "2023-05-08T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 3892,
+   "content_hash": "7ca64fa3a4437c58",
+   "published": "2023-05-09",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Epidermoid cyst - PCDS",
+   "url": "https://www.pcds.org.uk/clinical-guidance/epidermoid-cyst",
+   "org": "Primary Care Dermatology Society (PCDS)",
+   "host": "pcds.org.uk",
+   "authoritative": true,
+   "publication_date": "2026-02-26T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 12369,
+   "content_hash": "e4cc3b86ade41975",
+   "published": "2026-02-27",
+   "evidence_level": "clinical guidance"
+  },
+  {
+   "id": "S3",
+   "title": "Steatocystoma multiplex - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/steatocystoma-multiplex/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6794,
+   "content_hash": "23da0eb80cd46bab",
+   "published": "2016-09-01",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Epidermoid cyst - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Epidermoid_cyst",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": "2026-12-02T18:30:00.000Z",
+   "accessed": "2026-12-12",
+   "chars": 17097,
+   "content_hash": "e0e8050284461236",
+   "published": "2026-12-03",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Steatocystoma multiplex is a rare skin disorder that causes many non-cancerous cysts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin cyst is a round lump just under the skin.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Skin cysts are usually harmless and often need no treatment.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The epidermoid cyst is a very common kind of skin cyst.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Epidermoid cysts are benign, meaning they are not cancer.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Steatocystomas start in the oil glands of the skin and are filled with sebum, the oily substance those glands make.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A faulty keratin protein can weaken cells in the skin and nails, which leads to these oil-filled cysts.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin cysts often contain fluid or pus.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An epidermoid cyst is filled with keratin, a protein from the skin, inside a lining of skin cells.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An epidermoid cyst sits in the deeper layer of skin and pushes the surface up into a dome.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Many epidermoid cysts follow inflammation around a hair follicle, for example after severe acne.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Some form after an injury pushes surface skin cells deeper.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "Steatocystomas are cysts of the oil glands that often appear in large numbers in steatocystoma multiplex.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Epidermoid cysts form in the top layer of the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pilar cysts form in hair follicles, usually on the scalp.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The name sebaceous cyst is often used, although it is not accurate.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cysts near joints or tendons are called ganglion cysts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A Baker's cyst is a fluid-filled swelling behind the knee.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A Bartholin's cyst is a small lump just inside the opening of the vagina.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A chalazion or meibomian cyst is a small lump on the eyelid.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Dermoid cysts are a different type that may be present from birth or early childhood.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "True sebaceous cysts from oil glands are rare.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Changes in a gene called KRT17 can cause steatocystoma multiplex.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "In some people with steatocystoma multiplex no gene change is found and the cause is unknown.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "The cause of a skin cyst is not always known.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Having acne raises the chance.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "A penetrating injury can lead to an implantation cyst.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Pachyonychia congenita is a separate genetic disorder (not a complication of a cyst) that can also arise from KRT17 changes; it involves steatocystomas with more severe nail abnormalities and palmoplantar keratoderma. Many researchers see steatocystoma multiplex as a variant of it.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "When the KRT17 gene change is the cause, one altered copy is enough, and it is usually passed down from an affected parent.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Anyone can get a skin cyst.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Young and middle-aged adults are most often affected, and they are rare in children.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Having relatives with cysts raises the chance, especially for pilar cysts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Women may be more likely to get skin cysts.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Rare inherited conditions, such as Gardner syndrome or familial adenomatous polyposis, can cause many cysts.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "In steatocystoma multiplex the cysts usually first appear in the teenage years.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "These cysts are most often on the torso, neck, upper arms and upper legs.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "A few people with this condition also have mild changes in their teeth or nails.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Cysts often appear on the face, neck, chest and back.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "They can also form on the head, scrotum or inside the vagina.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Cysts may have a small dark spot or opening in the middle.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "They grow slowly.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Their size ranges from smaller than a pea to several centimetres.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "They often cause no symptoms unless infected.",
+    "src": [
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "An infected cyst can become sore, red and larger.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "An infected cyst may leak pus.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "A cyst may be painful when touched.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "The lump feels firm and can move over the tissue beneath it.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cysts near the surface can look yellow-white.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Redness may be harder to see on black or brown skin.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "urgent_signs": [],
+  "diagnosis": [
+   {
+    "claim": "A doctor can check a lump if you do not know what it is.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The final diagnosis can be confirmed by examining the removed cyst under a microscope.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Cysts that cause no problem do not need treatment.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An infected cyst may be treated with antibiotics.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A large or painful cyst that affects daily life may be removed.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cysts can be removed with a minor operation that cuts them out.",
+    "src": [
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Local anaesthetic numbs the skin before removal.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cysts that have not been infected are easier to remove.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Any recent infection should settle for at least six weeks before the cyst is removed.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cysts that have been infected many times may be harder to remove fully.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "Cysts present from birth or arising in the first few years of life may be dermoid cysts, mostly on the head and neck (around the eyes, midline, scalp), with deep and sometimes intracranial connections; if removal is needed the patient must be referred to an appropriate specialist.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Do not squeeze a cyst, as it could become infected or spread infection.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Cysts can become infected.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Removal leaves a small scar.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "New cysts may appear in the future.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Very rarely, a cancer can develop from an epidermoid cyst.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "Removing a recently infected cyst raises the chance of the wound breaking down and scarring.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Skin cysts are not contagious.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor if you have a lump and do not know what it is.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Get urgent medical advice if a lump on your skin is sore or red.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Is a skin cyst cancer?",
+   "claim": "Skin cysts are not cancer, though rare cancers from epidermoid cysts have been reported.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  {
+   "question": "Can I catch a cyst from someone?",
+   "claim": "No, cysts do not spread from person to person.",
+   "src": [
+    "S1"
+   ]
+  },
+  {
+   "question": "Should I squeeze it?",
+   "claim": "No, squeezing can cause or spread infection.",
+   "src": [
+    "S1"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No India-specific information."
+ ],
+ "aliases": [
+  "sebaceous cyst",
+  "epidermal cyst",
+  "epidermal inclusion cyst",
+  "keratin cyst",
+  "multiple sebaceous cysts"
+ ],
+ "stats": {
+  "claims": 69,
+  "multi_source": 25
+ }
+}

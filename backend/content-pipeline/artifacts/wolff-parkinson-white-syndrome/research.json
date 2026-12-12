@@ -1,0 +1,633 @@
+{
+ "slug": "wolff-parkinson-white-syndrome",
+ "name": "Wolff-Parkinson-White syndrome",
+ "category": "cardiovascular",
+ "researched_at": "2026-12-12T06:35:22.516Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Wolff-Parkinson-White syndrome",
+   "url": "https://www.nhs.uk/conditions/wolff-parkinson-white-syndrome/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 5510,
+   "content_hash": "c1f8af4541f26072",
+   "published": "03 October 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S2",
+   "title": "Arrhythmia",
+   "url": "https://medlineplus.gov/arrhythmia.html",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 13075,
+   "content_hash": "0451db01c8c6aa8d",
+   "published": "June 19, 2025",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S3",
+   "title": "Wolff-Parkinson-White syndrome - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wolff%E2%80%93Parkinson%E2%80%93White_syndrome",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "f4df05c6391a7f1e",
+   "published": null,
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S4",
+   "title": "Wolff-Parkinson-White syndrome - MedlinePlus Genetics",
+   "url": "https://medlineplus.gov/genetics/condition/wolff-parkinson-white-syndrome/",
+   "org": "MedlinePlus (U.S. National Library of Medicine)",
+   "host": "medlineplus.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 10040,
+   "content_hash": "9945d7af1d413511",
+   "published": "July 11, 2022",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S5",
+   "title": "Supraventricular tachycardia (SVT) - NHS",
+   "url": "https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 3681,
+   "content_hash": "37b0abf651dab1e9",
+   "published": "12 June 2024",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S6",
+   "title": "Digoxin: medicine for heart rhythm problems and heart failure (NHS)",
+   "url": "https://www.nhs.uk/medicines/digoxin/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 6853,
+   "content_hash": "b673cab2ac2f1c8e",
+   "published": "23 October 2026",
+   "evidence_level": "patient information"
+  },
+  {
+   "id": "S7",
+   "title": "Who can and cannot take verapamil (NHS)",
+   "url": "https://www.nhs.uk/medicines/verapamil/who-can-and-cannot-take-verapamil/",
+   "org": "NHS (UK National Health Service)",
+   "host": "nhs.uk",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 1633,
+   "content_hash": "c453b6d095a61f39",
+   "published": "13 March 2025",
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Wolff-Parkinson-White syndrome is a heart condition that can cause spells of very fast heartbeat.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "People with the condition are born with an extra electrical connection in the heart.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It affects roughly one to three people in every thousand.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It is usually not serious, but rarely it can cause a life-threatening heart rhythm.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Signals normally pass from the upper to the lower heart chambers through the atrioventricular node.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The extra pathway lets signals bypass this node and travel faster than usual.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Signals can also travel back from the lower chambers to the upper ones.",
+    "src": [
+     "S4"
+    ]
+   },
+   {
+    "claim": "An arrhythmia is a heartbeat that is too fast, too slow or irregular.",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "claim": "The most common rhythm problem linked to WPW is paroxysmal supraventricular tachycardia.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Supraventricular tachycardia means the heart suddenly beats much faster than normal.",
+    "src": [
+     "S5"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "WPW pattern means the extra pathway shows on testing but causes no symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A small number of cases are a familial form.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "The condition arises from a problem with the heart's electrical connections present from birth.",
+    "src": [
+     "S1",
+     "S4"
+    ]
+   },
+   {
+    "claim": "The cause is usually unknown and it usually happens by chance.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "A small share of cases are caused by changes in the PRKAG2 gene.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Familial cases usually pass down with one altered gene copy, often from an affected parent.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "The condition is more common in men.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "It is associated with other heart problems, such as Ebstein anomaly.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "It can occur with some genetic syndromes such as hypokalemic periodic paralysis.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Most people with it have no family history.",
+    "src": [
+     "S4"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "The main symptom is a heartbeat that suddenly becomes very fast.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A spell can last seconds to hours and usually stops on its own.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Spells can happen daily or only a few times a year or less.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms can include fluttering or pounding in the chest.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Dizziness or fainting can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Shortness of breath can occur.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "Chest pain or discomfort can occur.",
+    "src": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "claim": "Symptoms often start between ages 30 and 50 but can start at any age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Some people never have symptoms.",
+    "src": [
+     "S1",
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Seek emergency care if a fast heartbeat keeps happening or is getting worse.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek emergency care if a fast heartbeat does not return to normal after a few minutes.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Seek emergency care if a fast heartbeat comes with dizziness, sickness, faintness, breathlessness or chest pain.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Get emergency help if someone faints and cannot be woken.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person with WPW needs emergency care if taught techniques do not stop a fast heartbeat.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A person diagnosed with supraventricular tachycardia needs emergency care if a spell lasts longer than usual.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Seek emergency care for chest pain, shortness of breath or a suspected heart attack.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "A heart specialist usually investigates a suspected case.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An electrocardiogram is the main test.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The tracing may show a delta wave.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other tests include exercise ECG, a wearable heart monitor and a heart ultrasound.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "An electrophysiology study with thin tubes through a vein can examine the pathway.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The condition is sometimes found by chance during other tests.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "Treatment depends on symptoms and on the risk of serious problems.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "No treatment may be needed with no symptoms or rare mild ones.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Vagal manoeuvres such as coughing, breathing methods or cold water on the face can slow the heart.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Medicine given into a vein can reset the rhythm.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Electrical cardioversion can reset the rhythm.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Catheter ablation with heat or cold is the main preventive treatment.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ablation usually works well.",
+    "src": [
+     "S1",
+     "S3",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Medicines may be used to control heart rate or rhythm.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Digoxin, a heart rhythm medicine, may not be suitable for people with WPW syndrome.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "People should tell a doctor or pharmacist that they have WPW before taking verapamil, as it may not be suitable.",
+    "src": [
+     "S7"
+    ]
+   },
+   {
+    "claim": "Digoxin is used for rhythm problems such as atrial fibrillation and atrial flutter.",
+    "src": [
+     "S6"
+    ]
+   },
+   {
+    "claim": "In atrial fibrillation or flutter with WPW, medicines that block the atrioventricular node, including verapamil, should be avoided.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People taking digoxin should not stop it unless their doctor tells them to.",
+    "src": [
+     "S6"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "A doctor may advise avoiding triggers such as alcohol, caffeine or intense exercise.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Stopping or cutting back smoking can reduce spells of supraventricular tachycardia.",
+    "src": [
+     "S5"
+    ]
+   },
+   {
+    "claim": "Heart-healthy habits and treating related conditions may help prevent arrhythmias.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "In rare cases it can cause cardiac arrest and sudden death.",
+    "src": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "claim": "In rare cases it causes a fast heartbeat that can be life-threatening.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Atrial fibrillation together with WPW is considered dangerous.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Untreated arrhythmias can damage the heart, brain and other organs.",
+    "src": [
+     "S2"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "Many people have only mild symptoms.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Symptoms sometimes improve or stop with age.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People should tell their doctor about other medicines and supplements they take.",
+    "src": [
+     "S6",
+     "S7"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "See a doctor about a suspected heart problem or repeated fast heartbeat so it can be tested.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Do not drive yourself to hospital; get a lift or call an ambulance.",
+    "src": [
+     "S1",
+     "S5"
+    ]
+   },
+   {
+    "claim": "Take any medicines you use with you to hospital.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "india_context": []
+ },
+ "faq_candidates": [
+  {
+   "question": "Are any medicines unsafe with WPW?",
+   "claim": "Digoxin and verapamil may not be suitable, so a doctor should know about WPW before any heart medicine.",
+   "src": [
+    "S6",
+    "S7"
+   ]
+  },
+  {
+   "question": "Can WPW be cured?",
+   "claim": "Ablation usually works well.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "Is WPW inherited?",
+   "claim": "Usually not; a small number of cases run in families.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No page gives India-specific information.",
+  "Only one general encyclopedia page describes the specific danger of atrial fibrillation with WPW."
+ ],
+ "aliases": [
+  "WPW syndrome",
+  "Ventricular pre-excitation with arrhythmia"
+ ],
+ "stats": {
+  "claims": 68,
+  "multi_source": 37
+ }
+}

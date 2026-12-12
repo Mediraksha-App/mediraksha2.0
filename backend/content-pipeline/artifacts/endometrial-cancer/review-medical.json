@@ -1,0 +1,32 @@
+{
+ "verdict": "pass",
+ "issues": [
+  {
+   "severity": "minor",
+   "section": "prevention",
+   "problem": "The advice to eat a balanced diet is not in the research notes.",
+   "fix": "Remove it or add a supporting note."
+  },
+  {
+   "severity": "minor",
+   "section": "diagnosis",
+   "problem": "The line about asking for a woman to examine you is not in the research notes.",
+   "fix": "Remove it or add a supporting note."
+  }
+ ],
+ "unsupported_claims": [
+  "Eat a balanced diet, which is good for overall health.",
+  "If you prefer a woman to examine you, say so."
+ ],
+ "safety_gaps": [],
+ "outdated_risk": [],
+ "rule_violations": [],
+ "carry_to_editorial": [
+  "Remove or soften (not in the notes): Eat a balanced diet, which is good for overall health.",
+  "Remove or soften (not in the notes): If you prefer a woman to examine you, say so."
+ ],
+ "summary": "The see-a-doctor list now covers every symptom in the notes; only two minor unsupported lines remain.",
+ "reviewed_at": "2026-12-12T06:14:17.690Z",
+ "note": "AI screening review only; not clinical approval.",
+ "attempt": 1
+}

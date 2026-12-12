@@ -1,0 +1,639 @@
+{
+ "slug": "tungiasis",
+ "name": "Tungiasis",
+ "category": "infectious",
+ "researched_at": "2026-12-12T04:06:22.470Z",
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Tungiasis",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/tungiasis",
+   "org": "World Health Organization (WHO)",
+   "host": "who.int",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 14233,
+   "content_hash": "3630f89cd2b5ab71",
+   "published": "2023-04-28",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S2",
+   "title": "Tungiasis (CDC DPDx)",
+   "url": "https://www.cdc.gov/dpdx/tungiasis/index.html",
+   "org": "Centers for Disease Control and Prevention (CDC)",
+   "host": "cdc.gov",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 7529,
+   "content_hash": "b4ce59318206cf00",
+   "published": "2017-12-31",
+   "evidence_level": "public health agency"
+  },
+  {
+   "id": "S3",
+   "title": "Tungiasis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tungiasis",
+   "org": "Wikipedia",
+   "host": "en.wikipedia.org",
+   "authoritative": true,
+   "publication_date": null,
+   "accessed": "2026-12-12",
+   "chars": 30000,
+   "content_hash": "40fc5636459d40d6",
+   "published": null,
+   "evidence_level": "patient information"
+  }
+ ],
+ "failed_sources": [],
+ "notes": {
+  "overview": [
+   {
+    "claim": "Tungiasis is a skin disease caused by a female sand flea burrowing into the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The flea involved is Tunga penetrans.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The feet are the usual site of infestation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It is found in tropical and subtropical areas of Latin America, the Caribbean and Africa.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It mainly burdens very poor communities.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Both people and animals can be affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The true burden is unknown because no country routinely tracks it.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "mechanism": [
+   {
+    "claim": "Eggs fall from the infested skin to the ground.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The young stages develop in soil, sand or earthen floors.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Only the female flea stays embedded in the skin.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The embedded female swells greatly as her eggs develop.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The back end of the flea stays open to the outside through the skin.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The embedded flea dies after some weeks and the skin sheds it.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Transmission often happens inside sleeping rooms with unsealed earth floors.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Animals such as pigs, cattle, dogs, cats and rats can carry the flea.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "types": [
+   {
+    "claim": "A second related flea species can cause tungiasis in Ecuador and Peru.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "causes": [
+   {
+    "claim": "Skin contact with soil or floors where adult fleas live leads to infestation.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Walking barefoot in affected areas is a way people pick up the flea.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "risk_factors": [
+   {
+    "claim": "Extreme poverty is the main risk factor.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Living in a house with an unsealed earth or sand floor raises the risk.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Children, especially boys aged 5 to 14, and older people are at highest risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "People with disabilities are very vulnerable.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Not washing feet regularly with soap raises the risk.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Keeping dogs or pigs is linked to infestation in some communities.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Cases rise in the dry season in some places.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "symptoms": [
+   {
+    "claim": "Itching is a common symptom.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Pain can be strong.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The skin becomes inflamed and swollen.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The lesion often looks like a whitish round patch or swelling with a dark dot in the middle.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "The first burrowing is usually painless or not felt.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Skin peeling can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Heavy infestation of the feet can make walking difficult.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "It can disturb sleep and concentration at school or work.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The toes, the areas under toenails, soles and heels are common sites.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Other parts of the body, such as the hands, can also be affected.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "urgent_signs": [
+   {
+    "claim": "Secondary infection can become life-threatening, with blood poisoning, tetanus or gangrene.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "diagnosis": [
+   {
+    "claim": "Tungiasis is usually diagnosed by looking at the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Finding the flea or its eggs in a lesion confirms it.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Travel to an affected area is a useful clue.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "A skin sample is not normally needed.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People in affected areas often recognise it themselves.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "treatment": [
+   {
+    "claim": "A special mixture of low-thickness dimeticone oils applied to the skin is effective and safe, and the World Health Organization recognises it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "This dimeticone treatment is not available in many affected countries.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Fleas should be removed only with sterile instruments by a trained person.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Home removal with unclean tools such as pins or thorns can cause more infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Breaking the flea during removal can cause inflammation and infection.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Sharing removal tools can spread infections such as hepatitis B, hepatitis C and HIV.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "The wound needs proper care after removal, such as a dressing or an antibiotic put on the skin.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tetanus vaccination should be checked and a booster given if needed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Bacterial infection of the sores may need antibiotics.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "prevention": [
+   {
+    "claim": "Sealing or cementing earth floors helps prevent it.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Keeping floors clean and washing them often helps.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "Washing feet with soap every day is advised.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Insecticide spraying of floors is used in control efforts.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Infected animals should be treated.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "A prepared repellent based on coconut oil (one, Zanzarin, also contains jojoba oil and aloe vera), applied twice daily to the feet, helps stop fleas entering the skin. This is not evidence that plain coconut oil works.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Control works best when human, animal and home environment steps are combined.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Tetanus vaccination protects people at risk from one serious complication.",
+    "src": [
+     "S3"
+    ]
+   }
+  ],
+  "complications": [
+   {
+    "claim": "Bacterial infection of the sores is common, often helped by scratching.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Abscesses can form.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Ulcers can form.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Nails can be lost or deformed.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Lasting swelling from lymph damage can occur.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tissue can die.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Severe cases can disfigure the feet and cause disability.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Tetanus can follow, particularly in people who are not vaccinated.",
+    "src": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   }
+  ],
+  "living_with": [
+   {
+    "claim": "A single infestation ends on its own when the flea dies, if no new fleas enter.",
+    "src": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Some inflammation can remain for a while after the flea is gone.",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "claim": "People with tungiasis can face stigma and a poor quality of life.",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "claim": "Affected children may do worse at school.",
+    "src": [
+     "S1"
+    ]
+   }
+  ],
+  "when_to_seek_care": [
+   {
+    "claim": "Removal and wound care should be done by a trained health worker.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   },
+   {
+    "claim": "Signs of infection matter because untreated secondary infection can be deadly.",
+    "src": [
+     "S1",
+     "S3"
+    ]
+   }
+  ],
+  "india_context": [
+   {
+    "claim": "One source lists India among the places where the flea and disease are found.",
+    "src": [
+     "S3"
+    ]
+   }
+  ]
+ },
+ "faq_candidates": [
+  {
+   "question": "Can I remove a sand flea myself?",
+   "claim": "It should be done by a trained person with sterile tools.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "question": "How do people catch tungiasis?",
+   "claim": "Through skin contact with sand, soil or earth floors where the fleas develop.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "geography",
+   "detail": "S1 lists the Caribbean, South America and sub-Saharan Africa; S3 also names India and Central America.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "topic": "name clash",
+   "detail": "Tungiasis is different from chigger mite bites.",
+   "src": [
+    "S3",
+    "S1"
+   ]
+  }
+ ],
+ "gaps": [
+  "emergency warning signs beyond complications",
+  "India data"
+ ],
+ "aliases": [
+  "sand flea disease",
+  "jigger",
+  "chigoe flea infestation",
+  "nigua"
+ ],
+ "stats": {
+  "claims": 73,
+  "multi_source": 51
+ }
+}
