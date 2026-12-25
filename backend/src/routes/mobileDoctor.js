@@ -1,0 +1,28 @@
+import { Router } from 'express';
+import { mobileSchema } from '../db/mobile.js';
+import { isMobile, nativeOnly, normalizeMobileProfile } from '../middlewares/mobile.js';
+import * as opd from '../controllers/opdScheduleController.js';
+import * as meetings from '../controllers/mobileDoctorMeetingController.js';
+import { getAllSlots, addSlot } from '../controllers/mobileSlotController.js';
+import { getMeetingReports, getMeetingReportById } from '../controllers/doctorMeetingController.js';
+import { getDoctorSharedReportById } from '../controllers/doctorReportController.js';
+
+const router = Router();
+router.use('/meetings/:id/reports', (req, res, next) => isMobile(req) ? mobileSchema(req, res, next) : next());
+router.get('/shifts', mobileSchema, opd.getDoctorShifts);
+router.put('/shifts', mobileSchema, opd.saveDoctorShifts);
+router.get('/leaves', mobileSchema, opd.getDoctorLeaves);
+router.post('/leaves', mobileSchema, opd.addDoctorLeave);
+router.delete('/leaves/:leaveDate', mobileSchema, opd.removeDoctorLeave);
+router.patch('/opd/status', mobileSchema, opd.updateOpdStatus);
+router.post('/opd/next', mobileSchema, opd.callNextPatient);
+router.get('/opd/queue', mobileSchema, opd.getDoctorLiveQueue);
+router.get('/meetings/:id/shared-records', getMeetingReports);
+router.get('/meetings/:id/shared-records/:reportId', getMeetingReportById);
+router.get('/userreport/:id', getDoctorSharedReportById);
+router.patch('/info/update', normalizeMobileProfile);
+router.get('/slot/all', nativeOnly, mobileSchema, getAllSlots);
+router.post('/slot/publish', nativeOnly, mobileSchema, addSlot);
+router.get('/meetings/all', nativeOnly, mobileSchema, meetings.getAllMeetings);
+router.patch('/meetings/:id/complete', nativeOnly, mobileSchema, meetings.completeMeeting);
+export default router;

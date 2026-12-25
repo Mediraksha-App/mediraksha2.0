@@ -11,6 +11,10 @@ import { fileURLToPath } from 'url';
 import { pool, connectDB } from './config/db.js';
 
 // Routes
+import mobileRoutes from './routes/mobileRoutes.js';
+import emergencyRoutes from './routes/emergencyRoutes.js';
+import diseaseRoutes from './routes/diseaseRoutes.js';
+import { mobileSchema } from './db/mobile.js';
 import authRoutes from './routes/authRoutes.js';
 import userRoutes from './routes/userRoutes.js';
 import doctorRoutes from './routes/doctorRoutes.js';
@@ -134,6 +138,10 @@ app.use('/api/hospital', apiLimiter, hospitalRoutes);
 app.use('/api/healthhub', apiLimiter, healthhubRoutes);
 app.use('/api/hospitals', apiLimiter, hospitalIntelligenceRoutes);
 app.use('/api/reviews', apiLimiter, reviewRoutes);
+app.use('/api/disease', apiLimiter, mobileSchema, diseaseRoutes);
+app.use('/api/emergency', apiLimiter, mobileSchema, emergencyRoutes);
+app.use(['/api/assistant', '/api/messages', '/api/chat', '/api/activities', '/api/diagnoses', '/api/analyze-report'], apiLimiter);
+app.use('/api', mobileRoutes);
 
 // Static frontend serving
 const frontendDistPath = path.resolve(__dirname, '../../frontend/dist');

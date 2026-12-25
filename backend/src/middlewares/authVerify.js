@@ -1,7 +1,7 @@
 import jwt from "jsonwebtoken";
 
-// Middleware to verify JWT
-const authVerify = (req, res, next) => {
+import { sessionIsCurrent } from '../utils/passwordResets.js';
+const authVerify = async (req, res, next) => {
   const authHeader = req.headers.authorization || "";
   let token = null;
 
@@ -29,6 +29,13 @@ const authVerify = (req, res, next) => {
 
   try {
     const decoded = jwt.verify(token, secret);
+    try {
+      if (!await sessionIsCurrent(decoded)) {
+        return res.status(401).json({ success: false, message: "Password changed. Sign in again." });
+      }
+    } catch {
+      return res.status(503).json({ success: false, message: "Session verification unavailable." });
+    }
     req.user = decoded;
     next();
   } catch (error) {

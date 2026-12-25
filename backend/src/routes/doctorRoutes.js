@@ -1,5 +1,7 @@
 import express from 'express';
+import mobileDoctor from './mobileDoctor.js';
 const router = express.Router();
+router.use(mobileDoctor);
 
 // ── CONTROLLER IMPORTS ──
 import { 

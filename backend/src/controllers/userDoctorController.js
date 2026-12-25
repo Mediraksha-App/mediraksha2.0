@@ -184,3 +184,127 @@ export const removeRegisteredDoctor = async (req, res) => {
     res.status(500).json({ success: false, message: 'Internal server error' });
   }
 };
+
+export const getAllDoctors = async (req, res) => {
+  try {
+    const { q, query: term, specialty, hospital, lat, lon, latitude, longitude, radius, nearby } = req.query;
+    // Strip common honorific prefixes (Dr., Mr., Ms.) from search so that
+    // "Dr. Kanhaiya Lal" finds "Kanhaiya Lal" stored in the DB and vice versa.
+    const rawSearch = (q || term || '').trim();
+    const search = rawSearch.replace(/^(dr|mr|ms|mrs|prof)\.?\s+/i, '').trim();
+    const userLat = parseFloat(lat ?? latitude);
+    const userLon = parseFloat(lon ?? longitude);
+    const hasLocation = Number.isFinite(userLat) && Number.isFinite(userLon);
+    const searchRadius = parseFloat(radius) || null; // in km
+
+    let sql = `
+      SELECT d.id, d.name, d.email, d.number, d.age, d.gender, d.hospital, d.speciality, d.created_at,
+             d.latitude, d.longitude, d.address, d.experience, d.rating
+      FROM "Doctor" d
+      WHERE 1=1
+    `;
+    const params = [];
+
+    if (search) {
+      params.push(`%${search}%`);
+      const pIdx = params.length;
+      sql += ` AND (d.name ILIKE $${pIdx} OR d.hospital ILIKE $${pIdx} OR d.speciality ILIKE $${pIdx} OR COALESCE(d.address, '') ILIKE $${pIdx})`;
+    }
+
+    if (specialty && specialty !== 'All') {
+      params.push(`%${specialty.trim()}%`);
+      sql += ` AND d.speciality ILIKE $${params.length}`;
+    }
+
+    if (hospital) {
+      params.push(`%${hospital.trim()}%`);
+      sql += ` AND d.hospital ILIKE $${params.length}`;
+    }
+
+    sql += ` ORDER BY d.name ASC`;
+
+    const { rows: doctors } = await pool.query(sql, params);
+
+    // Fetch upcoming available slots separately so legacy slot formatting never breaks doctor listing
+    const slotsByDoctor = new Map();
+    if (doctors.length > 0) {
+      try {
+        const doctorIds = doctors.map(d => d.id);
+        const { rows: slotRows } = await pool.query(
+          `SELECT id, "doctorId",
+                  TO_CHAR("bookingDate"::date, 'YYYY-MM-DD') AS "bookingDate",
+                  LEFT("slotTime"::text, 5) AS "slotTime",
+                  status
+           FROM "Slot"
+           WHERE "doctorId" = ANY($1)
+             AND status = 'available'
+             AND "bookingDate"::date >= CURRENT_DATE
+           ORDER BY "bookingDate" ASC, "slotTime" ASC`,
+          [doctorIds]
+        );
+        const now = new Date();
+        const todayStr = now.toISOString().slice(0, 10);
+        const nowHHMM = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+
+        for (const s of slotRows) {
+          if (s.bookingDate === todayStr && s.slotTime && s.slotTime < nowHHMM) continue;
+          const list = slotsByDoctor.get(s.doctorId) || [];
+          list.push({
+            id: s.id,
+            _id: s.id,
+            bookingDate: s.bookingDate,
+            date: s.bookingDate,
+            slotTime: s.slotTime,
+            time: s.slotTime,
+            status: s.status,
+          });
+          slotsByDoctor.set(s.doctorId, list);
+        }
+      } catch (slotErr) {
+        console.warn('getAllDoctors slots subquery warning:', slotErr.message);
+      }
+    }
+
+    // Calculate distance and sort if user coordinates are provided
+    const haversineKm = (lat1, lon1, lat2, lon2) => {
+      const R = 6371; // Earth radius in km
+      const toRad = deg => (deg * Math.PI) / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLon = toRad(lon2 - lon1);
+      const a =
+        Math.sin(dLat / 2) ** 2 +
+        Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+      return 2 * R * Math.asin(Math.sqrt(a));
+    };
+
+    let processedDoctors = doctors.map(doc => {
+      const docLat = parseFloat(doc.latitude);
+      const docLon = parseFloat(doc.longitude);
+      let distance = null;
+      if (hasLocation && Number.isFinite(docLat) && Number.isFinite(docLon)) {
+        distance = parseFloat(haversineKm(userLat, userLon, docLat, docLon).toFixed(2));
+      }
+      return {
+        ...doc,
+        availableSlots: slotsByDoctor.get(doc.id) || [],
+        distance,
+      };
+    });
+
+    if (hasLocation && (nearby === 'true' || searchRadius)) {
+      if (searchRadius) {
+        processedDoctors = processedDoctors.filter(d => d.distance === null || d.distance <= searchRadius);
+      }
+      processedDoctors.sort((a, b) => {
+        if (a.distance === null) return 1;
+        if (b.distance === null) return -1;
+        return a.distance - b.distance;
+      });
+    }
+
+    res.status(200).json({ success: true, count: processedDoctors.length, data: processedDoctors });
+  } catch (error) {
+    console.error('getAllDoctors error:', error);
+    res.status(500).json({ success: false, message: 'Internal server error' });
+  }
+};

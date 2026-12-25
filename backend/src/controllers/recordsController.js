@@ -2,7 +2,7 @@ import { pool } from '../config/db.js';
 
 const PREFIX_MAP = { prescription: 'PRES', lab: 'LAB', scan: 'IMG', discharge: 'DIS', other: 'REC' };
 const TAG_COLORS = ['indigo', 'emerald', 'violet', 'amber', 'rose', 'sky', 'teal', 'orange', 'pink', 'lime'];
-const ALLOWED_VIS = new Set(['private', 'shared']);
+const ALLOWED_VIS = new Set(['private', 'shared', 'emergency']);
 const toBool = (v) => v === true || v === 'true' || v === '1' || v === 1;
 
 const generateRecordId = async (category) => {
@@ -113,7 +113,7 @@ export const createRecord = async (req, res) => {
     if (!ALLOWED_CAT.has(category)) return res.status(400).json({ success: false, message: 'Invalid category.' });
 
     const finalVis = ALLOWED_VIS.has(visibility) ? visibility : 'private';
-    const finalEmergency = toBool(emergencyAccess);
+    const finalEmergency = visibility === 'emergency' || toBool(emergencyAccess);
 
     let fileData = null, mimeType = null, originalFileName = null, fileSize = null;
     if (req.file) {
@@ -175,7 +175,12 @@ export const updateRecord = async (req, res) => {
     if ('visitDate' in body) set('visitDate', body.visitDate || null);
     if ('notes' in body) set('notes', body.notes || null);
     if ('visibility' in body && ALLOWED_VIS.has(body.visibility)) set('visibility', body.visibility);
-    if ('emergencyAccess' in body) set('emergencyAccess', toBool(body.emergencyAccess));
+    if (body.visibility === 'emergency') set('emergencyAccess', true);
+    else if ('emergencyAccess' in body) set('emergencyAccess', toBool(body.emergencyAccess));
+    else if (ALLOWED_VIS.has(body.visibility)) {
+      // Clear mobile emergency visibility without overriding independent web opt-ins.
+      fields.push(`"emergencyAccess" = CASE WHEN visibility = 'emergency' THEN false ELSE "emergencyAccess" END`);
+    }
 
     if (fields.length === 0) return res.status(400).json({ success: false, message: 'No fields to update.' });
 

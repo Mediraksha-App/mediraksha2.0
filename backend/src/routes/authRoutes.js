@@ -2,7 +2,13 @@ import router from 'express';
 import { startGoogleAuth, googleCallback } from '../controllers/googleAuthController.js';
 import { signup, login, doctorLogin, doctorSignup, logout } from '../controllers/authController.js';
 
+import { recoveryHandler } from '../controllers/passwordRecovery.js';
+import { normalizeMobileProfile } from '../middlewares/mobile.js';
+
 const authRouter = router();
+authRouter.post('/forgot-password', recoveryHandler(false));
+authRouter.post('/reset-password', recoveryHandler(true));
+authRouter.post('/doctor/signup', normalizeMobileProfile);
 
 authRouter.post('/signup', signup);
 authRouter.post('/login', login);
