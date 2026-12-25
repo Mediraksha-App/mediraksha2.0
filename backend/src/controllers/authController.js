@@ -9,13 +9,13 @@ import {
 } from "../utils/security.js";
 
 // Generate JWT with user/doctor ID and role
-const generateToken = (id, role = "user") => {
+const generateToken = (id, role = "user", issuedMs = Date.now()) => {
   const secret = process.env.JWT_SECRET;
   if (!secret) {
     throw new Error("JWT_SECRET environment variable is not configured.");
   }
 
-  return jwt.sign({ id, role }, secret, {
+  return jwt.sign({ id, role, issuedMs }, secret, {
     expiresIn: "7d",
   });
 };
@@ -94,6 +94,7 @@ export const signup = async (req, res) => {
 
 // LOGIN
 export const login = async (req, res) => {
+  const startedMs = Date.now();
   try {
     const { email, password } = req.body;
 
@@ -146,7 +147,7 @@ export const login = async (req, res) => {
     }
 
     // Generate token with role
-    const token = generateToken(user.id, "user");
+    const token = generateToken(user.id, "user", startedMs);
     res.cookie("token", token, cookieOptions);
 
     return res.status(200).json({
@@ -249,6 +250,7 @@ export const doctorSignup = async (req, res) => {
 
 // DOCTOR LOGIN
 export const doctorLogin = async (req, res) => {
+  const startedMs = Date.now();
   try {
     const { email, password } = req.body;
 
@@ -301,7 +303,7 @@ export const doctorLogin = async (req, res) => {
     }
 
     // Generate token with doctor role
-    const token = generateToken(doctor.id, "doctor");
+    const token = generateToken(doctor.id, "doctor", startedMs);
     res.cookie("token", token, cookieOptions);
 
     return res.status(200).json({

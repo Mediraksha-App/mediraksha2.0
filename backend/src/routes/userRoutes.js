@@ -54,7 +54,9 @@ import {
   removeRegisteredDoctor 
 } from '../controllers/userDoctorController.js';
 
+import mobilePatient from './mobilePatient.js';
 const router = express.Router();
+router.use(mobilePatient);
 
 // Multer configuration for handling file uploads safely via RAM memory buffers
 const storage = multer.memoryStorage();
